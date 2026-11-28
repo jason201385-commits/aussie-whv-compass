@@ -69,7 +69,7 @@
   // 熱門 chip 直接綁錨點，不經過搜尋；首頁 #search 的 chip-row 與這裡必須一致（check.ps1 比對）。
   var SEARCH_HOT_LINKS = [
     ["work.html#verify", "這工合法嗎"],
-    ["visa.html#counting", "88天怎麼算"],
+    ["visa.html#counting", "集簽天數怎麼算"],
     ["housing.html#bond", "押金先給嗎"],
     ["prep.html#first-week", "三大號順序"],
     ["english.html#reality", "英文很爛"],
@@ -458,7 +458,7 @@
       else resolveLoad(entries);
     };
     searchLoadCancel = function () { finish(new Error("search closed")); };
-    script.src = "assets/search-index.js?v=20261011-01";
+    script.src = "assets/search-index.js?v=20261128-01";
     script.async = true;
     script.onload = function () {
       if (window.WHV_SEARCH_INDEX && Array.isArray(window.WHV_SEARCH_INDEX.entries)) {

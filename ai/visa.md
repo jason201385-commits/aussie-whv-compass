@@ -2,7 +2,7 @@
 
 - 原始網頁: https://www.aussiewhvcompass.com/visa.html
 - 語言: zh-Hant
-- 來源內容修改日期（不是本次事實查核）: 2026-10-11
+- 來源內容修改日期（不是本次事實查核）: 2026-11-28
 - 編輯狀態: human-edited-unreviewed-by-domain-professional
 - 證據卡範圍: first-action-only
 - 證據卡查核日期: 2026-08-30
@@ -116,23 +116,39 @@
 
 [Section permalink](https://www.aussiewhvcompass.com/visa.html#second)
 
+### 二簽三簽新制：12/1 登記與 120 天
+
+[Section permalink](https://www.aussiewhvcompass.com/visa.html#whm-transition)
+
+**過渡期：**非英國護照持有人若已做滿指定工作（二簽 88 天／三簽 179 天）、符合其他資格，並於 **2027-02-28 23:59 澳東夏令時間（AEDT），也就是西澳／台灣同日 20:59** 前有效送件，可以直接申請，不用先登記或等邀請。
+
+**新制：**2027-03-01 起，非英國護照持有人申請 417／462 二簽或三簽前須先登記、獲抽選並收到邀請。二簽指定工作改為 120 天，三簽仍為 179 天；先前合格的指定工作仍可計入。英國護照持有人不受此登記、邀請及指定工作要求限制，仍須符合其他資格。
+
+**怎麼登記：**官方公布首輪登記期間為 2026-12-01 至 2027-06-30，費用 A$25，不退費。先備好護照和上一張相應打工度假簽證的核准號碼（Visa Grant Number）。到 ImmiAccount → New application → Visa pre-application registration，選對應的 417／462 **二簽或三簽**表單；這不是 462 首簽抽籤。指定工作還沒開始或做完也可先登記。
+
+最早兩輪抽選排在 2027-01-18 與 2027-02-15。收到邀請後，最早 3/1 才能依新制申請，並須在邀請發出後 12 個月內符合資格並送件。登記或獲邀不是簽證申請，也不會讓現有簽證延長或因此取得過橋簽證。
+
+來源：[澳洲內政部：二簽與三簽登記、邀請及過渡安排](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms)｜2026-11-28 查核
+
 |  | 二簽 | 三簽 |
 | --- | --- | --- |
-| 指定工作天數 | 3 個月（**至少 88 個日曆天**），在首簽期間完成 | 6 個月（**至少 179 個日曆天**），在**二簽期間**完成（2019-07-01 之後） |
-| 費用 | A$1,000 | A$1,000 |
+| 指定工作天數 | 過渡期 3 個月（**88 天**）；2027-03-01 起 4 個月（**120 天**），在首簽期間完成 | 6 個月（**179 天**），在**二簽期間**完成（2019-07-01 之後） |
+| 簽證申請費 | A$1,000 | A$1,000 |
 | 申請地點 | 境內、境外皆可（境內申請需持有效簽證，或前簽失效未滿 28 天；下簽時人要在境內）。境內申請依官方文件清單通常不必主動附財力證明，但移民官仍可要求補件——申請期間帳戶別見底 |  |
 
-- 台灣人**仍然需要集簽**。2024 年起「英國護照免集簽」只適用英國人；「88 天制度要廢除」目前只是政府檢討中的議題，**截至 2026-08-28 沒有廢除**。
+- 持台灣護照者仍須完成適用的指定工作；雇主口頭說「這份工可以集簽」不能代替官方規則。
 
-- 工作可以分段、可以換雇主、可以超做，但不能壓縮在少於 3／6 個「曆月」內完成。
+- 工作可以分段、可以換雇主、可以超做，但不能用加班或一天做兩份工，把適用的 3、4 或 6 個月硬壓縮。
 
 - 所有集簽工作都必須**合法支薪**（依 award 工資；計件要有書面協議）。黑工做再多天都不算，還會害你被拒簽。志工只有火災與天災復原兩類可計。
 
 來源：[Second WHV](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/second-working-holiday-417)・[Third WHV](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/third-working-holiday-417)・[Specified work 官方頁](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/specified-work)｜2026-08-28 查核
 
-## 天數怎麼算（最多人搞錯的地方）
+## 指定工作天數怎麼算
 
 [Section permalink](https://www.aussiewhvcompass.com/visa.html#counting)
+
+**先分清日期：**二簽 88 天只適用過渡期，2027-03-01 起改為 120 天。三簽仍為 179 天。[查看送件截止時間和登記方式](https://www.aussiewhvcompass.com/visa.html#whm-transition)。
 
 - 算的是**日曆天**：受僱期間的週末、休息日也計入——關鍵是你要做滿「該產業全職員工在同期間會上的正常班次」。
 
@@ -257,6 +273,6 @@
 
 - **2026-08 時事**：政府暫停了 462（Work and Holiday）多國的新申請並延後部分審理——**台灣人的 417 不在暫停名單**，但這件事說明規則隨時可能變：出發前請先看一眼[內政部 WHM latest news](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news)。來源：[ABC 2026-08-18](https://www.abc.net.au/news/2026-08-18/australia-working-holiday-maker-visa-program-pause/107046986)
 
-- 88 天制度檢討仍在進行——**規劃時以現行規則為準**，本站若有變動會更新。
+- **2026-11 新制：**二、三簽改採先登記、獲邀後申請的流程；[查看過渡期與指定工作天數](https://www.aussiewhvcompass.com/visa.html#whm-transition)。
 
 本頁未涵蓋／官方未明載的細節（如下簽後首次入境期限），請以你收到的**核准信（grant letter）**上的日期與條件為準；有個案疑問請諮詢 [OMARA 註冊移民代理](https://www.mara.gov.au/)。

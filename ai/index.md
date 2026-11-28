@@ -2,7 +2,7 @@
 
 - 原始網頁: https://www.aussiewhvcompass.com/
 - 語言: zh-Hant
-- 來源內容修改日期（不是本次事實查核）: 2026-10-11
+- 來源內容修改日期（不是本次事實查核）: 2026-11-28
 - 編輯狀態: human-edited-unreviewed-by-domain-professional
 - 證據卡範圍: no-evidence-card
 - 證據卡查核日期: 未記錄
@@ -182,15 +182,15 @@
 
 不配對、不代聊。這裡只放公開入口；找房找工請走平台搜尋，不要先傳護照或匯款。
 
-### 88天怎麼算
+### 集簽天數怎麼算
 
 [Section permalink](https://www.aussiewhvcompass.com/#exit-in-australia-visa)
 
-先查地區與工作，再從第一天存證據。
+先看二簽適用 88 天還是 120 天，再查地區與工作、從第一天存證據。
 
 本站不判定個案資格；以內政部官方頁、ImmiAccount 與核准信為準。
 
-[郵遞區號初篩](https://www.aussiewhvcompass.com/visa.html#postcode-tool)[集簽證據](https://www.aussiewhvcompass.com/visa.html#evidence)[看公開討論](https://www.aussiewhvcompass.com/communities.html?need=farm-visa-intel)
+[集簽天數](https://www.aussiewhvcompass.com/visa.html#counting)[郵遞區號初篩](https://www.aussiewhvcompass.com/visa.html#postcode-tool)[集簽證據](https://www.aussiewhvcompass.com/visa.html#evidence)[看公開討論](https://www.aussiewhvcompass.com/communities.html?need=farm-visa-intel)
 
 不配對、不代聊。這裡只放公開入口；找房找工請走平台搜尋，不要先傳護照或匯款。
 
@@ -316,7 +316,7 @@ SEARCH ALL GUIDES
 
 只在這台裝置搜尋，不送出。
 
-直接跳到： [這工合法嗎](https://www.aussiewhvcompass.com/work.html#verify) [88天怎麼算](https://www.aussiewhvcompass.com/visa.html#counting) [押金先給嗎](https://www.aussiewhvcompass.com/housing.html#bond) [三大號順序](https://www.aussiewhvcompass.com/prep.html#first-week) [英文很爛](https://www.aussiewhvcompass.com/english.html#reality) [要帶多少錢](https://www.aussiewhvcompass.com/cost.html#budget) [462抽籤](https://www.aussiewhvcompass.com/lang/en/visa/#choose) [保險買哪邊](https://www.aussiewhvcompass.com/health.html#insurance)
+直接跳到： [這工合法嗎](https://www.aussiewhvcompass.com/work.html#verify) [集簽天數怎麼算](https://www.aussiewhvcompass.com/visa.html#counting) [押金先給嗎](https://www.aussiewhvcompass.com/housing.html#bond) [三大號順序](https://www.aussiewhvcompass.com/prep.html#first-week) [英文很爛](https://www.aussiewhvcompass.com/english.html#reality) [要帶多少錢](https://www.aussiewhvcompass.com/cost.html#budget) [462抽籤](https://www.aussiewhvcompass.com/lang/en/visa/#choose) [保險買哪邊](https://www.aussiewhvcompass.com/health.html#insurance)
 
 ## 生活卡關？先處理眼前這一件
 

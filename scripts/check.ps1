@@ -2252,7 +2252,7 @@ if (-not $safetyBar.Success) {
 # P0-9 搜尋強化（docs/OPTIMIZATION_PLAN.md）：8 個熱門 chip 都是 <a href>、首頁與 header dialog 一致；21 個出口卡進索引；零結果出口與階段／安全列同源
 $searchHotLinks = @(
   @('work.html#verify', '這工合法嗎'),
-  @('visa.html#counting', '88天怎麼算'),
+  @('visa.html#counting', '集簽天數怎麼算'),
   @('housing.html#bond', '押金先給嗎'),
   @('prep.html#first-week', '三大號順序'),
   @('english.html#reality', '英文很爛'),

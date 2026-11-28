@@ -6,7 +6,7 @@
 
 - 原始網頁: https://www.aussiewhvcompass.com/
 - 語言: zh-Hant
-- 來源內容修改日期（不是本次事實查核）: 2026-10-11
+- 來源內容修改日期（不是本次事實查核）: 2026-11-28
 - 編輯狀態: human-edited-unreviewed-by-domain-professional
 - 證據卡範圍: no-evidence-card
 - 證據卡查核日期: 未記錄
@@ -186,15 +186,15 @@
 
 不配對、不代聊。這裡只放公開入口；找房找工請走平台搜尋，不要先傳護照或匯款。
 
-### 88天怎麼算
+### 集簽天數怎麼算
 
 [Section permalink](https://www.aussiewhvcompass.com/#exit-in-australia-visa)
 
-先查地區與工作，再從第一天存證據。
+先看二簽適用 88 天還是 120 天，再查地區與工作、從第一天存證據。
 
 本站不判定個案資格；以內政部官方頁、ImmiAccount 與核准信為準。
 
-[郵遞區號初篩](https://www.aussiewhvcompass.com/visa.html#postcode-tool)[集簽證據](https://www.aussiewhvcompass.com/visa.html#evidence)[看公開討論](https://www.aussiewhvcompass.com/communities.html?need=farm-visa-intel)
+[集簽天數](https://www.aussiewhvcompass.com/visa.html#counting)[郵遞區號初篩](https://www.aussiewhvcompass.com/visa.html#postcode-tool)[集簽證據](https://www.aussiewhvcompass.com/visa.html#evidence)[看公開討論](https://www.aussiewhvcompass.com/communities.html?need=farm-visa-intel)
 
 不配對、不代聊。這裡只放公開入口；找房找工請走平台搜尋，不要先傳護照或匯款。
 
@@ -320,7 +320,7 @@ SEARCH ALL GUIDES
 
 只在這台裝置搜尋，不送出。
 
-直接跳到： [這工合法嗎](https://www.aussiewhvcompass.com/work.html#verify) [88天怎麼算](https://www.aussiewhvcompass.com/visa.html#counting) [押金先給嗎](https://www.aussiewhvcompass.com/housing.html#bond) [三大號順序](https://www.aussiewhvcompass.com/prep.html#first-week) [英文很爛](https://www.aussiewhvcompass.com/english.html#reality) [要帶多少錢](https://www.aussiewhvcompass.com/cost.html#budget) [462抽籤](https://www.aussiewhvcompass.com/lang/en/visa/#choose) [保險買哪邊](https://www.aussiewhvcompass.com/health.html#insurance)
+直接跳到： [這工合法嗎](https://www.aussiewhvcompass.com/work.html#verify) [集簽天數怎麼算](https://www.aussiewhvcompass.com/visa.html#counting) [押金先給嗎](https://www.aussiewhvcompass.com/housing.html#bond) [三大號順序](https://www.aussiewhvcompass.com/prep.html#first-week) [英文很爛](https://www.aussiewhvcompass.com/english.html#reality) [要帶多少錢](https://www.aussiewhvcompass.com/cost.html#budget) [462抽籤](https://www.aussiewhvcompass.com/lang/en/visa/#choose) [保險買哪邊](https://www.aussiewhvcompass.com/health.html#insurance)
 
 ## 生活卡關？先處理眼前這一件
 
@@ -502,7 +502,7 @@ Schwartz 的基本價值理論強調價值之間既有相容也有衝突。本�
 
 - 原始網頁: https://www.aussiewhvcompass.com/visa.html
 - 語言: zh-Hant
-- 來源內容修改日期（不是本次事實查核）: 2026-10-11
+- 來源內容修改日期（不是本次事實查核）: 2026-11-28
 - 編輯狀態: human-edited-unreviewed-by-domain-professional
 - 證據卡範圍: first-action-only
 - 證據卡查核日期: 2026-08-30
@@ -616,23 +616,39 @@ Schwartz 的基本價值理論強調價值之間既有相容也有衝突。本�
 
 [Section permalink](https://www.aussiewhvcompass.com/visa.html#second)
 
+### 二簽三簽新制：12/1 登記與 120 天
+
+[Section permalink](https://www.aussiewhvcompass.com/visa.html#whm-transition)
+
+**過渡期：**非英國護照持有人若已做滿指定工作（二簽 88 天／三簽 179 天）、符合其他資格，並於 **2027-02-28 23:59 澳東夏令時間（AEDT），也就是西澳／台灣同日 20:59** 前有效送件，可以直接申請，不用先登記或等邀請。
+
+**新制：**2027-03-01 起，非英國護照持有人申請 417／462 二簽或三簽前須先登記、獲抽選並收到邀請。二簽指定工作改為 120 天，三簽仍為 179 天；先前合格的指定工作仍可計入。英國護照持有人不受此登記、邀請及指定工作要求限制，仍須符合其他資格。
+
+**怎麼登記：**官方公布首輪登記期間為 2026-12-01 至 2027-06-30，費用 A$25，不退費。先備好護照和上一張相應打工度假簽證的核准號碼（Visa Grant Number）。到 ImmiAccount → New application → Visa pre-application registration，選對應的 417／462 **二簽或三簽**表單；這不是 462 首簽抽籤。指定工作還沒開始或做完也可先登記。
+
+最早兩輪抽選排在 2027-01-18 與 2027-02-15。收到邀請後，最早 3/1 才能依新制申請，並須在邀請發出後 12 個月內符合資格並送件。登記或獲邀不是簽證申請，也不會讓現有簽證延長或因此取得過橋簽證。
+
+來源：[澳洲內政部：二簽與三簽登記、邀請及過渡安排](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms)｜2026-11-28 查核
+
 |  | 二簽 | 三簽 |
 | --- | --- | --- |
-| 指定工作天數 | 3 個月（**至少 88 個日曆天**），在首簽期間完成 | 6 個月（**至少 179 個日曆天**），在**二簽期間**完成（2019-07-01 之後） |
-| 費用 | A$1,000 | A$1,000 |
+| 指定工作天數 | 過渡期 3 個月（**88 天**）；2027-03-01 起 4 個月（**120 天**），在首簽期間完成 | 6 個月（**179 天**），在**二簽期間**完成（2019-07-01 之後） |
+| 簽證申請費 | A$1,000 | A$1,000 |
 | 申請地點 | 境內、境外皆可（境內申請需持有效簽證，或前簽失效未滿 28 天；下簽時人要在境內）。境內申請依官方文件清單通常不必主動附財力證明，但移民官仍可要求補件——申請期間帳戶別見底 |  |
 
-- 台灣人**仍然需要集簽**。2024 年起「英國護照免集簽」只適用英國人；「88 天制度要廢除」目前只是政府檢討中的議題，**截至 2026-08-28 沒有廢除**。
+- 持台灣護照者仍須完成適用的指定工作；雇主口頭說「這份工可以集簽」不能代替官方規則。
 
-- 工作可以分段、可以換雇主、可以超做，但不能壓縮在少於 3／6 個「曆月」內完成。
+- 工作可以分段、可以換雇主、可以超做，但不能用加班或一天做兩份工，把適用的 3、4 或 6 個月硬壓縮。
 
 - 所有集簽工作都必須**合法支薪**（依 award 工資；計件要有書面協議）。黑工做再多天都不算，還會害你被拒簽。志工只有火災與天災復原兩類可計。
 
 來源：[Second WHV](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/second-working-holiday-417)・[Third WHV](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/third-working-holiday-417)・[Specified work 官方頁](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/specified-work)｜2026-08-28 查核
 
-## 天數怎麼算（最多人搞錯的地方）
+## 指定工作天數怎麼算
 
 [Section permalink](https://www.aussiewhvcompass.com/visa.html#counting)
+
+**先分清日期：**二簽 88 天只適用過渡期，2027-03-01 起改為 120 天。三簽仍為 179 天。[查看送件截止時間和登記方式](https://www.aussiewhvcompass.com/visa.html#whm-transition)。
 
 - 算的是**日曆天**：受僱期間的週末、休息日也計入——關鍵是你要做滿「該產業全職員工在同期間會上的正常班次」。
 
@@ -757,7 +773,7 @@ Schwartz 的基本價值理論強調價值之間既有相容也有衝突。本�
 
 - **2026-08 時事**：政府暫停了 462（Work and Holiday）多國的新申請並延後部分審理——**台灣人的 417 不在暫停名單**，但這件事說明規則隨時可能變：出發前請先看一眼[內政部 WHM latest news](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news)。來源：[ABC 2026-08-18](https://www.abc.net.au/news/2026-08-18/australia-working-holiday-maker-visa-program-pause/107046986)
 
-- 88 天制度檢討仍在進行——**規劃時以現行規則為準**，本站若有變動會更新。
+- **2026-11 新制：**二、三簽改採先登記、獲邀後申請的流程；[查看過渡期與指定工作天數](https://www.aussiewhvcompass.com/visa.html#whm-transition)。
 
 本頁未涵蓋／官方未明載的細節（如下簽後首次入境期限），請以你收到的**核准信（grant letter）**上的日期與條件為準；有個案疑問請諮詢 [OMARA 註冊移民代理](https://www.mara.gov.au/)。
 
@@ -3767,7 +3783,7 @@ Reddit平台搜尋轉接一般
 
 - 原始網頁: https://www.aussiewhvcompass.com/news.html
 - 語言: zh-Hant
-- 來源內容修改日期（不是本次事實查核）: 2026-10-11
+- 來源內容修改日期（不是本次事實查核）: 2026-11-28
 - 編輯狀態: human-edited-unreviewed-by-domain-professional
 - 證據卡範圍: no-evidence-card
 - 證據卡查核日期: 未記錄
@@ -3789,7 +3805,31 @@ NEWS & IMPORTANT UPDATES
 
 [Section permalink](https://www.aussiewhvcompass.com/news.html#news-important-title)
 
-本站編輯整理，於 2026-10-03 人工核對官方原文。這些卡片不會自動重驗；生活提醒、新制與防詐公告依各自日期呈現，不代表目前發生緊急事故。
+本站編輯整理，各卡標示查核日期；下方十月提醒於 2026-10-03 人工核對官方原文。這些卡片不會自動重驗；生活提醒、新制與防詐公告依各自日期呈現，不代表目前發生緊急事故。
+
+簽證新制417／462 二簽三簽
+
+### 澳洲二簽三簽 12/1 開放登記
+
+[Section permalink](https://www.aussiewhvcompass.com/news.html#whm-registration-update)
+
+登記費 A$25。符合過渡資格者可在 2027-02-28 西澳／台灣時間 20:59 前直接有效送件。3/1 起非英國護照持有人須先獲邀，二簽指定工作改為 120 天，三簽仍為 179 天。
+
+**適用範圍**
+
+417／462 二簽、三簽；不適用首簽
+
+**登記開始日期**
+
+2026-12-01
+
+**須獲邀後才能申請**
+
+2027-03-01 起
+
+來源：[澳洲內政部二簽、三簽公告](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms)｜2026-11-28 查核
+
+[看登記方式與過渡期限](https://www.aussiewhvcompass.com/visa.html#whm-transition)[English guide](https://www.aussiewhvcompass.com/lang/en/visa/#whm-transition)
 
 安全新制全澳
 
@@ -4193,7 +4233,7 @@ GA4 啟用後，你可以從每頁頁尾的「網站統計設定」改變選擇�
 
 - Canonical source: https://www.aussiewhvcompass.com/lang/en/visa/
 - Language: en
-- Source content modification date (not a new fact check): 2026-10-11
+- Source content modification date (not a new fact check): 2026-11-28
 - Editorial status: editorial-draft-unreviewed-by-native-domain-professional
 - Evidence scope: no-evidence-card
 - Evidence checked: Not recorded
@@ -4293,14 +4333,26 @@ Source: [WHM work and study conditions](https://immi.homeaffairs.gov.au/what-we-
 
 [Section permalink](https://www.aussiewhvcompass.com/lang/en/visa/#second-third)
 
+### Second and third WHM visa changes: registration and 120 days
+
+[Section permalink](https://www.aussiewhvcompass.com/lang/en/visa/#whm-transition)
+
+**Direct lodgement during the transition:** Non-UK passport holders can apply without an invitation if they complete the required specified work (88 days for a second visa or 179 days for a third), meet all other criteria and lodge a valid application by **28 February 2027, 23:59 AEDT (20:59 in Western Australia and Taiwan, same date)**.
+
+**From 1 March 2027:** Non-UK passport holders applying for a second or third subclass 417 or 462 visa must register, be selected and receive an invitation before applying. The second visa requires 120 days of specified work; the third still requires 179 days. Previously completed eligible work can still count. UK passport holders are exempt from the new process and specified-work requirement, but must meet the other criteria.
+
+**How to register:** The published window is 1 December 2026 to 30 June 2027, with a non-refundable A$25 registration fee. Have your passport and the relevant previous WHM Visa Grant Number ready. Go to ImmiAccount → New application → Visa pre-application registration and choose the form for your subclass and **second or third** visa. This is separate from the first-visa 462 ballot. You can register before starting or finishing specified work.
+
+The first two selections are scheduled for 18 January and 15 February 2027. If invited, you can lodge under the new process from 1 March 2027, once eligible and within 12 months of the invitation date. Registration or an invitation is not a visa application and does not on its own extend your stay or make you eligible for a bridging visa.
+
+Source: [Department of Home Affairs: second and third WHM registration, invitations and transition](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms) | checked 2026-11-28
+
 | Next visa | Usual specified-work requirement | Important qualification |
 | --- | --- | --- |
-| Second 417 or 462 | 3 months of eligible work completed in qualifying circumstances during the first visa | Subclass 417 and 462 have different eligible work and location rules. |
-| Third 417 or 462 | 6 months of eligible work completed in qualifying circumstances during the second visa | The work must fall within the relevant subclass rules and dates. |
+| Second 417 or 462 | 88 days (3 months) for direct lodgement during the transition; 120 days (4 months) from 1 March 2027. Eligible work must be completed during the first visa. | Subclass 417 and 462 have different eligible work and location rules. |
+| Third 417 or 462 | 179 days (6 months) of eligible work completed during the second visa. | The work must fall within the relevant subclass rules and dates. |
 
-- UK passport holders applying with a UK passport on or after 1 July 2024 can access second and third subclass 417 visas without the specified-work requirement.
-
-- For everyone else, never rely only on an employer saying a job “counts”. The job duties, location, dates, pay and your visa subclass all matter.
+- If you must complete specified work, never rely only on an employer saying a job “counts”. The job duties, location, dates, pay and your visa subclass all matter.
 
 - Specified work must normally be paid according to Australian workplace law. Volunteer work counts only in limited disaster-recovery categories stated by Home Affairs.
 
@@ -4310,7 +4362,7 @@ Source: [WHM specified work and conditions](https://immi.homeaffairs.gov.au/what
 
 [Section permalink](https://www.aussiewhvcompass.com/lang/en/visa/#counting)
 
-**“88 days” is common shorthand, not permission to compress three months into any 88 calendar dates.** Home Affairs describes the requirement as three months or six months of specified work. Your work pattern must be consistent with the normal full-time days or shifts for that industry and period.
+**Check which requirement applies before counting.** A second visa requires 88 days under the transition or 120 days from 1 March 2027; a third visa still requires 179 days. [See the deadline and registration route](https://www.aussiewhvcompass.com/lang/en/visa/#whm-transition). Your work pattern must still match normal full-time days or shifts for the industry and period.
 
 - A calendar day can count only once, even if you work more than one job that day.
 

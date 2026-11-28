@@ -2,7 +2,7 @@
 
 - 原始網頁: https://www.aussiewhvcompass.com/news.html
 - 語言: zh-Hant
-- 來源內容修改日期（不是本次事實查核）: 2026-10-11
+- 來源內容修改日期（不是本次事實查核）: 2026-11-28
 - 編輯狀態: human-edited-unreviewed-by-domain-professional
 - 證據卡範圍: no-evidence-card
 - 證據卡查核日期: 未記錄
@@ -24,7 +24,31 @@ NEWS & IMPORTANT UPDATES
 
 [Section permalink](https://www.aussiewhvcompass.com/news.html#news-important-title)
 
-本站編輯整理，於 2026-10-03 人工核對官方原文。這些卡片不會自動重驗；生活提醒、新制與防詐公告依各自日期呈現，不代表目前發生緊急事故。
+本站編輯整理，各卡標示查核日期；下方十月提醒於 2026-10-03 人工核對官方原文。這些卡片不會自動重驗；生活提醒、新制與防詐公告依各自日期呈現，不代表目前發生緊急事故。
+
+簽證新制417／462 二簽三簽
+
+### 澳洲二簽三簽 12/1 開放登記
+
+[Section permalink](https://www.aussiewhvcompass.com/news.html#whm-registration-update)
+
+登記費 A$25。符合過渡資格者可在 2027-02-28 西澳／台灣時間 20:59 前直接有效送件。3/1 起非英國護照持有人須先獲邀，二簽指定工作改為 120 天，三簽仍為 179 天。
+
+**適用範圍**
+
+417／462 二簽、三簽；不適用首簽
+
+**登記開始日期**
+
+2026-12-01
+
+**須獲邀後才能申請**
+
+2027-03-01 起
+
+來源：[澳洲內政部二簽、三簽公告](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms)｜2026-11-28 查核
+
+[看登記方式與過渡期限](https://www.aussiewhvcompass.com/visa.html#whm-transition)[English guide](https://www.aussiewhvcompass.com/lang/en/visa/#whm-transition)
 
 安全新制全澳
 
