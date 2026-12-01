@@ -2170,7 +2170,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "34c73bd6910f1d81f41210fd001f95881bcf94535a1b55da6d219c8d586317cf",
+      "markdownSha256": "d6c07852453693f1b9d8ff8ca9a2dd354515f90ecb44d6b8938c9d008016a92f",
       "sections": [
         {
           "title": "Working Holiday visas and specified work",
@@ -2256,8 +2256,11 @@
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462/second-work-holiday-462",
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462/specified-462-work",
         "https://immi.homeaffairs.gov.au/visas/visa-pricing-estimator",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/filipino-passport-holders",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/indonesian-passport-holders",
         "https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news",
         "https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-work-and-holiday-subclass-462-visa-pre-application-process/",
         "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions",
         "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/6-month-work-limitation",
         "https://immi.homeaffairs.gov.au/what-we-do/whm-program/status-of-country-caps",

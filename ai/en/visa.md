@@ -42,7 +42,11 @@ Available to passport holders on the official 462 list. Extra requirements can i
 
 [Check official 462 eligibility](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462/first-work-holiday-462)
 
-**Do not guess from nationality alone.** Check the passport you will actually use. China, India and Vietnam currently use a pre-application ballot for first subclass 462 visas; the live cap page also flags Indonesia's ballot rollout for later in 2026. Cap and ballot status can change during the program year.
+**First subclass 462 visa ballot:** Passport holders from China, India, Indonesia, the Philippines and Vietnam must register and be selected before they can apply for their first 462. This ballot is separate from [second- and third-visa registration](https://www.aussiewhvcompass.com/lang/en/visa/#whm-transition).
+
+The published 2026–27 registration windows start on 1 December 2026 and close at the end of **21 December 2026 for Indonesia** and **31 January 2027 for the Philippines** (AEST, UTC+10). The first-visa windows for China, India and Vietnam have closed for this program year. Check the [official ballot dates and current status](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-work-and-holiday-subclass-462-visa-pre-application-process/) before registering.
+
+[Indonesia: official first-visa guidance](https://immi.homeaffairs.gov.au/what-we-do/whm-program/indonesian-passport-holders). A Letter of Support is no longer required for ballot registration or a new first-visa application. Pending applications lodged before 1 December are assessed under the old rules. See also the [official guide for Filipino passport holders](https://immi.homeaffairs.gov.au/what-we-do/whm-program/filipino-passport-holders). Ballot information checked 2026-12-01.
 
 Sources: [First 417](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/first-working-holiday-417) · [First 462](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462/first-work-holiday-462) · [Live 462 cap status](https://immi.homeaffairs.gov.au/what-we-do/whm-program/status-of-country-caps) | checked 2026-08-29
 
