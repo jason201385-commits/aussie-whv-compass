@@ -82,6 +82,17 @@ expectPage("買車要注意什麼", "cost.html");
 /* 熱門 chip 對應的口語也要落在 chip 目的頁（P0-9 實作 6 的 8 詞） */
 expectPage("這工合法嗎", "work.html");
 expectPage("88天怎麼算", "visa.html");
+expectHref("集簽天數怎麼算", ["visa.html#counting"]);
+expectHref("120 天", ["visa.html#whm-transition", "visa.html#counting", "visa.html#second"]);
+expectHref("12/1 登記", ["visa.html#whm-transition"]);
+expectHref("WHM registration invitation", ["lang/en/visa/#whm-transition"]);
+
+for (const file of ["visa.html", "lang/en/visa/index.html"]) {
+  const page = read(file);
+  ok(page.includes('id="whm-transition"') && page.includes('href="#whm-transition"'), file + "：集簽天數應連到新制");
+  ok(page.includes("20:59") && page.includes("A$25") && page.includes("Visa pre-application registration"), file + "：須標示正確過渡時區、費用與登記入口");
+}
+
 expectPage("押金先給嗎", "housing.html");
 expectPage("三大號順序", "prep.html");
 expectPage("要帶多少錢", "cost.html");

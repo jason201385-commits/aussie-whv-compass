@@ -2,7 +2,7 @@
 
 - Canonical source: https://www.aussiewhvcompass.com/lang/en/visa/
 - Language: en
-- Source content modification date (not a new fact check): 2026-10-11
+- Source content modification date (not a new fact check): 2026-11-28
 - Editorial status: editorial-draft-unreviewed-by-native-domain-professional
 - Evidence scope: no-evidence-card
 - Evidence checked: Not recorded
@@ -102,14 +102,28 @@ Source: [WHM work and study conditions](https://immi.homeaffairs.gov.au/what-we-
 
 [Section permalink](https://www.aussiewhvcompass.com/lang/en/visa/#second-third)
 
+### Second and third WHM visa changes: registration and 120 days
+
+[Section permalink](https://www.aussiewhvcompass.com/lang/en/visa/#whm-transition)
+
+**Direct lodgement during the transition:** Non-UK passport holders can apply without an invitation if they complete the required specified work (88 days for a second visa or 179 days for a third), meet all other criteria and lodge a valid application by **28 February 2027, 23:59 AEDT (20:59 in Western Australia and Taiwan, same date)**.
+
+**From 1 March 2027:** Non-UK passport holders applying for a second or third subclass 417 or 462 visa must register, be selected and receive an invitation before applying. The second visa requires 120 days of specified work; the third still requires 179 days. Previously completed eligible work can still count. UK passport holders are exempt from the new process and specified-work requirement, but must meet the other criteria.
+
+**How to register:** All four categories are open from 1 December 2026 to 30 June 2027. The A$25 registration fee is non-refundable. Have your passport and the relevant previous WHM Visa Grant Number ready. Go to ImmiAccount → New application → Visa pre-application registration and choose the form for your subclass and **second or third** visa. This is separate from the first-visa 462 ballot. You can register before starting or finishing specified work.
+
+**Register only once per category.** Duplicate registrations invalidate every entry in that category. If you are not selected, a still-valid registration may be considered in later monthly rounds through 30 June 2027. Do not register again for each round.
+
+The first two selections are scheduled for 18 January and 15 February 2027. If invited, you can lodge under the new process from 1 March 2027, once eligible and within 12 months of the invitation date. Registration or an invitation is not a visa application and does not on its own extend your stay or make you eligible for a bridging visa.
+
+Source: [Department of Home Affairs: second and third WHM registration, invitations and transition](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms) | checked 2026-12-01
+
 | Next visa | Usual specified-work requirement | Important qualification |
 | --- | --- | --- |
-| Second 417 or 462 | 3 months of eligible work completed in qualifying circumstances during the first visa | Subclass 417 and 462 have different eligible work and location rules. |
-| Third 417 or 462 | 6 months of eligible work completed in qualifying circumstances during the second visa | The work must fall within the relevant subclass rules and dates. |
+| Second 417 or 462 | 88 days (3 months) for direct lodgement during the transition; 120 days (4 months) from 1 March 2027. Eligible work must be completed during the first visa. | Subclass 417 and 462 have different eligible work and location rules. |
+| Third 417 or 462 | 179 days (6 months) of eligible work completed during the second visa. | The work must fall within the relevant subclass rules and dates. |
 
-- UK passport holders applying with a UK passport on or after 1 July 2024 can access second and third subclass 417 visas without the specified-work requirement.
-
-- For everyone else, never rely only on an employer saying a job “counts”. The job duties, location, dates, pay and your visa subclass all matter.
+- If you must complete specified work, never rely only on an employer saying a job “counts”. The job duties, location, dates, pay and your visa subclass all matter.
 
 - Specified work must normally be paid according to Australian workplace law. Volunteer work counts only in limited disaster-recovery categories stated by Home Affairs.
 
@@ -119,7 +133,7 @@ Source: [WHM specified work and conditions](https://immi.homeaffairs.gov.au/what
 
 [Section permalink](https://www.aussiewhvcompass.com/lang/en/visa/#counting)
 
-**“88 days” is common shorthand, not permission to compress three months into any 88 calendar dates.** Home Affairs describes the requirement as three months or six months of specified work. Your work pattern must be consistent with the normal full-time days or shifts for that industry and period.
+**Check which requirement applies before counting.** A second visa requires 88 days under the transition or 120 days from 1 March 2027; a third visa still requires 179 days. [See the deadline and registration route](https://www.aussiewhvcompass.com/lang/en/visa/#whm-transition). Your work pattern must still match normal full-time days or shifts for the industry and period.
 
 - A calendar day can count only once, even if you work more than one job that day.
 

@@ -19,6 +19,7 @@ TASK_DATA = load_task_answers()
 TASK_PAGES = {"index.html"} | {a["href"].split("#", 1)[0] for a in TASK_DATA["answers"]}
 ORIGIN = "https://www.aussiewhvcompass.com"
 LAST_MODIFIED = "2026-10-11"
+DATED_PAGE_UPDATES = {page: "2026-11-28" for page in ("index.html", "visa.html", "news.html", "lang/en/visa/index.html")}
 ASSET_VERSION = "20261011-01"
 LICENSE_URL = "https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hant"
 OG_IMAGE = f"{ORIGIN}/assets/og-cover.png"
@@ -69,9 +70,8 @@ RISK_LEVELS = {
 
 
 def page_modified(page: str) -> str:
-    if page in TASK_PAGES:
-        return max(LAST_MODIFIED, TASK_DATA["updatedAt"])
-    return LAST_MODIFIED
+    dated = DATED_PAGE_UPDATES.get(page, LAST_MODIFIED)
+    return max(dated, TASK_DATA["updatedAt"]) if page in TASK_PAGES else dated
 
 
 def page_url(page: str) -> str:
@@ -202,6 +202,7 @@ def build_sitemap() -> str:
     rows = []
     urls = [page_url(page) for page in PAGES] + i18n_urls()
     modified = {page_url(p): page_modified(p) for p in PAGES}
+    modified[f"{ORIGIN}/lang/en/visa/"] = page_modified("lang/en/visa/index.html")
     for url in urls:
         rows.extend(
             [
@@ -343,7 +344,7 @@ def build_content_status(page_sources: dict[str, str]) -> str:
                 "evidenceCardCheckedAt": None,
                 "evidenceStatus": evidence_status,
                 "evidenceCheckedAt": None,
-                "lastModified": LAST_MODIFIED,
+                "lastModified": page_modified(relative),
             }
         )
 
@@ -366,7 +367,7 @@ def build_content_status(page_sources: dict[str, str]) -> str:
 
     manifest = {
         "schemaVersion": 2,
-        "generatedAt": max(LAST_MODIFIED, TASK_DATA["updatedAt"]),
+        "generatedAt": max(LAST_MODIFIED, TASK_DATA["updatedAt"], *DATED_PAGE_UPDATES.values()),
         "canonicalOrigin": ORIGIN,
         "siteEditorialStatus": "independent-open-source-community-guide",
         "isOfficialGovernmentService": False,

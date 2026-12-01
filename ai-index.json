@@ -10,12 +10,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/index.md",
       "title": "澳打指南針｜澳洲打工度假免費開源攻略",
       "language": "zh-Hant",
-      "sourceContentLastModified": "2026-10-11",
+      "sourceContentLastModified": "2026-11-28",
       "reviewedByDomainProfessional": false,
       "riskLevel": "general",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "685fdcab5cddbaf94308297bb3e79711c55bff8ca41ee49849c6a407fef7195c",
+      "markdownSha256": "8a8b148f3d9f19e3aec43d5c8274ade298d3c5ec1ae3b1af8b89bbfe5ca20b7c",
       "sections": [
         {
           "title": "澳洲打工度假，你現在在哪一步？",
@@ -94,7 +94,7 @@
           "url": "https://www.aussiewhvcompass.com/#exit-in-australia-work"
         },
         {
-          "title": "88天怎麼算",
+          "title": "集簽天數怎麼算",
           "url": "https://www.aussiewhvcompass.com/#exit-in-australia-visa"
         },
         {
@@ -372,12 +372,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/visa.md",
       "title": "簽證與集簽：417 一簽、二簽、三簽官方查核入口",
       "language": "zh-Hant",
-      "sourceContentLastModified": "2026-10-11",
+      "sourceContentLastModified": "2026-11-28",
       "reviewedByDomainProfessional": false,
       "riskLevel": "high",
       "evidenceCardScope": "first-action-only",
       "evidenceCardCheckedAt": "2026-08-30",
-      "markdownSha256": "1adf4ed97644beae4a6e4334288861e0a854acb5e22592420294e66a109add58",
+      "markdownSha256": "e45c376ac95045f45bd7a6fa8a9c730e094b2c885a4eea3bb5b8daa9d845171d",
       "sections": [
         {
           "title": "簽證與集簽",
@@ -412,7 +412,11 @@
           "url": "https://www.aussiewhvcompass.com/visa.html#second"
         },
         {
-          "title": "天數怎麼算（最多人搞錯的地方）",
+          "title": "二簽三簽新制：12/1 登記與 120 天",
+          "url": "https://www.aussiewhvcompass.com/visa.html#whm-transition"
+        },
+        {
+          "title": "指定工作天數怎麼算",
           "url": "https://www.aussiewhvcompass.com/visa.html#counting"
         },
         {
@@ -454,6 +458,7 @@
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/third-working-holiday-417",
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times/global-visa-processing-times",
         "https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms",
         "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions",
         "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/6-month-work-limitation",
         "https://online.immi.gov.au/",
@@ -475,6 +480,7 @@
         "https://www.aussiewhvcompass.com/visa.html#specified-work-options",
         "https://www.aussiewhvcompass.com/visa.html#visa-first-action",
         "https://www.aussiewhvcompass.com/visa.html#where",
+        "https://www.aussiewhvcompass.com/visa.html#whm-transition",
         "https://www.fairwork.gov.au/find-help-for/visa-holders-migrants",
         "https://www.mara.gov.au/"
       ]
@@ -1932,12 +1938,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/news.md",
       "title": "澳洲打工度假新聞與重要提醒",
       "language": "zh-Hant",
-      "sourceContentLastModified": "2026-10-11",
+      "sourceContentLastModified": "2026-11-28",
       "reviewedByDomainProfessional": false,
       "riskLevel": "medium",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "0932941616c86ded656fc167b3ddd11300899e716c1d705fdb3a1519bae618c8",
+      "markdownSha256": "8075ea6be2a3ab96a251fbcff85317dc808fcd1200ee29910a42bece16698c6a",
       "sections": [
         {
           "title": "近期新聞與重要提醒",
@@ -1946,6 +1952,10 @@
         {
           "title": "近期重要提醒",
           "url": "https://www.aussiewhvcompass.com/news.html#news-important-title"
+        },
+        {
+          "title": "澳洲二簽三簽已開放登記",
+          "url": "https://www.aussiewhvcompass.com/news.html#whm-registration-update"
         },
         {
           "title": "AusAlert 官方啟用日為 10 月 1 日",
@@ -1986,14 +1996,17 @@
       ],
       "sourceLinks": [
         "https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms",
         "https://www.ato.gov.au/",
         "https://www.ausalert.gov.au/alerts-explained/ausalert-launch",
         "https://www.aussiewhvcompass.com/health.html#emergency",
         "https://www.aussiewhvcompass.com/housing.html#bond",
         "https://www.aussiewhvcompass.com/lang/en/visa/#choose",
+        "https://www.aussiewhvcompass.com/lang/en/visa/#whm-transition",
         "https://www.aussiewhvcompass.com/prep.html",
         "https://www.aussiewhvcompass.com/scam.html#scam-first-action",
         "https://www.aussiewhvcompass.com/visa.html#second",
+        "https://www.aussiewhvcompass.com/visa.html#whm-transition",
         "https://www.bom.gov.au/weather-and-climate/warnings-and-alerts",
         "https://www.consumer.vic.gov.au/housing/renting/new-changes-to-the-rental-laws",
         "https://www.consumer.vic.gov.au/latest-news",
@@ -2152,12 +2165,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/en/visa.md",
       "title": "Australian Working Holiday visas: 417, 462 and specified work | Aussie WHV Compass",
       "language": "en",
-      "sourceContentLastModified": "2026-10-11",
+      "sourceContentLastModified": "2026-11-28",
       "reviewedByDomainProfessional": false,
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "d297c52c8815078ddbd269fa2d78e7dd3b62b5235567427a84ffbf4ead919211",
+      "markdownSha256": "34c73bd6910f1d81f41210fd001f95881bcf94535a1b55da6d219c8d586317cf",
       "sections": [
         {
           "title": "Working Holiday visas and specified work",
@@ -2190,6 +2203,10 @@
         {
           "title": "Second and third WHM visas",
           "url": "https://www.aussiewhvcompass.com/lang/en/visa/#second-third"
+        },
+        {
+          "title": "Second and third WHM visa changes: registration and 120 days",
+          "url": "https://www.aussiewhvcompass.com/lang/en/visa/#whm-transition"
         },
         {
           "title": "How specified-work time is counted",
@@ -2240,10 +2257,12 @@
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462/specified-462-work",
         "https://immi.homeaffairs.gov.au/visas/visa-pricing-estimator",
         "https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms",
         "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions",
         "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/6-month-work-limitation",
         "https://immi.homeaffairs.gov.au/what-we-do/whm-program/status-of-country-caps",
         "https://online.immi.gov.au/",
+        "https://www.aussiewhvcompass.com/lang/en/visa/#whm-transition",
         "https://www.fairwork.gov.au/find-help-for/visa-holders-migrants",
         "https://www.fairwork.gov.au/tools-and-resources/fact-sheets/rights-and-obligations/visa-holders-and-migrant-workers-workplace-rights-and-entitlements",
         "https://www.mara.gov.au/"

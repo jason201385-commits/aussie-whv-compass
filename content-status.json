@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-10-11",
+  "generatedAt": "2026-11-28",
   "canonicalOrigin": "https://www.aussiewhvcompass.com",
   "siteEditorialStatus": "independent-open-source-community-guide",
   "isOfficialGovernmentService": false,
@@ -46,7 +46,7 @@
       "evidenceCardCheckedAt": null,
       "evidenceStatus": "not-applicable",
       "evidenceCheckedAt": null,
-      "lastModified": "2026-10-11"
+      "lastModified": "2026-11-28"
     },
     {
       "url": "https://www.aussiewhvcompass.com/why.html",
@@ -78,7 +78,7 @@
       "evidenceCardCheckedAt": "2026-08-30",
       "evidenceStatus": "checked",
       "evidenceCheckedAt": "2026-08-30",
-      "lastModified": "2026-10-11"
+      "lastModified": "2026-11-28"
     },
     {
       "url": "https://www.aussiewhvcompass.com/prep.html",
@@ -318,7 +318,7 @@
       "evidenceCardCheckedAt": null,
       "evidenceStatus": "not-applicable",
       "evidenceCheckedAt": null,
-      "lastModified": "2026-10-11"
+      "lastModified": "2026-11-28"
     },
     {
       "url": "https://www.aussiewhvcompass.com/about.html",
@@ -352,7 +352,7 @@
       "evidenceCardCheckedAt": null,
       "evidenceStatus": "pending-rollout",
       "evidenceCheckedAt": null,
-      "lastModified": "2026-10-11"
+      "lastModified": "2026-11-28"
     },
     {
       "url": "https://www.aussiewhvcompass.com/lang/en/prep/",

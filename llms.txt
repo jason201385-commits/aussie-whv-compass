@@ -12,7 +12,7 @@
 
 - [自我釐清：我為什麼要去打工度假？](https://www.aussiewhvcompass.com/why.html): 用 2 分鐘快思測驗與慢想工作表，從自主動機、人生價值、現實準備與支持底線釐清澳洲打工度假。答案只存在自己的瀏覽器。
   - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/why.md)
-- [簽證與集簽：417 一簽、二簽、三簽官方查核入口](https://www.aussiewhvcompass.com/visa.html): 台灣人申請澳洲打工度假簽證（417）2026 現行規則：費用、申請流程、二簽三簽的 88/179 天指定工作怎麼算、哪些產業地區可以集簽、怎麼保存證據與保護自己。
+- [簽證與集簽：417 一簽、二簽、三簽官方查核入口](https://www.aussiewhvcompass.com/visa.html): 台灣人申請澳洲打工度假簽證（417）申請流程、二簽三簽登記及過渡期限、88／120／179 天指定工作怎麼算、哪些產業地區可以集簽。
   - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/visa.md)
 - [行前準備與落地 SOP](https://www.aussiewhvcompass.com/prep.html): 澳洲打工度假行前時間軸、行李帶什麼不帶什麼、落地 72 小時、第一週三大號（銀行、TFN、super）的正確順序——照著做就不會卡關。
   - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/prep.md)

@@ -76,7 +76,7 @@ ALIASES = {
     "free.html": "離澳免費二手版 免費二手板 免費贈送 送物 搬家 出清 同城 面交 二手 生活補給 giveaway free stuff",
     "index.html": "澳洲打工度假 WHV 攻略 導覽 工具 搜尋",
     "why.html": "適不適合 自我探索 價值觀 心理 快思 慢想 決定 出發",
-    "visa.html": "417 首簽 一簽 二簽 三簽 集簽 88天 179天 指定工作 郵遞區號",
+    "visa.html": "417 首簽 一簽 二簽 三簽 集簽 88天 120天 179天 指定工作 郵遞區號",
     "prep.html": "出發 行李 TFN 銀行 開戶 手機 SIM 落地 清單",
     "simulator.html": "澳洲打工度假 模擬器 生存遊戲 抵澳30天 情境 租屋 找工作 payslip 緊急 預算",
     "cost.html": "生活費 薪水 存錢 稅 超市 便宜 吃飯 食譜 買車 二手車 PPSR 衣服 二手衣",
@@ -110,7 +110,7 @@ INTENT_SYNONYMS = {
     "visa.html#where": "算不算集簽 能不能集簽 指定工作 specified work 郵遞區號 postcode 農場簽 三個月農場 偏遠地區 regional",
     "visa.html#evidence": "集簽證明 雇主證明 1263 工作證明 payslip證明 二簽文件 留什麼證明 存證據",
     "visa.html#second": "二簽 三簽 集二簽 集簽 88天 179天 second visa third visa 2nd visa 農場簽 簽證到期 延簽 續簽 簽證過期 快到期 簽證快到了",
-    "visa.html#counting": "88天怎麼算 天數怎麼算 集簽天數 算天數 二簽要幾天 三個月 六個月 幾天",
+    "visa.html#counting": "88天怎麼算 120天 120 天 120天怎麼算 天數怎麼算 集簽天數 算天數 二簽要幾天 三個月 六個月 幾天",
     "visa.html#sixmonth": "同一雇主 六個月限制 6個月 換老闆 換分店 8547 同雇主",
     "visa.html#protect": "欠薪 拖欠薪水 少給薪水 壓薪水 薪水沒給 薪水太低 underpayment wage theft 剝削 壓榨 拖欠工資 Fair Work FWO 檢舉老闆 投訴雇主 勞工局",
     # prep.html
@@ -183,6 +183,9 @@ INTENT_SYNONYMS = {
     "news.html#investment-scam-update": "投資群組詐騙 假新聞投資 保證獲利 提領費",
     # index.html
     "index.html#communities-title": "社團 群組 群 LINE群 微信群 討論 同鄉會 伯斯 珀斯 Perth 墨爾本 墨尔本 Melbourne 布里斯本 布里斯班 Brisbane 雪梨 悉尼 Sydney 阿德雷德 阿德莱德 Adelaide 達爾文 达尔文 Darwin 荷巴特 霍巴特 Hobart 坎培拉 堪培拉 Canberra 黃金海岸 Gold Coast 凱恩斯 Cairns 塔斯 Tasmania",
+    "visa.html#whm-transition": "12/1 登記 二簽登記 三簽登記 二簽新制 三簽新制 邀請 過渡期",
+    "lang/en/visa/#whm-transition": "WHM registration invitation second visa third visa transition 120 days",
+    "lang/en/visa/#counting": "counting specified work 88 days 120 days 179 days",
     # lang/en/visa/
     "lang/en/visa/#choose": "462 抽籤 抽签 EOI ballot 名額 5000 中國護照 大陸 Work and Holiday 462抽籤 学历 學歷 Functional English 462签",
 }
@@ -227,6 +230,12 @@ class PageParser(HTMLParser):
         if self.skip_depth:
             if tag not in self.VOID_TAGS:
                 self.skip_depth += 1
+            return
+        # Use a concise local-search synopsis for long cross-linked policy notices.
+        if "data-search-summary" in attrs_dict:
+            self.handle_data(str(attrs_dict["data-search-summary"] or ""))
+            if tag not in self.VOID_TAGS:
+                self.skip_depth = 1
             return
         if tag in self.SKIP_TAGS or "data-search-ui" in attrs_dict or "hidden" in attrs_dict:
             if tag not in self.VOID_TAGS:
