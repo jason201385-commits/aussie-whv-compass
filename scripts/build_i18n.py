@@ -204,6 +204,12 @@ def build_locale_page(code: str, locale: dict, data: dict) -> str:
             f'<a class="card i18n-guide-card" href="{full_routes.get(key, href)}"{language_attr}><span class="i18n-guide-copy"><h3>{esc(strings[key])}</h3>{language_note}</span><span aria-hidden="true">→</span></a>'
         )
     cards = "\n".join(card_parts)
+    indonesia_ballot_link = (
+        '    <p><a href="https://immi.homeaffairs.gov.au/what-we-do/whm-program/indonesian-passport-holders" '
+        'target="_blank" rel="noopener noreferrer">Aturan resmi undian visa Work and Holiday pertama '
+        '(subkelas 462) bagi pemegang paspor Indonesia</a></p>\n'
+        if code == "id" else ""
+    )
     review_label = "Machine translation — community review needed" if review.startswith("machine") else (
         "English safety fallback — translation unavailable" if review == "english-fallback" else "Source language"
     )
@@ -229,7 +235,7 @@ def build_locale_page(code: str, locale: dict, data: dict) -> str:
       <a class="btn" href="{esc(data["officialSources"]["417"])}" target="_blank" rel="noopener noreferrer">{esc(strings["official_417"])}</a>
       <a class="btn secondary" href="{esc(data["officialSources"]["462"])}" target="_blank" rel="noopener noreferrer">{esc(strings["official_462"])}</a>
     </div>
-    <p class="fact-meta">{esc(strings["source_checked"])}</p>
+{indonesia_ballot_link}    <p class="fact-meta">{esc(strings["source_checked"])}</p>
   </section>
   <section aria-labelledby="guide-title">
     <h2 id="guide-title">{esc(strings["guide_title"])}</h2>
