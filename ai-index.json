@@ -377,7 +377,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "first-action-only",
       "evidenceCardCheckedAt": "2026-08-30",
-      "markdownSha256": "89e3bc300c047770bc408bf31e7b536f5835d50d21e3d9fa625ae6be3493f3f4",
+      "markdownSha256": "e45c376ac95045f45bd7a6fa8a9c730e094b2c885a4eea3bb5b8daa9d845171d",
       "sections": [
         {
           "title": "簽證與集簽",
@@ -1943,7 +1943,7 @@
       "riskLevel": "medium",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "c10732b9e3477a6845bb6d93e04785727fcc0307a3073ce8b415e017185068f8",
+      "markdownSha256": "8075ea6be2a3ab96a251fbcff85317dc808fcd1200ee29910a42bece16698c6a",
       "sections": [
         {
           "title": "近期新聞與重要提醒",
@@ -1954,7 +1954,7 @@
           "url": "https://www.aussiewhvcompass.com/news.html#news-important-title"
         },
         {
-          "title": "澳洲二簽三簽 12/1 開放登記",
+          "title": "澳洲二簽三簽已開放登記",
           "url": "https://www.aussiewhvcompass.com/news.html#whm-registration-update"
         },
         {
@@ -2170,7 +2170,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "829ee1e80aebd317210a1d111ec4f45249b93ef861fe9ebc77adb9b7d9e07ce9",
+      "markdownSha256": "34c73bd6910f1d81f41210fd001f95881bcf94535a1b55da6d219c8d586317cf",
       "sections": [
         {
           "title": "Working Holiday visas and specified work",

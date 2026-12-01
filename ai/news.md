@@ -28,11 +28,11 @@ NEWS & IMPORTANT UPDATES
 
 簽證新制417／462 二簽三簽
 
-### 澳洲二簽三簽 12/1 開放登記
+### 澳洲二簽三簽已開放登記
 
 [Section permalink](https://www.aussiewhvcompass.com/news.html#whm-registration-update)
 
-登記費 A$25。符合過渡資格者可在 2027-02-28 西澳／台灣時間 20:59 前直接有效送件。3/1 起非英國護照持有人須先獲邀，二簽指定工作改為 120 天，三簽仍為 179 天。
+登記費 A$25，同一類別不要重複登記。符合過渡資格者可在 2027-02-28 西澳／台灣時間 20:59 前直接有效送件。3/1 起非英國護照持有人須先獲邀，二簽指定工作改為 120 天，三簽仍為 179 天。
 
 **適用範圍**
 
@@ -46,7 +46,7 @@ NEWS & IMPORTANT UPDATES
 
 2027-03-01 起
 
-來源：[澳洲內政部二簽、三簽公告](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms)｜2026-11-28 查核
+來源：[澳洲內政部二簽、三簽公告](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms)｜2026-12-01 查核
 
 [看登記方式與過渡期限](https://www.aussiewhvcompass.com/visa.html#whm-transition)[English guide](https://www.aussiewhvcompass.com/lang/en/visa/#whm-transition)
 

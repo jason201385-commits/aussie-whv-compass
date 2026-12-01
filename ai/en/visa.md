@@ -110,11 +110,13 @@ Source: [WHM work and study conditions](https://immi.homeaffairs.gov.au/what-we-
 
 **From 1 March 2027:** Non-UK passport holders applying for a second or third subclass 417 or 462 visa must register, be selected and receive an invitation before applying. The second visa requires 120 days of specified work; the third still requires 179 days. Previously completed eligible work can still count. UK passport holders are exempt from the new process and specified-work requirement, but must meet the other criteria.
 
-**How to register:** The published window is 1 December 2026 to 30 June 2027, with a non-refundable A$25 registration fee. Have your passport and the relevant previous WHM Visa Grant Number ready. Go to ImmiAccount → New application → Visa pre-application registration and choose the form for your subclass and **second or third** visa. This is separate from the first-visa 462 ballot. You can register before starting or finishing specified work.
+**How to register:** All four categories are open from 1 December 2026 to 30 June 2027. The A$25 registration fee is non-refundable. Have your passport and the relevant previous WHM Visa Grant Number ready. Go to ImmiAccount → New application → Visa pre-application registration and choose the form for your subclass and **second or third** visa. This is separate from the first-visa 462 ballot. You can register before starting or finishing specified work.
+
+**Register only once per category.** Duplicate registrations invalidate every entry in that category. If you are not selected, a still-valid registration may be considered in later monthly rounds through 30 June 2027. Do not register again for each round.
 
 The first two selections are scheduled for 18 January and 15 February 2027. If invited, you can lodge under the new process from 1 March 2027, once eligible and within 12 months of the invitation date. Registration or an invitation is not a visa application and does not on its own extend your stay or make you eligible for a bridging visa.
 
-Source: [Department of Home Affairs: second and third WHM registration, invitations and transition](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms) | checked 2026-11-28
+Source: [Department of Home Affairs: second and third WHM registration, invitations and transition](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms) | checked 2026-12-01
 
 | Next visa | Usual specified-work requirement | Important qualification |
 | --- | --- | --- |

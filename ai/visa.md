@@ -124,11 +124,13 @@
 
 **新制：**2027-03-01 起，非英國護照持有人申請 417／462 二簽或三簽前須先登記、獲抽選並收到邀請。二簽指定工作改為 120 天，三簽仍為 179 天；先前合格的指定工作仍可計入。英國護照持有人不受此登記、邀請及指定工作要求限制，仍須符合其他資格。
 
-**怎麼登記：**官方公布首輪登記期間為 2026-12-01 至 2027-06-30，費用 A$25，不退費。先備好護照和上一張相應打工度假簽證的核准號碼（Visa Grant Number）。到 ImmiAccount → New application → Visa pre-application registration，選對應的 417／462 **二簽或三簽**表單；這不是 462 首簽抽籤。指定工作還沒開始或做完也可先登記。
+**怎麼登記：**417／462 二簽、三簽四個類別已開放登記，2026-12-01 至 2027-06-30，費用 A$25，不退費。先備好護照和上一張相應打工度假簽證的核准號碼（Visa Grant Number）。到 ImmiAccount → New application → Visa pre-application registration，選對應的 417／462 **二簽或三簽**表單；這不是 462 首簽抽籤。指定工作還沒開始或做完也可先登記。
+
+**同一類別只登記一次。**重複登記會使該類別的所有登記失效。若本輪未獲選，仍有效的登記可在 2027-06-30 前的後續每月抽選中被考慮，不用重登。
 
 最早兩輪抽選排在 2027-01-18 與 2027-02-15。收到邀請後，最早 3/1 才能依新制申請，並須在邀請發出後 12 個月內符合資格並送件。登記或獲邀不是簽證申請，也不會讓現有簽證延長或因此取得過橋簽證。
 
-來源：[澳洲內政部：二簽與三簽登記、邀請及過渡安排](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms)｜2026-11-28 查核
+來源：[澳洲內政部：二簽與三簽登記、邀請及過渡安排](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms)｜2026-12-01 查核
 
 |  | 二簽 | 三簽 |
 | --- | --- | --- |
