@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-28",
+  "generatedAt": "2027-01-01",
   "canonicalOrigin": "https://www.aussiewhvcompass.com",
   "siteEditorialStatus": "independent-open-source-community-guide",
   "isOfficialGovernmentService": false,
@@ -207,6 +207,22 @@
       "evidenceStatus": "not-applicable",
       "evidenceCheckedAt": null,
       "lastModified": "2026-10-11"
+    },
+    {
+      "url": "https://www.aussiewhvcompass.com/jobs.html",
+      "language": "zh-Hant",
+      "title": "澳洲打工度假職缺",
+      "riskLevel": "high",
+      "pageReviewStatus": "human-edited-unreviewed-by-domain-professional",
+      "editorialStatus": "human-edited-unreviewed-by-domain-professional",
+      "reviewedByDomainProfessional": false,
+      "officialVerificationRequired": true,
+      "evidenceCardStatus": "pending-rollout",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "evidenceStatus": "pending-rollout",
+      "evidenceCheckedAt": null,
+      "lastModified": "2027-01-01"
     },
     {
       "url": "https://www.aussiewhvcompass.com/scam.html",

@@ -10,7 +10,7 @@
     "enabled": false
   },
   "triggers": {
-    "crons": ["17 3 * * *", "47 */6 * * *"]
+    "crons": ["17 3 * * *", "47 */6 * * *", "7 22 * * *"]
   },
   // P1-32: the only model route uses this native binding; frontend defaults to local search.
   "ai": { "binding": "AI" },
@@ -20,6 +20,7 @@
     "TURNSTILE_EXPECTED_HOSTNAME": "www.aussiewhvcompass.com",
     "TURNSTILE_EXPECTED_ACTION": "turnstile-spin-v2",
     "ASSIST_DAILY_CAP": "200",
+    "JOBS_DAILY_CALLS": "2",
     "CLOUDFLARE_ASSIST_MODEL": "@cf/meta/llama-3.1-8b-instruct-fp8",
     "MAIL_FROM": "noreply@aussiewhvcompass.com",
     "CONTACT_NOTIFY_TO": "chuanenqiu6@gmail.com"
@@ -72,7 +73,7 @@
       "workers_dev": false,
       "preview_urls": false,
       "observability": { "enabled": false },
-      "triggers": { "crons": ["17 3 * * *", "47 */6 * * *"] },
+      "triggers": { "crons": ["17 3 * * *", "47 */6 * * *", "7 22 * * *"] },
       "ai": { "binding": "AI" },
       "routes": [
         { "pattern": "api.aussiewhvcompass.com", "custom_domain": true }
@@ -83,6 +84,7 @@
         "TURNSTILE_EXPECTED_HOSTNAME": "www.aussiewhvcompass.com",
         "TURNSTILE_EXPECTED_ACTION": "turnstile-spin-v2",
         "ASSIST_DAILY_CAP": "200",
+        "JOBS_DAILY_CALLS": "2",
         "CLOUDFLARE_ASSIST_MODEL": "@cf/meta/llama-3.1-8b-instruct-fp8",
         "MAIL_FROM": "noreply@aussiewhvcompass.com",
         "CONTACT_NOTIFY_TO": "chuanenqiu6@gmail.com"

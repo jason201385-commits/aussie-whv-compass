@@ -38,6 +38,7 @@ PAGES = [
     "free.html",
     "work.html",
     "map.html",
+    "jobs.html",
     "scam.html",
     "english.html",
     "health.html",
@@ -66,8 +67,10 @@ RISK_LEVELS = {
     "simulator.html": "medium",
     "why.html": "medium",
     "news.html": "medium",
+    "jobs.html": "high",
 }
 
+DATED_PAGE_UPDATES["jobs.html"] = "2027-01-01"
 
 def page_modified(page: str) -> str:
     dated = DATED_PAGE_UPDATES.get(page, LAST_MODIFIED)
@@ -226,7 +229,7 @@ def build_sitemap() -> str:
 def build_llms(page_sources: dict[str, str]) -> str:
     groups = [
         ("開始前", ["why.html", "visa.html", "prep.html", "simulator.html"]),
-        ("在澳洲生活與工作", ["news.html", "cost.html", "housing.html", "market.html", "free.html", "work.html", "map.html", "scam.html", "english.html", "health.html", "communities.html"]),
+        ("在澳洲生活與工作", ["news.html", "cost.html", "housing.html", "market.html", "free.html", "work.html", "map.html", "jobs.html", "scam.html", "english.html", "health.html", "communities.html"]),
         ("離開或留下", ["leave.html", "pr.html"]),
         ("關於與合作", ["about.html"]),
     ]

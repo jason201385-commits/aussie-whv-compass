@@ -148,7 +148,7 @@ export function classifyNews(source: NewsSource, title: string, summary: string)
   return { relevant: true, primaryTopic: primary.id, topics: [...new Set(topics)], keywords: [...new Set(labels)].slice(0, 5) };
 }
 
-async function readBoundedResponse(response: Response, maxBytes: number, signal: AbortSignal): Promise<string> {
+export async function readBoundedResponse(response: Response, maxBytes: number, signal: AbortSignal): Promise<string> {
   if (response.body === null) return "";
   const reader = response.body.getReader();
   const cancelReader = (): void => {

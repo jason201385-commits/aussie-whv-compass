@@ -1,3 +1,4 @@
+import { getJobs, manualSync, syncJobs, JOBS_CRON, type JobBindings, type JobDependencies } from "./jobs";
 import { answerAssistQuestion, type AssistBindings, type AssistDependencies } from "./assist";
 import {
   searchLicensedAccommodation,
@@ -31,13 +32,14 @@ interface RuntimeSecrets {
 
 // Assist bindings are re-declared as optional so the route fails closed when
 // they are absent and existing test environments stay valid.
-export type AppEnv = Omit<Env, keyof AssistBindings> &
+export type AppEnv = Omit<Env, keyof AssistBindings | keyof JobBindings> &
+  JobBindings &
   AssistBindings &
   RuntimeSecrets &
   AccommodationEnv;
 
 export interface AppDependencies
-  extends ContactDependencies, AccommodationDependencies, AssistDependencies, NewsDependencies {}
+  extends ContactDependencies, AccommodationDependencies, AssistDependencies, NewsDependencies, JobDependencies {}
 
 function logResult(requestId: string, request: Request, status: number): void {
   const url = new URL(request.url);
@@ -95,6 +97,10 @@ function createFetchHandler(dependencies: AppDependencies) {
           deploymentState: env.ENVIRONMENT === "production" ? "live" : "local-scaffold",
           requestId,
         });
+      } else if (request.method === "GET" && url.pathname === "/api/jobs") {
+        response = await getJobs(url, env.DB);
+      } else if (request.method === "POST" && url.pathname === "/api/jobs/sync") {
+        response = await manualSync(request, env, dependencies);
       } else if (request.method === "GET" && url.pathname === "/api/news") {
         response = await getVerifiedNews(request, env.DB, dependencies.now?.() ?? new Date());
       } else if (request.method === "POST" && url.pathname === "/api/contact") {
@@ -147,6 +153,11 @@ export function createApp(dependencies: AppDependencies = {}) {
   return {
     fetch: createFetchHandler(dependencies),
     async scheduled(controller, env): Promise<void> {
+      if (controller.cron === JOBS_CRON) {
+        const result = await syncJobs(env, "cron", dependencies);
+        console.log(JSON.stringify({ event: "jobs_sync", ...result }));
+        return;
+      }
       if (controller.cron === NEWS_SYNC_CRON) {
         const results = await syncOfficialNews(env.DB, dependencies);
         console.log(JSON.stringify({

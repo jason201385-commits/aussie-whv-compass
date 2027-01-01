@@ -6,7 +6,7 @@
   "scripts": {
     "types": "wrangler types",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run",
+    "test": "node generate-postcodes.mjs --check && vitest run",
     "db:migrate:local": "wrangler d1 migrations apply DB --local",
     "build:dry-run": "wrangler deploy --dry-run --outdir dist",
     "check": "npm run types && npm run typecheck && npm test && npm run db:migrate:local && npm run build:dry-run"

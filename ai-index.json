@@ -15,7 +15,7 @@
       "riskLevel": "general",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "8a8b148f3d9f19e3aec43d5c8274ade298d3c5ec1ae3b1af8b89bbfe5ca20b7c",
+      "markdownSha256": "1a60b2d888cfd58d962de99a6c0d963ac2d849595d1c6eeb2d2d227e8e398284",
       "sections": [
         {
           "title": "澳洲打工度假，你現在在哪一步？",
@@ -240,6 +240,7 @@
         "https://www.aussiewhvcompass.com/housing.html#book",
         "https://www.aussiewhvcompass.com/housing.html#housing-search-tool",
         "https://www.aussiewhvcompass.com/housing.html#options",
+        "https://www.aussiewhvcompass.com/jobs.html",
         "https://www.aussiewhvcompass.com/lang/",
         "https://www.aussiewhvcompass.com/lang/en/visa/",
         "https://www.aussiewhvcompass.com/lang/en/visa/#choose",
@@ -1124,7 +1125,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "first-action-only",
       "evidenceCardCheckedAt": "2026-08-30",
-      "markdownSha256": "7b1a85057dd435819757127af329bd454b265dc860c3483008f2f98e4f9b8cd2",
+      "markdownSha256": "fb65137cbc9ae5d4ecdfe47287d36bbb376f35b458efce7451c6dbcb63632448",
       "sections": [
         {
           "title": "工作機會在哪裡？",
@@ -1237,6 +1238,7 @@
         "https://www.aussiewhvcompass.com/english.html#work-english",
         "https://www.aussiewhvcompass.com/health.html",
         "https://www.aussiewhvcompass.com/health.html#women",
+        "https://www.aussiewhvcompass.com/jobs.html",
         "https://www.aussiewhvcompass.com/map.html",
         "https://www.aussiewhvcompass.com/map.html#open-job-portals",
         "https://www.aussiewhvcompass.com/scam.html",
@@ -1346,6 +1348,30 @@
         "https://www.dewr.gov.au/harvest-trail",
         "https://www.fairwork.gov.au/",
         "https://www.workforceaustralia.gov.au/individuals/jobs/search"
+      ]
+    },
+    {
+      "canonicalUrl": "https://www.aussiewhvcompass.com/jobs.html",
+      "markdownUrl": "https://www.aussiewhvcompass.com/ai/jobs.md",
+      "title": "澳洲打工度假職缺",
+      "language": "zh-Hant",
+      "sourceContentLastModified": "2027-01-01",
+      "reviewedByDomainProfessional": false,
+      "riskLevel": "high",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "markdownSha256": "d4cb406c1a6aa7f4e95e57d099b1c93b5038a653a246047b7d4a6f5a098d1402",
+      "sections": [
+        {
+          "title": "澳洲打工度假職缺",
+          "url": "https://www.aussiewhvcompass.com/jobs.html#main-content"
+        }
+      ],
+      "sourceLinks": [
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/specified-work",
+        "https://www.aussiewhvcompass.com/map.html",
+        "https://www.aussiewhvcompass.com/work.html#channels",
+        "https://www.aussiewhvcompass.com/work.html#verify"
       ]
     },
     {

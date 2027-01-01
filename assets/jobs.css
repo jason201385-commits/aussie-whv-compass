@@ -1,0 +1,105 @@
+#job-filter,
+#job-list article {
+  padding: 1.15rem;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--surface);
+  box-shadow: 0 3px 0 var(--line-soft);
+}
+#job-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: end;
+}
+#job-filter label {
+  flex: 1 1 7rem;
+  font-weight: 700;
+}
+#job-filter label:last-of-type {
+  flex: 2 1 13rem;
+}
+#job-filter :is(input, select) {
+  display: block;
+  box-sizing: border-box;
+  margin-top: 0.35rem;
+  width: 100%;
+  height: 46px;
+  padding: 0 0.55rem;
+  color: var(--ink);
+  background: white;
+  font: inherit;
+  font-weight: 400;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+}
+.job-layout {
+  display: flex;
+  gap: 1.25rem;
+  align-items: start;
+}
+#job-list {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+#job-list article {
+  margin-bottom: 1rem;
+}
+#job-list h2 {
+  margin: 0.4rem 0;
+  padding: 0;
+  border: none;
+  font-size: 1.35rem;
+}
+#job-list p {
+  margin: 0.45rem 0;
+}
+#job-list small,
+#job-status,
+#job-geo small {
+  color: var(--ink-soft);
+}
+#job-list strong {
+  display: inline-block;
+  padding: 0.1rem 0.55rem;
+  border-radius: 6px;
+  background: var(--gold-soft);
+}
+#job-list .eligible {
+  background: var(--green-soft);
+}
+#job-list .not,
+#job-list .unknown {
+  background: var(--blue-soft);
+}
+#job-geo {
+  width: 43%;
+  position: sticky;
+  top: 100px;
+  z-index: 0;
+}
+#job-map {
+  height: clamp(300px, 50vh, 520px);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+#job-pages[hidden] {
+  display: none;
+}
+@media (max-width: 760px) {
+  .job-layout {
+    flex-direction: column;
+  }
+  #job-geo {
+    order: -1;
+    width: 100%;
+    position: static;
+  }
+  #job-map {
+    height: 220px;
+  }
+  #job-list {
+    width: 100%;
+  }
+}

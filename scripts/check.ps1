@@ -159,9 +159,9 @@ foreach ($p in $pages) {
     $links = ($nav -split '<a ').Count - 1
     $expectedNavLinks = 13
     if ($links -ne $expectedNavLinks) { Write-Output "FAIL [$p] nav 連結數=$links（應為 $expectedNavLinks；工具頁不進全站 nav，見 docs/SPEC.md §1.1）"; $errors++ }
-    if ($nav -match 'href="(?:simulator|market|communities|map|news)\.html"') { Write-Output "FAIL [$p] 全站 nav 不得含 simulator.html、market.html、communities.html、map.html 或 news.html（工具／動態資訊頁不進 nav）"; $errors++ }
+    if ($nav -match 'href="(?:simulator|market|communities|map|news|jobs)\.html"') { Write-Output "FAIL [$p] 全站 nav 不得含 simulator.html、market.html、communities.html、map.html、news.html 或 jobs.html（工具／動態資訊頁不進 nav）"; $errors++ }
   }
-  $offNavPages = @('simulator.html', 'market.html', 'communities.html', 'map.html', 'news.html')
+  $offNavPages = @('simulator.html', 'market.html', 'communities.html', 'map.html', 'news.html', 'jobs.html')
   if ($p -in $offNavPages) {
     if ([regex]::Matches($t, 'aria-current="page"').Count -ne 0) {
       Write-Output "FAIL [$p] 不在全站 nav 的工具頁不得標 aria-current=page"; $errors++

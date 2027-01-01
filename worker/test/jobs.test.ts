@@ -1,0 +1,415 @@
+import { env } from "cloudflare:workers";
+import { createExecutionContext } from "cloudflare:test";
+import { beforeEach, expect, it, vi } from "vitest";
+import { createApp, type AppEnv } from "../src/index";
+import { assess, parseAd } from "../src/job-parser";
+import { syncJobs, JOBS_CRON } from "../src/jobs";
+
+// Entirely invented Adzuna-format data. Never pass through to the network.
+const sample = {
+  id: "fiction1",
+  title: "Farm Hand",
+  company: { display_name: "Example Orchard" },
+  location: {
+    display_name: "Exampleville, WA 6250",
+    area: ["Australia", "Western Australia", "Exampleville"],
+  },
+  description: "Synthetic example picking imaginary fruit. Call +61 (0) 412 345 678.",
+  salary_min: 50000,
+  created: "2026-10-01T02:00:00Z",
+  latitude: -33,
+  longitude: 116,
+  redirect_url: "https://www.adzuna.com.au/land/ad/fiction1",
+};
+const bindings = {
+  ...env,
+  TURNSTILE_SECRET_KEY: "fixture",
+  RATE_LIMIT_HMAC_KEY: "fixture",
+  ADZUNA_APP_ID: "fixture",
+  ADZUNA_APP_KEY: "fixture",
+  JOBS_SYNC_TOKEN: "fixture",
+} as AppEnv;
+const start = Date.parse("2026-10-02T00:00:00Z");
+function mock(days: number, results: unknown[] = [sample]) {
+  return {
+    now: () => new Date(start + days * 86400000),
+    jobsFetch: vi.fn(async (_url: RequestInfo | URL) => Response.json({ results })),
+  };
+}
+const db = env.DB;
+beforeEach(async () => {
+  await db.batch(["job_source_ids", "jobs", "job_sync_runs"].map((t) => db.prepare("DELETE FROM " + t)));
+});
+const row = () => db.prepare("SELECT status,first_seen,last_seen FROM jobs").first();
+it("strips contact details, validates links and limits excerpts", () => {
+  expect(parseAd(sample)).toMatchObject({
+    snippet: "",
+    state: "WA",
+    postcode: "6250",
+    eligibility: "eligible",
+  });
+  expect(parseAd({ ...sample, description: "email foo@example.invalid" })?.snippet).toBe("");
+  expect(parseAd({ ...sample, description: "demo ".repeat(500) })?.snippet.length).toBe(180);
+  expect(parseAd({ ...sample, redirect_url: "https://adzuna.com.au.invalid" })).toBeNull();
+});
+it("uses the 417 regional table and all three tourism lists conservatively", () => {
+  for (const [state, code] of [
+    ["WA", "6161"],
+    ["WA", "6701"],
+    ["QLD", "4406"],
+  ] as const)
+    expect(assess(state, code, true, "hospitality", "Chef")[0]).toBe("eligible");
+  expect(assess("WA", "6000", true, "farm", "Farm Hand")[0]).toBe("not");
+  expect(assess("WA", "", true, "farm", "Farm Hand")[0]).toBe("maybe");
+  expect(assess("SA", "5000", true, "factory", "Operator")[0]).toBe("unknown");
+  expect(
+    parseAd({ ...sample, location: { display_name: "South West Region, WA 6250", area: [] } })?.eligibility,
+  ).toBe("maybe");
+});
+it("merges recent reposts, remembers earlier IDs and separates late reposts", async () => {
+  const repost = { ...sample, id: "fiction2", title: "FARM-hand" };
+  await syncJobs(bindings, "cron", mock(0, [sample, repost]));
+  await syncJobs(bindings, "cron", mock(2, [{ ...sample, title: "New title" }]));
+  expect((await db.prepare("SELECT title FROM jobs").all()).results).toEqual([{ title: "New title" }]);
+  await syncJobs(bindings, "cron", mock(17, [{ ...sample, id: "late", title: "New title" }]));
+  expect((await db.prepare("SELECT id FROM jobs").all()).results).toHaveLength(2);
+});
+it("ages listings independently of provider failures and serves active filtered jobs", async () => {
+  const deps = mock(0);
+  const app = createApp(deps);
+  await app.scheduled({ cron: JOBS_CRON } as ScheduledController, bindings);
+  expect(deps.jobsFetch).toHaveBeenCalledTimes(2);
+  expect(String(deps.jobsFetch.mock.calls[0]?.[0])).toContain("where=Western+Australia");
+  const api = async (q = "") =>
+    (
+      await app.fetch(new Request("https://test.invalid/api/jobs?" + q), bindings, createExecutionContext())
+    ).json<{ jobs: unknown[]; lastSuccess: string }>();
+  expect((await api("state=wa&keyword=orchard&page=1")).jobs).toHaveLength(1);
+  expect((await api("state=NSW")).jobs).toHaveLength(0);
+  const failed = mock(13, []);
+  failed.jobsFetch
+    .mockResolvedValueOnce(Response.json({ results: [] }))
+    .mockResolvedValueOnce(new Response("", { status: 429 }));
+  expect((await syncJobs(bindings, "cron", failed)).status).toBe("failed");
+  expect((await api()).lastSuccess).toBe(deps.now().toISOString());
+  expect((await row())?.status).toBe("active");
+  await syncJobs(bindings, "cron", mock(14, []));
+  expect((await row())?.status).toBe("pending");
+  expect((await api()).jobs).toHaveLength(0);
+  await syncJobs(bindings, "cron", mock(30, []));
+  expect((await row())?.status).toBe("hidden");
+  await syncJobs(bindings, "cron", mock(31));
+  expect((await row())?.status).toBe("active");
+});
+it("fails closed, logs missing credentials and shares reservations", async () => {
+  const deps = mock(0);
+  expect(await syncJobs({ ...bindings, ADZUNA_APP_KEY: "" }, "cron", deps)).toMatchObject({
+    status: "skipped",
+  });
+  const post = (token: string) =>
+    createApp(deps).fetch(
+      new Request("https://test.invalid/api/jobs/sync", {
+        method: "POST",
+        headers: { Origin: "https://www.aussiewhvcompass.com", Authorization: token },
+      }),
+      bindings,
+      createExecutionContext(),
+    );
+  expect((await post("")).status).toBe(401);
+  expect(deps.jobsFetch).not.toHaveBeenCalled();
+  expect(
+    (await Promise.all([post("Bearer fixture"), post("Bearer fixture")])).map((r) => r.status).sort(),
+  ).toEqual([200, 429]);
+  expect(deps.jobsFetch).toHaveBeenCalledTimes(1);
+  expect(await syncJobs(bindings, "cron", mock(0.1))).toMatchObject({ reserved: 1 });
+  expect(await syncJobs(bindings, "cron", mock(0.2))).toMatchObject({ status: "skipped" });
+  await db
+    .prepare(
+      "INSERT INTO job_sync_runs(started_at,trigger_type,status,reserved) VALUES('2025','cron','failed',23)",
+    )
+    .run();
+  expect(await syncJobs(bindings, "cron", mock(1))).toMatchObject({ status: "skipped" });
+});
+it("limits a four-query cron to the trial balance and rejects oversized data", async () => {
+  const deps = mock(0);
+  const limited = { ...bindings, JOBS_TRIAL_LIMIT: "3", JOBS_DAILY_CALLS: "4" };
+  expect(await syncJobs(limited, "cron", deps)).toMatchObject({ reserved: 3, status: "success" });
+  expect(deps.jobsFetch).toHaveBeenCalledTimes(3);
+  expect(await syncJobs(limited, "cron", mock(1))).toMatchObject({ status: "skipped" });
+  const oversized = mock(2, [{ ...sample, description: "x".repeat(66000) }]);
+  expect(await syncJobs(bindings, "cron", oversized)).toMatchObject({ status: "failed" });
+});
+it("expires at exactly fourteen days and validates public filters", async () => {
+  await syncJobs(bindings, "cron", mock(0));
+  const stored = await db
+    .prepare("SELECT category,eligibility FROM jobs")
+    .first<{ category: string; eligibility: string }>();
+  const app = createApp(mock(1));
+  const get = (query: string) =>
+    app.fetch(
+      new Request("https://test.invalid/api/jobs?" + query, {
+        headers: { Origin: "https://www.aussiewhvcompass.com" },
+      }),
+      bindings,
+      createExecutionContext(),
+    );
+  const response = await get(new URLSearchParams(stored!).toString());
+  expect(response.headers.get("Access-Control-Allow-Origin")).toBe("https://www.aussiewhvcompass.com");
+  expect((await response.json<{ jobs: unknown[] }>()).jobs).toHaveLength(1);
+  expect((await get("page=0")).status).toBe(400);
+  expect((await (await get("category=other")).json<{ jobs: unknown[] }>()).jobs).toHaveLength(0);
+  await syncJobs(bindings, "cron", mock(14, []));
+  expect((await row())?.status).toBe("pending");
+});
+
+it("screens contacts before persistence or fingerprinting", () => {
+  for (const contact of [
+    "name@example.invalid",
+    "name [at] example (dot) invalid",
+    "0412-345-678",
+    "0412–345•678",
+    "+61 (0) 412 345 678",
+    "name＠example.invalid",
+  ]) {
+    expect(parseAd({ ...sample, title: "Farm Hand " + contact })).toBeNull();
+    expect(parseAd({ ...sample, location: { display_name: contact } })).toBeNull();
+    expect(parseAd({ ...sample, company: { display_name: contact }, description: contact })).toMatchObject({
+      company: "",
+      snippet: "",
+      fingerprint: "id:fiction1",
+    });
+    expect(
+      parseAd({
+        ...sample,
+        redirect_url: sample.redirect_url + "?to=" + encodeURIComponent(encodeURIComponent(contact)),
+      }),
+    ).toBeNull();
+  }
+});
+
+it("requires consistent, local evidence before using state-wide rules or fingerprints", () => {
+  for (const location of [
+    { display_name: "Central Coast, NSW 2250" },
+    { display_name: "Exampleville, SA 6000" },
+    { display_name: "Exampleville SA 6000", area: ["Western Australia"] },
+    { display_name: "Exampleville South Australia 6000", area: ["WA"] },
+    { display_name: "Exampleville, SA 5000", area: ["Western Australia"] },
+    { display_name: "Exampleville, WA 6250", postcode: "6000" },
+    { display_name: "WA 6250" },
+    { display_name: "Exampleville, QLD 2899" },
+  ])
+    expect(parseAd({ ...sample, location })).toMatchObject({
+      eligibility: "maybe",
+      fingerprint: "id:fiction1",
+    });
+  expect(parseAd({ ...sample, location: { display_name: "Kingston, Norfolk Island 2899" } })).toMatchObject({
+    state: "NORFOLK",
+    eligibility: "eligible",
+  });
+});
+
+it("keeps separate postcode and insufficient-location vacancies distinct", async () => {
+  const results = ["6250", "6251", "", ""].map((postcode, i) => ({
+    ...sample,
+    id: String(i),
+    location: { display_name: "Exampleville, WA", postcode },
+  }));
+  await syncJobs(bindings, "cron", mock(0, results));
+  expect((await db.prepare("SELECT id FROM jobs").all()).results).toHaveLength(4);
+});
+
+it("ignores rotating search categories and resolves conflicting duplicates in either order", async () => {
+  for (const day of [0, 1]) {
+    const deps = mock(day);
+    await syncJobs(bindings, "cron", deps);
+    const queries = deps.jobsFetch.mock.calls.map(([url]) => new URL(String(url)).searchParams.get("what"));
+    expect(new Set(queries).size).toBe(2);
+    expect((await db.prepare("SELECT category,eligibility FROM jobs").all()).results).toEqual([
+      { category: "farm", eligibility: "eligible" },
+    ]);
+  }
+  const ambiguous = { ...sample, title: "Farm Hand / Chef" };
+  for (const day of [2, 3]) {
+    const deps = mock(day);
+    for (const item of day === 2 ? [sample, ambiguous] : [ambiguous, sample])
+      deps.jobsFetch.mockResolvedValueOnce(Response.json({ results: [item] }));
+    await syncJobs(bindings, "cron", deps);
+    expect((await db.prepare("SELECT category,eligibility FROM jobs").all()).results).toEqual([
+      { category: "unknown", eligibility: "unknown" },
+    ]);
+  }
+});
+
+it("skips broken items but rolls back the entire refresh on a broken page", async () => {
+  expect(
+    await syncJobs(bindings, "cron", mock(0, [null, { id: {} }, sample, { ...sample, redirect_url: {} }])),
+  ).toMatchObject({ status: "success" });
+  const original = await row();
+  for (const [i, body] of [{ results: [null, {}] }, { results: {} }, null].entries()) {
+    const deps = mock(i + 1);
+    deps.jobsFetch
+      .mockResolvedValueOnce(Response.json({ results: [sample] }))
+      .mockResolvedValueOnce(Response.json(body));
+    expect(await syncJobs(bindings, "cron", deps)).toMatchObject({ status: "failed" });
+    expect(await row()).toEqual(original);
+  }
+});
+
+it("expires after trial exhaustion without requests or deleting records", async () => {
+  const limited = { ...bindings, JOBS_TRIAL_LIMIT: "2" };
+  await syncJobs(limited, "cron", mock(0));
+  for (const [day, status] of [
+    [13, "active"],
+    [14, "pending"],
+    [30, "hidden"],
+  ] as const) {
+    const deps = mock(day);
+    expect(await syncJobs(limited, "cron", deps)).toMatchObject({ status: "skipped" });
+    expect(deps.jobsFetch).not.toHaveBeenCalled();
+    expect(await row()).toMatchObject({ status, last_seen: new Date(start).toISOString() });
+  }
+});
+
+it("ages only stale rows during outages", async () => {
+  await syncJobs(bindings, "cron", mock(0));
+  await syncJobs(bindings, "cron", mock(12, [{ ...sample, id: "fresh", title: "Chef" }]));
+  await syncJobs(bindings, "cron", mock(14, [null]));
+  expect((await db.prepare("SELECT status FROM jobs ORDER BY id").all()).results).toEqual([
+    { status: "pending" },
+    { status: "active" },
+  ]);
+});
+
+it("paginates by posted date then descending id, including an exact full last page", async () => {
+  for (let i = 0; i < 6; i++) {
+    await syncJobs(
+      bindings,
+      "manual",
+      mock(
+        i,
+        Array.from({ length: 4 }, (_, j) => ({
+          ...sample,
+          id: String(i * 4 + j),
+          title: "Farm Hand " + (i * 4 + j),
+          created: i === 0 ? "2026-10-02T00:00:00Z" : sample.created,
+        })),
+      ),
+    );
+  }
+  const ordered = [4, 3, 2, 1, ...Array.from({ length: 20 }, (_, i) => 24 - i)];
+  for (const page of [1, 2, 3]) {
+    const response = await createApp(mock(6)).fetch(
+      new Request("https://test.invalid/api/jobs?page=" + page),
+      bindings,
+      createExecutionContext(),
+    );
+    const data = await response.json<{ jobs: { id: number }[] }>();
+    expect(data).toMatchObject({ page, hasMore: page === 1 });
+    expect(data.jobs.map((job) => job.id)).toEqual(ordered.slice((page - 1) * 12, page * 12));
+  }
+});
+
+it("resolves matching fingerprints and historical aliases independently of search order", async () => {
+  const repost = { ...sample, id: "other", title: "FARM-hand" };
+  for (const day of [0, 1]) {
+    const deps = mock(day);
+    for (const item of day === 0 ? [sample, repost] : [repost, sample])
+      deps.jobsFetch.mockResolvedValueOnce(Response.json({ results: [item] }));
+    await syncJobs(bindings, "cron", deps);
+    expect((await db.prepare("SELECT source_id,eligibility FROM jobs").all()).results).toEqual([
+      { source_id: "other", eligibility: "maybe" },
+    ]);
+    expect((await db.prepare("SELECT * FROM job_source_ids").all()).results).toHaveLength(2);
+  }
+});
+
+it("rejects contacts in redirect paths, keys, values and fragments after bounded decoding", () => {
+  const base = "https://www.adzuna.com.au/land/ad/123";
+  expect(parseAd({ ...sample, redirect_url: "https://www.adzuna.com.au/land/ad/0412345678" })).toBeNull();
+  for (const suffix of [
+    "/person%40example.invalid",
+    "#person%2540example.invalid",
+    "/person%252540example.invalid",
+    "#person%25252540example.invalid",
+    "/0412%2520345%2520678",
+    "#0412345678",
+    "?timestamp=0412345678",
+    "?utm_campaign=person%2540example.invalid",
+    "?person%2540example.invalid=x",
+    "?phone=1700000000",
+    "/%ff",
+    "#%ff",
+  ])
+    expect(parseAd({ ...sample, redirect_url: base + suffix }), suffix).toBeNull();
+});
+
+it("keeps numeric redirect IDs and tracking data through sync and the public API", async () => {
+  const redirect_url =
+    "https://www.adzuna.com.au/land/ad/5123456789?utm_source=partner&utm_campaign=1234567890&timestamp=1700000000#apply";
+  const deps = mock(0, [
+    { ...sample, redirect_url },
+    { ...sample, id: "unsafe", redirect_url: sample.redirect_url + "#person%2540example.invalid" },
+  ]);
+  expect(await syncJobs(bindings, "cron", deps)).toMatchObject({ status: "success" });
+  expect((await db.prepare("SELECT redirect_url FROM jobs").all()).results).toEqual([{ redirect_url }]);
+  const response = await createApp(deps).fetch(
+    new Request("https://test.invalid/api/jobs"),
+    bindings,
+    createExecutionContext(),
+  );
+  expect(await response.json()).toMatchObject({ jobs: [{ redirect_url }] });
+});
+
+it("avoids definitive assessments and fingerprint merges for approximate locations", () => {
+  for (const display_name of [
+    "Near Bunbury, WA 6230",
+    "Various locations, WA 6250",
+    "Multiple farms, WA 6250",
+    "Surrounding Bunbury, WA 6230",
+    "Around Bunbury, WA 6230",
+    "Within 20 km of Perth, WA 6000",
+    "Bunbury, nearby towns, WA 6230",
+    "Bunbury / Perth, WA 6230",
+  ])
+    expect(parseAd({ ...sample, location: { display_name } }), display_name).toMatchObject({
+      eligibility: "maybe",
+      fingerprint: "id:fiction1",
+    });
+});
+
+it("recognises explicit cross-state entries without applying unrelated statewide rules", () => {
+  for (const [display_name, title] of [
+    ["Somewhere, WA 0872", "Chef"],
+    ["Somewhere, WA 0872", "Farm Hand"],
+    ["Somewhere, WA 6798", "Chef"],
+    ["Somewhere, WA 6799", "Farm Hand"],
+    ["Hall, NSW 2618", "Farm Hand"],
+    ["Hall, ACT 2618", "Farm Hand"],
+    ["Kingston, Norfolk Island 2899", "Chef"],
+    ["Kingston, NSW 2899", "Chef"],
+  ] as const)
+    expect(parseAd({ ...sample, title, location: { display_name } }), display_name).toMatchObject({
+      eligibility: "eligible",
+    });
+  expect(assess("SA", "2618", true, "farm", "Farm Hand")[0]).toBe("maybe");
+  expect(assess("WA", "6000", true, "hospitality", "Chef")[0]).toBe("not");
+});
+
+it("marks contradictory versions and historical aliases maybe in either order", async () => {
+  const negative = { ...sample, location: { display_name: "Perth, WA 6000" } };
+  const alias = { ...sample, id: "alias" };
+  await syncJobs(bindings, "cron", mock(0, [sample, alias]));
+  for (const [i, items] of [
+    [sample, negative],
+    [negative, sample],
+    [alias, negative],
+    [negative, alias],
+  ].entries()) {
+    expect(await syncJobs(bindings, "cron", mock(i + 1, items))).toMatchObject({ status: "success" });
+    expect((await db.prepare("SELECT eligibility,reason FROM jobs").all()).results).toEqual([
+      { eligibility: "maybe", reason: expect.stringContaining("不一致") },
+    ]);
+  }
+  await syncJobs(bindings, "cron", mock(5, [negative]));
+  expect(await db.prepare("SELECT eligibility FROM jobs").first()).toEqual({ eligibility: "not" });
+});

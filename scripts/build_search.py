@@ -64,6 +64,7 @@ PAGES = [
     "pr.html",
     "communities.html",
     "news.html",
+    "jobs.html",
     "about.html",
     "index.html",
 ]
@@ -90,6 +91,7 @@ ALIASES = {
     "pr.html": "永居 移民 PR 雇主擔保 技術移民 留澳",
     "communities.html": "社團 社群 群組 找人 line facebook reddit 在地 認識 朋友 公開討論 微信",
     "news.html": "新聞 消息 最新 今天 本週 本月 工作 租屋 防詐 健康 官方 來源 關鍵字",
+    "jobs.html": "Adzuna 職缺地圖",
     "about.html": "關於 合作 幫忙 聯絡 email 需求單 贊助 授權 免責 回饋",
     "lang/en/visa/index.html": "462 中國 大陸 抽籤 名額 Work and Holiday 學歷 英文",
 }
@@ -344,8 +346,10 @@ def entries_for(page: str) -> list[dict[str, object]]:
     extra = EXTRA_PAGES.get(page)
     base_href = extra["href"] if extra else page
     page_title = extra["pageTitle"] if extra else (parser.h1 or re.sub(r"[｜|].*$", "", title_tag).strip())
+    # Only index the description on the live jobs page, omitting filters and loading text.
+    overview = description if page == "jobs.html" else compact(description + " " + " ".join(parser.preface))
     output = [
-        make_entry(page, page_title, "本頁總覽", base_href, compact(description + " " + " ".join(parser.preface)), ALIASES[page]),
+        make_entry(page, page_title, "本頁總覽", base_href, overview, ALIASES[page]),
     ]
     for section in parser.sections:
         anchor = f"#{section['id']}" if section["id"] else ""
