@@ -114,13 +114,14 @@ await test("兩字主題可查，太短或超長不送出", async () => {
 
 await test("整題答案保留來源、適用條件與複核日；過期不顯示舊摘要", async () => {
   const h = harness({ config: localConfig }); h.open();
+  const task = h.window.WHV_SEARCH_INDEX.entries.find((entry) => entry.answer && entry.answer.id === "first-city");
+  assert(task);
+  task.answer.reviewDue = "2099-01-01"; // This harness tests both sides of the deadline independently of today.
   h.submit("第一站去哪？"); await flush();
   assert.match(h.result(), /先挑兩個候選城市/);
   assert.match(h.result(), /適用：/);
   assert.match(h.result(), /下次複核/);
   assert(h.answerLinks().some((href) => href.startsWith("https://")));
-  const task = h.window.WHV_SEARCH_INDEX.entries.find((entry) => entry.answer && entry.answer.id === "first-city");
-  assert(task);
   task.answer.reviewDue = "2000-01-01";
   h.submit("第一站去哪？"); await flush();
   assert.match(h.result(), /已到複核日或待查證/);

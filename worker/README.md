@@ -166,3 +166,64 @@ Contact API 的確認信走 Resend HTTP API（`POST https://api.resend.com/email
 - 首次真資料匯入由只綁定正式 D1 的 loopback 管理 executor 執行，8 則 CAV 通過；Scamwatch 403、JSA／Health timeout 保留來源異常。執行位置是本機 workerd，不代表 Cloudflare 出站結果。
 - 正式排程保留 `47 */6 * * *` 新聞同步及 `17 3 * * *` 既有保留期清理；自然 Cron 首次執行與來源恢復仍待讀回。沒有新增 public sync route、放寬 WAF/CORS 或呼叫模型。
 - 版本與發布、公開網頁回放證據見 `docs/DECISIONS.md` D-2026-10-11-01；回滾 Worker 時通常保留新增的新聞 schema，不用整庫 Time Travel 回退 CRM。
+
+## 免費職缺與 Adzuna AU
+
+`jobs.html` 只讀本站 D1。訪客搜尋、翻頁、地圖和下列測試都不消耗 Adzuna 額度。開源範圍是程式，職缺內容仍屬原提供者。請勿把 API 回應、資料庫、含金鑰的 URL 或真實職缺加入 Git。
+
+### 本機驗證
+
+從 repo 根目錄執行，無須任何金鑰。
+
+```sh
+cd worker
+npm ci
+npx wrangler types
+npx wrangler d1 migrations apply DB --local
+npm run typecheck
+npm test
+cd ..
+python3 scripts/build_seo.py --check
+python3 scripts/build_search.py --check
+node --test scripts/test_map_postcode_regression.cjs
+node scripts/test_job_router.mjs
+node scripts/test_news_ui.mjs
+```
+
+瀏覽器驗證使用獨立的 Playwright 與 Leaflet。以下測試會攔截所有請求，從本機提供網頁、Leaflet 和合成 JSON。地圖底圖不連網，測試檢查標記、來源連結、手機寬度與空結果。輸出是渲染後的 HTML 和 JSON。
+
+```sh
+npm install --prefix /tmp/jobs-browser playwright leaflet@1.9.4
+/tmp/jobs-browser/node_modules/.bin/playwright install chromium
+NODE_PATH=/tmp/jobs-browser/node_modules QA_DIR=/tmp/jobs-qa node scripts/test_jobs_browser.cjs
+```
+
+可用 `CHROMIUM_PATH` 指定現有的 Chromium 執行檔。Worker 測試透過 `jobsFetch` 注入合成回應，並在本機 D1 驗證排程、授權、額度、去重、到期與查詢。更新 `assets/postcodes.js` 時，在 worker 目錄執行 `node generate-postcodes.mjs` 更新衍生的 `src/job-postcodes.json`，npm test 會檢查兩者一致。
+
+### 正式環境設定（以下指令會變更遠端）
+
+在 worker 目錄執行。先確認帳戶剩餘額度，並使用獨立的高熵隨機值作為手動同步憑證。三個值只放 Worker secrets，勿放前端或 wrangler.jsonc。
+
+```sh
+npx wrangler d1 migrations apply DB --remote --env production
+npx wrangler secret put ADZUNA_APP_ID --env production
+npx wrangler secret put ADZUNA_APP_KEY --env production
+npx wrangler secret put JOBS_SYNC_TOKEN --env production
+```
+
+手動同步會消耗真實額度。管理端須提供本站允許的 Origin 和獨立 Bearer token。以下假設管理端已安全載入 JOBS_SYNC_TOKEN。Worker 以固定長度 SHA-256 摘要做 timingSafeEqual 比較，未設定 token 時拒絕所有手動操作。沒有前端管理按鈕。
+
+```sh
+curl -X POST https://api.aussiewhvcompass.com/api/jobs/sync \
+  -H 'Origin: https://www.aussiewhvcompass.com' \
+  -H "Authorization: Bearer ${JOBS_SYNC_TOKEN}"
+```
+
+### 額度與資料生命週期
+
+- 每日 UTC 22:07（伯斯次日 06:07）排程，兩組 vars 的 `JOBS_DAILY_CALLS` 預設 2，可設 1–4，0 或無效值暫停。排程使用 UTC 當日剩餘額度，手動一次最多 1 查，共用同一額度。先查 Western Australia，再查全澳。每日輪替 farm、harvest、meat works、factory、hospitality。職類只依職稱推定，跨類衝突或無法辨識時標未分類，同輪重複職缺若同時出現 eligible 與 not 則標 maybe，其他情況優先保留較保守的判斷，抽樣無法涵蓋所有在招職缺。
+- `job_sync_runs` 同時是額度帳本，不能清除。D1 在發送前以單一 SQL 預留額度，相隔超過 120 秒才允許下一輪，每輪最多 4 查，低於每分鐘 5 查。無重試、無跟隨重新導向。失敗或中斷仍保留預留量，避免重複計費。整個 D1 累計上限預設 25，若帳戶曾在其他地方使用，請在首次啟用前把 production vars 的 `JOBS_TRIAL_LIMIT` 設為可分給這個 D1 的總額（0–25）。各資料庫無法共用計數。距上次成功同步超過 3 天時，網頁會提示更新可能暫停。預設第 13 天即用完，之後記錄 skipped，需另行確認後續授權。額度或冷卻受限時手動回 429。缺 Adzuna 金鑰記錄 skipped，不送出請求。
+- Free 方案以每次 10 ms CPU、50 個子請求為設計目標。每次只取第 1 頁、4 筆，單一回應上限 64 KiB、逾時 4.5 秒。預設處理最多 8 筆，最大全輪 16 筆。一次到期維護（2 條索引更新）、一次預留、至多 4 個外部請求、一次 D1 batch（最多 32 條職缺及來源 ID 寫入、1 條成功紀錄），即使逐條計也低於 50。無全文索引或外部地理編碼。實際 CPU 仍需在正式環境觀察，必要時調低每日查詢數。
+- 先比對來源與歷史 ID。公司、具體地點、州別與郵遞區號完整且一致時，再以正規化公司、職稱、地點、州別和郵遞區號比對 14 天內的職缺。疑似含聯絡資訊的公司與摘要留空，職稱、地點或轉址網址有疑慮則略過該筆。轉址路徑、查詢參數與片段會重複解碼檢查，僅對職缺 ID、時間戳與特定追蹤欄位放行符合格式的長數字。模糊地點標 maybe，僅依來源 ID 去重。每頁可略過個別無效資料，格式錯誤或非空頁全部無效則整輪失敗，不寫入職缺或更新最後成功時間。
+- 每次排程或已授權手動同步先獨立維護到期狀態，停用擷取、缺金鑰、額度耗盡或同步失敗時仍執行，不消耗 API 額度。只按各筆最後成功看見的時間計算，滿 14 天轉 pending，滿 30 天轉 hidden，兩者都不公開。不因失敗次數或空回應整批下架，不刪除資料，再次出現可恢復。若排程本身停止，到期維護會在下次執行時補上。
+- `GET /api/jobs?state=WA&category=farm&eligibility=maybe&keyword=fruit&page=1` 每頁 12 筆，以 hasMore 翻頁，無總數。417 採 2026-08-29 清單的 regional 與旅宿餐飲三表聯集，按推定職類選用。郵遞區號或地點不明時標 maybe，無法判斷的職務標 unknown。eligible 與 not 只是該類地區與職稱初篩。庫內無官方 462 郵遞區號表，462 未評估。

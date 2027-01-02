@@ -158,7 +158,7 @@
 
 先看管道，再做 6 題找職類。
 
-[打開多平台求職入口](https://www.aussiewhvcompass.com/work.html#channels)[6 題找職類](https://www.aussiewhvcompass.com/#job-quiz)[先考什麼證照](https://www.aussiewhvcompass.com/work.html#certs)[看公開討論](https://www.aussiewhvcompass.com/communities.html?need=job)
+[免費職缺與地圖](https://www.aussiewhvcompass.com/jobs.html)[打開多平台求職入口](https://www.aussiewhvcompass.com/work.html#channels)[6 題找職類](https://www.aussiewhvcompass.com/#job-quiz)[先考什麼證照](https://www.aussiewhvcompass.com/work.html#certs)[看公開討論](https://www.aussiewhvcompass.com/communities.html?need=job)
 
 不配對、不代聊。這裡只放公開入口；找房找工請走平台搜尋，不要先傳護照或匯款。
 
@@ -178,7 +178,7 @@
 
 [找工作 ### 這工合法嗎 [Section permalink](https://www.aussiewhvcompass.com/#exit-in-australia-work) 投了很多履歷沒回音，也不知道這份工作合不合法。本站不判定個案資格；以內政部官方頁、ImmiAccount 與核准信為準。 第一步：做接工作前 5 分鐘查核](https://www.aussiewhvcompass.com/work.html)
 
-[打開多平台求職入口](https://www.aussiewhvcompass.com/work.html#channels)[6 題找職類](https://www.aussiewhvcompass.com/#job-quiz)[採收月曆](https://www.aussiewhvcompass.com/work.html#seasons)[5 分鐘查核](https://www.aussiewhvcompass.com/work.html#verify)[看公開討論](https://www.aussiewhvcompass.com/communities.html?need=job)
+[免費職缺與地圖](https://www.aussiewhvcompass.com/jobs.html)[打開多平台求職入口](https://www.aussiewhvcompass.com/work.html#channels)[6 題找職類](https://www.aussiewhvcompass.com/#job-quiz)[採收月曆](https://www.aussiewhvcompass.com/work.html#seasons)[5 分鐘查核](https://www.aussiewhvcompass.com/work.html#verify)[看公開討論](https://www.aussiewhvcompass.com/communities.html?need=job)
 
 不配對、不代聊。這裡只放公開入口；找房找工請走平台搜尋，不要先傳護照或匯款。
 

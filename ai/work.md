@@ -10,7 +10,7 @@
 
 > 本站為獨立編輯指南，不是政府或專業判定。請核對原頁相鄰官方來源；純文字匯出不代表重新查核。此版本不含表單、動態使用者刊登或試算結果，不能據此判斷物品庫存或個人資格。
 
-[先看集簽透明地圖](https://www.aussiewhvcompass.com/map.html)：官方郵遞區號圖層＋採收月份參考。
+[免費瀏覽澳洲職缺](https://www.aussiewhvcompass.com/jobs.html) · [先看集簽透明地圖](https://www.aussiewhvcompass.com/map.html)：官方郵遞區號圖層＋採收月份參考。
 
 # 工作機會在哪裡？
 

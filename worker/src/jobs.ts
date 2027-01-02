@@ -1,0 +1,240 @@
+import { timingSafeEqual } from "node:crypto";
+import { HttpError, jsonResponse } from "./http";
+import { readBoundedResponse } from "./news";
+import { keywords, parseAd } from "./job-parser";
+
+export const JOBS_CRON = "7 22 * * *";
+export interface JobBindings {
+  DB: D1Database;
+  JOBS_DAILY_CALLS?: string;
+  JOBS_TRIAL_LIMIT?: string;
+  ADZUNA_APP_ID?: string;
+  ADZUNA_APP_KEY?: string;
+  JOBS_SYNC_TOKEN?: string;
+}
+export interface JobDependencies {
+  now?: () => Date;
+  jobsFetch?: typeof fetch;
+}
+const day = 86400000;
+
+const conflictReason = "同一職缺的集簽初篩結果不一致，請確認工作地與職務。";
+
+function upsert(db: D1Database, ad: NonNullable<ReturnType<typeof parseAd>>, now: string, cutoff: string) {
+  // Only parser-defined keys enter SQL. D1 executes the batch in order, so
+  // duplicates in this same page see earlier writes, including old IDs.
+  const fields = Object.keys(ad);
+  // Aliases are only resolved inside the batch. Eligible rows are written
+  // first, so a later negative in this run can contradict an earlier one.
+  const conflict =
+    "jobs.last_seen=excluded.last_seen AND jobs.eligibility IN ('eligible','maybe') AND excluded.eligibility='not'";
+  const updates = fields.map((key) => {
+    if (key === "eligibility")
+      return `eligibility=CASE WHEN ${conflict} THEN 'maybe' ELSE excluded.eligibility END`;
+    if (key === "reason") return `reason=CASE WHEN ${conflict} THEN ? ELSE excluded.reason END`;
+    return key + "=excluded." + key;
+  });
+  return [
+    db
+      .prepare(
+        `INSERT INTO jobs(id,first_seen,last_seen,status,${fields.join(",")})
+      VALUES(COALESCE(
+        (SELECT job_id FROM job_source_ids WHERE source=? AND source_id=?),
+        (SELECT id FROM jobs WHERE fingerprint=? AND last_seen>=? ORDER BY last_seen DESC LIMIT 1)
+      ),?,?,'active',${fields.map(() => "?").join(",")})
+      ON CONFLICT(id) DO UPDATE SET last_seen=excluded.last_seen,status='active',
+      ${updates.join(",")}`,
+      )
+      .bind(ad.source, ad.source_id, ad.fingerprint, cutoff, now, now, ...Object.values(ad), conflictReason),
+    db
+      .prepare(
+        "INSERT OR IGNORE INTO job_source_ids SELECT source,source_id,id FROM jobs WHERE source=? AND source_id=?",
+      )
+      .bind(ad.source, ad.source_id),
+  ];
+}
+
+export async function syncJobs(env: JobBindings, trigger: "manual" | "cron", deps: JobDependencies = {}) {
+  const { DB: db, ADZUNA_APP_ID: id, ADZUNA_APP_KEY: key } = env;
+  const time = deps.now?.() ?? new Date();
+  const now = time.toISOString();
+  const before = (days: number) => new Date(+time - days * day).toISOString();
+  // Independent, indexed maintenance. Only the age of a confirmed sighting
+  // matters, never the number of failures or the provider's result count.
+  await db.batch([
+    db.prepare("UPDATE jobs SET status='pending' WHERE status='active' AND last_seen<=?").bind(before(14)),
+    db.prepare("UPDATE jobs SET status='hidden' WHERE status='pending' AND last_seen<=?").bind(before(30)),
+  ]);
+  async function skip(reason: string) {
+    await db
+      .prepare(
+        "INSERT INTO job_sync_runs(started_at,finished_at,trigger_type,status,reason) VALUES(?,?,?,'skipped',?)",
+      )
+      .bind(now, now, trigger, reason)
+      .run();
+    return { status: "skipped", reason };
+  }
+  if (!id?.trim() || !key?.trim()) return skip("missing_credentials");
+  const limit = Number(env.JOBS_DAILY_CALLS ?? 2);
+  const trial = Number(env.JOBS_TRIAL_LIMIT ?? 25);
+  if (!Number.isInteger(trial) || trial < 1 || trial > 25) return skip("disabled");
+  if (!Number.isInteger(limit) || limit < 1 || limit > 4) return skip("disabled");
+  // One atomic reservation shared across isolates. Never refund uncertain calls.
+  const run = await db
+    .prepare(
+      `INSERT INTO job_sync_runs(started_at,trigger_type,status,reserved)
+    SELECT ?,?,'running',min(?,?-used,?-total) FROM (
+      SELECT coalesce(sum(CASE WHEN started_at>=? THEN reserved ELSE 0 END),0) used,
+        coalesce(sum(reserved),0) total,max(started_at) latest FROM job_sync_runs WHERE reserved>0
+    ) WHERE used<? AND total<? AND (latest IS NULL OR latest<?)
+    RETURNING id,reserved`,
+    )
+    .bind(
+      now,
+      trigger,
+      trigger === "manual" ? 1 : limit,
+      limit,
+      trial,
+      now.slice(0, 10),
+      limit,
+      trial,
+      new Date(+time - 120000).toISOString(),
+    )
+    .first<{ id: number; reserved: number }>();
+  if (!run) return skip("budget_or_cooldown");
+  try {
+    const ads = new Map<string, NonNullable<ReturnType<typeof parseAd>>>();
+    const verdicts = new Map<string, Set<string>>();
+    const caution = { eligible: 0, not: 1, maybe: 2, unknown: 3 };
+    for (let i = 0; i < run.reserved; i++) {
+      const category = keywords[(Math.floor(+time / day) + i) % keywords.length]!;
+      const query = new URLSearchParams({
+        app_id: id,
+        app_key: key,
+        what: category,
+        results_per_page: "4",
+        sort_by: "date",
+      });
+      if (i === 0) query.set("where", "Western Australia");
+      const signal = AbortSignal.timeout(4500);
+      const response = await (deps.jobsFetch ?? fetch)(
+        "https://api.adzuna.com/v1/api/jobs/au/search/1?" + query,
+        { headers: { Accept: "application/json" }, redirect: "error", signal },
+      );
+      if (!response.ok) throw Error();
+      const body = JSON.parse(await readBoundedResponse(response, 65536, signal)) as {
+        results: Parameters<typeof parseAd>[0][];
+      };
+      if (!Array.isArray(body.results)) throw Error();
+      let usable = 0;
+      for (const item of body.results.slice(0, 4)) {
+        const ad = parseAd(item);
+        if (!ad) continue;
+        usable++;
+        const seen = verdicts.get(ad.source_id) ?? new Set<string>();
+        seen.add(ad.eligibility);
+        verdicts.set(ad.source_id, seen);
+        const prior = ads.get(ad.source_id);
+        // Conflicting versions of one ad in this run use the more cautious
+        // assessment, with a stable tie-break independent of search order.
+        if (
+          !prior ||
+          caution[ad.eligibility] > caution[prior.eligibility] ||
+          (ad.eligibility === prior.eligibility && JSON.stringify(ad) < JSON.stringify(prior))
+        )
+          ads.set(ad.source_id, ad);
+      }
+      if (body.results.length && !usable) throw Error();
+    }
+    for (const [id, seen] of verdicts) {
+      if (seen.has("eligible") && seen.has("not")) {
+        const ad = ads.get(id)!;
+        ad.eligibility = "maybe";
+        ad.reason = conflictReason;
+      }
+    }
+    // Different IDs can also resolve to the same row by fingerprint or
+    // alias. Write conservative versions last, with a stable ID tie-break.
+    const ordered = Array.from(ads.values()).sort(
+      (a, b) =>
+        caution[a.eligibility] - caution[b.eligibility] ||
+        (a.source_id < b.source_id ? -1 : a.source_id > b.source_id ? 1 : 0),
+    );
+    // Only a fully validated run can refresh listings or last success.
+    await db.batch([
+      ...ordered.flatMap((ad) => upsert(db, ad, now, before(14))),
+      db
+        .prepare("UPDATE job_sync_runs SET status='success',finished_at=? WHERE id=?")
+        .bind((deps.now?.() ?? new Date()).toISOString(), run.id),
+    ]);
+    return { status: "success", reserved: run.reserved };
+  } catch {
+    // Provider errors may contain the credential-bearing request URL.
+    await db
+      .prepare("UPDATE job_sync_runs SET status='failed',finished_at=?,reason='sync_failed' WHERE id=?")
+      .bind((deps.now?.() ?? new Date()).toISOString(), run.id)
+      .run();
+    return { status: "failed", reserved: run.reserved };
+  }
+}
+
+export async function manualSync(request: Request, env: JobBindings, deps: JobDependencies) {
+  const token = env.JOBS_SYNC_TOKEN;
+  const digest = (s: string) => crypto.subtle.digest("SHA-256", new TextEncoder().encode(s));
+  if (
+    !token?.trim() ||
+    !timingSafeEqual(
+      await digest("Bearer " + token),
+      await digest(request.headers.get("Authorization") ?? ""),
+    )
+  )
+    throw new HttpError(401, "unauthorized", "未授權。");
+  const result = await syncJobs(env, "manual", deps);
+  return jsonResponse(
+    result,
+    result.status === "failed"
+      ? 502
+      : "reason" in result && result.reason === "budget_or_cooldown"
+        ? 429
+        : 200,
+  );
+}
+
+export async function getJobs(url: URL, db: D1Database) {
+  const params = url.searchParams;
+  const page = Number(params.get("page") ?? 1);
+  if (!Number.isInteger(page) || page < 1 || page > 10000)
+    throw new HttpError(400, "invalid_page", "頁碼無效。");
+  const filters = ["status='active'"];
+  const values: string[] = [];
+  for (const field of ["state", "eligibility", "category"]) {
+    const value = params.get(field);
+    if (value) {
+      filters.push(field + "=?");
+      values.push(field === "state" ? value.toUpperCase() : value);
+    }
+  }
+  const keyword = params.get("keyword")?.trim();
+  if (keyword) {
+    filters.push("instr(lower(title||' '||company||' '||location||' '||snippet),lower(?))>0");
+    values.push(keyword.slice(0, 80));
+  }
+  const size = 12;
+  const [jobs, sync] = await db.batch<Record<string, unknown>>([
+    db
+      .prepare(
+        `SELECT id,title,company,location,state,postcode,category,salary,snippet,redirect_url,
+      lat,lng,source,posted_at,last_seen,eligibility,reason,list_date FROM jobs WHERE ${filters.join(" AND ")}
+      ORDER BY posted_at DESC,id DESC LIMIT ? OFFSET ?`,
+      )
+      .bind(...values, size + 1, (page - 1) * size),
+    db.prepare("SELECT max(finished_at) updated FROM job_sync_runs WHERE status='success'"),
+  ]);
+  return jsonResponse({
+    jobs: jobs!.results.slice(0, size),
+    page,
+    hasMore: jobs!.results.length > size,
+    lastSuccess: sync!.results[0]?.updated,
+    visa462: "未評估",
+  });
+}

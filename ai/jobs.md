@@ -1,0 +1,21 @@
+# 澳洲打工度假職缺
+
+- 原始網頁: https://www.aussiewhvcompass.com/jobs.html
+- 語言: zh-Hant
+- 來源內容修改日期（不是本次事實查核）: 2027-01-01
+- 編輯狀態: human-edited-unreviewed-by-domain-professional
+- 證據卡範圍: no-evidence-card
+- 證據卡查核日期: 未記錄
+- License: CC BY-SA 4.0; original-page attribution required.
+
+> 本站為獨立編輯指南，不是政府或專業判定。請核對原頁相鄰官方來源；純文字匯出不代表重新查核。此版本不含表單、動態使用者刊登或試算結果，不能據此判斷物品庫存或個人資格。
+
+# 澳洲打工度假職缺
+
+[Section permalink](https://www.aussiewhvcompass.com/jobs.html#main-content)
+
+以西澳為主，精選全澳職缺。免費查看，點選職缺前往原站應徵。
+
+[查核雇主與薪資](https://www.aussiewhvcompass.com/work.html#verify) · [集簽透明地圖](https://www.aussiewhvcompass.com/map.html) · [其他求職管道](https://www.aussiewhvcompass.com/work.html#channels)
+
+417 依職稱推定職類，搭配工作地與郵遞區號初篩，462 未評估。請向雇主確認實際工作地與職務，並核對[內政部指定工作清單](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/specified-work)。地區符合不代表簽證會核准。
