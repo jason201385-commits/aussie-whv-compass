@@ -5,11 +5,11 @@
     const rows = Array.from(document.querySelectorAll("#guide-table tbody tr"));
     const cards = document.querySelectorAll("#guide-cards .card");
     const columns = { effort: 1, entry: 4, v417: 5, v462: 6 };
-    // Include the original visa symbols in free-text searches from saved URLs.
+    // Include the original visa cell text in free-text searches from saved URLs.
     const searchText = rows.map((row, i) => {
-      const symbols = Array.from(row.querySelectorAll("[data-status]"),
-        (cell) => cell.dataset.status);
-      return [row.textContent, cards[i].textContent, ...symbols].join(" ").toLowerCase();
+      const legacyCells = Array.from(row.querySelectorAll("[data-legacy-text]"),
+        (cell) => cell.dataset.legacyText);
+      return [row.textContent, cards[i].textContent, ...legacyCells].join(" ").toLowerCase();
     });
     const fields = ["q", ...Object.keys(columns)];
     const url = new URL(location.href);
