@@ -103,6 +103,33 @@ test("stage one guides include three takeaways, actions, pitfalls and dated offi
       ?.split("</article>")[0];
     assert.ok(article?.includes(`<h2 id="${id}">`), href);
     assert.doesNotMatch(article, /保證|一定/);
+    const visible = article.replace(/<[^>]+>/g, "");
+    if (id === "first") {
+      assert.match(visible, /31 歲生日前送出申請.*澳洲東部時間.*凌晨零時/);
+      assert.match(visible, /審理中滿 31 歲.*仍可獲核准/);
+      assert.match(visible, /約 A\$5,000.*離澳.*機票或.*購票/);
+      assert.match(visible, /可能須提供.*良民證/);
+      assert.match(
+        visible,
+        /首次入境.*12 個月.*多次出入境.*讀書或受訓.*4 個月/,
+      );
+      assert.match(visible, /台灣護照.*417 首簽沒有名額上限.*不用抽籤/);
+      const main = page.split("<main ")[1].replace(/<[^>]+>/g, "");
+      assert.match(main, /^[^集]*指定工作（俗稱集簽）/);
+    }
+    if (id === "apply") {
+      assert.match(visible, /2026-07-01 起.*A\$840/);
+      assert.match(visible, /護照.*父母雙方姓名的出生證明.*替代文件.*改名證明/);
+      assert.match(visible, /財力證明.*生活費和離澳旅費/);
+      assert.match(
+        visible,
+        /原文與英譯.*NAATI.*境外譯者.*全名、地址、電話.*資格與經驗/,
+      );
+      assert.match(visible, /收到足額申請費後才開始審理/);
+      assert.match(visible, /若需健檢.*HAP ID/);
+      assert.match(visible, /拿到書面核准前不要訂機票/);
+      assert.match(visible, /自行申請，不必找代辦/);
+    }
     const summary = article.match(
       /<h3>三行摘要<\/h3>\s*<ul>([\s\S]*?)<\/ul>/,
     )[1];

@@ -10,7 +10,7 @@
 
 > 本站為獨立編輯指南，不是政府或專業判定。請核對原頁相鄰官方來源；純文字匯出不代表重新查核。此版本不含表單、動態使用者刊登或試算結果，不能據此判斷物品庫存或個人資格。
 
-# 簽證與集簽
+# 簽證與指定工作（俗稱集簽）
 
 [Section permalink](https://www.aussiewhvcompass.com/visa.html#main-content)
 
@@ -20,7 +20,7 @@
 
 台灣護照目前使用 Working Holiday visa（subclass 417）；本頁依內政部公開資料整理，個人結果仍以官方系統與核准信為準。2026-08-30 查核
 
-指定工作（俗稱集簽）工具箱 [常見工作圖鑑](https://www.aussiewhvcompass.com/job-guides.html) · [集簽天數計算器](https://www.aussiewhvcompass.com/visa-days.html) · [2027 集簽新制時間軸](https://www.aussiewhvcompass.com/rules-2027.html) · [澳洲官方連結與急難求助](https://www.aussiewhvcompass.com/official-links.html)
+指定工作工具箱 [常見工作圖鑑](https://www.aussiewhvcompass.com/job-guides.html) · [集簽天數計算器](https://www.aussiewhvcompass.com/visa-days.html) · [2027 集簽新制時間軸](https://www.aussiewhvcompass.com/rules-2027.html) · [澳洲官方連結與急難求助](https://www.aussiewhvcompass.com/official-links.html)
 
 簽證與集簽417／462 適用2026-08 查核
 
@@ -82,13 +82,25 @@
 
 - 逐項核對官方首簽頁的健康與品行等要求，再看[線上送件步驟](https://www.aussiewhvcompass.com/visa.html#apply)。
 
+台灣 417 首簽速查
+
+- **送件期限** 須在 31 歲生日前送出申請，以澳洲東部時間（含日光節約時間）生日當天凌晨零時為界。30 歲送件，審理中滿 31 歲，只要符合其他條件仍可獲核准。
+
+- **財力** 初期生活費通常約 A$5,000，另備離澳前往下一站的機票或足夠的購票費用。
+
+- **品行** 年滿 16 歲後，近 10 年內曾在某國累計停留滿 12 個月，可能須提供該國的警察刑事紀錄證明（良民證）。
+
+- **停留與進修** 核准後首次入境起可停留最多 12 個月，期間可多次出入境，離澳期間也計入效期。讀書或受訓合計最多 4 個月。
+
+- **名額** 台灣護照申請 417 首簽沒有名額上限，也不用抽籤。
+
 ### 常見地雷
 
 [Section permalink](https://www.aussiewhvcompass.com/visa.html#main-content)
 
 別套用其他護照的年齡上限，也別把建立帳號的日期當成申請日。若曾獲核簽但沒赴澳，先分清核准日期與實際入境紀錄。
 
-官方來源｜2027-01-02 查核｜[澳洲內政部（Home Affairs）417 首簽](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/first-working-holiday-417)、[護照與年齡表（附表 1）](https://www.legislation.gov.au/F2026L00878/latest/text)、[澳洲移民規則（1225、417.211、417.411）](https://www.legislation.gov.au/F1996B03551/latest/text)
+官方來源｜2027-01-02 查核｜[澳洲內政部（Home Affairs）417 首簽](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/first-working-holiday-417)、[首簽名額與抽籤](https://immi.homeaffairs.gov.au/programs-subsite/Pages/working-holiday-maker/latest-news/new-work-and-holiday-462-visa-preapplication-process.aspx)、[進修限制（8548）](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions)、[護照與年齡表（附表 1）](https://www.legislation.gov.au/F2026L00878/latest/text)、[澳洲移民規則（1225、417.211、417.411）](https://www.legislation.gov.au/F1996B03551/latest/text)
 
 ## ImmiAccount 送件、簽證費與健檢懶人包
 
@@ -100,7 +112,7 @@
 
 - 核對[首簽資格](https://www.aussiewhvcompass.com/visa.html#first)後，在澳洲境外登入 ImmiAccount 填表。
 
-- 一般 417 首簽基本申請費為 A$840，付款前再核對系統總額。
+- 2026-07-01 起，一般 417 首簽基本申請費為 A$840，付款前再核對系統總額。
 
 - 送件後查看 Messages，若收到健檢要求，依通知期限安排。
 
@@ -112,21 +124,31 @@
 
 - 登入或建立 [ImmiAccount](https://online.immi.gov.au/)，選 First Working Holiday visa，對照護照填寫英文姓名、生日和護照號碼。
 
-- 依清單選擇文件類別並上傳，逐項查看 Received 下的檔名。送出前再讀一次答案，依系統指示付款並保存收據。
+- 依清單選擇文件類別並上傳，逐項查看 Received 下的檔名。送出前再讀一次答案，依系統指示付款並保存收據。澳洲內政部（Home Affairs）收到足額申請費後才開始審理。
 
 - 打開案件的 Messages，記下補件項目與截止日。若需健檢，依指示完成病史問卷，找出轉介信上的 HAP ID，用它向指定健檢院所預約。
 
 - 收到核准信後，核對入境期限與簽證條件，另存副本，再安排[保險、預算與行李](https://www.aussiewhvcompass.com/prep.html#lanrenbao-packing)。
 
+上傳前核對文件與英譯
+
+- **身分文件** 備妥有效護照的照片、個資、核發日與到期日所在頁面，以及列有父母雙方姓名的出生證明。若沒有且無法取得出生證明，請查[官方文件清單](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/first-working-holiday-417?bk=HowTo)中的替代文件。曾改名者另附改名證明。
+
+- **財力證明** 附上足以支付生活費和離澳旅費的證明。已買離澳機票可附票據。
+
+- **非英文文件** 原文與英譯都要上傳。澳洲境內的譯者須具 NAATI 認證。境外譯者須在每份譯文上用英文列出全名、地址、電話及相關語言的翻譯資格與經驗。
+
+- **檔案格式** 用彩色掃描或拍照，檢查文字是否清晰。同一份文件有多頁時，合併成一個檔案。
+
 ### 常見地雷
 
 [Section permalink](https://www.aussiewhvcompass.com/visa.html#main-content)
 
-Received 只表示附件已收到。別拿繳費收據當核准信，也別照朋友的檢查項目自行掛號。若有人催你匯款，先看[防詐指南](https://www.aussiewhvcompass.com/scam.html)。
+**拿到書面核准前不要訂機票。**Received 只表示附件已收到。別拿繳費收據當核准信，也別照朋友的檢查項目自行掛號。你可以自行申請，不必找代辦。若有人聲稱付費就能下簽，先看[防詐指南](https://www.aussiewhvcompass.com/scam.html)。
 
 官方來源｜2027-01-02 查核
 澳洲內政部（Home Affairs）
-[簽證費估算](https://immi.homeaffairs.gov.au/visas/visa-pricing-estimator)、[上傳文件](https://immi.homeaffairs.gov.au/help-support/applying-online-or-on-paper/online/attach-documents-to-your-application)、[送件後查詢](https://immi.homeaffairs.gov.au/help-support/applying-online-or-on-paper/online/after-you-apply)、[安排健檢](https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/health/arrange-your-health-examinations)、[移民規則第 1225 項](https://www.legislation.gov.au/F1996B03551/latest/text)
+[簽證費估算](https://immi.homeaffairs.gov.au/visas/visa-pricing-estimator)、[2026 年費率修訂](https://www.legislation.gov.au/F2026L00874/asmade/2026-06-30/text/original/pdf#page=51)、[繳費與審理](https://immi.homeaffairs.gov.au/visas/getting-a-visa/fees-and-charges/explanation-of-visa-application-charges/what-happens-if-i-have-not-paid-the-correct-amount)、[上傳文件](https://immi.homeaffairs.gov.au/help-support/applying-online-or-on-paper/online/attach-documents-to-your-application)、[送件後查詢](https://immi.homeaffairs.gov.au/help-support/applying-online-or-on-paper/online/after-you-apply)、[安排健檢](https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/health/arrange-your-health-examinations)、[移民規則第 1225 項](https://www.legislation.gov.au/F1996B03551/latest/text)
 
 ### 四個節點先記住
 

@@ -25,6 +25,7 @@ function serveLocal(route) {
       "visa.html#apply",
       "prep.html#lanrenbao-packing",
     ];
+    const archive = fs.mkdtempSync(path.join(logs, "previous-articles-"));
     for (const [index, href] of articles.entries()) {
       await mobile.goto("https://route.test/" + href);
       const article = mobile.locator(
@@ -44,8 +45,21 @@ function serveLocal(route) {
         logs,
         `local-article-${index + 1}-mobile.png`,
       );
-      if (!fs.existsSync(screenshot))
-        await mobile.screenshot({ path: screenshot });
+      if (fs.existsSync(screenshot))
+        fs.copyFileSync(
+          screenshot,
+          path.join(archive, path.basename(screenshot)),
+        );
+      const clip = await article.evaluate((el) => {
+        const rect = el.getBoundingClientRect();
+        return {
+          x: 0,
+          y: rect.top + scrollY,
+          width: innerWidth,
+          height: rect.height,
+        };
+      });
+      await mobile.screenshot({ path: screenshot, clip, fullPage: true });
     }
     await mobile.close();
     for (const [width, mode] of [

@@ -386,10 +386,10 @@
       "riskLevel": "high",
       "evidenceCardScope": "first-action-only",
       "evidenceCardCheckedAt": "2026-08-30",
-      "markdownSha256": "eb925f38161ab73009379d6ac9741d62f5f299bfdb586d0399f513f0e517b216",
+      "markdownSha256": "0fe71b797fa9fa71487fbd57de95c3648a07eac2f9ae3091de05244a22e8ab21",
       "sections": [
         {
-          "title": "簽證與集簽",
+          "title": "簽證與指定工作（俗稱集簽）",
           "url": "https://www.aussiewhvcompass.com/visa.html#main-content"
         },
         {
@@ -490,10 +490,13 @@
         "https://immi.homeaffairs.gov.au/help-support/applying-online-or-on-paper/online/after-you-apply",
         "https://immi.homeaffairs.gov.au/help-support/applying-online-or-on-paper/online/attach-documents-to-your-application",
         "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/health/arrange-your-health-examinations",
+        "https://immi.homeaffairs.gov.au/programs-subsite/Pages/working-holiday-maker/latest-news/new-work-and-holiday-462-visa-preapplication-process.aspx",
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/fees-and-charges/explanation-of-visa-application-charges/what-happens-if-i-have-not-paid-the-correct-amount",
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462",
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-activity-408/australian-government-endorsed-events-workplace-justice-pilot",
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417",
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/first-working-holiday-417",
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/first-working-holiday-417?bk=HowTo",
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/second-working-holiday-417",
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/specified-work",
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/third-working-holiday-417",
@@ -533,6 +536,7 @@
         "https://www.aussiewhvcompass.com/wa-live.html#student",
         "https://www.fairwork.gov.au/find-help-for/visa-holders-migrants",
         "https://www.legislation.gov.au/F1996B03551/latest/text",
+        "https://www.legislation.gov.au/F2026L00874/asmade/2026-06-30/text/original/pdf#page=51",
         "https://www.legislation.gov.au/F2026L00878/latest/text",
         "https://www.mara.gov.au/"
       ]
