@@ -1,0 +1,56 @@
+name: Deploy GitHub Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  build:
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Check generated files without modifying content
+        run: |
+          python3 scripts/build_task_answers.py --check
+          python3 scripts/build_seo.py --check
+          python3 scripts/build_i18n.py --check
+          python3 scripts/build_search.py --check
+      - name: Verify public-only reading copies and source links
+        run: python3 scripts/test_ai_reading.py
+      - name: Preserve existing board and map behavior
+        run: node --test scripts/test_free_board_access.cjs scripts/test_free_board.cjs scripts/test_map_postcode_regression.cjs scripts/test_visa_days.mjs scripts/test_job_guides.mjs
+      - name: Verify scoped answers and no-income scenario
+        run: |
+          python3 scripts/test_task_answers.py
+          node --test scripts/test_task_answers.cjs
+      - name: Test and build the public site
+        run: |
+          python3 scripts/test_pages_bundle.py
+          python3 scripts/build_pages_site.py --out _site
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
