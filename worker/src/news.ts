@@ -21,6 +21,7 @@ type NewsTopic = (typeof TOPIC_IDS)[number];
 
 export interface NewsDependencies {
   newsFetch?: typeof fetch;
+  maxNewsRequests?: number;
   now?: () => Date;
 }
 
@@ -346,11 +347,33 @@ async function syncOneSource(
   return base;
 }
 
+// Each redirect costs another external subrequest. Reserve all normal feed
+// and article requests so a redirect loop cannot starve later sources.
+function boundedNewsFetch(transport: typeof fetch, limit: number): typeof fetch {
+  let redirects = limit - NEWS_SOURCES.length * (1 + MAX_ITEMS_PER_SOURCE);
+  let remaining = limit;
+  return async (input, init) => {
+    let url = input instanceof Request ? input.url : String(input);
+    for (;;) {
+      if (remaining-- <= 0) throw new Error("news_request_limit");
+      const response = await transport(url, { ...init, redirect: "manual" });
+      const location = response.headers.get("Location");
+      if (!location || ![301, 302, 303, 307, 308].includes(response.status)) return response;
+      void response.body?.cancel().catch(() => {});
+      if (redirects-- <= 0) throw new Error("news_redirect_limit");
+      url = new URL(location, url).href;
+    }
+  };
+}
+
 export async function syncOfficialNews(
   db: D1Database,
   dependencies: NewsDependencies = {},
 ): Promise<NewsSyncResult[]> {
-  const transport = dependencies.newsFetch ?? fetch;
+  const fetchNews = dependencies.newsFetch ?? fetch;
+  const transport = dependencies.maxNewsRequests === undefined
+    ? fetchNews
+    : boundedNewsFetch(fetchNews, dependencies.maxNewsRequests);
   const now = dependencies.now?.() ?? new Date();
   const results: NewsSyncResult[] = [];
   for (const source of NEWS_SOURCES) results.push(await syncOneSource(db, source, transport, now));

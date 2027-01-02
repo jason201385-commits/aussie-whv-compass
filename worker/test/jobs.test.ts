@@ -3,7 +3,7 @@ import { createExecutionContext } from "cloudflare:test";
 import { beforeEach, expect, it, vi } from "vitest";
 import { createApp, type AppEnv } from "../src/index";
 import { assess, parseAd } from "../src/job-parser";
-import { syncJobs, JOBS_CRON } from "../src/jobs";
+import { syncJobs } from "../src/jobs";
 
 // Entirely invented Adzuna-format data. Never pass through to the network.
 const sample = {
@@ -77,7 +77,7 @@ it("merges recent reposts, remembers earlier IDs and separates late reposts", as
 it("ages listings independently of provider failures and serves active filtered jobs", async () => {
   const deps = mock(0);
   const app = createApp(deps);
-  await app.scheduled({ cron: JOBS_CRON } as ScheduledController, bindings);
+  await syncJobs(bindings, "cron", deps);
   expect(deps.jobsFetch).toHaveBeenCalledTimes(2);
   expect(String(deps.jobsFetch.mock.calls[0]?.[0])).toContain("where=Western+Australia");
   const api = async (q = "") =>
@@ -101,11 +101,16 @@ it("ages listings independently of provider failures and serves active filtered 
   await syncJobs(bindings, "cron", mock(31));
   expect((await row())?.status).toBe("active");
 });
-it("fails closed, logs missing credentials and shares reservations", async () => {
+it("counts a missing-credentials skip as the daily automatic attempt", async () => {
   const deps = mock(0);
   expect(await syncJobs({ ...bindings, ADZUNA_APP_KEY: "" }, "cron", deps)).toMatchObject({
     status: "skipped",
   });
+  expect(await syncJobs(bindings, "cron", deps)).toMatchObject({ reason: "already_attempted" });
+  expect(deps.jobsFetch).not.toHaveBeenCalled();
+});
+it("fails closed on unauthorized requests and shares reservations", async () => {
+  const deps = mock(0);
   const post = (token: string) =>
     createApp(deps).fetch(
       new Request("https://test.invalid/api/jobs/sync", {

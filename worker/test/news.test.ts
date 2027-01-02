@@ -425,3 +425,86 @@ describe("verified official news", () => {
     await expect(response.text()).resolves.toBe("User-agent: *\nAllow: /api/news\nDisallow: /\n");
   });
 });
+
+describe("shared scheduled sync", () => {
+  const tick = (hour: number, day = 0) => ({
+    cron: "47 */6 * * *",
+    scheduledTime: +fixedNow + day * 86400000 + hour * 3600000 + 47 * 60000,
+  } as ScheduledController);
+  const bindings = {
+    TURNSTILE_SECRET_KEY: "fixture", RATE_LIMIT_HMAC_KEY: "fixture",
+    ...env, ADZUNA_APP_ID: "fixture", ADZUNA_APP_KEY: "fixture", JOBS_DAILY_CALLS: "2",
+  } as AppEnv;
+  async function fixture() {
+    await env.DB.prepare("DELETE FROM job_sync_runs").run();
+    const jobsFetch = vi.fn(async () => Response.json({ results: [] }));
+    const newsFetch = vi.fn(successfulNewsFetch);
+    return { jobsFetch, newsFetch, now: () => new Date(tick(0).scheduledTime) };
+  }
+
+  it("runs news on all four ticks, claims jobs once across concurrent deliveries and resets next day", async () => {
+    const deps = await fixture();
+    const app = createApp(deps);
+    for (const hour of [6, 12, 18]) await app.scheduled(tick(hour), bindings);
+    await app.scheduled(tick(0, -1), bindings);
+    expect(deps.jobsFetch).not.toHaveBeenCalled();
+    await Promise.all([app.scheduled(tick(0), bindings), app.scheduled(tick(0), bindings)]);
+    expect(deps.newsFetch).toHaveBeenCalledTimes(6 * NEWS_SOURCES.length * 2);
+    expect(deps.jobsFetch).toHaveBeenCalledTimes(2);
+    expect(await env.DB.prepare("SELECT count(*) n FROM job_sync_runs").first("n")).toBe(1);
+    deps.now = () => new Date(tick(0, 1).scheduledTime);
+    await app.scheduled(tick(0, 1), bindings);
+    expect(deps.jobsFetch).toHaveBeenCalledTimes(4);
+  });
+
+  it("keeps retention independent", async () => {
+    const deps = await fixture();
+    await createApp(deps).scheduled({ ...tick(0), cron: "17 3 * * *" } as ScheduledController, bindings);
+    expect(deps.newsFetch).not.toHaveBeenCalled();
+    expect(deps.jobsFetch).not.toHaveBeenCalled();
+  });
+
+  it("finishes jobs even when every news source fails", async () => {
+    const deps = await fixture();
+    deps.newsFetch.mockRejectedValue(new Error("offline"));
+    await expect(createApp(deps).scheduled(tick(0), bindings)).rejects.toThrow("all_news_sources_failed");
+    expect(await env.DB.prepare("SELECT status FROM job_sync_runs").first("status")).toBe("success");
+  });
+
+  it("finishes news when jobs throws before reservation", async () => {
+    const deps = await fixture();
+    const broken = { ...bindings, get ADZUNA_APP_ID(): string { throw new Error("jobs unavailable"); } };
+    await expect(createApp(deps).scheduled(tick(0), broken)).rejects.toThrow("jobs unavailable");
+    expect(deps.newsFetch).toHaveBeenCalledTimes(NEWS_SOURCES.length * 2);
+  });
+
+  it("does not retry failed jobs after cooldown even if the daily limit increases", async () => {
+    const deps = await fixture();
+    deps.jobsFetch.mockRejectedValue(new Error("offline"));
+    const app = createApp(deps);
+    await app.scheduled(tick(0), bindings);
+    deps.now = () => new Date(tick(1).scheduledTime);
+    await app.scheduled(tick(0), { ...bindings, JOBS_DAILY_CALLS: "4" });
+    expect(deps.jobsFetch).toHaveBeenCalledTimes(1);
+    expect(deps.newsFetch).toHaveBeenCalledTimes(NEWS_SOURCES.length * 4);
+    expect(await env.DB.prepare("SELECT status FROM job_sync_runs").first("status")).toBe("failed");
+  });
+
+  it("bounds four full feeds, redirect chains and four jobs requests to 50 external requests", async () => {
+    const deps = await fixture();
+    deps.newsFetch.mockImplementation(async (input, init) => {
+      const url = inputUrl(input);
+      const source = NEWS_SOURCES.find((s) => s.feedUrl === url);
+      if (source) {
+        const feed = feedFor(source).replace(/<item>[\s\S]*?<\/item>/, (item) =>
+          Array.from({ length: 8 }, (_, i) => item.replace("</link>", `-${i}</link>`)).join(""));
+        return new Response(feed, { headers: { "Content-Type": "application/rss+xml" } });
+      }
+      if (url.endsWith("-0") && init?.redirect === "manual") return Response.redirect(url);
+      return successfulNewsFetch(input, init);
+    });
+    await createApp(deps).scheduled(tick(0), { ...bindings, JOBS_DAILY_CALLS: "4" });
+    expect(deps.jobsFetch).toHaveBeenCalledTimes(4);
+    expect(deps.newsFetch).toHaveBeenCalledTimes(46);
+  });
+});
