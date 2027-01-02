@@ -201,7 +201,7 @@ def fetch(source, now):
 
 def build(previous, now, check, sources=SOURCES):
     stamp = now.isoformat(timespec="seconds")
-    state = dict(builtAt=stamp, checkedCount=0, activeSources=0, sources=[], jobs=[], counts={"eligible": 0, "possible": 0, "not": 0})
+    state = dict(builtAt=stamp, attemptedCount=0, checkedCount=0, activeSources=0, sources=[], jobs=[], counts={"eligible": 0, "possible": 0, "not": 0})
     for source in sources:
         if source["scope"] != "WA":
             continue
@@ -215,8 +215,10 @@ def build(previous, now, check, sources=SOURCES):
                  if j["source"] == url and official(j["url"], source)}
         state["activeSources"] += 1
         entry.update(linkOnly=False, lastSuccess=old.get("lastSuccess"), lastAttempt=old.get("lastAttempt"), failedAt=old.get("failedAt"))
+        removed = old.get("removedAt", {}).copy()
         rows = prior
         if check and (not entry["lastAttempt"] or entry["lastAttempt"][:10] < stamp[:10]):
+            state["attemptedCount"] += 1
             entry["lastAttempt"] = stamp
             try:
                 fresh = fetch(source, now)
@@ -225,6 +227,7 @@ def build(previous, now, check, sources=SOURCES):
                                lastSeen=stamp, lastChecked=stamp)
                 # JSON escapes can decode into invalid Unicode even from valid UTF-8.
                 json.dumps(fresh, ensure_ascii=False).encode("utf-8")
+                removed.update(dict.fromkeys(prior.keys() - fresh.keys(), stamp))
                 rows = fresh
                 entry["lastSuccess"] = stamp
                 state["checkedCount"] += 1
@@ -232,6 +235,8 @@ def build(previous, now, check, sources=SOURCES):
             except Exception as error:
                 print(entry["name"], type(error).__name__)
                 entry.update(failedAt=stamp, linkOnly=True)
+        if removed:
+            entry["removedAt"] = removed
         if entry["failedAt"]:
             entry["linkOnly"] = True
         for job in rows.values():
@@ -257,12 +262,18 @@ def render(state, compact):
     jobs = [j for j in state["jobs"] if j["status"] in LABELS]
     eligible = [j for j in jobs if j["status"] == "eligible"]
     date = state["builtAt"]
-    parts = [f'<p>本次成功查核 {state["checkedCount"]} 家（西澳時間）</p>'
-             if state["checkedCount"] else '<p>本次沒有成功查核任何雇主，請至招募頁確認。</p>']
 
     def display(value):
         return escape(value[:16].replace("T", " "))
 
+    if state["checkedCount"]:
+        header = f'本次成功查核 {state["checkedCount"]} 家（西澳時間）'
+    elif state.get("attemptedCount"):
+        header = "本次沒有成功查核任何雇主，請至招募頁確認。"
+    else:
+        latest = max((s.get("lastSuccess") or "" for s in state["sources"]), default="")
+        header = f"最近一次查核：{display(latest)} AWST" if latest else "尚未查核"
+    parts = [f"<p>{header}</p>"]
     if state.get("mergeFailedAt"):
         parts.append(f'<p>{display(state["mergeFailedAt"])} 未能讀取線上舊清單，資料可能不完整。</p>')
     parts.append('<ul>')
@@ -322,6 +333,9 @@ def validate_saved(state):
     for entry in state["sources"]:
         if not isinstance(entry["url"], str):
             raise ValueError("Invalid source")
+        for key, stamp in entry.get("removedAt", {}).items():
+            if not official(key, entry) or datetime.fromisoformat(stamp).utcoffset() != timedelta(hours=8):
+                raise ValueError("Invalid saved removal")
         for field in ("failedAt", "lastAttempt", "lastSuccess"):
             if entry.get(field) is not None and datetime.fromisoformat(entry[field]).utcoffset() != timedelta(hours=8):
                 raise ValueError("Invalid source timestamp")
@@ -370,18 +384,33 @@ def restore(local, url):
             entry["lastSuccess"] = success["lastSuccess"]
         merged["sources"].append(entry)
 
-        # Both snapshots listing the same URL at this source imply continuity.
-        # Only the latest successful list supplies rows, so a confirmed removal
-        # clears the history and build() dates a later relisting as new.
+        # A confirmed absence ends continuity even if both copies now list the URL.
+        removed = {}
+        for source, _ in candidates:
+            for key, stamp in source.get("removedAt", {}).items():
+                removed[key] = max(removed.get(key, ""), stamp)
+
+        # Independent and older-format snapshots may lack removal history.
+        latest = {j["url"]: j for j in snapshot["jobs"] if j["source"] == source_url}
+        checked = success.get("lastSuccess") or ""
         first_seen = {}
         for _, state in candidates:
             for job in state["jobs"]:
-                if job["source"] == source_url:
-                    key = job["url"]
-                    first_seen[key] = min(first_seen.get(key, job["firstSeen"]), job["firstSeen"])
-        for job in snapshot["jobs"]:
-            if job["source"] == source_url:
-                merged["jobs"].append(dict(job, firstSeen=first_seen[job["url"]]))
+                if job["source"] != source_url:
+                    continue
+                key = job["url"]
+                if key not in latest and job["lastSeen"] < checked:
+                    removed[key] = max(removed.get(key, ""), checked)
+                    continue
+                cutoff = removed.get(key, "")
+                if job["lastSeen"] > cutoff:
+                    seen = job["firstSeen"] if job["firstSeen"] > cutoff else job["lastSeen"]
+                    first_seen[key] = min(first_seen.get(key, seen), seen)
+        if removed:
+            entry["removedAt"] = removed
+        for key, job in latest.items():
+            if key in first_seen:
+                merged["jobs"].append(dict(job, firstSeen=first_seen[key]))
     return merged, False
 
 

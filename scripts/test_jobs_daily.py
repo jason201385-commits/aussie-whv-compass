@@ -42,7 +42,7 @@ class Daily(unittest.TestCase):
             read.assert_not_called()
         self.assertEqual(len(state["sources"]), 2)
         self.assertFalse(state["jobs"])
-        self.assertIn("沒有成功查核", daily.render(state, False))
+        self.assertIn("尚未查核", daily.render(state, False))
 
     @patch.object(daily.time, "sleep")
     def test_employers(self, sleep):
@@ -142,6 +142,29 @@ class Daily(unittest.TestCase):
             with patch.object(daily, "read", side_effect=HTTPError(daily.LIVE, code, "", {}, None)):
                 self.assertEqual(daily.restore(saved, daily.LIVE), (saved, failed))
 
+    def test_check_headers(self):
+        sources = [SOURCE, dict(SOURCE, url="https://fixture.test/other")]
+        tomorrow = NOW + timedelta(days=1)
+        empty = daily.build({}, NOW, False, sources)
+        with patch.object(daily, "fetch", side_effect=[{}, {}, TimeoutError(), TimeoutError()]):
+            first = daily.build(empty, NOW, True, sources[:1])
+            success = daily.build(first, NOW + timedelta(minutes=15), True, sources)
+            failed = daily.build(success, tomorrow, True, sources)
+        with patch.object(daily, "fetch") as fetch:
+            push = daily.build(success, NOW + timedelta(hours=1), False, sources)
+            skipped = daily.build(success, NOW + timedelta(hours=1), True, sources)
+            after = daily.build(failed, tomorrow, False, sources)
+            fetch.assert_not_called()
+        for compact in (True, False):
+            self.assertTrue(daily.render(empty, compact).startswith("<p>尚未查核</p>"))
+            self.assertIn("本次成功查核 1 家", daily.render(success, compact))
+            self.assertIn("本次沒有成功查核", daily.render(failed, compact))
+            for state in (push, skipped, after):
+                html = daily.render(state, compact)
+                self.assertTrue(html.startswith("<p>最近一次查核：2027-01-02 10:15 AWST</p>"))
+                self.assertNotIn("本次沒有成功查核", html)
+            self.assertIn("2027-01-03 10:00 讀取失敗", daily.render(after, compact))
+
     def test_restore_divergent_first_seen(self):
         tomorrow = NOW + timedelta(days=1)
         old = daily.parse(fixture(POST), SOURCE, NOW)
@@ -163,18 +186,36 @@ class Daily(unittest.TestCase):
                 self.assertEqual(following["jobs"][0]["firstSeen"], earlier["builtAt"])
 
     def test_relisting_after_successful_removal(self):
+        for independent in (False, True):
+            with self.subTest(independent=independent):
+                self.check_relisting(independent)
+
+    def check_relisting(self, independent):
         tomorrow = NOW + timedelta(days=1)
         later = tomorrow + timedelta(days=1)
         with patch.object(daily, "fetch", side_effect=[
                 daily.parse(fixture(POST), SOURCE, NOW), {}, daily.parse(fixture(POST), SOURCE, later)]):
             old = daily.build({}, NOW, True, [SOURCE])
-            removed = daily.build(old, tomorrow, True, [SOURCE])
+            removed = daily.build({} if independent else old, tomorrow, True, [SOURCE])
+            if not independent:
+                self.assertEqual(removed["sources"][0]["removedAt"][POST["url"]], removed["builtAt"])
             with patch.object(daily, "read", return_value=json.dumps(removed)):
                 merged, failed = daily.restore(old, daily.LIVE)
             self.assertFalse(failed)
             self.assertEqual(merged["jobs"], [])
             relisted = daily.build(merged, later, True, [SOURCE])
             self.assertEqual(relisted["jobs"][0]["firstSeen"], relisted["builtAt"])
+
+        stale = daily.build(old, later + timedelta(hours=1), False, [SOURCE])
+        for live, cache in [(stale, relisted), (relisted, stale)]:
+            with self.subTest(live=live["builtAt"]), patch.object(daily, "SOURCES", [SOURCE]), patch.object(
+                    daily, "read", return_value=json.dumps(live)):
+                merged, failed = daily.restore(cache, daily.LIVE)
+                self.assertFalse(failed)
+                today = daily.build(merged, later, False, [SOURCE])
+                self.assertEqual(today["jobs"], relisted["jobs"])
+                self.assertIn("今日新增（1）", daily.render(today, False))
+                self.assertEqual(today["sources"][0]["removedAt"][POST["url"]], removed["builtAt"])
 
     def test_restore_per_employer(self):
         other = dict(SOURCE, url="https://fixture.test/other")
@@ -241,7 +282,7 @@ class Daily(unittest.TestCase):
         first = run({}, 0, fixture(POST))
         same = run(first, 1, fixture())
         sleep.assert_called_once()
-        self.assertIn("沒有成功查核", daily.render(same, False))
+        self.assertIn("最近一次查核：2027-01-02 10:00 AWST", daily.render(same, False))
         self.assertIn("上次成功查核 2027-01-02 10:00", daily.render(same, False))
         next_day = run(same, 24, fixture(POST))
         self.assertEqual(first["jobs"][0]["firstSeen"], next_day["jobs"][0]["firstSeen"])
