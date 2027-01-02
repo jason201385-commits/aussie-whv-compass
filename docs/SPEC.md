@@ -1,6 +1,6 @@
 # 澳打指南針 — 現況行為契約（SPEC）
 
-> 版本 2.0｜最後更新 2026-10-11｜本文件只寫「現在的行為是什麼、怎麼驗證」。
+> 版本 2.0｜最後更新 2027-01-02｜本文件只寫「現在的行為是什麼、怎麼驗證」。
 > 待辦與狀態在 `ROADMAP.md`，為什麼與證據在 `DECISIONS.md`，原則與架構在 `SDD.md`，
 > 閱讀路線在 `README.md`。改動任何功能行為時，必須在同一個 commit 更新本文件對應列並更新標頭日期。
 
@@ -35,6 +35,10 @@
 | `simulator.html` | 遊戲區 | 抵澳 30 天模擬器 | — | — |
 | `housing.html` | 已在澳洲 | 住宿與租屋＋合法混合搜尋 | 有 | 有 |
 | `work.html` | 已在澳洲 | 找工作、查核、證照、採收月曆、四季職類、職災 | 有 | 有 |
+| `visa-days.html` | 集簽工具 | 417／462 天數估算、證據清單與本機匯出 | — | — |
+| `rules-2027.html` | 簽證 | 2026–2027 登記、邀請與過渡時間軸 | — | — |
+| `official-links.html` | 全階段 | 政府及急難求助入口 | — | — |
+| `jobs.html` | 求職 | 免費瀏覽澳洲職缺 | — | — |
 | `map.html` | 已在澳洲（工具頁，不進全站 nav） | 集簽透明地圖（Leaflet + OSM 地理州界）＋公開求職篩選導流；不含雇主名單 | — | — |
 | `scam.html` | 已在澳洲 | 防詐騙 16 手法（含私下換匯）、三道防線、救濟包＋測驗 | 有 | 有 |
 | `english.html` | 決定要去 | 英文資源與策略 | 有 | — |
@@ -52,7 +56,7 @@
   housing → work → scam → pr（已在澳洲）→ leave → about（回程與延續）；`index`、`simulator`、`market` 不在線性順序內。
   上表「旅程階段」欄以此為準。
 - 每頁：toc（長頁為「完整內容與參考資料」）、來源標註、頁尾免責、回饋列。
-- 導覽：根層內容頁 `.nav-links` 統一 13 連結（why→free→visa→about）。`simulator.html`、`market.html`、`communities.html`、`map.html` 與 `news.html` 是工具／動態資訊頁，不進全站 nav、頁內不標 `aria-current`（`news.html` 從首頁入口卡與搜尋進入，`check.ps1` 強制）。
+- 導覽：根層內容頁 `.nav-links` 統一 13 連結（why→free→visa→about）。`simulator.html`、`market.html`、`communities.html`、`map.html`、`jobs.html`、`visa-days.html`、`rules-2027.html`、`official-links.html` 與 `news.html` 是工具／動態資訊頁，不進全站 nav、頁內不標 `aria-current`（`news.html` 從首頁入口卡與搜尋進入，`check.ps1` 強制）。
 - 內容基準日 2026-08-28／29；換匯段落 2026-09-01 查核。
 
 手機導覽加固（P1-30）：站名與 AI 入口在第一列，語言與搜尋在第二列；主題仍維持單列橫向捲動。JavaScript 增強提供 44px 左右按鈕、首尾停用與依剩餘內容切換的邊緣遮罩，當前頁置中；桌機隱藏按鈕，無 JavaScript 保留原始主題連結。瀏覽器回放檢查站名完整、無全頁水平溢位、按鈕與 Tab 可到最後一個主題。
@@ -71,7 +75,8 @@ P1-29 時間範圍：前台無合法 URL 選項時預設「近 90 天」，API �
 
 | 工具 | 位置 | 輸入 | 邏輯與隱私邊界 | 輸出 | 驗證指標 |
 |---|---|---|---|---|---|
-| 集簽郵遞區號初篩 | `visa.html` `#postcode-tool`；`lang/en/visa/`（417-only） | 4 碼郵遞區號（字串，保留前導零）＋類型（plant/tourism/bushfire/disaster）＋6 個熱門點 chips | 州判定（NT 0800-0999、ACT 2600-2618∪2900-2920、Norfolk 2899…）→ 對應表查 `ALL` 或範圍；tourism＝三表聯集；跨州碼全清單兜底掃描；不寫 storage | 是否符合 2026-08-29 留存清單＋類型日期條件＋適用限制＋官方頁；不得表述為個人簽證資格判定 | `scripts/test_tools.mjs`（check.ps1 執行；7 案例）；check.ps1「完整英文簽證頁」鎖 417 邊界 |
+| 集簽天數計算器 | `visa-days.html` | 目標、起訖日、全職等值或實際出勤、證據勾選 | 重疊日依最少相異日計算，僅以 localStorage 留存 | 分段與合計、倒數、純文字匯出 | `scripts/test_visa_days.mjs` |
+| 集簽郵遞區號初篩 | `visa.html` `#postcode-tool`；`lang/en/visa/`（417-only） | 4 碼郵遞區號（字串，保留前導零）＋類型（plant/tourism/bushfire/disaster）＋6 個熱門點 chips | 州判定（NT 0800-0999、ACT 2600-2618∪2900-2920、Norfolk 2899…）→ 對應表查 `ALL` 或範圍；tourism＝三表聯集；跨州碼全清單兜底掃描；不寫 storage | 417（2026-08-29）與繁中 462（2027-01-02）分表比對結果＋類型日期條件＋適用限制＋官方頁；不得表述為個人簽證資格判定 | `scripts/test_tools.mjs`（check.ps1 執行；7 案例）；check.ps1「完整英文簽證頁」鎖 417 邊界 |
 | 存錢試算器 | `cost.html`／`lang/en/cost/` `#save-calc` | 時薪滑桿 20–60（預設 33.05）、工時 0–50（38）、每週住宿與其他支出 number input 0–2000、有收入週與支出週滑桿 1–52（預設 46／52） | weeklyGross=r×h；annualGross=weeklyGross×incomeWeeks；annualTax 依 2026–27 WHM 15／30／37／45% 級距；afterTaxWeek=(annualGross−annualTax)÷incomeWeeks；year=(annualGross−annualTax)−weeklyExpenses×expenseWeeks；super=weeklyGross×0.12（OTE 粗估）；最近結果存 `whv-save-calc-v2`，讀取時相容 v1 | 六格數據＋稅／super 邊界；繁中台幣示意（係數 22.8 在 tools.js）、英文顯示可覆蓋幾個支出週；四級壓力警語 | `scripts/test_tools.mjs`（check.ps1 執行；預設基準、可調週數與 0 工時）；check.ps1「完整英文生活成本頁」 |
 | 行前互動清單 | `prep.html` `#prep-checklist`；`lang/en/prep/`（獨立 key） | 21 項勾選（3 組，JS 產生） | `whv-prep-check-v1`／`whv-prep-check-en-v1`、進度條、100% 文案、清空需 confirm | 進度 x/21 | check.ps1 頁面基線；「完整英文行前頁」 |
 | 我的行前海報 | `prep.html` | 工作表答案＋清單進度＋試算結果（皆 localStorage） | Canvas A4 直式 PNG 本機生成；下載／長按儲存備援；空資料引導 | PNG | 桌機／390px E2E 通過；iPhone Safari／Android Chrome 實機為人工 gate（P1-2） |
@@ -84,7 +89,7 @@ P1-29 時間範圍：前台無合法 URL 選項時預設「近 90 天」，API �
 | 私人合作需求單 | `about.html` `#private-contact`＋`#contact-brief`＋`#contact-management` | 必填 Email、需求類型、目前卡點、希望結果與邊界確認；姓名／組織、時程、預算選填 | `api-config.js` 空值時不寫 localStorage、不上傳，只產生 Gmail／mailto／複製備援（所有參數 `encodeURIComponent`；clipboard 不可用時只選取預覽）；啟用後需 Turnstile、後端 `{ok:true}` 回執，管理 token 只經 fragment | 現況：Email／複製備援；程式已支援案件編號、sent／queued、查閱、更正、永久刪除 | `worker/test/contact.test.ts`、`security.test.ts`；check.ps1 about.html 需求類型禁招攬檢查；正式啟用屬 P0-4 |
 | 自願找路測試（D+） | `about.html` | 固定題目，零打字 | 答案與 `performance.now()` 只留當頁記憶體；origin 留空時 `sendDplusMetric()` 回 `false` 不建 request；啟用後只送 7 個白名單 metricKey；開始鍵 HTML 預設 `hidden`，由 `main.js` 揭露 | 本機結果＋後端是否接受計數的區分 | check.ps1「D+」區塊；`worker/test/metrics.test.ts` |
 | 離澳出清 × 初登澳補給草稿 | `market.html` `#market-tool` | 模式（賣出／徵求）、分類、物品、城市、狀況、價格、面交方式、備註、安全確認 | 只在當頁記憶體，不寫 storage、不呼叫 API；產生可複製刊登草稿；Facebook Marketplace／eBay 搜尋連結由分類關鍵字與城市組成；不代刊登、不支援受限物品（頁面 `#restricted-title` 列出） | 草稿文字＋複製＋兩個平台入口＋安全五件事 | check.ps1 對 `market.html` 的 nav／問題入口／證據卡斷言 |
-| 集簽透明地圖 | `map.html` `#transparency-map`／`assets/map-transparency.js` | 圖層 select、州別 select 或地圖點選、郵遞區號 | Leaflet + OSM 地理州界著色（`assets/au-states.geojson`）；不寫 storage、不列雇主、不用 Google Maps | 州著色＋`#tm-detail`＋採收月份；鍵盤用 `#tm-state`；舊磚塊地圖為備用 | `scripts/test_job_router.mjs`（`#tm-leaflet-map`、八州 GeoJSON、禁 Google Maps／whvcompass） |
+| 集簽透明地圖 | `map.html` `#transparency-map`／`assets/map-transparency.js` | 圖層 select、州別 select 或地圖點選、郵遞區號 | Leaflet + OSM 地理州界著色（`assets/au-states.geojson`）；不寫 storage、不列雇主、不用 Google Maps | 417 州著色＋417 與 462 六表郵區初篩＋`#tm-detail`＋採收月份；鍵盤用 `#tm-state`；舊磚塊地圖為備用 | `scripts/test_job_router.mjs`（`#tm-leaflet-map`、八州 GeoJSON、禁 Google Maps／whvcompass） |
 | 公開求職篩選導流 | `map.html` `#open-job-portals`／`assets/job-router.js` | 州別（NSW–ACT）、可選城市或 4 碼郵遞區號、產業預設（agriculture／hospitality／construction／other）、「想優先指定工作地區」核取方塊 | 純前端、不寫 storage、不 fetch、不列雇主；只組公開搜尋／權益 URL。政府 Harvest Trail 職缺服務已於 2024-06-30 結束，**不列入產生的求職入口**（靜態說明連就業部頁；私人 harvest-trail 網站不是官方）。職缺改走 Workforce Australia JobSearch 入口並提示建議關鍵字（不虛構其 query 參數）。Seek 僅在 `jobs?keywords=&where=` 透明搜尋網址可組時出現，並標「第三方、非本站職缺庫」。指定工作勾選只加內政部官方頁與簽證頁初篩，不宣稱職缺符合集簽 | 公開入口清單（政府／權益／第三方／本站 `work.html`＋`scam.html`）＋ aria-live 狀態；無 JS 時固定入口仍可見 | `scripts/test_job_router.mjs`；map.html 必須同時載入 `map-transparency.js` 與 `job-router.js` |
 | 回饋列 | 全站（`main.js` 注入） | — | 分享→clipboard 複製網址；回報→`report.yml`；感謝→`thanks.yml`；自動帶入頁名 | — | check.ps1「感謝閉環」區塊 |
 | 繼續上次閱讀 | 首頁 `#journey-resume` | 自動記錄最近開啟的白名單內容頁 | `whv-last-page-v1` 只存 `{path}`；固定頁名／階段 map；拒絕未知 path | 續讀連結＋清除；無資料時隱藏 | check.ps1 首頁入口文案 |

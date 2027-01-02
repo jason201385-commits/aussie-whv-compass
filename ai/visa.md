@@ -2,7 +2,7 @@
 
 - 原始網頁: https://www.aussiewhvcompass.com/visa.html
 - 語言: zh-Hant
-- 來源內容修改日期（不是本次事實查核）: 2026-12-01
+- 來源內容修改日期（不是本次事實查核）: 2027-01-02
 - 編輯狀態: human-edited-unreviewed-by-domain-professional
 - 證據卡範圍: first-action-only
 - 證據卡查核日期: 2026-08-30
@@ -15,6 +15,8 @@
 [Section permalink](https://www.aussiewhvcompass.com/visa.html#main-content)
 
 台灣護照目前使用 Working Holiday visa（subclass 417）；本頁依內政部公開資料整理，個人結果仍以官方系統與核准信為準。2026-08-30 查核
+
+集簽工具箱 [集簽天數計算器](https://www.aussiewhvcompass.com/visa-days.html) · [2027 集簽新制時間軸](https://www.aussiewhvcompass.com/rules-2027.html) · [澳洲官方連結與急難求助](https://www.aussiewhvcompass.com/official-links.html)
 
 簽證與集簽417／462 適用2026-08 查核
 
@@ -124,13 +126,13 @@
 
 **新制：**2027-03-01 起，非英國護照持有人申請 417／462 二簽或三簽前須先登記、獲抽選並收到邀請。二簽指定工作改為 120 天，三簽仍為 179 天；先前合格的指定工作仍可計入。英國護照持有人不受此登記、邀請及指定工作要求限制，仍須符合其他資格。
 
-**怎麼登記：**417／462 二簽、三簽四個類別已開放登記，2026-12-01 至 2027-06-30，費用 A$25，不退費。先備好護照和上一張相應打工度假簽證的核准號碼（Visa Grant Number）。到 ImmiAccount → New application → Visa pre-application registration，選對應的 417／462 **二簽或三簽**表單；這不是 462 首簽抽籤。指定工作還沒開始或做完也可先登記。
+**怎麼登記：**417／462 二簽、三簽四個類別已開放登記，2026-12-01 至 2027-06-14（本輪登記於 6 月 30 日失效），費用 A$25，不退費。先備好護照和上一張相應打工度假簽證的核准號碼（Visa Grant Number）。到 ImmiAccount → New application → Visa pre-application registration，選對應的 417／462 **二簽或三簽**表單；這不是 462 首簽抽籤。指定工作還沒開始或做完也可先登記。
 
 **同一類別只登記一次。**重複登記會使該類別的所有登記失效。若本輪未獲選，仍有效的登記可在 2027-06-30 前的後續每月抽選中被考慮，不用重登。
 
 最早兩輪抽選排在 2027-01-18 與 2027-02-15。收到邀請後，最早 3/1 才能依新制申請，並須在邀請發出後 12 個月內符合資格並送件。登記或獲邀不是簽證申請，也不會讓現有簽證延長或因此取得過橋簽證。
 
-來源：[澳洲內政部：二簽與三簽登記、邀請及過渡安排](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms)｜2026-12-01 查核
+來源：[澳洲內政部：二簽與三簽登記、邀請及過渡安排](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms)｜2027-01-02 查核
 
 |  | 二簽 | 三簽 |
 | --- | --- | --- |
@@ -174,15 +176,15 @@
 
 **適用：**需要核對二簽／三簽指定工作者；部分護照另有例外。
 
-**先核對：**需確認自己的適用規則。本站郵遞區號工具只使用留存的 417 資料，不做 462 資格判定。
+**先核對：**需確認自己的適用規則。本站郵遞區號工具分列 417 與 462 清單，只供地區初篩。
 
 [先選 417／462 官方工作規則](https://www.aussiewhvcompass.com/visa.html#specified-work-options)
 
-本卡來源核對：2026-09-17・下次複核：2026-10-17
+本卡來源核對：2027-01-02・下次複核：2027-02-01
 
 依據、適用範圍與更正
 
-來源：[內政部：指定工作條件與適用例外](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions)｜2026-09-17 查核
+來源：[內政部：指定工作條件與適用例外](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions)｜2027-01-02 查核
 
 只核對本卡所列來源或本站操作，不代表整頁已審校，亦非專業人士的個案判定。複核日期是維護排程，不保證之前沒有變更。
 
@@ -196,7 +198,7 @@
 
 [Section permalink](https://www.aussiewhvcompass.com/visa.html#postcode-tool)
 
-輸入工作地點的郵遞區號與工作類型，比對本站於 2026-08-29 留存的 subclass 417 官方郵遞區號清單。這只是第一輪篩選，不判定實際職務、日期、支薪方式或個人申請資格；送件前請回官方現行頁面核對。
+輸入工作地點的郵遞區號與工作類型，先查 417 所選類別，再看 417 與 462 所有相符的工作地區。這只是第一輪篩選，不判定實際職務、日期、支薪方式或個人申請資格；送件前請回官方現行頁面核對。
 
 或點熱門集簽點：
 

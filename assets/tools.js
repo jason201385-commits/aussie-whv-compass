@@ -43,7 +43,7 @@
       if (pc >= 3000 && pc <= 3999) return "VIC";
       if (pc >= 4000 && pc <= 4999) return "QLD";
       if (pc >= 5000 && pc <= 5999) return "SA";
-      if (pc >= 6000 && pc <= 6797) return "WA";
+      if (pc >= 6000 && pc <= 6999) return "WA";
       if (pc >= 7000 && pc <= 7999) return "TAS";
       return null;
     };
@@ -51,7 +51,7 @@
       if (!group) return false;
       var entry = group[st];
       if (entry === "ALL") return true;
-      if (Object.prototype.toString.call(entry) === "[object Array]") return inList(pc, entry);
+      if (Array.isArray(entry) && inList(pc, entry)) return true;
       // 官方表有跨州號段照原表歸屬的情況——保險起見掃全部清單
       for (var k in group) {
         if (k.charAt(0) === "_" || k === "notes") continue;
@@ -114,11 +114,14 @@
           ? '<p class="result-verdict result-no">' + icon("x") + ' No match was found for postcode ' + raw + ' (' + st + ') and “' + catName + '” <strong>in the archived table retrieved on 29 August 2026</strong>.</p>'
             + '<p style="font-size:.9rem">' + (extraNote ? extraNote + " " : "") + 'This is not a visa decision. Recheck the exact work postcode, category and current Home Affairs page. This result does not apply to subclass 462.</p>'
           : '<p class="result-verdict result-no">' + icon("x") + ' 郵遞區號 ' + raw + '（' + st + '）與「' + catName + '」——<strong>在本站 2026-08-29 留存清單中沒有找到相符項目</strong></p>'
-            + '<p style="font-size:.9rem">' + (extraNote ? extraNote + " " : "") + '這不是簽證資格判定。請重新核對實際工作郵遞區號、工作類型與 Home Affairs 現行頁面；本工具也不適用 subclass 462。</p>';
+            + '<p style="font-size:.9rem">' + (extraNote ? extraNote + " " : "") + '這不是簽證資格判定。請重新核對實際工作郵遞區號、工作類型與 Home Affairs 現行頁面；上述 417 結果不適用於 462。</p>';
       }
       out.innerHTML += pcEnglish
         ? '<p class="fact-meta">This comparison uses a local copy of the official subclass 417 tables retrieved on 2026-08-29. Before applying, check the <a href="https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/specified-work" rel="noopener">current Home Affairs page</a>.</p>'
         : '<p class="fact-meta">本站比對使用 2026-08-29 留存的官方清單；申請前請以 <a href="https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/specified-work" rel="noopener">Home Affairs 現行頁面</a>為準。</p>';
+      if (!pcEnglish && window.compareWorkAreas) {
+        out.innerHTML = "<strong>417 所選類別</strong>" + out.innerHTML + window.compareWorkAreas(raw, D);
+      }
       announcePcResult(out);
     };
     document.getElementById("pc-check").addEventListener("click", run);

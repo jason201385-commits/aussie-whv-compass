@@ -1,0 +1,28 @@
+.whm-grid, .whm-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+.whm-grid label { display: grid; gap: .3rem; min-width: 0; }
+.whm-grid :is(input, select) {
+  min-width: 0; width: 100%; padding: .65rem; font: inherit;
+  background: var(--surface); color: var(--ink);
+  border: 1px solid var(--line); border-radius: .7rem;
+}
+.whm-links article, .whm-event {
+  background: var(--surface); border: 1px solid var(--line-soft);
+  padding: 1rem 1.25rem; border-radius: var(--radius); overflow-wrap: anywhere;
+}
+.whm-links small { display: block; width: fit-content; padding: .08rem .5rem;
+  background: var(--blue-soft); border-radius: .6rem; margin: .5rem 0; }
+.whm-event { margin: 1rem 0; border-left: .45rem solid var(--gold); }
+.whm-event h2, .whm-links p { margin: 0; }
+#meter { width: 100%; height: 1.4rem; accent-color: var(--green); }
+#progress-text, #countdown { font-size: 1.18rem; font-weight: 700; }
+#history { overflow-wrap: anywhere; }
+#history button { margin-right: .6rem; }
+#evidence label { display: block; padding: .5rem; }
+#evidence input { width: 1.2rem; height: 1.2rem; vertical-align: middle; }
+#error { color: var(--danger); }
+#cancel-edit[hidden] { display: none; }

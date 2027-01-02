@@ -20,6 +20,8 @@
 
 先講你現在卡哪一步，再給你對得上的資料。
 
+集簽工具箱 [集簽天數計算器](https://www.aussiewhvcompass.com/visa-days.html) · [2027 集簽新制時間軸](https://www.aussiewhvcompass.com/rules-2027.html) · [澳洲官方連結與急難求助](https://www.aussiewhvcompass.com/official-links.html)
+
 ## 先選你的階段
 
 [Section permalink](https://www.aussiewhvcompass.com/#clarifier-title)
@@ -502,7 +504,7 @@ Schwartz 的基本價值理論強調價值之間既有相容也有衝突。本�
 
 - 原始網頁: https://www.aussiewhvcompass.com/visa.html
 - 語言: zh-Hant
-- 來源內容修改日期（不是本次事實查核）: 2026-12-01
+- 來源內容修改日期（不是本次事實查核）: 2027-01-02
 - 編輯狀態: human-edited-unreviewed-by-domain-professional
 - 證據卡範圍: first-action-only
 - 證據卡查核日期: 2026-08-30
@@ -515,6 +517,8 @@ Schwartz 的基本價值理論強調價值之間既有相容也有衝突。本�
 [Section permalink](https://www.aussiewhvcompass.com/visa.html#main-content)
 
 台灣護照目前使用 Working Holiday visa（subclass 417）；本頁依內政部公開資料整理，個人結果仍以官方系統與核准信為準。2026-08-30 查核
+
+集簽工具箱 [集簽天數計算器](https://www.aussiewhvcompass.com/visa-days.html) · [2027 集簽新制時間軸](https://www.aussiewhvcompass.com/rules-2027.html) · [澳洲官方連結與急難求助](https://www.aussiewhvcompass.com/official-links.html)
 
 簽證與集簽417／462 適用2026-08 查核
 
@@ -624,13 +628,13 @@ Schwartz 的基本價值理論強調價值之間既有相容也有衝突。本�
 
 **新制：**2027-03-01 起，非英國護照持有人申請 417／462 二簽或三簽前須先登記、獲抽選並收到邀請。二簽指定工作改為 120 天，三簽仍為 179 天；先前合格的指定工作仍可計入。英國護照持有人不受此登記、邀請及指定工作要求限制，仍須符合其他資格。
 
-**怎麼登記：**417／462 二簽、三簽四個類別已開放登記，2026-12-01 至 2027-06-30，費用 A$25，不退費。先備好護照和上一張相應打工度假簽證的核准號碼（Visa Grant Number）。到 ImmiAccount → New application → Visa pre-application registration，選對應的 417／462 **二簽或三簽**表單；這不是 462 首簽抽籤。指定工作還沒開始或做完也可先登記。
+**怎麼登記：**417／462 二簽、三簽四個類別已開放登記，2026-12-01 至 2027-06-14（本輪登記於 6 月 30 日失效），費用 A$25，不退費。先備好護照和上一張相應打工度假簽證的核准號碼（Visa Grant Number）。到 ImmiAccount → New application → Visa pre-application registration，選對應的 417／462 **二簽或三簽**表單；這不是 462 首簽抽籤。指定工作還沒開始或做完也可先登記。
 
 **同一類別只登記一次。**重複登記會使該類別的所有登記失效。若本輪未獲選，仍有效的登記可在 2027-06-30 前的後續每月抽選中被考慮，不用重登。
 
 最早兩輪抽選排在 2027-01-18 與 2027-02-15。收到邀請後，最早 3/1 才能依新制申請，並須在邀請發出後 12 個月內符合資格並送件。登記或獲邀不是簽證申請，也不會讓現有簽證延長或因此取得過橋簽證。
 
-來源：[澳洲內政部：二簽與三簽登記、邀請及過渡安排](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms)｜2026-12-01 查核
+來源：[澳洲內政部：二簽與三簽登記、邀請及過渡安排](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms)｜2027-01-02 查核
 
 |  | 二簽 | 三簽 |
 | --- | --- | --- |
@@ -674,15 +678,15 @@ Schwartz 的基本價值理論強調價值之間既有相容也有衝突。本�
 
 **適用：**需要核對二簽／三簽指定工作者；部分護照另有例外。
 
-**先核對：**需確認自己的適用規則。本站郵遞區號工具只使用留存的 417 資料，不做 462 資格判定。
+**先核對：**需確認自己的適用規則。本站郵遞區號工具分列 417 與 462 清單，只供地區初篩。
 
 [先選 417／462 官方工作規則](https://www.aussiewhvcompass.com/visa.html#specified-work-options)
 
-本卡來源核對：2026-09-17・下次複核：2026-10-17
+本卡來源核對：2027-01-02・下次複核：2027-02-01
 
 依據、適用範圍與更正
 
-來源：[內政部：指定工作條件與適用例外](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions)｜2026-09-17 查核
+來源：[內政部：指定工作條件與適用例外](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions)｜2027-01-02 查核
 
 只核對本卡所列來源或本站操作，不代表整頁已審校，亦非專業人士的個案判定。複核日期是維護排程，不保證之前沒有變更。
 
@@ -696,7 +700,7 @@ Schwartz 的基本價值理論強調價值之間既有相容也有衝突。本�
 
 [Section permalink](https://www.aussiewhvcompass.com/visa.html#postcode-tool)
 
-輸入工作地點的郵遞區號與工作類型，比對本站於 2026-08-29 留存的 subclass 417 官方郵遞區號清單。這只是第一輪篩選，不判定實際職務、日期、支薪方式或個人申請資格；送件前請回官方現行頁面核對。
+輸入工作地點的郵遞區號與工作類型，先查 417 所選類別，再看 417 與 462 所有相符的工作地區。這只是第一輪篩選，不判定實際職務、日期、支薪方式或個人申請資格；送件前請回官方現行頁面核對。
 
 或點熱門集簽點：
 
@@ -778,6 +782,333 @@ Schwartz 的基本價值理論強調價值之間既有相容也有衝突。本�
 - **2026-11 新制：**二、三簽改採先登記、獲邀後申請的流程；[查看過渡期與指定工作天數](https://www.aussiewhvcompass.com/visa.html#whm-transition)。
 
 本頁未涵蓋／官方未明載的細節（如下簽後首次入境期限），請以你收到的**核准信（grant letter）**上的日期與條件為準；有個案疑問請諮詢 [OMARA 註冊移民代理](https://www.mara.gov.au/)。
+
+
+---
+
+# 集簽天數計算器
+
+- 原始網頁: https://www.aussiewhvcompass.com/visa-days.html
+- 語言: zh-Hant
+- 來源內容修改日期（不是本次事實查核）: 2027-01-02
+- 編輯狀態: human-edited-unreviewed-by-domain-professional
+- 證據卡範圍: no-evidence-card
+- 證據卡查核日期: 未記錄
+- License: CC BY-SA 4.0; original-page attribution required.
+
+> 本站為獨立編輯指南，不是政府或專業判定。請核對原頁相鄰官方來源；純文字匯出不代表重新查核。此版本不含表單、動態使用者刊登或試算結果，不能據此判斷物品庫存或個人資格。
+
+# 集簽天數計算器
+
+[Section permalink](https://www.aussiewhvcompass.com/visa-days.html#main-content)
+
+估算 417／462 二簽或三簽進度，記下每段工作與已備妥的證明。 2027-01-02 查核
+
+過渡期有效送件截止為 2027-02-28 澳東夏令時間 23:59（伯斯／台灣 20:59）。非英國護照持有人自 3 月 1 日起須先登記、獲選並取得邀請。使用英國護照申請者免指定工作和登記邀請要求。[查看適用條件](https://www.aussiewhvcompass.com/rules-2027.html)
+
+## 我的集簽進度
+
+[Section permalink](https://www.aussiewhvcompass.com/visa-days.html#goal)
+
+簽證類別 申請目標
+
+切換目標會沿用同一份紀錄。請只輸入該次申請的合格期間，二簽看首簽工作，三簽看二簽工作。先[核對工作地區及產業](https://www.aussiewhvcompass.com/map.html#tm-postcode-panel)。
+
+資料僅存於你的瀏覽器，不會傳送到任何伺服器。共用裝置請記得清除。匯出檔含雇主及備註，請自行保管。
+
+## 天數怎麼算？
+
+[Section permalink](https://www.aussiewhvcompass.com/visa-days.html#method)
+
+內政部以同職務、同行業正常全職班次為基準，每個日曆日最多算一天。工具只估算，請先排除不合格的缺勤及中斷期間。
+
+- 全職等值須已達正常班次，按連續期間含首尾的日曆天數計。若正常每週出勤 5 天且已做滿，一整週含休息日計 7 天。每週天數記錄該職務標準，不作加乘。零散班次請改用實際出勤。
+
+- 兼職／臨時工只填符合該職務正常班次時數的實做天數，最多為該段日曆天數。官方另有按全職比例折算的例子，估算可能偏低。
+
+- 重疊時依結束日先後，先抵掉區間內已計天數，再從末日往前補足未計日。出勤日不明時取可能的最少相異天數。要精算可按實際工作日分段輸入。
+
+[內政部登記與過渡安排](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms) · [417 指定工作](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417) · [462 指定工作](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462) · 2027-01-02 查核
+
+## 薪資與證據清單
+
+[Section permalink](https://www.aussiewhvcompass.com/visa-days.html#records)
+
+按實際情況留存，勾選只作整理提醒。[查看工作證明說明](https://www.aussiewhvcompass.com/visa.html#evidence)
+
+薪資單 Payslips  銀行入帳明細  計件協議（如適用）  雇主 ABN  雇主推薦信與聯絡方式  退休金 Super 紀錄  Form 1263／工時及出勤紀錄
+
+集簽工具箱 [2027 集簽新制時間軸](https://www.aussiewhvcompass.com/rules-2027.html) · [澳洲官方連結與急難求助](https://www.aussiewhvcompass.com/official-links.html)
+
+
+---
+
+# 2027 集簽新制時間軸
+
+- 原始網頁: https://www.aussiewhvcompass.com/rules-2027.html
+- 語言: zh-Hant
+- 來源內容修改日期（不是本次事實查核）: 2027-01-02
+- 編輯狀態: human-edited-unreviewed-by-domain-professional
+- 證據卡範圍: no-evidence-card
+- 證據卡查核日期: 未記錄
+- License: CC BY-SA 4.0; original-page attribution required.
+
+> 本站為獨立編輯指南，不是政府或專業判定。請核對原頁相鄰官方來源；純文字匯出不代表重新查核。此版本不含表單、動態使用者刊登或試算結果，不能據此判斷物品庫存或個人資格。
+
+# 2027 集簽新制時間軸
+
+[Section permalink](https://www.aussiewhvcompass.com/rules-2027.html#main-content)
+
+417／462 二簽、三簽從登記到有效送件，先分清三個期限。 2027-01-02 查核
+
+## 2026-11-28 ｜二簽、三簽修法生效
+
+[Section permalink](https://www.aussiewhvcompass.com/rules-2027.html#date-2026-11-28)
+
+417 和 462 二簽、三簽適用新流程。首簽不在本次變動內。使用英國護照申請者免登記、邀請及指定工作，仍須符合其他條件。
+
+[內政部登記與過渡安排](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms) · 2027-01-02 查核
+
+## 2026-12-01 ｜四類登記開放
+
+[Section permalink](https://www.aussiewhvcompass.com/rules-2027.html#date-2026-12-01)
+
+在 ImmiAccount 選 Visa pre-application registration，依 417／462 和二簽／三簽選表。每類只登記一次，費用 A$25 不退。尚未開始或完成指定工作也能登記。
+
+[內政部登記與過渡安排](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms) · 2027-01-02 查核
+
+## 2027-01-18、02-15 ｜預定首兩輪抽選
+
+[Section permalink](https://www.aussiewhvcompass.com/rules-2027.html#date-2027-01-18)
+
+登記不保證獲邀。即使提早收到邀請，仍須等到 3 月 1 日才能依新制申請，並於邀請發出後 12 個月內符合資格並送件。登記或獲邀不會延長現有簽證。
+
+[內政部登記與過渡安排](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms) · 2027-01-02 查核
+
+## 2027-02-28 ｜直接申請的最後一天
+
+[Section permalink](https://www.aussiewhvcompass.com/rules-2027.html#date-2027-02-28)
+
+在澳東夏令時間 23:59（伯斯及台灣 20:59）前完成有效送件，且符合其他條件，可免登記及邀請。二簽須滿 3 個月（88 天），三簽須滿 6 個月（179 天）。只有做滿天數、尚未送件，無法保留過渡資格。
+
+[內政部登記與過渡安排](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms) · 2027-01-02 查核
+
+## 2027-03-01 ｜二簽改為 120 天
+
+[Section permalink](https://www.aussiewhvcompass.com/rules-2027.html#date-2027-03-01)
+
+非英國護照持有人須先登記、獲選及收到邀請。二簽須在首簽期間完成 4 個月（120 天），三簽仍須在二簽期間完成 6 個月（179 天）。先前合格的工作仍可累計，二簽已累積 88 天就還差 32 天。
+
+[內政部登記與過渡安排](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms) · 2027-01-02 查核
+
+## 2027-06-14 ｜本年度登記截止
+
+[Section permalink](https://www.aussiewhvcompass.com/rules-2027.html#date-2027-06-14)
+
+須於截止前完成登記及付款。未獲選且仍有效的登記可繼續參加本年度後續抽選。
+
+[內政部登記與過渡安排](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms) · 2027-01-02 查核
+
+## 2027-06-30 ｜本輪登記失效
+
+[Section permalink](https://www.aussiewhvcompass.com/rules-2027.html#date-2027-06-30)
+
+未獲選的登記不會自動延續。想參加下一年度抽選，請自 7 月 1 日起重新登記。
+
+[內政部登記與過渡安排](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms) · 2027-01-02 查核
+
+## 你現在該做什麼
+
+[Section permalink](https://www.aussiewhvcompass.com/rules-2027.html#next)
+
+- 確認簽證到期日，依預計有效送件日選擇目標。
+
+- [查工作區號](https://www.aussiewhvcompass.com/map.html#tm-postcode-panel)，再查實際職務和工作日期。
+
+- 用[集簽天數計算器](https://www.aussiewhvcompass.com/visa-days.html)記錄各段出勤，保存薪資單、銀行入帳及雇主證明。
+
+- 適用新制者備好護照與前次簽證核准號碼，前往 [ImmiAccount](https://online.immi.gov.au/lusc/login) 登記。
+
+[內政部登記與過渡安排](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms) · [417 指定工作](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417) · [462 指定工作](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462) · 2027-01-02 查核
+
+集簽工具箱 [集簽天數計算器](https://www.aussiewhvcompass.com/visa-days.html) · [澳洲官方連結與急難求助](https://www.aussiewhvcompass.com/official-links.html)
+
+
+---
+
+# 澳洲官方連結與急難求助
+
+- 原始網頁: https://www.aussiewhvcompass.com/official-links.html
+- 語言: zh-Hant
+- 來源內容修改日期（不是本次事實查核）: 2027-01-02
+- 編輯狀態: human-edited-unreviewed-by-domain-professional
+- 證據卡範圍: no-evidence-card
+- 證據卡查核日期: 未記錄
+- License: CC BY-SA 4.0; original-page attribution required.
+
+> 本站為獨立編輯指南，不是政府或專業判定。請核對原頁相鄰官方來源；純文字匯出不代表重新查核。此版本不含表單、動態使用者刊登或試算結果，不能據此判斷物品庫存或個人資格。
+
+# 澳洲官方連結與急難求助
+
+[Section permalink](https://www.aussiewhvcompass.com/official-links.html#main-content)
+
+按需要找到政府入口。租屋押金（Bond）與駕照請選所在州或領地。 2027-01-02 查核
+
+澳洲緊急危險請立即撥 000。[查看緊急服務與台灣駐澳館處](https://www.aussiewhvcompass.com/official-links.html#group-5)
+
+## 簽證與移民
+
+[Section permalink](https://www.aussiewhvcompass.com/official-links.html#group-1)
+
+**[移民與內政部](https://immi.homeaffairs.gov.au)**immi.homeaffairs.gov.au
+
+查簽證類別與申請條件
+
+**[ImmiAccount](https://online.immi.gov.au/lusc/login)**online.immi.gov.au
+
+登記、送件及補交文件
+
+**[VEVO](https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/check-conditions-online)**immi.homeaffairs.gov.au
+
+核對現有簽證效期與工作條件
+
+**[417 指定工作](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417)**immi.homeaffairs.gov.au
+
+查工作類別、區號與計算範例
+
+**[462 指定工作](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462)**immi.homeaffairs.gov.au
+
+對照北澳限定產業和六張區號表
+
+## 薪資與勞權
+
+[Section permalink](https://www.aussiewhvcompass.com/official-links.html#group-2)
+
+**[Fair Work Ombudsman](https://www.fairwork.gov.au)**www.fairwork.gov.au
+
+查工資、休假和職場權利
+
+**[Pay and Conditions Tool](https://calculate.fairwork.gov.au)**calculate.fairwork.gov.au
+
+試算職級工資與加給
+
+**[勞資爭議求助](https://www.fairwork.gov.au/workplace-problems/fixing-a-workplace-problem)**www.fairwork.gov.au
+
+查欠薪申訴步驟和求助方式
+
+## 報稅與退休金
+
+[Section permalink](https://www.aussiewhvcompass.com/official-links.html#group-3)
+
+**[ATO 澳洲稅務局](https://www.ato.gov.au)**www.ato.gov.au
+
+查個人報稅與退休金規定
+
+**[TFN 稅號](https://my.gov.au/en/services/work/currently-employed/tax-when-you-work/getting-a-tax-file-number)**my.gov.au
+
+依身分選擇稅號申請方式
+
+**[myGov](https://my.gov.au)**my.gov.au
+
+登入並連結稅務局等政府服務
+
+**[DASP 離澳退休金](https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/temporary-residents-and-superannuation/departing-australia-superannuation-payment-dasp)**www.ato.gov.au
+
+查離澳申領資格和流程
+
+## 租屋與消費權益
+
+[Section permalink](https://www.aussiewhvcompass.com/official-links.html#group-4)
+
+**[NSW 新南威爾斯](https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live)**www.nsw.gov.au
+
+查租約和押金繳存
+
+**[VIC 維多利亞](https://www.consumer.vic.gov.au/housing/renting)**www.consumer.vic.gov.au
+
+查租屋權利及押金退還
+
+**[QLD 昆士蘭](https://www.rta.qld.gov.au)**www.rta.qld.gov.au
+
+查押金登記與爭議調解
+
+**[WA 西澳](https://www.consumerprotection.wa.gov.au/rental-bonds)**www.consumerprotection.wa.gov.au
+
+查押金保管與退還
+
+**[SA 南澳](https://www.sa.gov.au/topics/housing/renting-and-letting/renting-privately)**www.sa.gov.au
+
+查私人租屋與押金規則
+
+**[TAS 塔斯馬尼亞](https://cbos.tas.gov.au/topics/housing/renting)**cbos.tas.gov.au
+
+查租賃指引和押金服務
+
+**[ACT 首都領地](https://www.act.gov.au/housing-planning-and-property/renting)**www.act.gov.au
+
+查承租人權利與押金
+
+**[NT 北領地](https://consumeraffairs.nt.gov.au/for-consumers/residential-tenancies)**consumeraffairs.nt.gov.au
+
+查住宅租約和押金規定
+
+**[Scamwatch](https://www.scamwatch.gov.au)**www.scamwatch.gov.au
+
+辨識詐騙並通報
+
+**[ACCC](https://www.accc.gov.au/consumers)**www.accc.gov.au
+
+查消費權利與投訴管道
+
+## 健康、駕照與緊急求助
+
+[Section permalink](https://www.aussiewhvcompass.com/official-links.html#group-5)
+
+**[000 緊急服務](https://www.healthdirect.gov.au/healthcare-and-services/emergency-and-urgent-care/calling-triple-zero)**www.healthdirect.gov.au
+
+遇到緊急危險請立即撥 000 叫警察、消防或救護車
+
+**[Healthdirect](https://www.healthdirect.gov.au)**www.healthdirect.gov.au
+
+查健康資訊及附近醫療服務
+
+**[駐澳代表處急難救助](https://www.boca.gov.tw/sp-foof-countrycp-03-17-c471c-03-1.html)**www.boca.gov.tw
+
+依所在州查台灣駐澳館處與急難電話
+
+**[NSW 交通](https://www.nsw.gov.au/driving-boating-and-transport/driver-and-rider-licences)**www.nsw.gov.au
+
+查海外駕照與換照
+
+**[VIC 交通](https://www.vicroads.vic.gov.au/licences)**www.vicroads.vic.gov.au
+
+查駕照申請和考試
+
+**[QLD 交通](https://www.qld.gov.au/transport/licensing)**www.qld.gov.au
+
+查駕駛資格及換照
+
+**[WA 交通](https://www.transport.wa.gov.au)**www.transport.wa.gov.au
+
+查駕照與車輛服務
+
+**[SA 交通](https://www.sa.gov.au/topics/driving-and-transport)**www.sa.gov.au
+
+查駕照規則與車輛登記
+
+**[TAS 交通](https://www.transport.tas.gov.au)**www.transport.tas.gov.au
+
+查駕照和道路規則
+
+**[ACT 交通](https://www.accesscanberra.act.gov.au/driving-transport-and-parking)**www.accesscanberra.act.gov.au
+
+查駕照申辦和停車資訊
+
+**[NT 交通](https://nt.gov.au/driving)**nt.gov.au
+
+查駕照和行車安全
+
+集簽工具箱 [集簽天數計算器](https://www.aussiewhvcompass.com/visa-days.html) · [2027 集簽新制時間軸](https://www.aussiewhvcompass.com/rules-2027.html)
 
 
 ---
@@ -2034,6 +2365,8 @@ ACCC 說明：若是兩名私人個人之間的一次性交易，且賣方不是
 
 找工作的管道很多，但「查證雇主合法」永遠是第一步——這頁把兩件事一起講。2026-08 查核
 
+集簽工具箱 [集簽天數計算器](https://www.aussiewhvcompass.com/visa-days.html) · [2027 集簽新制時間軸](https://www.aussiewhvcompass.com/rules-2027.html) · [澳洲官方連結與急難求助](https://www.aussiewhvcompass.com/official-links.html)
+
 找工作417／462 適用2026-08 查核
 
 ## 接工作前先核對雇主登記（ABN）與適用的最低薪資
@@ -2364,6 +2697,8 @@ Perth 都會區可查 [Transperth JourneyPlanner](https://www.transperth.wa.gov.
 
 把內政部公開的指定工作郵遞區號，畫在可縮放的澳洲地圖上；點州／領地或橘色樞紐，會列出該地**公開求職管道**（政府職缺板、州官方說明、Seek／Indeed／Jora 搜尋深連結），再疊上採收月份。永久免費、不上傳你的查詢、不爬雇主名單。2026-09-05 上線
 
+集簽工具箱 [集簽天數計算器](https://www.aussiewhvcompass.com/visa-days.html) · [2027 集簽新制時間軸](https://www.aussiewhvcompass.com/rules-2027.html) · [澳洲官方連結與急難求助](https://www.aussiewhvcompass.com/official-links.html)
+
 本頁**不提供雇主名單、職缺配對或付費點數**。地區符合 ≠ 工作符合 ≠ 簽證核准。申請前請打開[內政部 specified-work 官方頁](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/specified-work)核對現行清單。
 
 集簽透明官方郵遞區號2026-08 抓取
@@ -2402,9 +2737,9 @@ Perth 都會區可查 [Transperth JourneyPlanner](https://www.transperth.wa.gov.
 
 [Section permalink](https://www.aussiewhvcompass.com/map.html#tm-pc-heading)
 
-與簽證頁同一套官方郵遞區號資料；結果只留在這個分頁。
+先看所選 417 圖層，再比較 417 與 462 六張表對應的產業。查詢只在瀏覽器內進行。[417 表 1–6](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417)、[462 表 1–6](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462) · 2027-01-02 核對。
 
-郵遞區號  要比對的類別
+郵遞區號  417 地圖類別
 
 ## 公開求職篩選導流
 
@@ -3447,7 +3782,7 @@ Home Affairs 現行頁面要求通常持有合格簽證、在申請前三年內�
 
 - 原始網頁: https://www.aussiewhvcompass.com/communities.html
 - 語言: zh-Hant
-- 來源內容修改日期（不是本次事實查核）: 2026-10-11
+- 來源內容修改日期（不是本次事實查核）: 2027-01-02
 - 編輯狀態: human-edited-unreviewed-by-domain-professional
 - 證據卡範圍: no-evidence-card
 - 證據卡查核日期: 未記錄
@@ -3481,11 +3816,11 @@ Home Affairs 現行頁面要求通常持有合格簽證、在申請前三年內�
 
 [Section permalink](https://www.aussiewhvcompass.com/communities.html#reddit-act-canberra)
 
-Reddit公開群組入口一般
+Reddit平台搜尋轉接一般
 
-[開啟公開入口](https://www.reddit.com/r/canberra/)
+[開啟平台搜尋](https://www.reddit.com/search/?q=canberra&type=communities)
 
-- 這是當地的一般公開討論區，不是打工度假專屬社群。
+- 本站只建立搜尋連結，搜尋結果不是本站挑選或背書的。
 
 - 本站不在群裡，也不代你聯繫或處理糾紛。
 
@@ -3493,17 +3828,17 @@ Reddit公開群組入口一般
 
 **不是本站客服・不是緊急支援・不是專業轉介**
 
-查核日 2026-09-04；此登錄於 2026-12-03 到期，逾期會改為平台搜尋轉接。
+2027-01-02 改用平台搜尋，2027-07-01 到期。
 
 ### r/sydney
 
 [Section permalink](https://www.aussiewhvcompass.com/communities.html#reddit-nsw-sydney)
 
-Reddit公開群組入口一般
+Reddit平台搜尋轉接一般
 
-[開啟公開入口](https://www.reddit.com/r/sydney/)
+[開啟平台搜尋](https://www.reddit.com/search/?q=sydney&type=communities)
 
-- 這是當地的一般公開討論區，不是打工度假專屬社群。
+- 本站只建立搜尋連結，搜尋結果不是本站挑選或背書的。
 
 - 本站不在群裡，也不代你聯繫或處理糾紛。
 
@@ -3511,17 +3846,17 @@ Reddit公開群組入口一般
 
 **不是本站客服・不是緊急支援・不是專業轉介**
 
-查核日 2026-09-04；此登錄於 2026-12-03 到期，逾期會改為平台搜尋轉接。
+2027-01-02 改用平台搜尋，2027-07-01 到期。
 
 ### r/darwin
 
 [Section permalink](https://www.aussiewhvcompass.com/communities.html#reddit-nt-darwin)
 
-Reddit公開群組入口一般
+Reddit平台搜尋轉接一般
 
-[開啟公開入口](https://www.reddit.com/r/darwin/)
+[開啟平台搜尋](https://www.reddit.com/search/?q=darwin&type=communities)
 
-- 這是當地的一般公開討論區，不是打工度假專屬社群。
+- 本站只建立搜尋連結，搜尋結果不是本站挑選或背書的。
 
 - 本站不在群裡，也不代你聯繫或處理糾紛。
 
@@ -3529,17 +3864,17 @@ Reddit公開群組入口一般
 
 **不是本站客服・不是緊急支援・不是專業轉介**
 
-查核日 2026-09-04；此登錄於 2026-12-03 到期，逾期會改為平台搜尋轉接。
+2027-01-02 改用平台搜尋，2027-07-01 到期。
 
 ### r/brisbane
 
 [Section permalink](https://www.aussiewhvcompass.com/communities.html#reddit-qld-brisbane)
 
-Reddit公開群組入口一般
+Reddit平台搜尋轉接一般
 
-[開啟公開入口](https://www.reddit.com/r/brisbane/)
+[開啟平台搜尋](https://www.reddit.com/search/?q=brisbane&type=communities)
 
-- 這是當地的一般公開討論區，不是打工度假專屬社群。
+- 本站只建立搜尋連結，搜尋結果不是本站挑選或背書的。
 
 - 本站不在群裡，也不代你聯繫或處理糾紛。
 
@@ -3547,17 +3882,17 @@ Reddit公開群組入口一般
 
 **不是本站客服・不是緊急支援・不是專業轉介**
 
-查核日 2026-09-04；此登錄於 2026-12-03 到期，逾期會改為平台搜尋轉接。
+2027-01-02 改用平台搜尋，2027-07-01 到期。
 
 ### r/Adelaide
 
 [Section permalink](https://www.aussiewhvcompass.com/communities.html#reddit-sa-adelaide)
 
-Reddit公開群組入口一般
+Reddit平台搜尋轉接一般
 
-[開啟公開入口](https://www.reddit.com/r/Adelaide/)
+[開啟平台搜尋](https://www.reddit.com/search/?q=Adelaide&type=communities)
 
-- 這是當地的一般公開討論區，不是打工度假專屬社群。
+- 本站只建立搜尋連結，搜尋結果不是本站挑選或背書的。
 
 - 本站不在群裡，也不代你聯繫或處理糾紛。
 
@@ -3565,17 +3900,17 @@ Reddit公開群組入口一般
 
 **不是本站客服・不是緊急支援・不是專業轉介**
 
-查核日 2026-09-04；此登錄於 2026-12-03 到期，逾期會改為平台搜尋轉接。
+2027-01-02 改用平台搜尋，2027-07-01 到期。
 
 ### r/tasmania
 
 [Section permalink](https://www.aussiewhvcompass.com/communities.html#reddit-tas-hobart)
 
-Reddit公開群組入口一般
+Reddit平台搜尋轉接一般
 
-[開啟公開入口](https://www.reddit.com/r/tasmania/)
+[開啟平台搜尋](https://www.reddit.com/search/?q=tasmania&type=communities)
 
-- 這是當地的一般公開討論區，不是打工度假專屬社群。
+- 本站只建立搜尋連結，搜尋結果不是本站挑選或背書的。
 
 - 本站不在群裡，也不代你聯繫或處理糾紛。
 
@@ -3583,17 +3918,17 @@ Reddit公開群組入口一般
 
 **不是本站客服・不是緊急支援・不是專業轉介**
 
-查核日 2026-09-04；此登錄於 2026-12-03 到期，逾期會改為平台搜尋轉接。
+2027-01-02 改用平台搜尋，2027-07-01 到期。
 
 ### r/melbourne
 
 [Section permalink](https://www.aussiewhvcompass.com/communities.html#reddit-vic-melbourne)
 
-Reddit公開群組入口一般
+Reddit平台搜尋轉接一般
 
-[開啟公開入口](https://www.reddit.com/r/melbourne/)
+[開啟平台搜尋](https://www.reddit.com/search/?q=melbourne&type=communities)
 
-- 這是當地的一般公開討論區，不是打工度假專屬社群。
+- 本站只建立搜尋連結，搜尋結果不是本站挑選或背書的。
 
 - 本站不在群裡，也不代你聯繫或處理糾紛。
 
@@ -3601,17 +3936,17 @@ Reddit公開群組入口一般
 
 **不是本站客服・不是緊急支援・不是專業轉介**
 
-查核日 2026-09-04；此登錄於 2026-12-03 到期，逾期會改為平台搜尋轉接。
+2027-01-02 改用平台搜尋，2027-07-01 到期。
 
 ### r/perth
 
 [Section permalink](https://www.aussiewhvcompass.com/communities.html#reddit-wa-perth)
 
-Reddit公開群組入口一般
+Reddit平台搜尋轉接一般
 
-[開啟公開入口](https://www.reddit.com/r/perth/)
+[開啟平台搜尋](https://www.reddit.com/search/?q=perth&type=communities)
 
-- 這是當地的一般公開討論區，不是打工度假專屬社群。
+- 本站只建立搜尋連結，搜尋結果不是本站挑選或背書的。
 
 - 本站不在群裡，也不代你聯繫或處理糾紛。
 
@@ -3619,7 +3954,7 @@ Reddit公開群組入口一般
 
 **不是本站客服・不是緊急支援・不是專業轉介**
 
-查核日 2026-09-04；此登錄於 2026-12-03 到期，逾期會改為平台搜尋轉接。
+2027-01-02 改用平台搜尋，2027-07-01 到期。
 
 ### 西澳 Perth 享受生活互相交流
 
@@ -4262,7 +4597,7 @@ GA4 啟用後，你可以從每頁頁尾的「網站統計設定」改變選擇�
 
 - Canonical source: https://www.aussiewhvcompass.com/lang/en/visa/
 - Language: en
-- Source content modification date (not a new fact check): 2026-12-01
+- Source content modification date (not a new fact check): 2027-01-02
 - Editorial status: editorial-draft-unreviewed-by-native-domain-professional
 - Evidence scope: no-evidence-card
 - Evidence checked: Not recorded
@@ -4374,13 +4709,13 @@ Source: [WHM work and study conditions](https://immi.homeaffairs.gov.au/what-we-
 
 **From 1 March 2027:** Non-UK passport holders applying for a second or third subclass 417 or 462 visa must register, be selected and receive an invitation before applying. The second visa requires 120 days of specified work; the third still requires 179 days. Previously completed eligible work can still count. UK passport holders are exempt from the new process and specified-work requirement, but must meet the other criteria.
 
-**How to register:** All four categories are open from 1 December 2026 to 30 June 2027. The A$25 registration fee is non-refundable. Have your passport and the relevant previous WHM Visa Grant Number ready. Go to ImmiAccount → New application → Visa pre-application registration and choose the form for your subclass and **second or third** visa. This is separate from the first-visa 462 ballot. You can register before starting or finishing specified work.
+**How to register:** All four categories are open from 1 December 2026 to 14 June 2027. Registrations expire on 30 June 2027. The A$25 registration fee is non-refundable. Have your passport and the relevant previous WHM Visa Grant Number ready. Go to ImmiAccount → New application → Visa pre-application registration and choose the form for your subclass and **second or third** visa. This is separate from the first-visa 462 ballot. You can register before starting or finishing specified work.
 
 **Register only once per category.** Duplicate registrations invalidate every entry in that category. If you are not selected, a still-valid registration may be considered in later monthly rounds through 30 June 2027. Do not register again for each round.
 
 The first two selections are scheduled for 18 January and 15 February 2027. If invited, you can lodge under the new process from 1 March 2027, once eligible and within 12 months of the invitation date. Registration or an invitation is not a visa application and does not on its own extend your stay or make you eligible for a bridging visa.
 
-Source: [Department of Home Affairs: second and third WHM registration, invitations and transition](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms) | checked 2026-12-01
+Source: [Department of Home Affairs: second and third WHM registration, invitations and transition](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms) | checked 2027-01-02
 
 | Next visa | Usual specified-work requirement | Important qualification |
 | --- | --- | --- |

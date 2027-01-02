@@ -22,7 +22,7 @@ jobs:
       - name: Verify public-only reading copies and source links
         run: python scripts/test_ai_reading.py
       - name: Preserve existing board and map behavior
-        run: node --test scripts/test_free_board_access.cjs scripts/test_free_board.cjs scripts/test_map_postcode_regression.cjs
+        run: node --test scripts/test_free_board_access.cjs scripts/test_free_board.cjs scripts/test_map_postcode_regression.cjs scripts/test_visa_days.mjs
       - name: Verify scoped answers and no-income scenario
         run: |
           python scripts/test_task_answers.py
