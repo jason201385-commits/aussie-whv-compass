@@ -138,31 +138,38 @@ function decoded(value: string) {
   return /%[\da-f]{2}/i.test(value) ? null : value;
 }
 
-// Keep common Australian phone formats out of numeric ID exceptions.
-const phoneLikeId = /^(?:0[23478]\d{8}|61[23478]\d{8}|[23478]\d{8}|1[38]00\d{6})$/;
+// Only the apex and www job sites are trusted, never arbitrary suffix matches.
+const countries = new Set([
+  "com.au", "com", "co.uk", "ca", "co.nz", "co.za", "co.in", "com.br",
+  "at", "be", "de", "es", "fr", "it", "nl", "pl", "sg", "com.mx",
+]);
+export function officialHost(host: string) {
+  const match = /^(?:www\.)?adzuna\.(.+)$/.exec(host);
+  return !!match && countries.has(match[1]!);
+}
+
+export const trackingKeys = new Set([
+  "se", "v", "w", "t", "utm_medium", "utm_source", "utm_campaign", "utm_content",
+  "utm_term", "utm_id", "campaign_id", "ad_id", "click_id",
+]);
 
 function unsafeRedirect(url: URL) {
-  const path = decoded(url.pathname);
-  const fragment = decoded(url.hash);
-  if (path === null || fragment === null || hasContact(url.hostname) || hasContact(fragment)) return true;
-  // Only exempt the numeric ID segment of the provider's ad route.
-  const screenedPath = path.replace(/^\/land\/ad\/(\d+)(?=\/|$)/, (route, id: string) =>
-    phoneLikeId.test(id) ? route : "/land/ad/id",
-  );
-  if (hasContact(screenedPath)) return true;
+  const href = decoded(url.href);
+  if (href === null || /app_key/i.test(href)) return true;
+  const path = decoded(url.pathname)!;
+  const fragment = decoded(url.hash)!;
+  // Numeric IDs may coincide with an Australian phone format.
+  if (hasContact(path.replace(/^\/land\/ad\/\d+(?=\/|$)/, "/land/ad/id")) || hasContact(fragment))
+    return true;
   for (const [rawKey, rawValue] of url.searchParams) {
     const key = decoded(rawKey);
     const value = decoded(rawValue);
     if (key === null || value === null || hasContact(key)) return true;
-    // Narrow exceptions for Unix seconds/milliseconds and numeric campaign IDs.
     if (/^(timestamp|ts)$/i.test(key) && /^1\d{9}(?:\d{3})?$/.test(value)) continue;
-    if (
-      /^(utm_id|utm_campaign|campaign_id|ad_id|click_id)$/i.test(key) &&
-      /^[1-9]\d{6,19}$/.test(value) &&
-      !phoneLikeId.test(value)
-    )
-      continue;
-    if (hasContact(key + "=" + value)) return true;
+    // Opaque tokens can contain long digit runs. Screen free text and nested URLs normally.
+    if (trackingKeys.has(key) && /^[\w.~+/=-]+$/.test(value) &&
+        !/^\+?\d+[.-]\d+[.-]\d+$/.test(value)) continue;
+    if (hasContact(value)) return true;
   }
   return false;
 }
@@ -180,31 +187,34 @@ function classify(title: string) {
   return harvest ? "harvest" : "farm";
 }
 
-export function parseAd(ad: Ad) {
-  if (!ad || (typeof ad.id !== "string" && typeof ad.id !== "number") || typeof ad.redirect_url !== "string")
+type Rejection = "invalid_id" | "missing_title" | "title_contact" | "invalid_redirect"
+  | "untrusted_host" | "unsafe_redirect" | "location_contact";
+
+export function parseAd(ad: Ad, onReject?: (reason: Rejection) => void) {
+  function reject(reason: Rejection) {
+    onReject?.(reason);
     return null;
-  const rawTitle = clean(ad.title);
+  }
+  if (!ad || (typeof ad.id !== "string" && typeof ad.id !== "number")) return reject("invalid_id");
   const source_id = String(ad.id);
-  if (!rawTitle || hasContact(rawTitle) || !/^[\w-]{1,100}$/.test(source_id)) return null;
+  if (!/^[\w-]{1,100}$/.test(source_id)) return reject("invalid_id");
+  const rawTitle = clean(ad.title);
+  if (!rawTitle) return reject("missing_title");
+  if (hasContact(rawTitle)) return reject("title_contact");
   const title = rawTitle.slice(0, 160);
   const category = classify(title);
-  const url = URL.parse(ad.redirect_url);
-  if (
-    !url ||
-    url.href.length > 2048 ||
-    url.protocol !== "https:" ||
-    !/(^|\.)adzuna\.com(\.au)?$/.test(url.hostname) ||
-    url.username ||
-    url.password ||
-    unsafeRedirect(url)
-  )
-    return null;
+  const url = typeof ad.redirect_url === "string" ? URL.parse(ad.redirect_url) : null;
+  if (!url || !["https:", "http:"].includes(url.protocol) || url.port || url.username || url.password)
+    return reject("invalid_redirect");
+  if (!officialHost(url.hostname)) return reject("untrusted_host");
+  url.protocol = "https:";
+  if (url.href.length > 2048 || unsafeRedirect(url)) return reject("unsafe_redirect");
   const employer = clean(ad.company?.display_name);
   const company = hasContact(employer) ? "" : employer.slice(0, 120);
   const area = Array.isArray(ad.location?.area) ? ad.location.area.slice(0, 8).map(clean) : [];
   const display = clean(ad.location?.display_name);
   const evidence = [display, ...area, clean(ad.location?.postcode)];
-  if (evidence.some(hasContact)) return null;
+  if (evidence.some(hasContact)) return reject("location_contact");
   const location = (display || area.at(-1) || "").slice(0, 160);
   const detected = new Set<string>();
   const parts = evidence

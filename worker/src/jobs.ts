@@ -1,6 +1,7 @@
 import { timingSafeEqual } from "node:crypto";
 import { HttpError, jsonResponse } from "./http";
 import { readBoundedResponse } from "./news";
+import { responseShape } from "./job-debug";
 import { keywords, parseAd } from "./job-parser";
 
 export const MAX_JOB_CALLS = 4;
@@ -102,7 +103,7 @@ export async function syncJobs(env: JobBindings, trigger: "manual" | "cron", dep
         coalesce(sum(reserved),0) total,max(started_at) latest FROM job_sync_runs WHERE reserved>0
     ) WHERE used<? AND total<? AND (latest IS NULL OR latest<?)
     ON CONFLICT(id) DO UPDATE SET reserved=excluded.reserved
-    RETURNING id,reserved`,
+    RETURNING id,reserved,NOT EXISTS(SELECT 1 FROM job_sync_debug) AS capture`,
     )
     .bind(
       claimId,
@@ -116,8 +117,12 @@ export async function syncJobs(env: JobBindings, trigger: "manual" | "cron", dep
       trial,
       new Date(+time - 120000).toISOString(),
     )
-    .first<{ id: number; reserved: number }>();
+    .first<{ id: number; reserved: number; capture: number }>();
   if (!run) return skip("budget_or_cooldown");
+  const counts: Record<string, number> = {};
+  function rejected(code: string) {
+    counts[code] = (counts[code] ?? 0) + 1;
+  }
   let attempted = 0;
   // Only controlled codes reach D1 or the caller. Exceptions can include the full URL.
   let reason = "request_construction_failed";
@@ -145,20 +150,27 @@ export async function syncJobs(env: JobBindings, trigger: "manual" | "cron", dep
       // Once handed to fetch, even a synchronous failure may have cost a call.
       attempted++;
       const response = await (deps.jobsFetch ?? fetch)(request);
-      if (!response.ok) {
-        reason = Number.isInteger(response.status) && response.status >= 100 && response.status <= 599
+      const capture = run.capture && i === 0;
+      reason = response.ok ? "invalid_response"
+        : Number.isInteger(response.status) && response.status >= 100 && response.status <= 599
           ? `http_${response.status}`
           : "http_error";
-        throw Error();
+      if (!response.ok && !capture) throw Error();
+      let body: { results: Parameters<typeof parseAd>[0][] } | undefined;
+      try {
+        body = JSON.parse(await readBoundedResponse(response, 65536, signal));
+      } finally {
+        // Commit independently before validation or the listing transaction can fail.
+        if (capture) {
+          await db.prepare(
+            "INSERT INTO job_sync_debug(id,run_id,response_shape) VALUES(1,?,?) ON CONFLICT(id) DO NOTHING",
+          ).bind(run.id, responseShape(body)).run();
+        }
       }
-      reason = "invalid_response";
-      const body = JSON.parse(await readBoundedResponse(response, 65536, signal)) as {
-        results: Parameters<typeof parseAd>[0][];
-      };
-      if (!Array.isArray(body.results)) throw Error();
+      if (!response.ok || !body || !Array.isArray(body.results)) throw Error();
       let usable = 0;
       for (const item of body.results.slice(0, 4)) {
-        const ad = parseAd(item);
+        const ad = parseAd(item, rejected);
         if (!ad) continue;
         usable++;
         const seen = verdicts.get(ad.source_id) ?? new Set<string>();
@@ -198,15 +210,15 @@ export async function syncJobs(env: JobBindings, trigger: "manual" | "cron", dep
     await db.batch([
       ...ordered.flatMap((ad) => upsert(db, ad, now, before(14))),
       db
-        .prepare("UPDATE job_sync_runs SET status='success',finished_at=? WHERE id=?")
-        .bind((deps.now?.() ?? new Date()).toISOString(), run.id),
+        .prepare("UPDATE job_sync_runs SET status='success',finished_at=?,rejection_counts=? WHERE id=?")
+        .bind((deps.now?.() ?? new Date()).toISOString(), JSON.stringify(counts), run.id),
     ]);
     return { status: "success", reserved: run.reserved };
   } catch {
     // Release only slots that never reached fetch, together with the failure record.
     await db
-      .prepare("UPDATE job_sync_runs SET status='failed',finished_at=?,reason=?,reserved=? WHERE id=?")
-      .bind((deps.now?.() ?? new Date()).toISOString(), reason, attempted, run.id)
+      .prepare("UPDATE job_sync_runs SET status='failed',finished_at=?,reason=?,reserved=?,rejection_counts=? WHERE id=?")
+      .bind((deps.now?.() ?? new Date()).toISOString(), reason, attempted, JSON.stringify(counts), run.id)
       .run();
     return { status: "failed", reserved: attempted, reason };
   }
