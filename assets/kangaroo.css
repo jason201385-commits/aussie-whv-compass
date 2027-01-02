@@ -1,0 +1,45 @@
+#roo-map {
+  height: clamp(340px, 50vh, 480px);
+  margin-top: .75rem;
+  border: 2px solid #284e55;
+  border-radius: 18px;
+  isolation: isolate;
+  z-index: 0;
+  background: #e0eef1;
+}
+#roo-tools { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .8rem; }
+.roo-key b { color: #99400c; }
+.roo-key strong { color: #00635c; }
+.roo-places {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 255px), 1fr));
+  gap: 1rem;
+  padding: 0;
+  list-style: none;
+  counter-reset: park;
+}
+.roo-places li {
+  padding: 1.1rem;
+  border: 1px solid #b6ceca;
+  border-radius: 16px;
+  background: #f6faf7;
+  counter-increment: park;
+}
+.roo-places h3 { margin: .4em 0; }
+.roo-places small { font-weight: bold; color: #255955; }
+.roo-places li::before, .roo-pin {
+  content: counter(park);
+  display: inline-grid;
+  place-items: center;
+  background: #a3410a;
+  color: white;
+  font: bold 16px/1 sans-serif;
+  border: 2px solid white;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  margin-right: .5rem;
+  box-shadow: 0 1px 4px #243c4770;
+}
+#roo-list { max-height: 22rem; overflow-y: auto; }
+.roo-places button, #roo-tools button { min-height: 44px; cursor: pointer; }

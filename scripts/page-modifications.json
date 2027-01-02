@@ -45,7 +45,7 @@
   },
   "index.html": {
     "lastModified": "2027-01-02",
-    "sha256": "5718930a987d26eba10aa6aa43a95d924197fec6776834691ea4b3ce8e344b55"
+    "sha256": "490b3f63400b372e27518ed13c3a23c74e8b2c311d321d817074b4a4624684e5"
   },
   "job-guide-au-pair.html": {
     "lastModified": "2027-01-02",
@@ -126,6 +126,10 @@
   "jobs.html": {
     "lastModified": "2027-01-02",
     "sha256": "273da89a5354a0b105203da99560f5e3cb248a1fc09b181b9f155c92456cf662"
+  },
+  "kangaroo.html": {
+    "lastModified": "2027-01-02",
+    "sha256": "3288947952ac99a625f93cce235c53189c3753605a33a82857ab546087bc1c7c"
   },
   "lang/ar/index.html": {
     "lastModified": "2026-08-30",
@@ -277,7 +281,7 @@
   },
   "map.html": {
     "lastModified": "2027-01-02",
-    "sha256": "fe30a819c447212083e5169898b13c35a9e86b0ca351b97f7d1a8f983ac47d32"
+    "sha256": "d7be49a03ec06cb237361b0fdf07b866d674dcac5c664fae63407bdf5b666c37"
   },
   "market.html": {
     "lastModified": "2027-01-02",
@@ -337,7 +341,7 @@
   },
   "wa-live.html": {
     "lastModified": "2027-01-02",
-    "sha256": "b7ef618d2919367994694cc153587118857e830e3f3ede81cc8d5cb0a3692f7c"
+    "sha256": "4acc2bc7ed72e78bfcd9b51619f7b7b968bfb2a6a5589339d19a0d994048d4c1"
   },
   "why.html": {
     "lastModified": "2027-01-02",

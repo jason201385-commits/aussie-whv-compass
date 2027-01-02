@@ -1,0 +1,1049 @@
+{
+  "downloaded": "2027-01-02",
+  "cells": [
+    {
+      "lat": -35.1,
+      "lon": 116.9,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2025-11-26",
+          "last": "2025-11-26"
+        }
+      ]
+    },
+    {
+      "lat": -35.0,
+      "lon": 116.6,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 2,
+          "first": "2025-09-30",
+          "last": "2025-10-01"
+        }
+      ]
+    },
+    {
+      "lat": -35.0,
+      "lon": 116.8,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2025-01-12",
+          "last": "2025-01-12"
+        }
+      ]
+    },
+    {
+      "lat": -35.0,
+      "lon": 116.9,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2025-12-24",
+          "last": "2025-12-24"
+        }
+      ]
+    },
+    {
+      "lat": -35.0,
+      "lon": 117.0,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2025-10-05",
+          "last": "2025-10-05"
+        }
+      ]
+    },
+    {
+      "lat": -35.0,
+      "lon": 117.2,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2024-09-27",
+          "last": "2024-09-27"
+        }
+      ]
+    },
+    {
+      "lat": -35.0,
+      "lon": 117.3,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 3,
+          "first": "2023-04-21",
+          "last": "2024-09-27"
+        }
+      ]
+    },
+    {
+      "lat": -35.0,
+      "lon": 117.9,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2023-09-22",
+          "last": "2023-09-22"
+        }
+      ]
+    },
+    {
+      "lat": -35.0,
+      "lon": 118.2,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2025-12-20",
+          "last": "2025-12-20"
+        }
+      ]
+    },
+    {
+      "lat": -34.9,
+      "lon": 116.8,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2024-10-03",
+          "last": "2024-10-03"
+        }
+      ]
+    },
+    {
+      "lat": -34.9,
+      "lon": 118.2,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2024-09-18",
+          "last": "2024-09-18"
+        }
+      ]
+    },
+    {
+      "lat": -34.9,
+      "lon": 118.4,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 12,
+          "first": "2023-09-12",
+          "last": "2026-10-09"
+        }
+      ]
+    },
+    {
+      "lat": -34.8,
+      "lon": 116.0,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 3,
+          "first": "2023-09-13",
+          "last": "2024-09-09"
+        }
+      ]
+    },
+    {
+      "lat": -34.8,
+      "lon": 116.1,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2023-09-13",
+          "last": "2023-09-13"
+        }
+      ]
+    },
+    {
+      "lat": -34.7,
+      "lon": 116.6,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2024-09-28",
+          "last": "2024-09-28"
+        }
+      ]
+    },
+    {
+      "lat": -34.7,
+      "lon": 117.9,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2025-03-22",
+          "last": "2025-03-22"
+        }
+      ]
+    },
+    {
+      "lat": -34.5,
+      "lon": 116.1,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2024-09-15",
+          "last": "2024-09-15"
+        }
+      ]
+    },
+    {
+      "lat": -34.5,
+      "lon": 118.0,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2025-01-18",
+          "last": "2025-01-18"
+        }
+      ]
+    },
+    {
+      "lat": -34.4,
+      "lon": 116.1,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2026-10-11",
+          "last": "2026-10-11"
+        }
+      ]
+    },
+    {
+      "lat": -34.4,
+      "lon": 118.2,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 2,
+          "first": "2025-01-17",
+          "last": "2025-01-17"
+        }
+      ]
+    },
+    {
+      "lat": -34.4,
+      "lon": 119.4,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2025-03-15",
+          "last": "2025-03-15"
+        }
+      ]
+    },
+    {
+      "lat": -34.3,
+      "lon": 118.1,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2026-12-22",
+          "last": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "lat": -34.3,
+      "lon": 119.4,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2023-10-20",
+          "last": "2023-10-20"
+        }
+      ]
+    },
+    {
+      "lat": -34.2,
+      "lon": 115.1,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2026-02-15",
+          "last": "2026-02-15"
+        }
+      ]
+    },
+    {
+      "lat": -34.2,
+      "lon": 116.1,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2025-10-22",
+          "last": "2025-10-22"
+        }
+      ]
+    },
+    {
+      "lat": -34.2,
+      "lon": 119.6,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 2,
+          "first": "2023-10-21",
+          "last": "2025-12-19"
+        }
+      ]
+    },
+    {
+      "lat": -34.1,
+      "lon": 116.0,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 2,
+          "first": "2025-09-22",
+          "last": "2025-12-28"
+        }
+      ]
+    },
+    {
+      "lat": -34.0,
+      "lon": 115.0,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2025-02-17",
+          "last": "2025-02-17"
+        }
+      ]
+    },
+    {
+      "lat": -34.0,
+      "lon": 115.7,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2025-11-22",
+          "last": "2025-11-22"
+        }
+      ]
+    },
+    {
+      "lat": -34.0,
+      "lon": 122.2,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2026-08-20",
+          "last": "2026-08-20"
+        }
+      ]
+    },
+    {
+      "lat": -33.9,
+      "lon": 115.7,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2025-11-22",
+          "last": "2025-11-22"
+        }
+      ]
+    },
+    {
+      "lat": -33.9,
+      "lon": 116.0,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 2,
+          "first": "2024-09-06",
+          "last": "2024-09-07"
+        }
+      ]
+    },
+    {
+      "lat": -33.9,
+      "lon": 116.2,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2023-01-02",
+          "last": "2023-01-02"
+        }
+      ]
+    },
+    {
+      "lat": -33.9,
+      "lon": 120.0,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2025-01-27",
+          "last": "2025-01-27"
+        }
+      ]
+    },
+    {
+      "lat": -33.8,
+      "lon": 115.0,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2024-11-16",
+          "last": "2024-11-16"
+        }
+      ]
+    },
+    {
+      "lat": -33.8,
+      "lon": 115.7,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2025-08-26",
+          "last": "2025-08-26"
+        }
+      ]
+    },
+    {
+      "lat": -33.8,
+      "lon": 121.9,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2025-12-17",
+          "last": "2025-12-17"
+        }
+      ]
+    },
+    {
+      "lat": -33.7,
+      "lon": 115.4,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 2,
+          "first": "2025-04-07",
+          "last": "2025-04-07"
+        }
+      ]
+    },
+    {
+      "lat": -33.7,
+      "lon": 116.0,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2025-09-20",
+          "last": "2025-09-20"
+        }
+      ]
+    },
+    {
+      "lat": -33.6,
+      "lon": 115.1,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 3,
+          "first": "2024-11-08",
+          "last": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "lat": -33.6,
+      "lon": 115.4,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 3,
+          "first": "2023-07-22",
+          "last": "2023-07-23"
+        }
+      ]
+    },
+    {
+      "lat": -33.6,
+      "lon": 119.9,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2024-09-07",
+          "last": "2024-09-07"
+        }
+      ]
+    },
+    {
+      "lat": -33.5,
+      "lon": 115.5,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2026-11-26",
+          "last": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "lat": -33.5,
+      "lon": 117.1,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2024-09-16",
+          "last": "2024-09-16"
+        }
+      ]
+    },
+    {
+      "lat": -33.5,
+      "lon": 119.1,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2023-10-21",
+          "last": "2023-10-21"
+        }
+      ]
+    },
+    {
+      "lat": -33.4,
+      "lon": 115.7,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 3,
+          "first": "2025-01-06",
+          "last": "2025-09-28"
+        }
+      ]
+    },
+    {
+      "lat": -33.4,
+      "lon": 116.0,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2026-06-21",
+          "last": "2026-06-21"
+        }
+      ]
+    },
+    {
+      "lat": -33.3,
+      "lon": 115.7,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 7,
+          "first": "2023-05-13",
+          "last": "2026-04-26"
+        }
+      ]
+    },
+    {
+      "lat": -33.2,
+      "lon": 115.7,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 9,
+          "first": "2023-05-13",
+          "last": "2026-02-01"
+        }
+      ]
+    },
+    {
+      "lat": -33.1,
+      "lon": 116.3,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2024-08-31",
+          "last": "2024-08-31"
+        }
+      ]
+    },
+    {
+      "lat": -33.1,
+      "lon": 118.2,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2023-10-16",
+          "last": "2023-10-16"
+        }
+      ]
+    },
+    {
+      "lat": -32.8,
+      "lon": 116.9,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 2,
+          "first": "2026-10-09",
+          "last": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "lat": -32.8,
+      "lon": 117.0,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 6,
+          "first": "2023-08-18",
+          "last": "2025-12-16"
+        }
+      ]
+    },
+    {
+      "lat": -32.7,
+      "lon": 119.1,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2024-09-09",
+          "last": "2024-09-09"
+        }
+      ]
+    },
+    {
+      "lat": -32.6,
+      "lon": 115.7,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 2,
+          "first": "2023-12-28",
+          "last": "2025-01-05"
+        }
+      ]
+    },
+    {
+      "lat": -32.6,
+      "lon": 116.4,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 2,
+          "first": "2024-08-26",
+          "last": "2025-09-10"
+        }
+      ]
+    },
+    {
+      "lat": -32.6,
+      "lon": 117.3,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2024-11-01",
+          "last": "2024-11-01"
+        }
+      ]
+    },
+    {
+      "lat": -32.4,
+      "lon": 116.0,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 2,
+          "first": "2025-01-03",
+          "last": "2025-01-03"
+        }
+      ]
+    },
+    {
+      "lat": -32.3,
+      "lon": 115.8,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2026-01-12",
+          "last": "2026-01-12"
+        }
+      ]
+    },
+    {
+      "lat": -32.3,
+      "lon": 116.0,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2026-11-08",
+          "last": "2026-11-08"
+        }
+      ]
+    },
+    {
+      "lat": -32.3,
+      "lon": 116.1,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2025-01-03",
+          "last": "2025-01-03"
+        }
+      ]
+    },
+    {
+      "lat": -32.1,
+      "lon": 115.9,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 2,
+          "first": "2025-11-04",
+          "last": "2025-11-27"
+        }
+      ]
+    },
+    {
+      "lat": -32.1,
+      "lon": 116.0,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 2,
+          "first": "2024-12-01",
+          "last": "2026-09-04"
+        }
+      ]
+    },
+    {
+      "lat": -32.0,
+      "lon": 115.9,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 9,
+          "first": "2024-02-07",
+          "last": "2026-03-19"
+        }
+      ]
+    },
+    {
+      "lat": -32.0,
+      "lon": 116.0,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 14,
+          "first": "2023-03-07",
+          "last": "2026-06-20"
+        }
+      ]
+    },
+    {
+      "lat": -32.0,
+      "lon": 116.1,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 5,
+          "first": "2024-07-19",
+          "last": "2025-11-13"
+        }
+      ]
+    },
+    {
+      "lat": -32.0,
+      "lon": 116.3,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2025-09-07",
+          "last": "2025-09-07"
+        }
+      ]
+    },
+    {
+      "lat": -31.9,
+      "lon": 115.8,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 10,
+          "first": "2026-07-04",
+          "last": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "lat": -31.9,
+      "lon": 116.1,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 5,
+          "first": "2024-03-27",
+          "last": "2026-11-21"
+        }
+      ]
+    },
+    {
+      "lat": -31.9,
+      "lon": 116.2,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2024-11-09",
+          "last": "2024-11-09"
+        }
+      ]
+    },
+    {
+      "lat": -31.8,
+      "lon": 115.8,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 5,
+          "first": "2025-05-15",
+          "last": "2026-08-13"
+        }
+      ]
+    },
+    {
+      "lat": -31.8,
+      "lon": 116.0,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2024-04-02",
+          "last": "2024-04-02"
+        }
+      ]
+    },
+    {
+      "lat": -31.7,
+      "lon": 115.7,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2026-09-20",
+          "last": "2026-09-20"
+        }
+      ]
+    },
+    {
+      "lat": -31.7,
+      "lon": 115.8,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 11,
+          "first": "2023-04-24",
+          "last": "2026-02-13"
+        }
+      ]
+    },
+    {
+      "lat": -31.7,
+      "lon": 123.2,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2026-11-03",
+          "last": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "lat": -31.5,
+      "lon": 115.7,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 7,
+          "first": "2024-06-30",
+          "last": "2026-10-04"
+        }
+      ]
+    },
+    {
+      "lat": -31.2,
+      "lon": 115.5,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2024-09-11",
+          "last": "2024-09-11"
+        }
+      ]
+    },
+    {
+      "lat": -30.6,
+      "lon": 115.2,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2024-09-13",
+          "last": "2024-09-13"
+        }
+      ]
+    },
+    {
+      "lat": -30.5,
+      "lon": 115.1,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 2,
+          "first": "2024-09-12",
+          "last": "2026-05-04"
+        }
+      ]
+    },
+    {
+      "lat": -30.2,
+      "lon": 115.2,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 4,
+          "first": "2023-10-13",
+          "last": "2026-10-04"
+        }
+      ]
+    },
+    {
+      "lat": -30.2,
+      "lon": 115.3,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 2,
+          "first": "2026-05-04",
+          "last": "2026-05-04"
+        }
+      ]
+    },
+    {
+      "lat": -30.1,
+      "lon": 115.1,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2026-10-04",
+          "last": "2026-10-04"
+        }
+      ]
+    },
+    {
+      "lat": -30.1,
+      "lon": 115.2,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 2,
+          "first": "2024-09-12",
+          "last": "2024-09-12"
+        }
+      ]
+    },
+    {
+      "lat": -29.4,
+      "lon": 116.6,
+      "observations": [
+        {
+          "species": "Osphranter rufus",
+          "count": 1,
+          "first": "2026-09-30",
+          "last": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "lat": -29.0,
+      "lon": 115.6,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 1,
+          "first": "2025-08-23",
+          "last": "2025-08-23"
+        }
+      ]
+    },
+    {
+      "lat": -27.7,
+      "lon": 114.2,
+      "observations": [
+        {
+          "species": "Macropus fuliginosus",
+          "count": 10,
+          "first": "2024-08-12",
+          "last": "2026-11-21"
+        }
+      ]
+    },
+    {
+      "lat": -27.6,
+      "lon": 114.2,
+      "observations": [
+        {
+          "species": "Osphranter rufus",
+          "count": 1,
+          "first": "2026-10-04",
+          "last": "2026-10-04"
+        }
+      ]
+    }
+  ]
+}

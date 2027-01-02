@@ -322,7 +322,7 @@ SEARCH ALL GUIDES
 
 想去西澳海邊走走？查[海邊看夕陽](https://www.aussiewhvcompass.com/sunset.html)的地點和時間。
 
-想問問其他背包客？到[澳打論壇](https://www.aussiewhvcompass.com/forum.html)提問或分享經驗。
+放假去走走？[西澳哪裡可能看到袋鼠](https://www.aussiewhvcompass.com/kangaroo.html)。想問問其他背包客？到[澳打論壇](https://www.aussiewhvcompass.com/forum.html)提問或分享經驗。
 
 ## 生活卡關？先處理眼前這一件
 

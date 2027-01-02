@@ -15,7 +15,7 @@
       "riskLevel": "general",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "b99a8db1c40096d81ab47f116a55e90f346d9ab8395beaae46e5461a6e5d45fc",
+      "markdownSha256": "d68d607de8bfb7a68b2b1c76165187ab5a6dec6e02c8998dc95449cfd6f98178",
       "sections": [
         {
           "title": "澳洲打工度假，你現在在哪一步？",
@@ -245,6 +245,7 @@
         "https://www.aussiewhvcompass.com/housing.html#options",
         "https://www.aussiewhvcompass.com/job-guides.html",
         "https://www.aussiewhvcompass.com/jobs.html",
+        "https://www.aussiewhvcompass.com/kangaroo.html",
         "https://www.aussiewhvcompass.com/lang/",
         "https://www.aussiewhvcompass.com/lang/en/visa/",
         "https://www.aussiewhvcompass.com/lang/en/visa/#choose",
@@ -1551,6 +1552,99 @@
       ]
     },
     {
+      "canonicalUrl": "https://www.aussiewhvcompass.com/kangaroo.html",
+      "markdownUrl": "https://www.aussiewhvcompass.com/ai/kangaroo.md",
+      "title": "西澳哪裡可能看到袋鼠？景點地圖與自駕安全",
+      "language": "zh-Hant",
+      "sourceContentLastModified": "2027-01-02",
+      "reviewedByDomainProfessional": false,
+      "riskLevel": "high",
+      "evidenceCardScope": "first-action-only",
+      "evidenceCardCheckedAt": "2027-01-02",
+      "markdownSha256": "4ed24426b5d17ecd3964f0be66808aa2ed6cafb4063c5135ed1e102b3abbff0a",
+      "sections": [
+        {
+          "title": "西澳哪裡可能看到袋鼠？",
+          "url": "https://www.aussiewhvcompass.com/kangaroo.html#main-content"
+        },
+        {
+          "title": "自駕必讀｜撞到袋鼠怎麼辦？",
+          "url": "https://www.aussiewhvcompass.com/kangaroo.html#road"
+        },
+        {
+          "title": "從 Perth 到 Bunbury，去哪裡散步？",
+          "url": "https://www.aussiewhvcompass.com/kangaroo.html#parks"
+        },
+        {
+          "title": "Yanchep National Park",
+          "url": "https://www.aussiewhvcompass.com/kangaroo.html#yanchep-national-park"
+        },
+        {
+          "title": "Duffy Terrace",
+          "url": "https://www.aussiewhvcompass.com/kangaroo.html#duffy-terrace"
+        },
+        {
+          "title": "Neerabup National Park",
+          "url": "https://www.aussiewhvcompass.com/kangaroo.html#neerabup-national-park"
+        },
+        {
+          "title": "John Forrest National Park",
+          "url": "https://www.aussiewhvcompass.com/kangaroo.html#john-forrest-national-park"
+        },
+        {
+          "title": "Serpentine Falls",
+          "url": "https://www.aussiewhvcompass.com/kangaroo.html#serpentine-falls"
+        },
+        {
+          "title": "Kalgulup Regional Park",
+          "url": "https://www.aussiewhvcompass.com/kangaroo.html#kalgulup-regional-park"
+        },
+        {
+          "title": "Wellington National Park",
+          "url": "https://www.aussiewhvcompass.com/kangaroo.html#wellington-national-park"
+        },
+        {
+          "title": "Nambung National Park",
+          "url": "https://www.aussiewhvcompass.com/kangaroo.html#nambung-national-park"
+        },
+        {
+          "title": "Lucky Bay",
+          "url": "https://www.aussiewhvcompass.com/kangaroo.html#lucky-bay"
+        },
+        {
+          "title": "西部灰袋鼠與紅袋鼠的歷史紀錄",
+          "url": "https://www.aussiewhvcompass.com/kangaroo.html#records"
+        }
+      ],
+      "sourceLinks": [
+        "https://alerts.dbca.wa.gov.au/",
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://creativecommons.org/publicdomain/zero/1.0/",
+        "https://exploreparks.dbca.wa.gov.au/caring-our-parks",
+        "https://exploreparks.dbca.wa.gov.au/get-inspired/park-feature-cape-le-grand-national-park",
+        "https://exploreparks.dbca.wa.gov.au/park/kalgulup-regional-park",
+        "https://exploreparks.dbca.wa.gov.au/park/neerabup-national-park",
+        "https://exploreparks.dbca.wa.gov.au/park/yanchep-national-park",
+        "https://exploreparks.dbca.wa.gov.au/site/duffy-terrace",
+        "https://exploreparks.dbca.wa.gov.au/site/serpentine-falls-main-picnic-area",
+        "https://exploreparks.dbca.wa.gov.au/sites/default/files/2021-10/john-forrest-national-park-visitor-guide.pdf#page=2",
+        "https://exploreparks.dbca.wa.gov.au/sites/default/files/2023-07/nambung-national-park-visitor-guide.pdf#page=3",
+        "https://exploreparks.dbca.wa.gov.au/trail/mount-lennard-mountain-bike-trail-circuit",
+        "https://moneysmart.gov.au/car-insurance/choosing-car-insurance",
+        "https://www.accc.gov.au/consumers/specific-products-and-activities/car-hire",
+        "https://www.aussiewhvcompass.com/data/kangaroo/credits.json",
+        "https://www.aussiewhvcompass.com/data/kangaroo/grid.json",
+        "https://www.aussiewhvcompass.com/kangaroo.html#parks",
+        "https://www.aussiewhvcompass.com/kangaroo.html#records",
+        "https://www.aussiewhvcompass.com/kangaroo.html#road",
+        "https://www.aussiewhvcompass.com/sunset.html",
+        "https://www.inaturalist.org/observations?place_id=6827",
+        "https://www.qld.gov.au/environment/plants-animals/animals/living-with/kangaroos",
+        "https://www.wa.gov.au/service/security/law-enforcement/report-traffic-crash",
+        "https://www.wa.gov.au/system/files/2021-11/RSC00007-GuidetoWA-ENGLISH.pdf#page=34"
+      ]
+    },
+    {
       "canonicalUrl": "https://www.aussiewhvcompass.com/market.html",
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/market.md",
       "title": "離澳出清 × 初登澳補給站",
@@ -1896,7 +1990,7 @@
       "riskLevel": "general",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "0059dcfa6e388f07cccdaef2d5901dc53271f7329be7789a478d44505931386e",
+      "markdownSha256": "17427cfeb9f0af29d2dbea8b76e28b0b15b1ee58f67529e7bc781be55b122a14",
       "sections": [
         {
           "title": "集簽透明地圖",
@@ -1949,6 +2043,7 @@
         "https://www.aussiewhvcompass.com/job-guide-picking.html",
         "https://www.aussiewhvcompass.com/jobs.html?category=farm",
         "https://www.aussiewhvcompass.com/jobs.html?category=hospitality",
+        "https://www.aussiewhvcompass.com/kangaroo.html",
         "https://www.aussiewhvcompass.com/map.html#open-job-portals",
         "https://www.aussiewhvcompass.com/map.html#tm-postcode-panel",
         "https://www.aussiewhvcompass.com/map.html#transparency-map",
@@ -4794,7 +4889,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "492ca636616aec5a08bf2dc61a1a8d2e5522c989d60f059dbad8d9fdec73c07c",
+      "markdownSha256": "ae6d70909a03e1bca33d7f2c12c5bf2098e1293bb5c3c4fd0cf5e216055b240a",
       "sections": [
         {
           "title": "西澳即時報",
@@ -4830,6 +4925,7 @@
         }
       ],
       "sourceLinks": [
+        "https://www.aussiewhvcompass.com/kangaroo.html",
         "https://www.aussiewhvcompass.com/starter-route.html#jobs",
         "https://www.aussiewhvcompass.com/sunset.html"
       ]

@@ -75,6 +75,8 @@ const expectPage = (query, page) => {
 expectHref("二簽要幾天", ["visa.html#second", "visa.html#counting"]);
 expectHref("退稅", ["leave.html#tax"]);
 ok(topHref("462").startsWith("lang/en/visa/"), "「462」第 1 名應為 lang/en/visa/…，實際 " + describe(search("462")));
+expectPage("袋鼠", "kangaroo.html");
+expectPage("WILDCARE", "kangaroo.html");
 expectPage("沒錢了", "cost.html");
 expectPage("英文很爛", "english.html");
 expectPage("英文履歷", "resume-builder.html");

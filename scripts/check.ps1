@@ -159,9 +159,9 @@ foreach ($p in $pages) {
     $links = ($nav -split '<a ').Count - 1
     $expectedNavLinks = 13
     if ($links -ne $expectedNavLinks) { Write-Output "FAIL [$p] nav 連結數=$links（應為 $expectedNavLinks；工具頁不進全站 nav，見 docs/SPEC.md §1.1）"; $errors++ }
-    if ($nav -match 'href="(?:bunbury|faq|processor-directory|harvest-calendar|resume-builder|simulator|market|communities|map|news|forum|sunset|starter-route|wa-live|jobs|job-guides|job-guide-[a-z-]+)\.html"') { Write-Output "FAIL [$p] 全站 nav 不得含 simulator.html、market.html、communities.html、map.html、news.html、forum.html、jobs.html 或工作圖鑑（工具／動態資訊頁不進 nav）"; $errors++ }
+    if ($nav -match 'href="(?:kangaroo|bunbury|faq|processor-directory|harvest-calendar|resume-builder|simulator|market|communities|map|news|forum|sunset|starter-route|wa-live|jobs|job-guides|job-guide-[a-z-]+)\.html"') { Write-Output "FAIL [$p] 全站 nav 不得含 simulator.html、market.html、communities.html、map.html、news.html、forum.html、jobs.html 或工作圖鑑（工具／動態資訊頁不進 nav）"; $errors++ }
   }
-  $offNavPages = @('bunbury.html', 'faq.html', 'processor-directory.html', 'harvest-calendar.html', 'resume-builder.html', 'visa-days.html', 'rules-2027.html', 'official-links.html', 'simulator.html', 'market.html', 'communities.html', 'map.html', 'news.html', 'forum.html', 'sunset.html', 'starter-route.html', 'wa-live.html', 'jobs.html', 'job-guides.html')
+  $offNavPages = @('kangaroo.html', 'bunbury.html', 'faq.html', 'processor-directory.html', 'harvest-calendar.html', 'resume-builder.html', 'visa-days.html', 'rules-2027.html', 'official-links.html', 'simulator.html', 'market.html', 'communities.html', 'map.html', 'news.html', 'forum.html', 'sunset.html', 'starter-route.html', 'wa-live.html', 'jobs.html', 'job-guides.html')
   if ($p -in $offNavPages -or $p -like 'job-guide-*.html') {
     if ([regex]::Matches($t, 'aria-current="page"').Count -ne 0) {
       Write-Output "FAIL [$p] 不在全站 nav 的工具頁不得標 aria-current=page"; $errors++
@@ -1607,6 +1607,8 @@ if (-not (Test-Path $searchBuilder) -or -not (Test-Path $searchIndex)) {
   Write-Output 'FAIL 缺站內搜尋 builder 或索引'
   $errors++
 } else {
+  & python (Join-Path $PSScriptRoot "test_kangaroo.py")
+  if ($LASTEXITCODE -ne 0) { Write-Output "FAIL kangaroo"; $errors++ }
   & python $searchBuilder --check
   if ($LASTEXITCODE -ne 0) { Write-Output 'FAIL 站內搜尋索引過期或覆蓋不足'; $errors++ }
   # P0-9 驗收 3：索引檔不得超過改版前 178,908 bytes 的 130%（build_search.py MAX_INDEX_BYTES 同值）
@@ -1986,7 +1988,7 @@ if (-not (Test-Path $contentStatusPath)) {
     if (@($contentStatus.fullEnglishGuides).Count -ne 7) { Write-Output "FAIL content-status.json 完整英文頁數=$(@($contentStatus.fullEnglishGuides).Count)（應為 7）"; $errors++ }
     if (@($contentStatus.quickStartLocales).Count -ne 37) { Write-Output "FAIL content-status.json Quick Start 語言數=$(@($contentStatus.quickStartLocales).Count)（應為 37）"; $errors++ }
     $checkedEvidence = @($contentStatus.primaryPages | Where-Object { $_.evidenceCardStatus -eq 'checked' })
-    if ($checkedEvidence.Count -ne 9 -or @($checkedEvidence | Where-Object { -not $_.evidenceCardCheckedAt -or $_.evidenceCardScope -ne 'first-action-only' }).Count -gt 0) { Write-Output 'FAIL content-status.json 已查核證據卡數量、日期或範圍錯誤'; $errors++ }
+    if ($checkedEvidence.Count -ne 10 -or @($checkedEvidence | Where-Object { -not $_.evidenceCardCheckedAt -or $_.evidenceCardScope -ne 'first-action-only' }).Count -gt 0) { Write-Output 'FAIL content-status.json 已查核證據卡數量、日期或範圍錯誤'; $errors++ }
     if (@($contentStatus.primaryPages | Where-Object { -not $_.pageReviewStatus }).Count -gt 0 -or @($contentStatus.fullEnglishGuides | Where-Object { $_.pageReviewStatus -ne 'editorial-draft-unreviewed-by-native-domain-professional' }).Count -gt 0) { Write-Output 'FAIL content-status.json 缺整頁 review 狀態或英文草稿誤稱完整'; $errors++ }
     if (-not $contentStatus.legacyFieldPolicy.Contains('retained for compatibility')) { Write-Output 'FAIL content-status.json 缺舊欄位相容界線'; $errors++ }
     if (@($contentStatus.primaryPages | Where-Object { $_.reviewedByDomainProfessional -eq $true }).Count -gt 0 -or @($contentStatus.fullEnglishGuides | Where-Object { $_.reviewedByDomainProfessional -eq $true }).Count -gt 0) { Write-Output 'FAIL content-status.json 不得假稱已有專業審校'; $errors++ }
