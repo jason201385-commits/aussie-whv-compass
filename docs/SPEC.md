@@ -23,7 +23,7 @@
 
 ## 1. 現況基線（＝驗收基線）
 
-### 1.1 頁面清單（根層 49 頁＋404）
+### 1.1 頁面清單（根層 51 頁＋404）
 
 | 檔案 | 旅程階段 | 內容 | 問題入口 | 證據卡 |
 |---|---|---|---|---|
@@ -74,6 +74,7 @@
 | `processor-directory.html` | 找工作 | 澳洲肉廠／加工廠名錄 | — | — |
 | `resume-builder.html` | 找工作 | 英文履歷與求職信產生器 | — | — |
 | `wa-live.html` | 西澳生活 | 417 職缺、學生簽證、政策與民意、九城天氣、活動及景點。由首頁入口卡進入，不進全站 nav | — | — |
+| `sunset.html` | 西澳生活 | 海邊看夕陽，13 個景點、珀斯時間日落試算、地圖與安全提醒，由首頁和西澳即時報進入 | — | — |
 | `news.html` | 全階段 | 四張人工核對的近期重要提醒、官方快查、近 90 天／今天／本週／本月的自動新聞；來源與生效日期分列、每則回鏈來源；不進全站 nav | — | — |
 | `pr.html` | 已在澳洲 | PR 路徑總覽 | 有 | 有 |
 | `about.html` | 回程與延續（旅程第 12 站） | 關於、資料分層、回報、私人需求單、自願找路測試、共編、合作治理、贊助、授權、免責 | — | — |
@@ -83,7 +84,7 @@
   housing → work → scam → pr（已在澳洲）→ leave → about（回程與延續）；`index`、`simulator`、`market` 不在線性順序內。
   上表「旅程階段」欄以此為準。
 - 每頁：toc（長頁為「完整內容與參考資料」）、來源標註、頁尾免責、回饋列。
-- 導覽：根層內容頁 `.nav-links` 統一 13 連結（why→free→visa→about）。`simulator.html`、`market.html`、`communities.html`、`map.html`、`jobs.html`、`starter-route.html`、`forum.html`、`wa-live.html`、`visa-days.html`、`rules-2027.html`、`official-links.html` 與 `news.html` 是工具／動態資訊頁，不進全站 nav、頁內不標 `aria-current`（`news.html` 從首頁入口卡與搜尋進入，`check.ps1` 強制）。
+- 導覽：根層內容頁 `.nav-links` 統一 13 連結（why→free→visa→about）。`simulator.html`、`market.html`、`communities.html`、`map.html`、`jobs.html`、`starter-route.html`、`forum.html`、`sunset.html`、`wa-live.html`、`visa-days.html`、`rules-2027.html`、`official-links.html` 與 `news.html` 是工具／動態資訊頁，不進全站 nav、頁內不標 `aria-current`（`news.html` 從首頁入口卡與搜尋進入，`check.ps1` 強制）。
 - 內容基準日 2026-08-28／29；換匯段落 2026-09-01 查核。
 
 手機導覽加固（P1-30）：站名與 AI 入口在第一列，語言與搜尋在第二列；主題仍維持單列橫向捲動。JavaScript 增強提供 44px 左右按鈕、首尾停用與依剩餘內容切換的邊緣遮罩，當前頁置中；桌機隱藏按鈕，無 JavaScript 保留原始主題連結。瀏覽器回放檢查站名完整、無全頁水平溢位、按鈕與 Tab 可到最後一個主題。
