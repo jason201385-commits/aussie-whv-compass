@@ -146,7 +146,7 @@ LEVEL 3
 
 - 恢復、修正或永久移除都在公開登錄表留下日期、理由與狀態；付款方不能要求刪除必要的負面資訊。
 
-[查看第三方關係登錄表（JSON）](https://www.aussiewhvcompass.com/third-party-register.json?v=20270102-01) [公開回報錯誤或疑慮](https://github.com/jason201385-commits/aussie-whv-compass/issues/new?template=report.yml) [含敏感資料時改用私人聯絡](https://www.aussiewhvcompass.com/about.html#private-contact)
+[查看第三方關係登錄表（JSON）](https://www.aussiewhvcompass.com/third-party-register.json?v=20270102-02) [公開回報錯誤或疑慮](https://github.com/jason201385-commits/aussie-whv-compass/issues/new?template=report.yml) [含敏感資料時改用私人聯絡](https://www.aussiewhvcompass.com/about.html#private-contact)
 
 ## 留下感謝與肯定
 
@@ -186,13 +186,13 @@ LEVEL 3
 
 [Section permalink](https://www.aussiewhvcompass.com/about.html#analytics)
 
+全站使用 Cloudflare Web Analytics 統計造訪次數。下方設定只適用於 Google Analytics 4（GA4），目前尚未啟用 GA4。
+
 正在確認網站統計設定。
 
-本站採用**先同意、才載入**的 Google Analytics 4 架構。未同意時不會載入 Google tag；選擇「不要載入」後，後續頁面也不會載入。你的選擇只存在這個瀏覽器。
+未來啟用 GA4 後，只有你同意才會載入 Google tag。選擇保存在此瀏覽器，可從頁尾「網站統計設定」撤回。撤回只停止後續量測。
 
-允許後，Google Analytics 可能收到瀏覽頁面、裝置／瀏覽器資訊、概略地區與基本互動。本站不設定 User-ID、不做廣告個人化，也不傳送需求單、Email 內容、自我釐清答案、清單內容或站內搜尋字詞。站內搜尋只記錄結果數與第一個結果所屬頁面。
-
-GA4 啟用後，你可以從每頁頁尾的「網站統計設定」改變選擇。撤回只能停止之後的載入與量測，無法收回先前已送出的統計資料。Google 如何處理資料請看[Google Analytics 資料保護說明](https://support.google.com/analytics/answer/6004245?hl=zh-Hant)。
+GA4 可能收到瀏覽頁面、裝置、瀏覽器、概略地區與基本互動。本站不設定 User-ID、不做廣告個人化，也不傳送需求單、Email 內容、自我釐清答案或清單內容。站內搜尋只回報結果數與首筆結果所屬頁面，不含搜尋字詞。詳見[Google Analytics 資料保護說明](https://support.google.com/analytics/answer/6004245?hl=zh-Hant)。
 
 自願做一個 30 秒匿名找路測試
 

@@ -22,6 +22,12 @@ assert.ok(fs.existsSync(geoPath), "missing assets/au-states.geojson");
 const geo = JSON.parse(fs.readFileSync(geoPath, "utf8"));
 const geoCodes = geo.features.map((f) => f.properties && f.properties.STATE_CODE).sort();
 assert.deepEqual(geoCodes, ["ACT", "NSW", "NT", "QLD", "SA", "TAS", "VIC", "WA"]);
+for (const { properties, geometry } of geo.features) {
+  assert.equal(properties.STATE_ABBR, properties.STATE_CODE);
+  assert.ok(properties.STATE_NAME);
+  assert.ok(["Polygon", "MultiPolygon"].includes(geometry.type));
+}
+assert.match(geo.attribution, /Australian Bureau of Statistics.*ASGS.*2021.*CC BY 4\.0/);
 assert.match(mapHtml, /id="job-router-form"/);
 assert.match(mapHtml, /id="job-router-results"/);
 assert.match(mapHtml, /aria-live="polite"/);

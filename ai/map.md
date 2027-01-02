@@ -44,7 +44,7 @@
 
 **澳洲地圖**可縮放・點州／橘色樞紐看管道・OSM 底圖
 
-州界示意圖改編自 [rowanhogan/australian-states](https://github.com/rowanhogan/australian-states)，上游未明示授權，僅供參考。[資料來源與建議替換方案](https://www.aussiewhvcompass.com/assets/GEOJSON_SOURCE.txt)
+州與領地界線來源為 Australian Bureau of Statistics（ABS）[ASGS Edition 3（2021）](https://www.arcgis.com/home/item.html?id=fb69aff41552468fad9116e6ee899e1f)，依 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授權。[界線經簡化](https://www.aussiewhvcompass.com/assets/GEOJSON_SOURCE.txt)，僅供顯示，不具法律效力。
 
   或用選單選州／領地
 

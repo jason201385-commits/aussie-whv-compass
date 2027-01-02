@@ -154,7 +154,7 @@ Workers AI 不需要第三方模型 key，仍受 Cloudflare 帳戶權限、模�
 - 文字內容：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hant)
 - 程式碼：MIT
 
-地圖例外：`assets/au-states.geojson` 依專案紀錄改編自 [rowanhogan/australian-states](https://github.com/rowanhogan/australian-states)。上游未明示授權，不適用本站授權，也無法確認為 CC BY 4.0。建議維護者改用 [ABS ASGS 州與領地界線](https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-4-july-2026-june-2031/access-and-downloads/digital-boundary-files)（CC BY 4.0），轉檔、標示來源並測試後再替換。詳見[來源紀錄](assets/GEOJSON_SOURCE.txt)。
+地圖 `assets/au-states.geojson` 使用 Australian Bureau of Statistics（ABS）的 [ASGS Edition 3 州與領地界線（2021）](https://www.arcgis.com/home/item.html?id=fb69aff41552468fad9116e6ee899e1f)，依 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授權。界線經簡化，僅供顯示，不具法律效力。詳見[來源與處理紀錄](assets/GEOJSON_SOURCE.txt)。
 
 ## 免責聲明
 

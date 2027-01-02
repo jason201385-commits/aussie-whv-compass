@@ -6,12 +6,12 @@
   "datasets": [
     {
       "name": "assets/au-states.geojson",
-      "attribution": "rowanhogan/australian-states, simplified state boundaries with STATE_ABBR",
-      "source": "https://github.com/rowanhogan/australian-states/blob/5526d2a0f479be4847f220c7dcb2ec5a48d5aff0/states.geojson",
-      "license": null,
-      "licenseStatus": "Unlicensed upstream. Recommend replacement with ABS ASGS States and Territories (CC BY 4.0).",
+      "attribution": "Source: Australian Bureau of Statistics, Australian Statistical Geography Standard (ASGS) Edition 3, State and Territory boundaries 2021, CC BY 4.0. Simplified for display; not a legal boundary.",
+      "source": "https://www.arcgis.com/home/item.html?id=fb69aff41552468fad9116e6ee899e1f",
+      "license": "CC BY 4.0",
       "licenseNotice": "https://www.aussiewhvcompass.com/assets/GEOJSON_SOURCE.txt",
-      "placement": "https://www.aussiewhvcompass.com/map.html"
+      "placement": "https://www.aussiewhvcompass.com/map.html",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
       "name": "GeoNames AU postal codes",

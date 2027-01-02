@@ -1,11 +1,11 @@
 {
   "about.html": {
     "lastModified": "2027-01-02",
-    "sha256": "1ce959da5282e3345aa3890948785e4a39218234484c29030c7bb1c8f9d2b776"
+    "sha256": "f447ed30138973c9b54fa50fa0774a238974e64fe5330d25a7a20557a0716620"
   },
   "communities.html": {
     "lastModified": "2027-01-02",
-    "sha256": "819b0be64d16659807d31d45be7646e381eee5a5555f038b1c3d963eada52691"
+    "sha256": "29e9af8f3b43d4f2fcfd52a122ba3f3f99c264bb9f2f6da8ce8059549cbb10ce"
   },
   "cost.html": {
     "lastModified": "2026-10-09",
@@ -29,7 +29,7 @@
   },
   "index.html": {
     "lastModified": "2027-01-02",
-    "sha256": "0562037869cec4c62bf62608a862e61fa359775cc235dd1c55ca3e520ff61c23"
+    "sha256": "6da3a0f455c96cf9c1fb8fe4219a5d47b4500e7771ce1b03ef4705280d2e2a49"
   },
   "job-guide-au-pair.html": {
     "lastModified": "2027-01-02",
@@ -261,11 +261,11 @@
   },
   "map.html": {
     "lastModified": "2027-01-02",
-    "sha256": "5d8350b657fed276196f0e7d11e596916a757d9c0e07d24c83959d84f690fa05"
+    "sha256": "471b768c7b7a58160c3ae35ac4b5c3a47a9831480fd4398aee99351054b9fc56"
   },
   "market.html": {
     "lastModified": "2027-01-02",
-    "sha256": "9aa14c51f021d6354e943e768bb9808e98b901504372196ebf10d9dc431e53a8"
+    "sha256": "d33065f69a344416d3cd6418e7de83fa6b4e0e58bac0f5d8db962dd3001a0a0a"
   },
   "news.html": {
     "lastModified": "2026-12-01",
@@ -297,15 +297,15 @@
   },
   "visa-days.html": {
     "lastModified": "2027-01-02",
-    "sha256": "e5451ae97399ed0f34352cfcdbd09a4a669034d5e901d19f280d84f69c54eca9"
+    "sha256": "6a9d1734bf85618ac811ffd4da5353cc33a5988237537487cc1267462f589543"
   },
   "visa.html": {
     "lastModified": "2027-01-02",
     "sha256": "86aa8a6cd9aa5a5e16f57f443ccfab814b514f9bb76ffe75b87b9a129f60cb46"
   },
   "why.html": {
-    "lastModified": "2026-08-31",
-    "sha256": "a70d88620ce647f77f403c8540986b210a8c5a966e6acd21384ea7fdd13d14fd"
+    "lastModified": "2027-01-02",
+    "sha256": "6951300b68e15aa2f36bf397325a39f41bff922ac7a3281ce59bff1ac12cc043"
   },
   "work.html": {
     "lastModified": "2027-01-02",

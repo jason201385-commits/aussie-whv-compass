@@ -1,5 +1,5 @@
 /* 澳打指南針 — 集簽透明地圖（Leaflet 真地圖 + 官方郵遞區號圖層）
- * GeoJSON: assets/au-states.geojson（australian-states / rowanhogan，另加 STATE_ABBR）
+ * GeoJSON: assets/au-states.geojson（ABS ASGS Edition 3, STE 2021，CC BY 4.0，簡化供顯示）
  * 不蒐集雇主名單、不複製第三方商業資料庫。
  */
 (function () {
@@ -34,7 +34,7 @@
   var channelData = null;
   var hubLayer = null;
   var selectedHubId = null;
-  var CACHE_V = "20270102-01";
+  var CACHE_V = "20270102-02";
 
   var STATE_CODES = ["NSW", "VIC", "QLD", "WA", "SA", "TAS", "NT", "ACT", "NORFOLK"];
 

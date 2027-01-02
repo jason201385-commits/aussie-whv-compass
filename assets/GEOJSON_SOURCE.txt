@@ -1,16 +1,19 @@
 assets/au-states.geojson
-Source credited by this project: rowanhogan/australian-states, states.geojson
-https://github.com/rowanhogan/australian-states/blob/5526d2a0f479be4847f220c7dcb2ec5a48d5aff0/states.geojson
-Local adaptation: simplified geometry and STATE_ABBR for display. Not a legal boundary.
+Source: Australian Bureau of Statistics, Australian Statistical Geography Standard (ASGS) Edition 3, State and Territory boundaries 2021, CC BY 4.0. Simplified for display; not a legal boundary.
+https://creativecommons.org/licenses/by/4.0/
 
-Unlicensed upstream (checked 2027-01-02). GitHub reports license: null.
-No explicit licence in the README, repository files or three-commit history.
-The exact import revision and underlying data rights are unverified.
-Do not apply the site's licence or assume CC BY 4.0 for this file.
+ABS ASGS Ed3 STE 2021 Index of Household Advantage and Disadvantage 2021
+Publisher: abs_aus_digitalatlas (Australian Bureau of Statistics)
+Item and licence: https://www.arcgis.com/home/item.html?id=fb69aff41552468fad9116e6ee899e1f
+Layer: https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/STE_IHAD_2021/FeatureServer/0
 
-Owner action recommended: replace with ABS ASGS States and Territories
-(CC BY 4.0, check release-specific exceptions and credit ABS). Convert and
-simplify the official boundaries, map the eight state/territory abbreviations
-and run the map regressions before replacing this file.
-https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-4-july-2026-june-2031/access-and-downloads/digital-boundary-files
-https://www.abs.gov.au/participate-survey/privacy-and-security-abs/abs-conditions-use-and-copyright
+Adaptation from full-resolution GeoJSON (EPSG:4326)
+- Kept STE codes 1–8 (NSW, VIC, QLD, SA, WA, TAS, NT, ACT). Excluded
+  Other Territories (9) and Outside Australia (Z). No IHAD values used.
+- Mapped state_name_2021 to STATE_NAME and used the abbreviations for
+  both STATE_CODE and STATE_ABBR.
+- Used Mapshaper 0.8.41 to filter islands below 50 km² and simplify shared
+  boundaries with weighted Visvalingam (interval 2.4 km, keep-shapes).
+  Retained 0.5 km detail around Darwin Harbour. Rounded to 0.001 degrees.
+- Used Shapely to repair polygon rings (including the ACT hole in NSW),
+  orient them and check validity and shared boundaries.

@@ -15,7 +15,7 @@
       "riskLevel": "general",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "532d55a07c4a899a0fbc81b8a19c683725c4553bae67987cb2719138cc502f15",
+      "markdownSha256": "3372172a452d240b94d76cb908ac4ee376b3b1076dc3d1208c1e7cbf8b322281",
       "sections": [
         {
           "title": "澳洲打工度假，你現在在哪一步？",
@@ -270,7 +270,7 @@
         "https://www.aussiewhvcompass.com/scam.html#help",
         "https://www.aussiewhvcompass.com/scam.html#quiz",
         "https://www.aussiewhvcompass.com/simulator.html",
-        "https://www.aussiewhvcompass.com/third-party-register.json?v=20270102-01",
+        "https://www.aussiewhvcompass.com/third-party-register.json?v=20270102-02",
         "https://www.aussiewhvcompass.com/visa-days.html",
         "https://www.aussiewhvcompass.com/visa.html",
         "https://www.aussiewhvcompass.com/visa.html#apply",
@@ -304,12 +304,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/why.md",
       "title": "自我釐清：我為什麼要去打工度假？",
       "language": "zh-Hant",
-      "sourceContentLastModified": "2026-08-31",
+      "sourceContentLastModified": "2027-01-02",
       "reviewedByDomainProfessional": false,
       "riskLevel": "medium",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "42f038d401e53076741a6ade09ab06eb407c9ea3dd738a3fae3d32667aa12d94",
+      "markdownSha256": "768bf5a8fad996439a54d2ceeab4b86eb78d3e844b4c03e021d463e63f2dd6b8",
       "sections": [
         {
           "title": "出發前，先想清楚為什麼",
@@ -357,6 +357,7 @@
         "https://doi.org/10.1023/A:1009009018235",
         "https://doi.org/10.9707/2307-0919.1116",
         "https://selfdeterminationtheory.org/the-theory/",
+        "https://www.aussiewhvcompass.com/about.html#analytics",
         "https://www.aussiewhvcompass.com/cost.html",
         "https://www.aussiewhvcompass.com/english.html",
         "https://www.aussiewhvcompass.com/health.html#mental",
@@ -509,7 +510,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "689abea2deece9cae470ccb7ceb3f12f7e24544c6fe3ee9430390599a12741fe",
+      "markdownSha256": "53d5e1d163709854a22037e258d5c720c7e31bf18275561ff96138318ffb8c08",
       "sections": [
         {
           "title": "集簽天數計算器",
@@ -533,6 +534,7 @@
         "https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms",
         "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417",
         "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462",
+        "https://www.aussiewhvcompass.com/about.html#analytics",
         "https://www.aussiewhvcompass.com/map.html#tm-postcode-panel",
         "https://www.aussiewhvcompass.com/official-links.html",
         "https://www.aussiewhvcompass.com/rules-2027.html",
@@ -1179,7 +1181,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "first-action-only",
       "evidenceCardCheckedAt": "2026-09-01",
-      "markdownSha256": "64df60f8f08eae6d7e4c485b07aab75405e45d629018ac7c58a56b2486b18561",
+      "markdownSha256": "314f61e996c8b17623755041fad2629e9876bb2bb78da3e0b77becc0eac8d547",
       "sections": [
         {
           "title": "離澳出清 × 初登澳補給站",
@@ -1249,7 +1251,7 @@
         "https://www.aussiewhvcompass.com/market.html#rights",
         "https://www.aussiewhvcompass.com/market.html#safety",
         "https://www.aussiewhvcompass.com/scam.html#help",
-        "https://www.aussiewhvcompass.com/third-party-register.json?v=20270102-01",
+        "https://www.aussiewhvcompass.com/third-party-register.json?v=20270102-02",
         "https://www.ebay.com.au/sch/i.html?_nkw=working+holiday",
         "https://www.facebook.com/help/123884166448529/",
         "https://www.facebook.com/marketplace/search/?query=working%20holiday",
@@ -1487,7 +1489,7 @@
       "riskLevel": "general",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "da966d77059161cd4e8ce492958aedf135edc07ab11063c22c6950163ea2c08a",
+      "markdownSha256": "e034bda7ccd25551555c935e2ad5402c876f5e0751a1a0237b065cdd31f070d9",
       "sections": [
         {
           "title": "集簽透明地圖",
@@ -1527,11 +1529,12 @@
         }
       ],
       "sourceLinks": [
-        "https://github.com/rowanhogan/australian-states",
+        "https://creativecommons.org/licenses/by/4.0/",
         "https://horticulture.fairwork.gov.au/working-the-harvest-trail",
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/specified-work",
         "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417",
         "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462",
+        "https://www.arcgis.com/home/item.html?id=fb69aff41552468fad9116e6ee899e1f",
         "https://www.aussiewhvcompass.com/assets/GEOJSON_SOURCE.txt",
         "https://www.aussiewhvcompass.com/cost.html",
         "https://www.aussiewhvcompass.com/map.html#open-job-portals",
@@ -3851,7 +3854,7 @@
       "riskLevel": "general",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "9cb2ca4fd23b127d182cdf95409fb4666a3832c2a54bc9364c77c01747f4949d",
+      "markdownSha256": "d25b4bcfdbab8ea10dc1b25eed569d921d7cdeec66ef8aa08cf8fdd25138c5e4",
       "sections": [
         {
           "title": "各地社團目錄",
@@ -3936,7 +3939,7 @@
       ],
       "sourceLinks": [
         "https://github.com/jason201385-commits/aussie-whv-compass/issues/new?template=community.yml",
-        "https://www.aussiewhvcompass.com/community-directory.json?v=20270102-01",
+        "https://www.aussiewhvcompass.com/community-directory.json?v=20270102-02",
         "https://www.aussiewhvcompass.com/index.html#perth-community",
         "https://www.aussiewhvcompass.com/index.html#support-hub",
         "https://www.aussiewhvcompass.com/scam.html#help",
@@ -4052,7 +4055,7 @@
       "riskLevel": "general",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "c2cb52f22312a81f52412ea0930dd9e0a41411b5aff87f6d514e449fe6113b0d",
+      "markdownSha256": "594c17331cde6e4a5d90778209a5d5993eb2f94c0a73858105db5095bf1860a3",
       "sections": [
         {
           "title": "關於本站",
@@ -4178,7 +4181,7 @@
         "https://www.aussiewhvcompass.com/about.html#private-contact",
         "https://www.aussiewhvcompass.com/free.html",
         "https://www.aussiewhvcompass.com/free.html#rules",
-        "https://www.aussiewhvcompass.com/third-party-register.json?v=20270102-01",
+        "https://www.aussiewhvcompass.com/third-party-register.json?v=20270102-02",
         "https://www.fairwork.gov.au/",
         "https://www.mara.gov.au/"
       ]
