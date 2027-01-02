@@ -144,10 +144,22 @@ class PublishedFiles(unittest.TestCase):
             self.assertIn(d['markdownUrl'],llms)
         self.assertIn(ORIGIN+'/llms-full.txt',llms);self.assertIn(ORIGIN+'/ai-index.json',llms)
 
+    def test_page_digest_ignores_template_changes(self):
+        source = sample("one")
+        self.assertEqual(seo.main_digest(source), seo.main_digest(source.replace("not body", "new template")))
+        self.assertNotEqual(seo.main_digest(source), seo.main_digest(sample("two")))
+
     def test_sitemap_and_manifest_modification_dates_agree(self):
         root=ET.fromstring((ROOT/'sitemap.xml').read_text())
         ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}
         entries={r.find('s:loc',ns).text:r.find('s:lastmod',ns).text for r in root.findall('s:url',ns)}
+        self.assertEqual(set(entries), set(seo.sitemap_pages()))
+        for url, page in seo.sitemap_pages().items():
+            self.assertEqual(entries[url], seo.PAGE_METADATA[page]["lastModified"])
+            source = (ROOT / page).read_text()
+            self.assertEqual(seo.main_digest(source), seo.PAGE_METADATA[page]["sha256"])
+            if page in seo.PAGES or url in seo.FULL_TRANSLATION_URLS:
+                self.assertIn(f'"dateModified": "{entries[url]}"', source)
         for d in self.docs:self.assertEqual(entries[d['canonicalUrl']],d['sourceContentLastModified'])
 
     def test_robots_preserves_private_routes_for_named_and_fallback_bots(self):

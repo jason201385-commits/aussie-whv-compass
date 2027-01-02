@@ -199,7 +199,7 @@ async function timedFetch<T>(
       signal: controller.signal,
       headers: {
         Accept: accept,
-        "User-Agent": "AussieWHVCompass-NewsBot/1.0 (+https://www.aussiewhvcompass.com/about.html)",
+        "User-Agent": "AussieWHVCompass/1.0",
       },
     });
     if (controller.signal.aborted) {

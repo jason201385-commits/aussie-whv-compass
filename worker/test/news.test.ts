@@ -161,7 +161,11 @@ describe("verified official news", () => {
 
   it("stores only records that pass both feed and source-page checks", async () => {
     const results = await syncOfficialNews(env.DB, {
-      newsFetch: successfulNewsFetch,
+      newsFetch: (input, init) => {
+        // Both feed and article requests need the short product identifier.
+        expect(new Headers(init?.headers).get("User-Agent")).toBe("AussieWHVCompass/1.0");
+        return successfulNewsFetch(input, init);
+      },
       now: () => fixedNow,
     });
 

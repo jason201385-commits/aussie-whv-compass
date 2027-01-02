@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01",
+  "generatedAt": "2027-01-02",
   "canonicalOrigin": "https://www.aussiewhvcompass.com",
   "siteEditorialStatus": "independent-open-source-community-guide",
   "isOfficialGovernmentService": false,
@@ -46,7 +46,7 @@
       "evidenceCardCheckedAt": null,
       "evidenceStatus": "not-applicable",
       "evidenceCheckedAt": null,
-      "lastModified": "2026-11-28"
+      "lastModified": "2027-01-02"
     },
     {
       "url": "https://www.aussiewhvcompass.com/why.html",
@@ -62,7 +62,7 @@
       "evidenceCardCheckedAt": null,
       "evidenceStatus": "not-applicable",
       "evidenceCheckedAt": null,
-      "lastModified": "2026-10-11"
+      "lastModified": "2026-08-31"
     },
     {
       "url": "https://www.aussiewhvcompass.com/visa.html",
@@ -78,7 +78,7 @@
       "evidenceCardCheckedAt": "2026-08-30",
       "evidenceStatus": "checked",
       "evidenceCheckedAt": "2026-08-30",
-      "lastModified": "2026-11-28"
+      "lastModified": "2026-12-01"
     },
     {
       "url": "https://www.aussiewhvcompass.com/prep.html",
@@ -94,7 +94,7 @@
       "evidenceCardCheckedAt": null,
       "evidenceStatus": "not-applicable",
       "evidenceCheckedAt": null,
-      "lastModified": "2026-10-11"
+      "lastModified": "2026-10-09"
     },
     {
       "url": "https://www.aussiewhvcompass.com/simulator.html",
@@ -110,7 +110,7 @@
       "evidenceCardCheckedAt": null,
       "evidenceStatus": "not-applicable",
       "evidenceCheckedAt": null,
-      "lastModified": "2026-10-11"
+      "lastModified": "2026-09-12"
     },
     {
       "url": "https://www.aussiewhvcompass.com/cost.html",
@@ -126,7 +126,7 @@
       "evidenceCardCheckedAt": "2026-08-30",
       "evidenceStatus": "checked",
       "evidenceCheckedAt": "2026-08-30",
-      "lastModified": "2026-10-11"
+      "lastModified": "2026-10-09"
     },
     {
       "url": "https://www.aussiewhvcompass.com/housing.html",
@@ -142,7 +142,7 @@
       "evidenceCardCheckedAt": "2026-08-30",
       "evidenceStatus": "checked",
       "evidenceCheckedAt": "2026-08-30",
-      "lastModified": "2026-10-11"
+      "lastModified": "2026-10-09"
     },
     {
       "url": "https://www.aussiewhvcompass.com/market.html",
@@ -174,7 +174,7 @@
       "evidenceCardCheckedAt": null,
       "evidenceStatus": "not-applicable",
       "evidenceCheckedAt": null,
-      "lastModified": "2026-10-11"
+      "lastModified": "2026-10-09"
     },
     {
       "url": "https://www.aussiewhvcompass.com/work.html",
@@ -190,7 +190,7 @@
       "evidenceCardCheckedAt": "2026-08-30",
       "evidenceStatus": "checked",
       "evidenceCheckedAt": "2026-08-30",
-      "lastModified": "2026-10-11"
+      "lastModified": "2027-01-02"
     },
     {
       "url": "https://www.aussiewhvcompass.com/map.html",
@@ -206,7 +206,7 @@
       "evidenceCardCheckedAt": null,
       "evidenceStatus": "not-applicable",
       "evidenceCheckedAt": null,
-      "lastModified": "2026-10-11"
+      "lastModified": "2027-01-02"
     },
     {
       "url": "https://www.aussiewhvcompass.com/jobs.html",
@@ -222,7 +222,7 @@
       "evidenceCardCheckedAt": null,
       "evidenceStatus": "pending-rollout",
       "evidenceCheckedAt": null,
-      "lastModified": "2027-01-01"
+      "lastModified": "2027-01-02"
     },
     {
       "url": "https://www.aussiewhvcompass.com/scam.html",
@@ -238,7 +238,7 @@
       "evidenceCardCheckedAt": "2026-08-30",
       "evidenceStatus": "checked",
       "evidenceCheckedAt": "2026-08-30",
-      "lastModified": "2026-10-11"
+      "lastModified": "2026-09-03"
     },
     {
       "url": "https://www.aussiewhvcompass.com/english.html",
@@ -254,7 +254,7 @@
       "evidenceCardCheckedAt": null,
       "evidenceStatus": "not-applicable",
       "evidenceCheckedAt": null,
-      "lastModified": "2026-10-11"
+      "lastModified": "2026-09-04"
     },
     {
       "url": "https://www.aussiewhvcompass.com/health.html",
@@ -270,7 +270,7 @@
       "evidenceCardCheckedAt": "2026-08-30",
       "evidenceStatus": "checked",
       "evidenceCheckedAt": "2026-08-30",
-      "lastModified": "2026-10-11"
+      "lastModified": "2026-08-31"
     },
     {
       "url": "https://www.aussiewhvcompass.com/leave.html",
@@ -286,7 +286,7 @@
       "evidenceCardCheckedAt": "2026-08-30",
       "evidenceStatus": "checked",
       "evidenceCheckedAt": "2026-08-30",
-      "lastModified": "2026-10-11"
+      "lastModified": "2026-10-09"
     },
     {
       "url": "https://www.aussiewhvcompass.com/pr.html",
@@ -302,7 +302,7 @@
       "evidenceCardCheckedAt": "2026-08-30",
       "evidenceStatus": "checked",
       "evidenceCheckedAt": "2026-08-30",
-      "lastModified": "2026-10-11"
+      "lastModified": "2026-08-31"
     },
     {
       "url": "https://www.aussiewhvcompass.com/communities.html",
@@ -334,7 +334,7 @@
       "evidenceCardCheckedAt": null,
       "evidenceStatus": "not-applicable",
       "evidenceCheckedAt": null,
-      "lastModified": "2026-11-28"
+      "lastModified": "2026-12-01"
     },
     {
       "url": "https://www.aussiewhvcompass.com/about.html",
@@ -368,7 +368,7 @@
       "evidenceCardCheckedAt": null,
       "evidenceStatus": "pending-rollout",
       "evidenceCheckedAt": null,
-      "lastModified": "2026-11-28"
+      "lastModified": "2026-12-01"
     },
     {
       "url": "https://www.aussiewhvcompass.com/lang/en/prep/",
@@ -384,7 +384,7 @@
       "evidenceCardCheckedAt": null,
       "evidenceStatus": "not-applicable",
       "evidenceCheckedAt": null,
-      "lastModified": "2026-10-11"
+      "lastModified": "2026-09-04"
     },
     {
       "url": "https://www.aussiewhvcompass.com/lang/en/cost/",
@@ -400,7 +400,7 @@
       "evidenceCardCheckedAt": null,
       "evidenceStatus": "pending-rollout",
       "evidenceCheckedAt": null,
-      "lastModified": "2026-10-11"
+      "lastModified": "2026-09-05"
     },
     {
       "url": "https://www.aussiewhvcompass.com/lang/en/housing/",
@@ -416,7 +416,7 @@
       "evidenceCardCheckedAt": null,
       "evidenceStatus": "pending-rollout",
       "evidenceCheckedAt": null,
-      "lastModified": "2026-10-11"
+      "lastModified": "2026-10-09"
     },
     {
       "url": "https://www.aussiewhvcompass.com/lang/en/work/",
@@ -432,7 +432,7 @@
       "evidenceCardCheckedAt": null,
       "evidenceStatus": "pending-rollout",
       "evidenceCheckedAt": null,
-      "lastModified": "2026-10-11"
+      "lastModified": "2026-08-30"
     },
     {
       "url": "https://www.aussiewhvcompass.com/lang/en/scam/",
@@ -448,7 +448,7 @@
       "evidenceCardCheckedAt": null,
       "evidenceStatus": "pending-rollout",
       "evidenceCheckedAt": null,
-      "lastModified": "2026-10-11"
+      "lastModified": "2026-08-30"
     },
     {
       "url": "https://www.aussiewhvcompass.com/lang/en/health/",
@@ -464,7 +464,7 @@
       "evidenceCardCheckedAt": null,
       "evidenceStatus": "pending-rollout",
       "evidenceCheckedAt": null,
-      "lastModified": "2026-10-11"
+      "lastModified": "2026-08-30"
     }
   ],
   "quickStartCoverageVersion": "2026-08-29",
