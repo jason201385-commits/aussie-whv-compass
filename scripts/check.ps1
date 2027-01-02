@@ -1609,6 +1609,8 @@ if (-not (Test-Path $searchBuilder) -or -not (Test-Path $searchIndex)) {
 } else {
   & python (Join-Path $PSScriptRoot "test_kangaroo.py")
   if ($LASTEXITCODE -ne 0) { Write-Output "FAIL kangaroo"; $errors++ }
+  & python (Join-Path $PSScriptRoot "test_jobs_daily.py")
+  if ($LASTEXITCODE -ne 0) { Write-Output "FAIL daily jobs"; $errors++ }
   & python $searchBuilder --check
   if ($LASTEXITCODE -ne 0) { Write-Output 'FAIL 站內搜尋索引過期或覆蓋不足'; $errors++ }
   # P0-9 驗收 3：索引檔不得超過改版前 178,908 bytes 的 130%（build_search.py MAX_INDEX_BYTES 同值）

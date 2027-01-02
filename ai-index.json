@@ -2072,16 +2072,26 @@
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "ce3209a990e782401d04f234cb2d9b3cc060cb8ef784d6e2ca0a96e23b62ab88",
+      "markdownSha256": "e6979c12724f57333957e2961d51748e61bb8df7d29f72facbf5550f9c11e5eb",
       "sections": [
         {
           "title": "澳洲打工度假職缺",
           "url": "https://www.aussiewhvcompass.com/jobs.html#main-content"
+        },
+        {
+          "title": "每日可集簽職缺",
+          "url": "https://www.aussiewhvcompass.com/jobs.html#daily"
+        },
+        {
+          "title": "全澳職缺查詢 · Adzuna",
+          "url": "https://www.aussiewhvcompass.com/jobs.html#all-jobs"
         }
       ],
       "sourceLinks": [
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/specified-work",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417",
         "https://www.aussiewhvcompass.com/bunbury.html",
+        "https://www.aussiewhvcompass.com/data/jobs-eligible/latest.json",
         "https://www.aussiewhvcompass.com/faq.html",
         "https://www.aussiewhvcompass.com/harvest-calendar.html",
         "https://www.aussiewhvcompass.com/job-guides.html",
@@ -4889,7 +4899,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "ae6d70909a03e1bca33d7f2c12c5bf2098e1293bb5c3c4fd0cf5e216055b240a",
+      "markdownSha256": "084015188d8d58407b358d4c4fb51ab90a40464fafc6990236cde75f011894ba",
       "sections": [
         {
           "title": "西澳即時報",
@@ -4925,6 +4935,7 @@
         }
       ],
       "sourceLinks": [
+        "https://www.aussiewhvcompass.com/data/jobs-eligible/latest.json",
         "https://www.aussiewhvcompass.com/kangaroo.html",
         "https://www.aussiewhvcompass.com/starter-route.html#jobs",
         "https://www.aussiewhvcompass.com/sunset.html"

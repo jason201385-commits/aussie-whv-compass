@@ -350,6 +350,8 @@ class PageParser(HTMLParser):
         if (self.page, self.current["id"]) in {
             ("communities.html", "community-results-title"),
             ("kangaroo.html", "parks"),
+            ("work.html", "seasons"),
+            ("scam.html", "job"),
             ("news.html", "news-important-title"),
         }:
             parts = dict.fromkeys(parts)

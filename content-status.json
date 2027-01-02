@@ -338,6 +338,7 @@
     },
     {
       "url": "https://www.aussiewhvcompass.com/jobs.html",
+      "dailyJobs": "https://www.aussiewhvcompass.com/data/jobs-eligible/latest.json",
       "language": "zh-Hant",
       "title": "澳洲打工度假職缺",
       "riskLevel": "high",
@@ -818,6 +819,7 @@
     },
     {
       "url": "https://www.aussiewhvcompass.com/wa-live.html",
+      "dailyJobs": "https://www.aussiewhvcompass.com/data/jobs-eligible/latest.json",
       "language": "zh-Hant",
       "title": "西澳即時報｜417 職缺、學生簽、天氣與活動",
       "riskLevel": "high",

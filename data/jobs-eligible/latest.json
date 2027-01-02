@@ -1,0 +1,182 @@
+{
+  "builtAt": "2027-01-02T19:47:30+08:00",
+  "checkedCount": 4,
+  "activeSources": 4,
+  "sources": [
+    {
+      "name": "Harvey Beef",
+      "location": "Harvey",
+      "url": "https://www.harvestroad.com/work-with-us/career-opportunities",
+      "linkOnly": true
+    },
+    {
+      "name": "V&V Walsh",
+      "location": "Bunbury",
+      "url": "https://vvwalsh.com.au/employment/",
+      "linkOnly": true
+    },
+    {
+      "name": "Fletcher International Exports",
+      "location": "Narrikup",
+      "url": "https://fletchint.com.au/advertised-positions/",
+      "linkOnly": false,
+      "lastSuccess": "2027-01-02T19:45:14+08:00",
+      "lastAttempt": "2027-01-02T19:45:14+08:00",
+      "failedAt": null
+    },
+    {
+      "name": "WAMMCO",
+      "location": "Katanning",
+      "url": "https://wammco.com.au/jobs/",
+      "linkOnly": false,
+      "lastSuccess": "2027-01-02T19:44:59+08:00",
+      "lastAttempt": "2027-01-02T19:44:59+08:00",
+      "failedAt": null
+    },
+    {
+      "name": "Karragullen Cool Storage",
+      "location": "Kirup、Karragullen",
+      "url": "https://karragullencoolstorage.com.au/current-jobs/",
+      "linkOnly": false,
+      "lastSuccess": "2027-01-02T19:45:00+08:00",
+      "lastAttempt": "2027-01-02T19:45:00+08:00",
+      "failedAt": null
+    },
+    {
+      "name": "Ceres Farm",
+      "location": "Kununurra",
+      "url": "https://ceresfarm.com.au/employment/",
+      "linkOnly": false,
+      "lastSuccess": "2027-01-02T19:45:03+08:00",
+      "lastAttempt": "2027-01-02T19:45:03+08:00",
+      "failedAt": null
+    }
+  ],
+  "jobs": [
+    {
+      "title": "Process Workers",
+      "location": "Katanning",
+      "postcode": "",
+      "url": "https://wammco.com.au/vacancies/process-workers/",
+      "status": "possible",
+      "reason": "請確認實際職務是否屬蔬果採收、包裝或肉品初級加工",
+      "expires": null,
+      "source": "https://wammco.com.au/jobs/",
+      "employer": "WAMMCO",
+      "firstSeen": "2027-01-02T19:44:59+08:00",
+      "lastSeen": "2027-01-02T19:44:59+08:00",
+      "lastChecked": "2027-01-02T19:44:59+08:00",
+      "stale": false
+    },
+    {
+      "title": "Repairs and Maintenance",
+      "location": "Katanning",
+      "postcode": "",
+      "url": "https://wammco.com.au/vacancies/repairs-and-maintenance/",
+      "status": "not",
+      "reason": "未辨識出蔬果採收、包裝或肉品初級加工職務",
+      "expires": null,
+      "source": "https://wammco.com.au/jobs/",
+      "employer": "WAMMCO",
+      "firstSeen": "2027-01-02T19:44:59+08:00",
+      "lastSeen": "2027-01-02T19:44:59+08:00",
+      "lastChecked": "2027-01-02T19:44:59+08:00",
+      "stale": false
+    },
+    {
+      "title": "Unskilled Employees and Trainees",
+      "location": "Katanning",
+      "postcode": "",
+      "url": "https://wammco.com.au/vacancies/unskilled-employees-and-trainees/",
+      "status": "not",
+      "reason": "未辨識出蔬果採收、包裝或肉品初級加工職務",
+      "expires": null,
+      "source": "https://wammco.com.au/jobs/",
+      "employer": "WAMMCO",
+      "firstSeen": "2027-01-02T19:44:59+08:00",
+      "lastSeen": "2027-01-02T19:44:59+08:00",
+      "lastChecked": "2027-01-02T19:44:59+08:00",
+      "stale": false
+    },
+    {
+      "title": "Experienced Meat Industry Supervisors and Managers",
+      "location": "Katanning",
+      "postcode": "",
+      "url": "https://wammco.com.au/vacancies/experienced-meat-industry-supervisors-and-managers/",
+      "status": "not",
+      "reason": "未辨識出蔬果採收、包裝或肉品初級加工職務",
+      "expires": null,
+      "source": "https://wammco.com.au/jobs/",
+      "employer": "WAMMCO",
+      "firstSeen": "2027-01-02T19:44:59+08:00",
+      "lastSeen": "2027-01-02T19:44:59+08:00",
+      "lastChecked": "2027-01-02T19:44:59+08:00",
+      "stale": false
+    },
+    {
+      "title": "Leadership and Supervisory Cadetships",
+      "location": "Katanning",
+      "postcode": "",
+      "url": "https://wammco.com.au/vacancies/leadership-and-supervisory-cadetships/",
+      "status": "not",
+      "reason": "未辨識出蔬果採收、包裝或肉品初級加工職務",
+      "expires": null,
+      "source": "https://wammco.com.au/jobs/",
+      "employer": "WAMMCO",
+      "firstSeen": "2027-01-02T19:44:59+08:00",
+      "lastSeen": "2027-01-02T19:44:59+08:00",
+      "lastChecked": "2027-01-02T19:44:59+08:00",
+      "stale": false
+    },
+    {
+      "title": "Operations (Logistics & PALM)",
+      "location": "Kununurra",
+      "postcode": "",
+      "url": "https://ceresfarm.com.au/employment/#operations-logistics-palm",
+      "status": "not",
+      "reason": "未辨識出蔬果採收、包裝或肉品初級加工職務",
+      "expires": null,
+      "source": "https://ceresfarm.com.au/employment/",
+      "employer": "Ceres Farm",
+      "firstSeen": "2027-01-02T19:45:03+08:00",
+      "lastSeen": "2027-01-02T19:45:03+08:00",
+      "lastChecked": "2027-01-02T19:45:03+08:00",
+      "stale": false
+    },
+    {
+      "title": "Executive Assistant & Compliance",
+      "location": "Kununurra",
+      "postcode": "",
+      "url": "https://ceresfarm.com.au/employment/#executive-assistant-compliance",
+      "status": "not",
+      "reason": "未辨識出蔬果採收、包裝或肉品初級加工職務",
+      "expires": null,
+      "source": "https://ceresfarm.com.au/employment/",
+      "employer": "Ceres Farm",
+      "firstSeen": "2027-01-02T19:45:03+08:00",
+      "lastSeen": "2027-01-02T19:45:03+08:00",
+      "lastChecked": "2027-01-02T19:45:03+08:00",
+      "stale": false
+    },
+    {
+      "title": "Packing and Admin Assistant",
+      "location": "Kununurra",
+      "postcode": "",
+      "url": "https://ceresfarm.com.au/employment/#packing-and-admin-assistant",
+      "status": "possible",
+      "reason": "請確認實際職務是否屬蔬果採收、包裝或肉品初級加工",
+      "expires": null,
+      "source": "https://ceresfarm.com.au/employment/",
+      "employer": "Ceres Farm",
+      "firstSeen": "2027-01-02T19:45:03+08:00",
+      "lastSeen": "2027-01-02T19:45:03+08:00",
+      "lastChecked": "2027-01-02T19:45:03+08:00",
+      "stale": false
+    }
+  ],
+  "counts": {
+    "eligible": 0,
+    "possible": 2,
+    "not": 6
+  }
+}

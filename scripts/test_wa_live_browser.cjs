@@ -97,14 +97,14 @@ const assert = require("node:assert/strict");
         await page.locator('main a[href="jobs.html"]').first().isVisible(),
       );
       if (js) {
-        await page.locator("#eligible-list article").first().waitFor();
-        assert.equal(await page.locator("#eligible-list article").count(), 3);
-        assert.match(await page.innerText("#eligible-list"), /推估 6000/);
+        await page.locator("#eligible-api article").first().waitFor();
+        assert.equal(await page.locator("#eligible-api article").count(), 3);
+        assert.match(await page.innerText("#eligible-api"), /推估 6000/);
         assert.doesNotMatch(
-          await page.innerText("#eligible-list"),
+          await page.innerText("#eligible-api"),
           /RESTRICTED/,
         );
-        assert.match(await page.innerText("#eligible-list"), /72 小時/);
+        assert.match(await page.innerText("#eligible-api"), /72 小時/);
         if (width === 390) {
           const tabs = page.locator("#job-tabs button");
           await tabs.first().press("ArrowRight");
@@ -118,10 +118,10 @@ const assert = require("node:assert/strict");
               (await page.locator("#eligible").boundingBox()).x,
           );
         }
-        await page.locator("#eligible-list button").click();
-        await page.locator("#eligible-list button").click();
-        await page.locator("#eligible-list article").nth(4).waitFor();
-        assert.equal(await page.locator("#eligible-list article").count(), 5);
+        await page.locator("#eligible-api button").click();
+        await page.locator("#eligible-api button").click();
+        await page.locator("#eligible-api article").nth(4).waitFor();
+        assert.equal(await page.locator("#eligible-api article").count(), 5);
         const sizes = await page
           .locator(
             '.wa-columns a[href="https://www.adzuna.com.au/"] img:visible',

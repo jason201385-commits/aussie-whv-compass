@@ -103,3 +103,27 @@
     width: 100%;
   }
 }
+.daily-jobs {
+  margin-block: 1.5rem;
+  padding: 1.2rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow-wrap: anywhere;
+}
+.daily-jobs h2, .daily-jobs p { margin: .5rem 0; }
+.daily-jobs h3 { margin: 1rem 0 .4rem; font-size: 1.05rem; }
+.daily-groups, .daily-jobs ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: .55rem;
+  padding: 0;
+  list-style: none;
+}
+.daily-groups > div, .daily-jobs li {
+  background: var(--green-soft);
+  border-radius: .6rem;
+  padding: .65rem .9rem;
+}
+.daily-groups h3 { margin: 0; }
+.daily-jobs article { margin-top: 1rem; }
