@@ -35,6 +35,8 @@
   - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/cost.md)
 - [住宿與租屋：找房、押金、Share House 生存](https://www.aussiewhvcompass.com/housing.html): 澳洲打工度假住宿與租屋入口：先選短住、Share House、正式整租或偏鄉住宿，再開最相關的平台，並依房屋所在地查 bond、inspection 與退租規則。
   - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/housing.md)
+- [Bunbury 在地租屋與二手車](https://www.aussiewhvcompass.com/bunbury.html): 比較西澳 Bunbury 周邊租屋週租與二手車價格，回原站查詢刊登詳情。
+  - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/bunbury.md)
 - [離澳出清 × 初登澳補給站](https://www.aussiewhvcompass.com/market.html): 澳洲打工度假二手交換工具：產生離澳出清或初登澳徵求文案，安全開啟第三方平台，並在交易前完成詐騙、商品安全與私人交易權利檢查。
   - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/market.md)
 - [離澳免費二手版](https://www.aussiewhvcompass.com/free.html): 離澳免費贈送看板：依城市與分類找生活用品，預覽刊登草稿，再到 GitHub 公開送出。本站顯示須經審核，不收訂金或運費。

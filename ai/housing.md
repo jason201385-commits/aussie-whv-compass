@@ -2,7 +2,7 @@
 
 - 原始網頁: https://www.aussiewhvcompass.com/housing.html
 - 語言: zh-Hant
-- 來源內容修改日期（不是本次事實查核）: 2026-10-09
+- 來源內容修改日期（不是本次事實查核）: 2027-01-02
 - 編輯狀態: human-edited-unreviewed-by-domain-professional
 - 證據卡範圍: first-action-only
 - 證據卡查核日期: 2026-08-30
@@ -15,6 +15,8 @@
 [Section permalink](https://www.aussiewhvcompass.com/housing.html#main-content)
 
 先找到可取消的短住，再實地查證長租；平台入口與住宅租賃規則是兩件事。2026-09-01 更新流程
+
+[Bunbury 在地租屋與二手車](https://www.aussiewhvcompass.com/bunbury.html)
 
 需要生活用品？[找同城免費二手物品](https://www.aussiewhvcompass.com/free.html#free-board)；搬家整理也可[把好物免費送出](https://www.aussiewhvcompass.com/free.html#publish)。瀏覽免登入，刊登需 GitHub 帳號與審核。
 

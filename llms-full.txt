@@ -2211,7 +2211,7 @@ Fair Work 的最低工資頁提供全國基準；要確認個別工作，請把�
 
 - 原始網頁: https://www.aussiewhvcompass.com/housing.html
 - 語言: zh-Hant
-- 來源內容修改日期（不是本次事實查核）: 2026-10-09
+- 來源內容修改日期（不是本次事實查核）: 2027-01-02
 - 編輯狀態: human-edited-unreviewed-by-domain-professional
 - 證據卡範圍: first-action-only
 - 證據卡查核日期: 2026-08-30
@@ -2224,6 +2224,8 @@ Fair Work 的最低工資頁提供全國基準；要確認個別工作，請把�
 [Section permalink](https://www.aussiewhvcompass.com/housing.html#main-content)
 
 先找到可取消的短住，再實地查證長租；平台入口與住宅租賃規則是兩件事。2026-09-01 更新流程
+
+[Bunbury 在地租屋與二手車](https://www.aussiewhvcompass.com/bunbury.html)
 
 需要生活用品？[找同城免費二手物品](https://www.aussiewhvcompass.com/free.html#free-board)；搬家整理也可[把好物免費送出](https://www.aussiewhvcompass.com/free.html#publish)。瀏覽免登入，刊登需 GitHub 帳號與審核。
 
@@ -2430,6 +2432,43 @@ WA break lease 來源：[Consumer Protection — Breaking a lease](https://www.c
 消防規則依地點與住宿類型不同；以下只是一個州的官方入口，不是全澳規則。來源：[QLD 消防局預算住宿規範](https://www.fire.qld.gov.au/compliance-and-planning/budget-accommodation-buildings)｜2026-08-30 查核
 
 租屋類詐騙手法（假房東、沒看房先要押金、人頭房）的詳細情境在[防詐騙頁](https://www.aussiewhvcompass.com/scam.html#rent)；各城市租金行情在[物價與薪水](https://www.aussiewhvcompass.com/cost.html#rent)。
+
+
+---
+
+# Bunbury 在地租屋與二手車
+
+- 原始網頁: https://www.aussiewhvcompass.com/bunbury.html
+- 語言: zh-Hant
+- 來源內容修改日期（不是本次事實查核）: 2027-01-02
+- 編輯狀態: human-edited-unreviewed-by-domain-professional
+- 證據卡範圍: no-evidence-card
+- 證據卡查核日期: 未記錄
+- License: CC BY-SA 4.0; original-page attribution required.
+
+> 本站為獨立編輯指南，不是政府或專業判定。請核對原頁相鄰官方來源；純文字匯出不代表重新查核。此版本不含表單、動態使用者刊登或試算結果，不能據此判斷物品庫存或個人資格。
+
+# Bunbury 在地
+
+[Section permalink](https://www.aussiewhvcompass.com/bunbury.html#main-content)
+
+在西澳 Bunbury 附近找住處和代步車？先比每週租金和車價，再用上工地點估算通勤距離。
+
+[租屋](https://www.aussiewhvcompass.com/bunbury.html#rooms) · [二手車](https://www.aussiewhvcompass.com/bunbury.html#cars) · [租屋押金注意事項](https://www.aussiewhvcompass.com/housing.html#bond) · [西澳打工度假資訊](https://wa-whv.pages.dev/)
+
+刊登可能已過期。請到原站確認是否仍可租或出售、實際價格和地點。看房時問清楚租金是否含水電，看車時確認里程和車況。
+
+## 租屋
+
+[Section permalink](https://www.aussiewhvcompass.com/bunbury.html#rooms)
+
+   [查看全部租屋刊登](https://rent.easyknowai.com/)
+
+## 二手車
+
+[Section permalink](https://www.aussiewhvcompass.com/bunbury.html#cars)
+
+   [查看全部二手車刊登](https://cars.easyknowai.com/)
 
 
 ---
@@ -2693,6 +2732,8 @@ ACCC 說明：若是兩名私人個人之間的一次性交易，且賣方不是
 > 本站為獨立編輯指南，不是政府或專業判定。請核對原頁相鄰官方來源；純文字匯出不代表重新查核。此版本不含表單、動態使用者刊登或試算結果，不能據此判斷物品庫存或個人資格。
 
 [免費瀏覽澳洲職缺](https://www.aussiewhvcompass.com/jobs.html) · [先看集簽透明地圖](https://www.aussiewhvcompass.com/map.html)：州別圖層、郵遞區號初篩與採收月份參考。
+
+[Bunbury 在地租屋與二手車](https://www.aussiewhvcompass.com/bunbury.html)
 
 # 工作機會在哪裡？
 
@@ -3148,6 +3189,8 @@ ABS 圖層只有州／領地界線。本站尚無經核對、可用於指定工�
 [Section permalink](https://www.aussiewhvcompass.com/jobs.html#main-content)
 
 以西澳為主，精選全澳職缺。免費查看，點選職缺前往原站應徵。
+
+[Bunbury 在地租屋與二手車](https://www.aussiewhvcompass.com/bunbury.html)
 
 [查核雇主與薪資](https://www.aussiewhvcompass.com/work.html#verify) · [集簽透明地圖](https://www.aussiewhvcompass.com/map.html) · [其他求職管道](https://www.aussiewhvcompass.com/work.html#channels)
 

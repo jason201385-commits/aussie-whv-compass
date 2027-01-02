@@ -238,7 +238,23 @@
       "evidenceCardCheckedAt": "2026-08-30",
       "evidenceStatus": "checked",
       "evidenceCheckedAt": "2026-08-30",
-      "lastModified": "2026-10-09"
+      "lastModified": "2027-01-02"
+    },
+    {
+      "url": "https://www.aussiewhvcompass.com/bunbury.html",
+      "language": "zh-Hant",
+      "title": "Bunbury 在地租屋與二手車",
+      "riskLevel": "high",
+      "pageReviewStatus": "human-edited-unreviewed-by-domain-professional",
+      "editorialStatus": "human-edited-unreviewed-by-domain-professional",
+      "reviewedByDomainProfessional": false,
+      "officialVerificationRequired": true,
+      "evidenceCardStatus": "pending-rollout",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "evidenceStatus": "pending-rollout",
+      "evidenceCheckedAt": null,
+      "lastModified": "2027-01-02"
     },
     {
       "url": "https://www.aussiewhvcompass.com/market.html",

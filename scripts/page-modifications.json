@@ -3,6 +3,10 @@
     "lastModified": "2027-01-02",
     "sha256": "9b57e732aaf4e46e6aefd708c18c4540dd41a3f37069077e2186fdf0c1bbff58"
   },
+  "bunbury.html": {
+    "lastModified": "2027-01-02",
+    "sha256": "2e4dc06b3c6ff3398a7d7d342b8b4c654f41475e55c0fda5a8a052826a069e0a"
+  },
   "communities.html": {
     "lastModified": "2027-01-02",
     "sha256": "424b5373d4f1a7db44d08c70e93a0efd1d02892d523c3c9c7d199bb0d09b1903"
@@ -32,8 +36,8 @@
     "sha256": "97ffebcda50e14222270eb037e64ed50fd9200d67b7af18cbc77f5e7932796a5"
   },
   "housing.html": {
-    "lastModified": "2026-10-09",
-    "sha256": "b64e8cf4cace9ec6037333a2714323a29bf2bf260e0225154ff74c3acea88195"
+    "lastModified": "2027-01-02",
+    "sha256": "f2b1d9f46ad5295e63e7730515394676c942b2c04b9e03fdb69b9b5ab5713a73"
   },
   "index.html": {
     "lastModified": "2027-01-02",
@@ -117,7 +121,7 @@
   },
   "jobs.html": {
     "lastModified": "2027-01-02",
-    "sha256": "bca2b6dfb66acaf6eebea285ac9458e8c24062bf3dbc67dcb9c3cb70a4b1efb4"
+    "sha256": "f8a55d8844f48d96ac98b39ee2c8e8fedc8e9b69fac2cf567e26b8fc636a2bc8"
   },
   "lang/ar/index.html": {
     "lastModified": "2026-08-30",
@@ -325,6 +329,6 @@
   },
   "work.html": {
     "lastModified": "2027-01-02",
-    "sha256": "97ebdeb16201c09941124c29c9cbdc3869795e21ff3e074a63af51975bccc297"
+    "sha256": "a4e87417cf68c5d99921b623d012da8cf2b656d9c6f068aa18aeacbef4952ed6"
   }
 }
