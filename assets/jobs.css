@@ -127,3 +127,19 @@
 }
 .daily-groups h3 { margin: 0; }
 .daily-jobs article { margin-top: 1rem; }
+.social-jobs { margin-block: 2rem; overflow-wrap: anywhere; }
+.social-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  gap: 1rem;
+  align-items: start;
+}
+.social-cards article {
+  padding: 1rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+}
+.social-cards p { margin: .5rem 0; }
+.social-cards details { margin: .8rem 0; padding: .6rem; background: var(--green-soft); border-radius: .5rem; }
+.social-cards summary { cursor: pointer; }

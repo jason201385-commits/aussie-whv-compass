@@ -31,7 +31,7 @@
 
 ## 在澳洲生活與工作
 
-- [西澳即時報｜417 職缺、學生簽、天氣與活動](https://www.aussiewhvcompass.com/wa-live.html): 比較西澳 417 職缺，查學生簽證（subclass 500）、政策、九城天氣、活動與景點。
+- [西澳即時報｜417 職缺、學生簽、天氣與活動](https://www.aussiewhvcompass.com/wa-live.html): 比較西澳 417 雇主直徵與社群職缺，查學生簽證（subclass 500）、政策、九城天氣、活動與景點。
   - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/wa-live.md)
 - [海邊看夕陽｜西澳海灘、棧橋與日落時間](https://www.aussiewhvcompass.com/sunset.html): 查西澳 13 處海灘、棧橋與觀景點的日落時間、黃金時段和民用暮光，從珀斯到布魯姆安排行程。
   - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/sunset.md)
@@ -57,7 +57,7 @@
   - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/harvest-calendar.md)
 - [集簽透明地圖：指定工作地區與採收月份](https://www.aussiewhvcompass.com/map.html): 用官方指定工作郵遞區號與州政府採收月份，視覺化查看澳洲打工度假二簽／三簽可能地區。永久免費、可回查來源，不蒐集雇主名單。
   - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/map.md)
-- [澳洲打工度假職缺](https://www.aussiewhvcompass.com/jobs.html): 免費瀏覽澳洲農場、採收、肉廠、工廠及餐旅職缺，按州別與 417 初篩找工作，另附西澳每日可集簽職缺與雇主招募連結。
+- [澳洲打工度假職缺](https://www.aussiewhvcompass.com/jobs.html): 免費瀏覽澳洲農場、採收、肉廠、工廠及餐旅職缺，按州別與 417 初篩找工作，另附西澳每日雇主直徵與社群職缺。
   - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/jobs.md)
 - [澳洲肉廠／加工廠名錄](https://www.aussiewhvcompass.com/processor-directory.html): 從西澳肉廠、全澳肉品業者到西澳果蔬包裝廠，按州找官方招募入口，核對 417／462 集簽條件。
   - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/processor-directory.md)

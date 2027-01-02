@@ -1609,6 +1609,8 @@ if (-not (Test-Path $searchBuilder) -or -not (Test-Path $searchIndex)) {
 } else {
   & python (Join-Path $PSScriptRoot "test_kangaroo.py")
   if ($LASTEXITCODE -ne 0) { Write-Output "FAIL kangaroo"; $errors++ }
+  & python (Join-Path $PSScriptRoot "test_social_jobs.py")
+  if ($LASTEXITCODE -ne 0) { Write-Output "FAIL social jobs"; $errors++ }
   & python (Join-Path $PSScriptRoot "test_jobs_daily.py")
   if ($LASTEXITCODE -ne 0) { Write-Output "FAIL daily jobs"; $errors++ }
   & python $searchBuilder --check

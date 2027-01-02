@@ -10,6 +10,7 @@ from test_jobs_daily import daily, browser_state
 state = browser_state()
 print(json.dumps([daily.render(state, compact) for compact in (False, True)]))
 `], {cwd: __dirname, encoding:"utf8"}).trim().split("\n").pop());
+const social = require("../data/social-jobs/posts.json");
 const sourceCount = require("../third-party-register.json").dailyJobs.filter(s => s.scope === "WA").length;
 
 (async () => {
@@ -31,12 +32,29 @@ const sourceCount = require("../third-party-register.json").dailyJobs.filter(s =
         });
         await page.goto("https://fixture.test/jobs.html#daily");
         const section = page.locator(".daily-jobs");
-        assert.match(await section.innerText(), /今日新增.*全部初步符合.*可能/s);
+        assert.match(await section.innerText(), /今日新增.*可集簽工作.*不可集簽工作.*待確認.*可能/s);
         assert.equal(await section.locator("li a").count(), sourceCount);
         assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
         if (process.env.DAILY_SCREENSHOTS && js)
           await section.screenshot({path: path.join(process.env.DAILY_SCREENSHOTS, "daily-" + width + ".png")});
+        const cards = page.locator("#social");
+        assert.equal(await cards.locator("article").count(), social.length);
+        assert.equal(await cards.locator("h3").count(), 3);
+        if (social.length) {
+          await cards.locator("summary").first().click();
+          assert(await cards.locator("details p").first().isVisible());
+        }
+        if (width === 390 && !js && process.env.SOCIAL_SCREENSHOT)
+          await page.screenshot({path: process.env.SOCIAL_SCREENSHOT, fullPage: true,
+            clip: await cards.evaluate(el => ({x: 0, y: el.getBoundingClientRect().top + scrollY,
+              width: innerWidth, height: el.offsetHeight}))});
         await page.goto("https://fixture.test/wa-live.html#eligible");
+        for (const post of social) {
+          const id = post.group === "not" ? "outside" : "eligible";
+          assert(await page.locator(`section:has(#${id}) a[href="jobs.html#post-${post.id}"]`).isVisible());
+        }
+        assert.equal(await page.locator("section:has(#outside) article:not(.social-cards article, #outside-list article)").count(),
+          require("../data/jobs-eligible/latest.json").counts.not);
         assert(await page.locator('#eligible-list a[href="jobs.html#daily"]').isVisible());
         assert.match(await page.innerText('#eligible-list a[href="jobs.html#daily"]'), /「可能」職缺（2 筆）/);
         assert.doesNotMatch(await page.innerText("#eligible-list"), /尚無可列出的初篩職缺/);

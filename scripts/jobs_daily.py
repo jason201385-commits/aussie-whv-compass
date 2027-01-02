@@ -8,6 +8,7 @@ from pathlib import Path
 import re
 import time
 from jobs_employers import vacancies
+import ingest_social_jobs as social
 from urllib.error import HTTPError
 from urllib.parse import urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
@@ -19,7 +20,8 @@ UA = "AussieWHVCompass (+https://www.aussiewhvcompass.com/about.html)"
 AWST = timezone(timedelta(hours=8))
 SOURCES = json.loads((ROOT / "third-party-register.json").read_text())["dailyJobs"]
 REGIONS = json.loads((ROOT / "assets/postcodes.js").read_text().split(" = ", 1)[1].strip().rstrip(";"))["regional"]["WA"]
-LABELS = {"eligible": "可集簽（依地點與行業判斷，仍以官方為準）", "possible": "可能"}
+LABELS = {"eligible": "可集簽（依地點與行業判斷，仍以官方為準）", "possible": "可能",
+          "not": "初篩不符，請再核對實際職務與工作地"}
 
 
 def classify(title, postcode):
@@ -289,19 +291,20 @@ def render(state, compact):
     parts.append('</ul>')
     if compact:
         parts.extend(map(card, eligible))
-        possible = len(jobs) - len(eligible)
+        possible = sum(j["status"] == "possible" for j in jobs)
         if possible:
             parts.append(f'<p><a href="jobs.html#daily">查看「可能」職缺（{possible} 筆）</a>，請核對工作地與職務。</p>')
         else:
             parts.append('<p><a href="jobs.html#daily">查看每日職缺清單</a></p>')
-        if not jobs:
+        if not eligible and not possible:
             parts.append('<p>尚無可列出的初篩職缺，請至招募頁確認。</p>')
-        parts.append('<hr><strong>Adzuna 職缺</strong>')
+
     else:
-        parts.append('<div class="daily-groups">')
-        for heading, rows in (("今日新增", [j for j in jobs if j["firstSeen"][:10] == date[:10]]),
-                              ("全部初步符合", eligible),
-                              ("可能", [j for j in jobs if j["status"] == "possible"])):
+        added = sum(j["firstSeen"][:10] == date[:10] for j in jobs)
+        parts.append(f'<p>今日新增（{added}）</p><div class="daily-groups">')
+        for heading, rows in (("可集簽工作", eligible),
+                              ("不可集簽工作（初篩不符）", [j for j in jobs if j["status"] == "not"]),
+                              ("待確認", [j for j in jobs if j["status"] == "possible"])):
             parts.append(f'<div><h3>{heading}（{len(rows)}）</h3>')
             parts.extend(map(card, rows))
             parts.append('</div>')
@@ -318,7 +321,17 @@ def publish(root, state):
         start, end = "<!-- daily:start -->", "<!-- daily:end -->"
         before, rest = target.read_text().split(start)
         _, after = rest.split(end)
-        target.write_text(before + start + render(state, page == "wa-live.html") + end + after)
+        html = before + start + render(state, page == "wa-live.html") + end + after
+        if page == "wa-live.html" and "<!-- outside:start -->" in html:
+            rows = [card(j) for j in state["jobs"] if j["status"] == "not"]
+            block = f'<h3>雇主直徵 · 不可集簽工作（初篩不符，{len(rows)} 筆）</h3>' + "\n".join(rows)
+            html = re.sub(r"<!-- outside:start -->.*?<!-- outside:end -->",
+                          lambda _: "<!-- outside:start -->" + block + "<!-- outside:end -->", html, flags=re.S)
+        target.write_text(html)
+    social_path = root / social.DATA
+    if social_path.exists():
+        today = datetime.fromisoformat(state["builtAt"]).astimezone(AWST).date()
+        social.publish(root, [p for p in json.loads(social_path.read_text()) if social.active(p, today)])
 
 
 def validate_saved(state):

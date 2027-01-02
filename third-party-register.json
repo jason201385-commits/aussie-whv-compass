@@ -260,6 +260,12 @@
       "scope": "Reviewed only, unused. Follow provider licences and required attribution, respect sensitive data restrictions."
     }
   ],
+  "socialJobs": [
+    {"name": "Muse AI", "url": "https://muse.ai/", "role": "提供待查核職缺線索"},
+    {"name": "Facebook", "url": "https://www.facebook.com/", "role": "公開貼文來源"},
+    {"name": "Threads", "url": "https://www.threads.com/", "role": "公開貼文來源"},
+    {"name": "Instagram", "url": "https://www.instagram.com/", "role": "公開貼文來源"}
+  ],
   "dailyJobs": [
     {
       "name": "Harvey Beef",

@@ -60,7 +60,7 @@ class Daily(unittest.TestCase):
             if name == "ceres":
                 self.assertEqual(state["counts"]["possible"], 1)
                 self.assertIn("Packing and Admin Assistant", daily.render(state, False))
-                self.assertNotIn("Executive Assistant", daily.render(state, False))
+                self.assertIn("Executive Assistant", daily.render(state, False))
                 located = page.replace("Kununurra WA", "Kununurra WA 6743")
                 self.assertTrue(all(j["postcode"] == "6743" for j in daily.parse(located, source, NOW).values()))
                 with self.assertRaises(ValueError):

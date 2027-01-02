@@ -1,0 +1,11 @@
+{
+  "verifiedAt": "2027-01-02",
+  "decisions": {
+    "1b": {"decision":"publish", "verification":"Threads 貼文已核實，公司已由官網核實"},
+    "2": {"decision":"publish", "verification":"FB 公開貼文已核對開頭內容，公司已由官網核實", "category":"regional", "award":"horticulture"},
+    "3": {"decision":"publish", "verification":"FB 公開貼文已核對開頭內容，公司已由官網核實", "category":"regional"},
+    "4": {"decision":"publish", "verification":"Instagram 貼文已核實，公司已由官網核實", "category":"regional"},
+    "6": {"decision":"publish", "verification":"FB 公開貼文已核對開頭內容，公司已由官網核實"},
+    "7": {"decision":"publish", "verification":"FB 公開貼文已核對開頭內容，公司已由官網及 ABN 登記核實"}
+  }
+}

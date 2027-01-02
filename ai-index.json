@@ -2072,15 +2072,19 @@
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "e6979c12724f57333957e2961d51748e61bb8df7d29f72facbf5550f9c11e5eb",
+      "markdownSha256": "2c10b50cf7315bb330d965174d538584d334622ed5926f626fa0bfd640c9b0e7",
       "sections": [
         {
           "title": "澳洲打工度假職缺",
           "url": "https://www.aussiewhvcompass.com/jobs.html#main-content"
         },
         {
-          "title": "每日可集簽職缺",
+          "title": "每日雇主職缺",
           "url": "https://www.aussiewhvcompass.com/jobs.html#daily"
+        },
+        {
+          "title": "社群職缺（每日更新）",
+          "url": "https://www.aussiewhvcompass.com/jobs.html#social"
         },
         {
           "title": "全澳職缺查詢 · Adzuna",
@@ -2092,12 +2096,15 @@
         "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417",
         "https://www.aussiewhvcompass.com/bunbury.html",
         "https://www.aussiewhvcompass.com/data/jobs-eligible/latest.json",
+        "https://www.aussiewhvcompass.com/data/social-jobs/posts.json",
         "https://www.aussiewhvcompass.com/faq.html",
         "https://www.aussiewhvcompass.com/harvest-calendar.html",
         "https://www.aussiewhvcompass.com/job-guides.html",
+        "https://www.aussiewhvcompass.com/jobs.html#social",
         "https://www.aussiewhvcompass.com/map.html",
         "https://www.aussiewhvcompass.com/processor-directory.html",
         "https://www.aussiewhvcompass.com/resume-builder.html",
+        "https://www.aussiewhvcompass.com/scam.html",
         "https://www.aussiewhvcompass.com/starter-route.html#jobs",
         "https://www.aussiewhvcompass.com/wa-live.html#eligible",
         "https://www.aussiewhvcompass.com/work.html#channels",
@@ -4899,18 +4906,18 @@
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "084015188d8d58407b358d4c4fb51ab90a40464fafc6990236cde75f011894ba",
+      "markdownSha256": "c233fa1b8dc6ad50e9c1a3ddad51e258eadafa52e41006be387d8984f5919e37",
       "sections": [
         {
           "title": "西澳即時報",
           "url": "https://www.aussiewhvcompass.com/wa-live.html#main-content"
         },
         {
-          "title": "417 職缺｜初步符合",
+          "title": "417 職缺｜初步符合與待確認",
           "url": "https://www.aussiewhvcompass.com/wa-live.html#eligible"
         },
         {
-          "title": "417 職缺｜地區初篩不符",
+          "title": "417 職缺｜初篩不符",
           "url": "https://www.aussiewhvcompass.com/wa-live.html#outside"
         },
         {
@@ -4936,6 +4943,8 @@
       ],
       "sourceLinks": [
         "https://www.aussiewhvcompass.com/data/jobs-eligible/latest.json",
+        "https://www.aussiewhvcompass.com/data/social-jobs/posts.json",
+        "https://www.aussiewhvcompass.com/jobs.html#social",
         "https://www.aussiewhvcompass.com/kangaroo.html",
         "https://www.aussiewhvcompass.com/starter-route.html#jobs",
         "https://www.aussiewhvcompass.com/sunset.html"
