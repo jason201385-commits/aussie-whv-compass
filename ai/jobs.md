@@ -14,6 +14,8 @@
 
 [Section permalink](https://www.aussiewhvcompass.com/jobs.html#main-content)
 
+[新手路線｜找工作與集簽](https://www.aussiewhvcompass.com/starter-route.html#jobs)
+
 [西澳即時報｜417 職缺、學生簽證、天氣與活動](https://www.aussiewhvcompass.com/wa-live.html#eligible)
 
 以西澳為主，精選全澳職缺。免費查看，點選職缺前往原站應徵。

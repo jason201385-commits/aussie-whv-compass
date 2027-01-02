@@ -14,6 +14,8 @@
 
 [Section permalink](https://www.aussiewhvcompass.com/rules-2027.html#main-content)
 
+[新手路線｜找工作與集簽](https://www.aussiewhvcompass.com/starter-route.html#jobs)
+
 417／462 二簽、三簽從登記到有效送件，先分清三個期限。 2027-01-02 查核
 
 ## 2026-11-28 ｜二簽、三簽修法生效

@@ -60,6 +60,26 @@ const { chromium } = require("playwright"),
     console.log(
       "PASS mobile filters, cards, URL reload, reset and text search",
     );
+    for (const name of ["v417", "v462", "q"]) {
+      for (const [symbol, count] of [["✅", 4], ["⚠️", 9], ["❌", 5]]) {
+        await page.goto(base + "job-guides.html?" + new URLSearchParams({ [name]: symbol }));
+        await assertResults(count);
+        assert.equal(await page.inputValue(`#guide-filters [name="${name}"]`), symbol);
+      }
+    }
+    for (const [q, count] of [
+      ["✅ 限 Regional Australia", 4],
+      ["✅ 限北澳或另列 regional 區 蔬果包裝", 1],
+      ["⚠️ 採收等限 Regional，釀酒排除", 1],
+      ["一般不列入", 4],
+      ["❌ 一般不列入", 4],
+      ["❌ 一般保母、無薪換宿不列", 1],
+      ["通常不列入", 5],
+    ]) {
+      await page.goto(base + "job-guides.html?" + new URLSearchParams({ q }));
+      await assertResults(count);
+    }
+    console.log("PASS legacy visa filter and free-text URLs");
     await page.goto(base + "job-guide-picking.html");
     const box = page.locator("ul[data-job] input").first();
     await box.check();

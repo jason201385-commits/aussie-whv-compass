@@ -2,7 +2,7 @@
 
 - 原始網頁: https://www.aussiewhvcompass.com/leave.html
 - 語言: zh-Hant
-- 來源內容修改日期（不是本次事實查核）: 2026-10-09
+- 來源內容修改日期（不是本次事實查核）: 2027-01-02
 - 編輯狀態: human-edited-unreviewed-by-domain-professional
 - 證據卡範圍: first-action-only
 - 證據卡查核日期: 2026-08-30
@@ -13,6 +13,8 @@
 # 報稅、退休金與離澳
 
 [Section permalink](https://www.aussiewhvcompass.com/leave.html#main-content)
+
+[新手路線｜離澳清單](https://www.aussiewhvcompass.com/starter-route.html#departure)
 
 先判斷是否需要申報，再依官方資料處理 tax、super 與 DASP；每個人的收入組成、稅務居民身分與基金資料不同。2026-08-30 查核
 
@@ -130,23 +132,23 @@ ATO WHM 頁提供申報起點；DASP 的資格、線上申請與 component 稅�
 
 0 / 9 完成（0%）
 
-- 賣車：完成過戶並確認 rego 與罰單責任已處理
+- [ ] 賣車：完成過戶並確認 rego 與罰單責任已處理
 
-- 退租：依約通知、保留退房證據並追蹤 bond
+- [ ] 退租：依約通知、保留退房證據並追蹤 bond
 
-- 向雇主索取推薦信與需要保留的工作紀錄
+- [ ] 向雇主索取推薦信與需要保留的工作紀錄
 
-- 向 super 基金確認 DASP 文件，完成需要的認證與申請草稿
+- [ ] 向 super 基金確認 DASP 文件，完成需要的認證與申請草稿
 
-- 確認報稅時程，留好 income statement、收據與登入方式
+- [ ] 確認報稅時程，留好 income statement、收據與登入方式
 
-- 保留澳洲銀行帳戶，等退稅與 DASP 入帳後再處理關戶
+- [ ] 保留澳洲銀行帳戶，等退稅與 DASP 入帳後再處理關戶
 
-- 處理電信方案，並保留 myGov 與 ATO 的登入方式
+- [ ] 處理電信方案，並保留 myGov 與 ATO 的登入方式
 
-- 完成行李取捨、捐贈、寄送與托運安排
+- [ ] 完成行李取捨、捐贈、寄送與托運安排
 
-- 確認返台後健保復保與個人必要行政事項
+- [ ] 確認返台後健保復保與個人必要行政事項
 
 ## 五、回台職涯銜接：把一年寫成能力，不是空窗
 

@@ -5,6 +5,12 @@
     const rows = Array.from(document.querySelectorAll("#guide-table tbody tr"));
     const cards = document.querySelectorAll("#guide-cards .card");
     const columns = { effort: 1, entry: 4, v417: 5, v462: 6 };
+    // Include the original visa cell text in free-text searches from saved URLs.
+    const searchText = rows.map((row, i) => {
+      const legacyCells = Array.from(row.querySelectorAll("[data-legacy-text]"),
+        (cell) => cell.dataset.legacyText);
+      return [row.textContent, cards[i].textContent, ...legacyCells].join(" ").toLowerCase();
+    });
     const fields = ["q", ...Object.keys(columns)];
     const url = new URL(location.href);
     for (const name of fields) {
@@ -16,14 +22,12 @@
       let count = 0;
       rows.forEach((row, i) => {
         const match =
-          (row.textContent + cards[i].textContent)
-            .toLowerCase()
-            .includes(query) &&
-          Object.entries(columns).every(([name, col]) =>
-            row.cells[col].textContent
-              .trim()
-              .startsWith(form.elements[name].value),
-          );
+          searchText[i].includes(query) &&
+          Object.entries(columns).every(([name, col]) => {
+            const value = form.elements[name].value;
+            const cell = row.cells[col];
+            return !value || (cell.dataset.status ?? cell.textContent.trim()) === value;
+          });
         row.hidden = cards[i].hidden = !match;
         if (match) count++;
       });
