@@ -4,7 +4,7 @@ import { createExecutionContext } from "cloudflare:test";
 import { beforeEach, expect, it, vi } from "vitest";
 import { createApp, type AppEnv } from "../src/index";
 import { assess, parseAd } from "../src/job-parser";
-import { syncJobs } from "../src/jobs";
+import { retagBatch, syncJobs } from "../src/jobs";
 
 // Entirely invented Adzuna-format data. Never pass through to the network.
 const sample = {
@@ -70,9 +70,9 @@ it("uses the 417 regional table and all three tourism lists conservatively", () 
 it("merges recent reposts, remembers earlier IDs and separates late reposts", async () => {
   const repost = { ...sample, id: "fiction2", title: "FARM-hand" };
   await syncJobs(bindings, "cron", mock(0, [sample, repost]));
-  await syncJobs(bindings, "cron", mock(2, [{ ...sample, title: "New title" }]));
-  expect((await db.prepare("SELECT title FROM jobs").all()).results).toEqual([{ title: "New title" }]);
-  await syncJobs(bindings, "cron", mock(17, [{ ...sample, id: "late", title: "New title" }]));
+  await syncJobs(bindings, "cron", mock(2, [{ ...sample, title: "New farm hand" }]));
+  expect((await db.prepare("SELECT title FROM jobs").all()).results).toEqual([{ title: "New farm hand" }]);
+  await syncJobs(bindings, "cron", mock(17, [{ ...sample, id: "late", title: "New farm hand" }]));
   expect((await db.prepare("SELECT id FROM jobs").all()).results).toHaveLength(2);
 });
 it("ages listings independently of provider failures and serves active filtered jobs", async () => {
@@ -174,6 +174,8 @@ it("screens contacts before persistence or fingerprinting", () => {
     "name [at] example (dot) invalid",
     "0412-345-678",
     "0412–345•678",
+    "0412&#8206;345&#8206;678",
+    "0412\u2060345\ufe0f678",
     "+61 (0) 412 345 678",
     "name＠example.invalid",
   ]) {
@@ -243,7 +245,7 @@ it("ignores rotating search categories and resolves conflicting duplicates in ei
       deps.jobsFetch.mockResolvedValueOnce(Response.json({ results: [item] }));
     await syncJobs(bindings, "cron", deps);
     expect((await db.prepare("SELECT category,eligibility FROM jobs").all()).results).toEqual([
-      { category: "unknown", eligibility: "unknown" },
+      { category: "farm", eligibility: "eligible" },
     ]);
   }
 });
@@ -681,11 +683,219 @@ it("allows only one extra manual call after four, subject to cooldown and the 24
   expect(await syncJobs(temporary, "manual", mock(1))).toMatchObject({ status: "skipped" });
 });
 
-it("keeps the fifth slot manual-only and refuses a sixth even with trial balance", async () => {
+it("keeps the configured fifth slot manual-only and rejects settings above eight", async () => {
   const temporary = { ...bindings, JOBS_DAILY_CALLS: "5" };
   await syncJobs(temporary, "manual", mock(0));
   expect(await syncJobs(temporary, "cron", mock(0.1))).toMatchObject({ reserved: 3 });
   expect(await syncJobs(temporary, "manual", mock(0.2))).toMatchObject({ reserved: 1 });
   expect(await syncJobs(temporary, "manual", mock(0.3))).toMatchObject({ status: "skipped" });
-  expect(await syncJobs({ ...bindings, JOBS_DAILY_CALLS: "6" }, "manual", mock(1))).toMatchObject({ reason: "disabled" });
+  expect(await syncJobs({ ...bindings, JOBS_DAILY_CALLS: "9" }, "manual", mock(1))).toMatchObject({ reason: "disabled" });
+});
+
+it("cleans contractions and entities before contact screening and excerpting", () => {
+  const description =
+    "We' re &quot;ready&quot; , don&#39; t stop . A&amp;B&nbsp;it&apos;s &#x41; &#66; " + "xyz ".repeat(40);
+  expect(parseAd({ ...sample, description })?.snippet).toContain(`We're "ready", don't stop. A&B it's A B`);
+  expect(parseAd({ ...sample, description: description + "foo&#x40;example.invalid" })?.snippet).toBe("");
+});
+
+it("requires local evidence and discloses inference even for negative results", () => {
+  const ad = (display_name: string, latitude = NaN, longitude = NaN) =>
+    parseAd({ ...sample, location: { display_name }, latitude, longitude });
+  expect(ad("Broomehill, WA")).toMatchObject({
+    postcode: "6318",
+    eligibility: "eligible",
+    reason: expect.stringContaining("依地點推估郵遞區號 6318"),
+  });
+  expect(ad("Fictionville, WA", -33.843, 117.6401)?.postcode).toBe("6318");
+  for (const job of [
+    ad("Unknown, WA", -33.843, 117.64),
+    ad("Peel, WA", -33.843, 117.64),
+    ad("Great Southern, WA", -33.843, 117.64),
+    ad("Broomehill, Kings Park, WA", -33.843, 117.64),
+    ad("Near Broomehill, WA", -33.843, 117.64),
+    ad("Glenroy, NSW", -35.877, 148.164),
+    ad("Perth, WA"),
+    ad("Perth, WA", -31.951, 115.86),
+    ad("Unknown, WA", -20, 110),
+    ad("South West Region, WA", -33.843, 117.64),
+  ])
+    expect(job).toMatchObject({ postcode: "", eligibility: "maybe" });
+  expect(parseAd({ ...sample, location: { area: ["WA", "Kings Park, Broomehill"] } }))
+    .toMatchObject({ postcode: "", eligibility: "maybe" });
+  expect(ad("Kings Park, WA")).toMatchObject({ eligibility: "not", reason: expect.stringContaining("推估") });
+});
+
+it("classifies hands-on jobs and rejects senior or unsupported roles", () => {
+  for (const [title, expected] of Object.entries({
+    "Fruit Picker": "farm",
+    "Meat Process Worker": "meat",
+    "Warehouse Assistant": "factory",
+    "Kitchen Hand": "hospitality",
+    "Hotel Housekeeper": "cleaning",
+    "Trade Assistant": "construction",
+  }))
+    expect(parseAd({ ...sample, title })?.category).toBe(expected);
+  for (const title of ["Farm", "Warehouse", "Farm Economist", "Warehouse Risk Modeller"])
+    expect(parseAd({ ...sample, title })).toBeNull();
+  for (const category of [{ tag: "construction-jobs" }, { label: "Construction Jobs" }])
+    expect(parseAd({ ...sample, title: "Labourer", category })?.category).toBe("construction");
+  for (const title of [
+    "Business Development Manager",
+    "Farm Sales Officer",
+    "Farm Agronomist",
+    "Farm Underwriter",
+    "Warehouse Buyer",
+    "Warehouse IT Support",
+    "Warehouse IT Assistant",
+    "Farm Accounts Assistant",
+    "Warehouse Helpdesk Assistant",
+    "Farm Procurement Assistant",
+    "Warehouse Systems Technician",
+    "Farm Specialist",
+    "Warehouse Team Lead",
+    "Construction Engineer",
+  ]) {
+    const reject = vi.fn();
+    expect(parseAd({ ...sample, title }, reject)).toBeNull();
+    expect(reject).toHaveBeenCalledWith("irrelevant_role");
+  }
+  expect(assess("WA", "6250", true, "cleaning", "Hotel Cleaner")[0]).toBe("not");
+  expect(assess("WA", "6250", true, "construction", "Construction Labourer")[0]).toBe("eligible");
+  expect(assess("WA", "6250", true, "meat", "Abattoir Worker")[0]).toBe("eligible");
+});
+
+it("retags across pages without fetching, renewing, deleting, or shrinking existing excerpts", async () => {
+  await syncJobs(bindings, "manual", mock(0));
+  await db
+    .prepare(
+      `UPDATE jobs SET location='Broomehill, WA', postcode='', category='harvest',
+    snippet='We'' re hiring .', status='pending'`,
+    )
+    .run();
+  await db
+    .prepare(
+      `INSERT INTO jobs(source,source_id,fingerprint,title,company,location,state,postcode,category,
+    salary,snippet,redirect_url,first_seen,last_seen,status,eligibility,reason,list_date)
+    SELECT source,key,fingerprint,CASE WHEN key=1 THEN 'Farm Manager' ELSE 'Unrelated' END,
+    company,location,state,postcode,category,salary,snippet,redirect_url,first_seen,last_seen,
+    CASE WHEN key=0 THEN 'hidden' ELSE 'active' END,eligibility,reason,list_date FROM jobs,json_each(?)`,
+    )
+    .bind(JSON.stringify(Array(86).fill(0)))
+    .run();
+  const deps = mock(1);
+  const post = (token = "Bearer fixture", origin = "https://www.aussiewhvcompass.com") =>
+    createApp(deps).fetch(
+      new Request("https://test.invalid/api/jobs/retag", {
+        method: "POST",
+        headers: { Origin: origin, Authorization: token },
+      }),
+      bindings,
+      createExecutionContext(),
+    );
+  expect((await post("bad")).status).toBe(401);
+  expect((await post(undefined, "https://test.invalid")).status).toBe(403);
+  expect(await (await post()).json()).toEqual({ ok: true, scanned: 86, updated: 1, hidden: 85 });
+  expect(await (await post()).json()).toEqual({ ok: true, scanned: 1, updated: 1, hidden: 0 });
+  expect(
+    await db.prepare("SELECT category,postcode,reason,snippet FROM jobs WHERE status='pending'").first(),
+  ).toMatchObject({
+    category: "farm",
+    postcode: "6318",
+    reason: expect.stringContaining("推估"),
+    snippet: "We're hiring.",
+  });
+  expect(await db.prepare("SELECT count(*) n FROM jobs WHERE status='hidden'").first()).toEqual({ n: 86 });
+  expect(deps.jobsFetch).not.toHaveBeenCalled();
+});
+
+it("permits manual reservations after five up through eight without increasing the cron limit", async () => {
+  const temporary = { ...bindings, JOBS_DAILY_CALLS: "8" };
+  expect(await syncJobs(temporary, "cron", mock(0))).toMatchObject({ reserved: 4 });
+  for (let i = 1; i <= 4; i++)
+    expect(await syncJobs(temporary, "manual", mock(i / 10))).toMatchObject({ reserved: 1 });
+  expect(await syncJobs(temporary, "manual", mock(0.5))).toMatchObject({ status: "skipped" });
+});
+
+it("keeps conflicts unresolved when retag has less evidence than ingestion", async () => {
+  const location = { display_name: "Broomehill, WA 6318", postcode: "6000" };
+  await syncJobs(bindings, "manual", mock(0, [{ ...sample, location }]));
+  await retagBatch(db, 0);
+  expect(await db.prepare("SELECT postcode,eligibility FROM jobs").first()).toEqual({
+    postcode: "",
+    eligibility: "maybe",
+  });
+  await db.prepare("UPDATE jobs SET reason='同一職缺的集簽初篩結果不一致，請確認工作地與職務。'").run();
+  await retagBatch(db, 0);
+  expect(await db.prepare("SELECT eligibility FROM jobs").first()).toEqual({ eligibility: "maybe" });
+});
+
+it("uses the deepest area when only the state is displayed and detects contradictory suburbs", () => {
+  const area = ["Australia", "WA", "Great Southern Region", "Broomehill"];
+  expect(parseAd({ ...sample, location: { display_name: "WA", area } })?.postcode).toBe("6318");
+  expect(parseAd({ ...sample, location: { display_name: "Kings Park, WA", area } })?.eligibility).toBe(
+    "maybe",
+  );
+  expect(
+    parseAd({ ...sample, title: "Process Worker", category: { tag: "meat-processing" } })?.category,
+  ).toBe("meat");
+  for (const title of [
+    "Wind Farm Technician",
+    "Solar Farm Electrician",
+    "Warehouse Supervisors",
+    "Kitchen Showroom Representative",
+  ])
+    expect(parseAd({ ...sample, title })).toBeNull();
+});
+
+it("rotates by daily reservation even after a fully filtered manual page", async () => {
+  const first = mock(0, [
+    { ...sample, title: "Warehouse Manager" },
+    { ...sample, title: "Unrelated" },
+  ]);
+  expect(await syncJobs(bindings, "manual", first)).toMatchObject({ status: "success" });
+  expect(await row()).toBeNull();
+  const next = mock(0.1);
+  await syncJobs(bindings, "cron", next);
+  const queries = [first, next].map(
+    (d) => new URL(new Request(d.jobsFetch.mock.calls[0]![0]).url).searchParams,
+  );
+  expect(queries.map((q) => q.get("where"))).toEqual(["Western Australia", null]);
+  expect(new Set(queries.map((q) => q.get("what_or"))).size).toBe(2);
+});
+
+it("preserves unmatched angle brackets and screens the suffix across a full page", () => {
+  const description = "<b>Work</b>" + "<".repeat(2000);
+  expect(parseAd({ ...sample, description })?.snippet).toBe("Work " + "<".repeat(174) + "…");
+  for (let i = 0; i < 50; i++)
+    expect(parseAd({ ...sample, description: description + "0412345678" })?.snippet).toBe("");
+});
+
+it("keeps inferred postcode attribution for same-ID and historical alias conflicts", async () => {
+  const positive = { ...sample, location: { display_name: "Broomehill, WA" } };
+  const negative = { ...sample, location: { display_name: "Kings Park, WA" } };
+  await syncJobs(bindings, "cron", mock(0, [positive, { ...positive, id: "alias" }]));
+  for (const [day, id] of [sample.id, "alias"].entries()) {
+    await syncJobs(bindings, "cron", mock(day + 1, [positive, { ...negative, id }]));
+    const query = db.prepare("SELECT postcode,eligibility,reason FROM jobs");
+    const result = await query.all();
+    expect(result.results).toEqual([{
+      postcode: parseAd(negative)!.postcode,
+      eligibility: "maybe",
+      reason: expect.stringMatching(/^同一職缺.*依地點推估郵遞區號 \d{4}/),
+    }]);
+    await retagBatch(db, 0);
+    expect((await query.all()).results).toEqual(result.results);
+  }
+});
+
+it("removes previously stored invisible phone numbers when retagging", async () => {
+  await syncJobs(bindings, "cron", mock(0));
+  await db.prepare("UPDATE jobs SET company=?,snippet=?").bind("0412\u200e345\u200e678", "0412&#8206;345&#8206;678").run();
+  await retagBatch(db, 0);
+  expect(await db.prepare("SELECT company,snippet,fingerprint FROM jobs").first()).toEqual({
+    company: "",
+    snippet: "",
+    fingerprint: "id:fiction1",
+  });
 });

@@ -7,7 +7,8 @@
   const labels = Object.fromEntries(
     Array.from(form.elements.eligibility.options, (o) => [o.value, o.text]),
   );
-  const categories = Object.fromEntries(
+  // Keep the six card labels in sync with the filter.
+  const categories = new Map(
     Array.from(form.elements.category.options, (o) => [o.value, o.text]),
   );
   let map,
@@ -26,7 +27,7 @@
     add(
       article,
       "small",
-      [categories[job.category], job.posted_at?.slice(0, 10), job.salary].filter(Boolean).join(" · "),
+      [categories.get(job.category), job.posted_at?.slice(0, 10), job.salary].filter(Boolean).join(" · "),
     );
     const link = add(add(article, "h2", ""), "a", job.title + " ↗");
     link.href = job.redirect_url;
@@ -38,7 +39,7 @@
       [
         job.company,
         job.location || job.state,
-        job.postcode && !job.location.includes(job.postcode) ? job.postcode : "",
+        job.postcode && !job.location.includes(job.postcode) ? (job.reason?.startsWith("依地點推估") ? "推估 " : "") + job.postcode : "",
       ]
         .filter(Boolean)
         .join(" · "),

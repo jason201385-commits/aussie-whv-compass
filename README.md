@@ -32,6 +32,7 @@
 - **離澳出清 × 初登澳補給草稿產生器**（market.html）：選賣出／徵求、分類、城市、狀況、價格與面交方式，產生可複製的刊登草稿與 Facebook Marketplace／eBay 搜尋入口；不儲存任何輸入，也不代刊登。
 - **各地社團目錄**（首頁 `#communities`）：地點搜尋、LINE／Reddit 篩選、州別地圖鈕與 Facebook／Reddit 平台搜尋；只列公開入口，本站無管理權，不做站內配對。
 - **近期新聞與重要提醒**（news.html）：四張人工核對的官方提醒標明適用地區、來源日期、生效或開始日期與下一步；另附官方消息與警報入口。下方保留今天／本週／本月的自動核對新聞。2026-10-11 已更新正式 D1／Worker／排程，管理端首次匯入 8 則 CAV 消息，其他三個來源暫時降級；預設近 90 天，也可選今天／本週／本月。自然 Cron 首次執行另驗，空結果或來源失敗不代表沒有新聞。
+- **打工度假職缺**（jobs.html）：提供六類職缺與 417 初篩。地名與郵遞區號索引改編自 [GeoNames](https://www.geonames.org/) 的 [AU.zip](https://download.geonames.org/export/zip/AU.zip)（2027-01-02 下載）。依[資料集授權聲明](https://download.geonames.org/export/zip/readme.txt)採用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，可署名再散布。本站將地名轉為大寫、合併重複資料，並將座標分格與取整。詳見 [Worker 重建說明](worker/README.md#geonames)。
 - **集簽郵遞區號初篩**（visa.html）：郵遞區號＋工作類型 → 比對留存的 subclass 417 清單；不取代實際職務、日期、支薪與個人資格查核。
 - **集簽透明地圖**（map.html）：Leaflet + OpenStreetMap 真實地理州界圖，依指定工作圖層著色，並疊加可回查的採收月份；不含雇主名單。
   資料檔 `assets/postcodes.js` 抓取自內政部 specified-work 官方頁（2026-08-29），

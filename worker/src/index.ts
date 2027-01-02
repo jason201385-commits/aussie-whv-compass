@@ -1,4 +1,5 @@
-import { getJobs, manualSync, syncJobs, MAX_JOB_CALLS, type JobBindings, type JobDependencies } from "./jobs";
+import { WorkerEntrypoint } from "cloudflare:workers";
+import { getJobs, manualRetag, retagBatch, manualSync, syncJobs, MAX_JOB_CALLS, type JobBindings, type JobDependencies } from "./jobs";
 import { answerAssistQuestion, type AssistBindings, type AssistDependencies } from "./assist";
 import {
   searchLicensedAccommodation,
@@ -101,6 +102,8 @@ function createFetchHandler(dependencies: AppDependencies) {
         response = await getJobs(url, env.DB);
       } else if (request.method === "POST" && url.pathname === "/api/jobs/sync") {
         response = await manualSync(request, env, dependencies);
+      } else if (request.method === "POST" && url.pathname === "/api/jobs/retag") {
+        response = await manualRetag(request, env, _ctx);
       } else if (request.method === "GET" && url.pathname === "/api/news") {
         response = await getVerifiedNews(request, env.DB, dependencies.now?.() ?? new Date());
       } else if (request.method === "POST" && url.pathname === "/api/contact") {
@@ -199,3 +202,10 @@ export function createApp(dependencies: AppDependencies = {}) {
 }
 
 export default createApp();
+
+// Internal loopback only. Each D1 page runs in its own Worker invocation.
+export class JobMaintenance extends WorkerEntrypoint<AppEnv> {
+  retagPage(after: number) {
+    return retagBatch(this.env.DB, after);
+  }
+}
