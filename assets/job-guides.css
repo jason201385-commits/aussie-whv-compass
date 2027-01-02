@@ -1,0 +1,44 @@
+main { overflow-wrap: anywhere; }
+#guide-filters:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: end;
+  padding: 1rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+#guide-filters label { flex: 1 1 7rem; font-weight: 700; }
+#guide-filters label:first-child { flex: 2 1 13rem; }
+#guide-filters :is(input, select) {
+  display: block;
+  width: 100%;
+  min-height: 46px;
+  margin-top: .35rem;
+  padding: 0 .55rem;
+  font: inherit;
+  font-weight: 400;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: white;
+}
+#guide-filters output { flex-basis: 100%; }
+#guide-table { min-width: 54rem; }
+#guide-table td:first-child { min-width: 9rem; }
+#guide-table td:nth-child(n+6) { width: 26%; }
+#guide-cards [hidden] { display: none; }
+#guide-cards h3 { margin-top: 0; }
+ul[data-job]:has(input) { padding: 0; list-style: none; }
+ul[data-job] label {
+  display: flex;
+  align-items: center;
+  gap: .8rem;
+  padding: .65rem;
+  cursor: pointer;
+  border-bottom: 1px solid var(--line-soft);
+}
+ul[data-job] label:has(:checked) { background: var(--green-soft); }
+ul[data-job] input { flex: none; width: 1.25rem; height: 1.25rem; accent-color: var(--green); }
+#guide-progress output { margin-right: 1rem; font-weight: 700; }

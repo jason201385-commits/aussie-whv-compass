@@ -52,6 +52,47 @@
 - [各地社團目錄：依地區與需求找公開入口](https://www.aussiewhvcompass.com/communities.html): 依地區與需求查詢澳洲打工度假的公開社群入口。高風險需求只提供平台搜尋轉接，不列特定社團；本站不經營、不管理、不背書任何社群，也不代為聯繫。
   - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/communities.md)
 
+## 常見工作圖鑑
+
+- [澳打常見工作圖鑑](https://www.aussiewhvcompass.com/job-guides.html): 想存錢、練英文，還是趕著集簽？先把上工地址、最近一週實際排班、計薪方式問清楚。點工作名稱，看你能不能接受這份工作的日常。以下是給台灣讀者的研究草稿，查核日 2027-01-02。
+  - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/job-guides.md)
+- [住家保母與農場換宿 Au Pair / WWOOF](https://www.aussiewhvcompass.com/job-guide-au-pair.html): 先把每天要做的事和休息時間寫下來，再判斷是文化交流、志工還是受僱。
+  - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/job-guide-au-pair.md)
+- [咖啡師 Barista](https://www.aussiewhvcompass.com/job-guide-barista.html): 準備試做時，除了拉花，也練習一邊聽單一邊排出杯順序。
+  - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/job-guide-barista.md)
+- [長照與身障支持 Aged Care / Disability Support](https://www.aussiewhvcompass.com/job-guide-care.html): 先問會不會單獨到宅、協助移位或處理個人照護，別只看陪伴兩字。
+  - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/job-guide-care.md)
+- [商業與居家清潔 Cleaner](https://www.aussiewhvcompass.com/job-guide-cleaning.html): 固定一棟辦公樓和一晚跑好幾戶，算完交通才知道哪份划算。
+  - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/job-guide-cleaning.md)
+- [工地雜工 Construction Labourer](https://www.aussiewhvcompass.com/job-guide-construction.html): 拿到白卡後，還要確認工地在哪、跟哪個工班、要操作什麼。
+  - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/job-guide-construction.md)
+- [搬家與送貨 Removalist / Delivery Driver](https://www.aussiewhvcompass.com/job-guide-delivery.html): 算收入前，先扣掉自己負擔的油錢、保險和空車回程成本。
+  - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/job-guide-delivery.md)
+- [礦區營地餐旅 FIFO Camp Hospitality](https://www.aussiewhvcompass.com/job-guide-fifo-camp.html): 看到包機票先問從哪裡飛，再問休假那段有沒有薪水。
+  - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/job-guide-fifo-camp.md)
+- [餐廳外場與吧台 Front of House / Bar Staff](https://www.aussiewhvcompass.com/job-guide-front-of-house.html): 會確認過敏原、處理漏單，比背熟整本菜單更實用。
+  - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/job-guide-front-of-house.md)
+- [飯店房務 Housekeeping / Room Attendant](https://www.aussiewhvcompass.com/job-guide-housekeeping.html): 想知道一間房有多累，先問退房大清和續住房各占多少。
+  - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/job-guide-housekeeping.md)
+- [廚房助手與廚師 Kitchen Hand / Cook / Chef](https://www.aussiewhvcompass.com/job-guide-kitchen.html): 先問是洗碗備料還是獨立顧爐，這會影響你該核對的職級。
+  - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/job-guide-kitchen.md)
+- [肉廠 Meat Works / Abattoir](https://www.aussiewhvcompass.com/job-guide-meat-works.html): 想找規律班表，先問在哪條線，裝箱和持刀剔骨的門檻差很多。
+  - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/job-guide-meat-works.md)
+- [果蔬包裝廠 Packing Shed](https://www.aussiewhvcompass.com/job-guide-packing-shed.html): 怕曬可以先看包裝線，能不能排滿班還是得看田裡送來多少貨。
+  - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/job-guide-packing-shed.md)
+- [採果與農場 Picking, Pruning & Thinning](https://www.aussiewhvcompass.com/job-guide-picking.html): 採果看熟度，疏果看間距，剪枝前先請領班示範哪一枝要留。
+  - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/job-guide-picking.md)
+- [零售門市 Retail Assistant](https://www.aussiewhvcompass.com/job-guide-retail.html): 沒車想在市區起步，可以先挑通勤方便、排班清楚的門市。
+  - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/job-guide-retail.md)
+- [海鮮、漁業與珍珠場 Seafood, Fishing & Pearling](https://www.aussiewhvcompass.com/job-guide-seafood.html): 先分清你會在船上起網、養殖場刷貝，還是岸上分裝。
+  - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/job-guide-seafood.md)
+- [旅遊業 Tourism / Tour Guide](https://www.aussiewhvcompass.com/job-guide-tourism.html): 能把行程講得有趣，也要能在天候改變時清楚交代備案。
+  - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/job-guide-tourism.md)
+- [葡萄園與釀酒季 Vineyard / Vintage](https://www.aussiewhvcompass.com/job-guide-vineyard.html): 同樣寫 vintage，剪葡萄和進酒窖發酵，集簽判斷差很大。
+  - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/job-guide-vineyard.md)
+- [倉庫與工廠 Warehouse / Factory Hand](https://www.aussiewhvcompass.com/job-guide-warehouse.html): 看到 picker 先看地點，倉庫揀貨和果園採果做的是兩件事。
+  - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/job-guide-warehouse.md)
+
 ## 離開或留下
 
 - [報稅、退休金與離澳](https://www.aussiewhvcompass.com/leave.html): 澳洲打工度假的報稅查核入口、super 帳戶管理、DASP 申請與扣繳估算、離澳 checklist 及回台職涯銜接。

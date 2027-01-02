@@ -135,5 +135,12 @@
     load(page + 1);
     form.scrollIntoView();
   };
+  const params = new URLSearchParams(location.search);
+  for (const name of ["category", "state"]) {
+    const select = form.elements[name];
+    const value = params.get(name);
+    if (value && Array.from(select.options).some((option) => option.value === value))
+      select.value = value;
+  }
   search();
 })();

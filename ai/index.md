@@ -16,7 +16,7 @@
 
 先講你現在卡哪一步，再給你對得上的資料。
 
-集簽工具箱 [集簽天數計算器](https://www.aussiewhvcompass.com/visa-days.html) · [2027 集簽新制時間軸](https://www.aussiewhvcompass.com/rules-2027.html) · [澳洲官方連結與急難求助](https://www.aussiewhvcompass.com/official-links.html)
+集簽工具箱 [常見工作圖鑑](https://www.aussiewhvcompass.com/job-guides.html) · [集簽天數計算器](https://www.aussiewhvcompass.com/visa-days.html) · [2027 集簽新制時間軸](https://www.aussiewhvcompass.com/rules-2027.html) · [澳洲官方連結與急難求助](https://www.aussiewhvcompass.com/official-links.html)
 
 ## 先選你的階段
 

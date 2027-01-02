@@ -12,6 +12,7 @@ import re
 import struct
 import sys
 from pathlib import Path
+from job_guides import JOB_GUIDES
 from ai_reading import build_assets, build_robots, decorate_page, reading_path
 from urllib.parse import urlsplit
 
@@ -42,6 +43,7 @@ PAGES = [
     "work.html",
     "map.html",
     "jobs.html",
+    *JOB_GUIDES,
     "scam.html",
     "english.html",
     "health.html",
@@ -56,6 +58,7 @@ BEGIN = "<!-- SEO_DISCOVERY_BEGIN -->"
 END = "<!-- SEO_DISCOVERY_END -->"
 
 RISK_LEVELS = {
+    **dict.fromkeys(JOB_GUIDES, "high"),
     "visa.html": "high",
     "visa-days.html": "high",
     "rules-2027.html": "high",
@@ -259,6 +262,7 @@ def build_llms(page_sources: dict[str, str]) -> str:
     groups = [
         ("開始前", ["why.html", "visa.html", "visa-days.html", "rules-2027.html", "official-links.html", "prep.html", "simulator.html"]),
         ("在澳洲生活與工作", ["news.html", "cost.html", "housing.html", "market.html", "free.html", "work.html", "map.html", "jobs.html", "scam.html", "english.html", "health.html", "communities.html"]),
+        ("常見工作圖鑑", JOB_GUIDES),
         ("離開或留下", ["leave.html", "pr.html"]),
         ("關於與合作", ["about.html"]),
     ]
