@@ -37,3 +37,25 @@ export function responseShape(body: unknown) {
     },
   });
 }
+
+// Treat both provider text and headers as untrusted. Mask before taking any prefix.
+export function redactDiagnostic(text: string, credentials: string[]): string {
+  const masks = credentials.flatMap(value => [value, value.replaceAll(" ", "+")])
+    .sort((a, b) => b.length - a.length);
+  for (let depth = 0; ; depth++) {
+    for (const mask of masks) text = text.replaceAll(mask, "[redacted]");
+    if (!/%[\da-f]{2}/i.test(text)) break;
+    if (depth === 4) return "[redacted]";
+    try {
+      text = decodeURIComponent(text.replace(/%(?![\da-f]{2})/gi, "%25"));
+    } catch {
+      return "[redacted]";
+    }
+  }
+  return text
+    .replaceAll("\\/", "/")
+    .replace(/(?:https?:\/\/|api\.adzuna\.com\/)[^\s<>"']*/gi, "[url]")
+    .replace(/app_(?:id|key)["']?\s*[:=]\s*["']?[^\s&<>"']*/gi, "[redacted]")
+    .replace(/[^\s<>"]+/g, token => token.includes("@") ? "[email]" : token)
+    .replace(/\+?\d(?:[ ().-]*\d){7,}/g, "[phone]");
+}

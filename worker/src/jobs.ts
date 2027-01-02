@@ -1,7 +1,7 @@
 import { timingSafeEqual } from "node:crypto";
 import { HttpError, jsonResponse } from "./http";
 import { readBoundedResponse } from "./news";
-import { responseShape } from "./job-debug";
+import { redactDiagnostic, responseShape } from "./job-debug";
 import { parseAd, publicRedirect } from "./job-parser";
 
 export const MAX_JOB_CALLS = 4;
@@ -118,10 +118,12 @@ export async function syncJobs(env: JobBindings, trigger: "manual" | "cron", dep
     return { status: "skipped", reason };
   }
   if (!id?.trim() || !key?.trim()) return skip("missing_credentials");
-  const limit = Number(env.JOBS_DAILY_CALLS ?? 2);
-  const trial = Number(env.JOBS_TRIAL_LIMIT ?? 25);
+  const daily = Number(env.JOBS_DAILY_CALLS ?? 2);
+  const trial = Number(env.JOBS_TRIAL_LIMIT ?? 24);
   if (!Number.isInteger(trial) || trial < 1 || trial > 25) return skip("disabled");
-  if (!Number.isInteger(limit) || limit < 1 || limit > MAX_JOB_CALLS) return skip("disabled");
+  if (!Number.isInteger(daily) || daily < 1 || daily > MAX_JOB_CALLS + 1) return skip("disabled");
+  // The temporary fifth slot is manual-only, even if cron runs after a manual call.
+  const limit = trigger === "cron" ? Math.min(daily, MAX_JOB_CALLS) : daily;
   // One atomic reservation shared across isolates. Never refund uncertain calls.
   const run = await db
     .prepare(
@@ -152,13 +154,20 @@ export async function syncJobs(env: JobBindings, trigger: "manual" | "cron", dep
     counts[code] = (counts[code] ?? 0) + 1;
   }
   let attempted = 0;
-  // Only controlled codes reach D1 or the caller. Exceptions can include the full URL.
+  let started = Date.now();
+  let response: Response | undefined;
+  let excerpt: string | undefined;
+  let signal: AbortSignal | undefined;
+  const credentials = [id, key];
   let reason = "request_construction_failed";
   try {
     const ads = new Map<string, Listing>();
     const verdicts = new Map<string, Set<string>>();
     const caution = { eligible: 0, not: 1, maybe: 2, unknown: 3 };
     for (let i = 0; i < run.reserved; i++) {
+      started = Date.now();
+      response = undefined;
+      signal = undefined;
       reason = "request_construction_failed";
       const terms = i === 0
         ? "farm farmhand harvest picker meat abattoir factory hospitality"
@@ -171,7 +180,7 @@ export async function syncJobs(env: JobBindings, trigger: "manual" | "cron", dep
         sort_by: "date",
       });
       if (i === 0) query.set("where", "Western Australia");
-      const signal = AbortSignal.timeout(4500);
+      signal = AbortSignal.timeout(15000);
       const request = new Request(
         "https://api.adzuna.com/v1/api/jobs/au/search/1?" + query,
         { headers: { Accept: "application/json" }, redirect: "manual", signal },
@@ -179,16 +188,22 @@ export async function syncJobs(env: JobBindings, trigger: "manual" | "cron", dep
       reason = "fetch_failed";
       // Once handed to fetch, even a synchronous failure may have cost a call.
       attempted++;
-      const response = await (deps.jobsFetch ?? fetch)(request);
+      response = await (deps.jobsFetch ?? fetch)(request);
       const capture = run.capture && i === 0;
       reason = response.ok ? "invalid_response"
         : Number.isInteger(response.status) && response.status >= 100 && response.status <= 599
           ? `http_${response.status}`
           : "http_error";
-      if (!response.ok && !capture) throw Error();
       let body: { results: Parameters<typeof parseAd>[0][] } | undefined;
       try {
-        body = JSON.parse(await readBoundedResponse(response, 512 * 1024, signal));
+        const text = await readBoundedResponse(response, 512 * 1024, signal);
+        try {
+          body = JSON.parse(text);
+        } catch (error) {
+          const clean = redactDiagnostic(text, credentials);
+          excerpt = Array.from(clean.slice(0, 400)).slice(0, 200).join("");
+          throw error;
+        }
       } finally {
         // Commit independently before validation or the listing transaction can fail.
         if (capture) {
@@ -244,11 +259,23 @@ export async function syncJobs(env: JobBindings, trigger: "manual" | "cron", dep
         .bind((deps.now?.() ?? new Date()).toISOString(), JSON.stringify(counts), run.id),
     ]);
     return { status: "success", reserved: run.reserved };
-  } catch {
+  } catch (error) {
+    // Never persist exception messages, stacks, or arbitrary error names (may contain URLs).
+    const name = error instanceof Error || error instanceof DOMException ? error.name : "Error";
+    const type = response?.headers.get("content-type");
+    const detail = JSON.stringify({
+      reason,
+      errorName: signal?.aborted && reason !== "d1_write_failed" ? "TimeoutError"
+        : ["AbortError", "TimeoutError", "TypeError", "SyntaxError", "RangeError"].includes(name) ? name : "Error",
+      elapsedMs: Date.now() - started,
+      status: response?.status ?? null,
+      contentType: type ? redactDiagnostic(type, credentials).slice(0, 200) : null,
+      excerpt,
+    });
     // Release only slots that never reached fetch, together with the failure record.
     await db
       .prepare("UPDATE job_sync_runs SET status='failed',finished_at=?,reason=?,reserved=?,rejection_counts=? WHERE id=?")
-      .bind((deps.now?.() ?? new Date()).toISOString(), reason, attempted, JSON.stringify(counts), run.id)
+      .bind((deps.now?.() ?? new Date()).toISOString(), detail, attempted, JSON.stringify(counts), run.id)
       .run();
     return { status: "failed", reserved: attempted, reason };
   }

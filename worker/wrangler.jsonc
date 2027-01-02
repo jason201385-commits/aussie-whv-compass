@@ -21,6 +21,7 @@
     "TURNSTILE_EXPECTED_ACTION": "turnstile-spin-v2",
     "ASSIST_DAILY_CAP": "200",
     "JOBS_DAILY_CALLS": "2",
+    "JOBS_TRIAL_LIMIT": "24",
     "CLOUDFLARE_ASSIST_MODEL": "@cf/meta/llama-3.1-8b-instruct-fp8",
     "MAIL_FROM": "noreply@aussiewhvcompass.com",
     "CONTACT_NOTIFY_TO": "chuanenqiu6@gmail.com"
@@ -85,6 +86,7 @@
         "TURNSTILE_EXPECTED_ACTION": "turnstile-spin-v2",
         "ASSIST_DAILY_CAP": "200",
         "JOBS_DAILY_CALLS": "2",
+        "JOBS_TRIAL_LIMIT": "24",
         "CLOUDFLARE_ASSIST_MODEL": "@cf/meta/llama-3.1-8b-instruct-fp8",
         "MAIL_FROM": "noreply@aussiewhvcompass.com",
         "CONTACT_NOTIFY_TO": "chuanenqiu6@gmail.com"

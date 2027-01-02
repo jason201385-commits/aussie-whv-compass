@@ -131,7 +131,7 @@ it("fails closed on unauthorized requests and shares reservations", async () => 
   expect(await syncJobs(bindings, "cron", mock(0.2))).toMatchObject({ status: "skipped" });
   await db
     .prepare(
-      "INSERT INTO job_sync_runs(started_at,trigger_type,status,reserved) VALUES('2025','cron','failed',23)",
+      "INSERT INTO job_sync_runs(started_at,trigger_type,status,reserved) VALUES('2025','cron','failed',22)",
     )
     .run();
   expect(await syncJobs(bindings, "cron", mock(1))).toMatchObject({ status: "skipped" });
@@ -426,7 +426,7 @@ it("marks contradictory versions and historical aliases maybe in either order", 
 });
 
 const lastRun = () =>
-  db.prepare("SELECT status,reason,reserved FROM job_sync_runs ORDER BY id DESC LIMIT 1").first();
+  db.prepare("SELECT status,json_extract(reason,'$.reason') AS reason,reserved FROM job_sync_runs ORDER BY id DESC LIMIT 1").first();
 
 it.each([301, 302, 307, 308, 401, 429, 500])("stops at HTTP %i and charges the attempt", async (status) => {
   const jobsFetch = vi.fn(async (input: RequestInfo | URL, init?: RequestInit) => {
@@ -614,4 +614,78 @@ it("ingests four full pages in one run and retains only excerpts and sanitized l
   expect(await db.prepare(`SELECT count(*) AS n,max(length(snippet)) AS len,
     max(instr(redirect_url,'utm_source')) AS leak FROM jobs JOIN job_source_ids ON job_id=jobs.id`).first())
     .toEqual({ n: 200, len: 180, leak: 0 });
+});
+
+async function failureDetail() {
+  const raw = await db.prepare("SELECT reason FROM job_sync_runs ORDER BY id DESC LIMIT 1").first<string>("reason");
+  return JSON.parse(raw!);
+}
+
+it.each(["TimeoutError", "AbortError", "TypeError"])("records %s and uses a 15 second deadline", async name => {
+  const timer = vi.spyOn(AbortSignal, "timeout");
+  const deps = mock(0);
+  deps.jobsFetch.mockRejectedValueOnce(new DOMException("fixture private message", name));
+  try {
+    await syncJobs(bindings, "manual", deps);
+    expect(timer).toHaveBeenCalledWith(15000);
+    expect(await failureDetail()).toEqual({
+      reason: "fetch_failed", errorName: name, elapsedMs: expect.any(Number), status: null, contentType: null,
+    });
+  } finally {
+    timer.mockRestore();
+  }
+});
+
+it("redacts non-JSON failures before truncation even after initial debug capture", async () => {
+  const id = "private/id";
+  const key = "private+key &more";
+  const deps = mock(1);
+  await syncJobs(bindings, "manual", mock(0));
+  deps.jobsFetch.mockImplementationOnce(async input => new Response(
+    `gateway ${new Request(input).url} ${id} ${key} ${encodeURIComponent(encodeURIComponent(id))} ` +
+    `${new URLSearchParams({ x: key })} test@example.org 0412 345 678 ` + "a".repeat(220),
+    { status: 503, headers: { "content-type": "text/html; charset=utf-8" } },
+  ));
+  const result = await syncJobs({ ...bindings, ADZUNA_APP_ID: id, ADZUNA_APP_KEY: key }, "manual", deps);
+  expect(result).toEqual({ status: "failed", reason: "http_503", reserved: 1 });
+  const detail = await failureDetail();
+  expect(detail).toMatchObject({ reason: "http_503", status: 503, contentType: "text/html; charset=utf-8" });
+  const publicJobs = await createApp(deps).fetch(
+    new Request("https://test.invalid/api/jobs"), bindings, createExecutionContext(),
+  );
+  expect(publicJobs.status).toBe(200);
+  expect(await publicJobs.text()).not.toMatch(/gateway|http_503|elapsedMs/);
+  expect(detail.excerpt).toHaveLength(200);
+  expect(detail.excerpt).toMatch(/^gateway .*aaa$/);
+  expect(JSON.stringify(detail)).not.toMatch(/private|adzuna|example|0412|more|what_or/i);
+});
+
+it("masks a credential straddling character 200 and omits valid JSON bodies", async () => {
+  const deps = mock(0);
+  deps.jobsFetch.mockResolvedValueOnce(new Response("x".repeat(196) + "fixture"));
+  await syncJobs(bindings, "manual", deps);
+  expect((await failureDetail()).excerpt).toBe("x".repeat(196) + "[red");
+  deps.jobsFetch.mockResolvedValueOnce(Response.json({ error: "private" }, { status: 403 }));
+  await syncJobs(bindings, "manual", { ...deps, now: mock(0.1).now });
+  expect(await failureDetail()).not.toHaveProperty("excerpt");
+});
+
+it("allows only one extra manual call after four, subject to cooldown and the 24-call cap", async () => {
+  const temporary = { ...bindings, JOBS_DAILY_CALLS: "5" };
+  await db.prepare("INSERT INTO job_sync_runs(started_at,trigger_type,status,reserved) VALUES('2025','cron','success',19)").run();
+  expect(await syncJobs(temporary, "cron", mock(0))).toEqual({ status: "success", reserved: 4 });
+  expect(await syncJobs(temporary, "manual", mock(0))).toMatchObject({ status: "skipped" });
+  const deps = mock(0.1);
+  await Promise.all([syncJobs(temporary, "manual", deps), syncJobs(temporary, "manual", deps)]);
+  expect(deps.jobsFetch).toHaveBeenCalledTimes(1);
+  expect(await syncJobs(temporary, "manual", mock(1))).toMatchObject({ status: "skipped" });
+});
+
+it("keeps the fifth slot manual-only and refuses a sixth even with trial balance", async () => {
+  const temporary = { ...bindings, JOBS_DAILY_CALLS: "5" };
+  await syncJobs(temporary, "manual", mock(0));
+  expect(await syncJobs(temporary, "cron", mock(0.1))).toMatchObject({ reserved: 3 });
+  expect(await syncJobs(temporary, "manual", mock(0.2))).toMatchObject({ reserved: 1 });
+  expect(await syncJobs(temporary, "manual", mock(0.3))).toMatchObject({ status: "skipped" });
+  expect(await syncJobs({ ...bindings, JOBS_DAILY_CALLS: "6" }, "manual", mock(1))).toMatchObject({ reason: "disabled" });
 });
