@@ -910,7 +910,7 @@
       "riskLevel": "medium",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "9cfb0f66c4fadc230e1f9c406a5e8552534af27a0e9523b1b3243c8443bcc21d",
+      "markdownSha256": "3b16dcd337749f75c3301fa416263bfe152af92a1819fcfaf0cf8d45cf36c3a2",
       "sections": [
         {
           "title": "行前準備與落地 SOP",
@@ -1009,7 +1009,7 @@
           "url": "https://www.aussiewhvcompass.com/prep.html#task-arrival-title"
         },
         {
-          "title": "銀行開戶、收件地址與 TFN懶人包",
+          "title": "銀行開戶、收件地址與 TFN 懶人包",
           "url": "https://www.aussiewhvcompass.com/prep.html#lanrenbao-tfn"
         },
         {

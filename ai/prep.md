@@ -279,7 +279,7 @@
 
 順序為本站建議；入境時仍依 [ABF 旅客申報](https://www.abf.gov.au/crossing/Pages/incoming-passenger-card.aspx)及航班指示辦理，不把數位申報試辦當成人人適用｜2026-09-17 查核（僅本節與官方入口）。
 
-## 銀行開戶、收件地址與 TFN懶人包
+## 銀行開戶、收件地址與 TFN 懶人包
 
 [Section permalink](https://www.aussiewhvcompass.com/prep.html#lanrenbao-tfn)
 
