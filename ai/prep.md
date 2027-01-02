@@ -32,7 +32,7 @@
 
 [簽證還沒核准，我現在能準備什麼？**先做：**先準備護照、英文、預算與資料，不做不可退的大額承諾。看下簽前後時間軸](https://www.aussiewhvcompass.com/prep.html#timeline) [剛落地的 72 小時，事情要怎麼排？**先做：**先確保住宿、連線、交通與付款方式，再處理後續行政手續。查看落地 72 小時](https://www.aussiewhvcompass.com/prep.html#72h) [TFN、銀行、myGov 和 super 要先辦哪個？**先做：**先看各項用途與到職資料，不把帳密或證件交給陌生人代辦。查看第一週手續](https://www.aussiewhvcompass.com/prep.html#first-week) [我怕漏東漏西，只想要一張清單**先做：**直接使用本機互動清單；只勾你已完成的項目。打開行前檢查清單](https://www.aussiewhvcompass.com/prep.html#checklist)
 
-**完整內容與參考資料** [第一站城市比較](https://www.aussiewhvcompass.com/prep.html#first-city) [保險、預算與行李](https://www.aussiewhvcompass.com/prep.html#lanrenbao-packing) [出發前時間軸](https://www.aussiewhvcompass.com/prep.html#timeline) [錢怎麼帶](https://www.aussiewhvcompass.com/prep.html#money) [行李](https://www.aussiewhvcompass.com/prep.html#luggage) [落地 72 小時](https://www.aussiewhvcompass.com/prep.html#72h) [第一週三大號](https://www.aussiewhvcompass.com/prep.html#first-week) [常見錯誤快查](https://www.aussiewhvcompass.com/prep.html#mistakes) [互動清單](https://www.aussiewhvcompass.com/prep.html#checklist)
+**完整內容與參考資料** [第一站城市比較](https://www.aussiewhvcompass.com/prep.html#first-city) [保險、預算與行李](https://www.aussiewhvcompass.com/prep.html#lanrenbao-packing) [出發前時間軸](https://www.aussiewhvcompass.com/prep.html#timeline) [錢怎麼帶](https://www.aussiewhvcompass.com/prep.html#money) [行李](https://www.aussiewhvcompass.com/prep.html#luggage) [第一晚短租與 SIM 卡](https://www.aussiewhvcompass.com/prep.html#lanrenbao-sim) [落地 72 小時](https://www.aussiewhvcompass.com/prep.html#72h) [銀行開戶、收件與 TFN](https://www.aussiewhvcompass.com/prep.html#lanrenbao-tfn) [第一週三大號](https://www.aussiewhvcompass.com/prep.html#first-week) [常見錯誤快查](https://www.aussiewhvcompass.com/prep.html#mistakes) [互動清單](https://www.aussiewhvcompass.com/prep.html#checklist)
 
 ## 第一站去哪？先比住得起、到得了、做得來
 
@@ -66,7 +66,7 @@
 | --- | --- | --- |
 | 住得起 | 同一入住日期的短住總價、取消條件、押金與交通費。 | 把自己的報價放進[無收入緩衝試算](https://www.aussiewhvcompass.com/cost.html#runway)，不要拿平均租金當可訂到的價格。 |
 | 到得了 | 住處到面試或工作區，按預計上班及下班時間查來回班次。 | 只有白天交通方便，不代表早班或深夜也能通勤；查不到就先準備替代方案。 |
-| 做得來 | 公開職缺的技能、溝通、證照、交通與工作權要求。 | 拿[同一類關鍵字](https://www.aussiewhvcompass.com/map.html#open-job-portals)查兩個城市，不把網站搜尋結果當錄取或集簽保證。 |
+| 做得來 | 公開職缺的技能、溝通、證照、交通與工作權要求。 | 拿[同一類關鍵字](https://www.aussiewhvcompass.com/map.html#open-job-portals)查兩個城市，別把搜尋結果當成錄取通知，也要另查職務與地點是否符合指定工作（俗稱集簽）規定。 |
 
 ### 八個城市的官方交通查詢入口
 
@@ -209,6 +209,40 @@
 
 行李建議整理自背包客社群共識與站長經驗（非官方）；申報規定為官方要求｜2026-08 查核
 
+## 第一晚短租與手機 SIM 卡懶人包
+
+[Section permalink](https://www.aussiewhvcompass.com/prep.html#lanrenbao-sim)
+
+### 三行摘要
+
+[Section permalink](https://www.aussiewhvcompass.com/prep.html#lanrenbao-sim-summary)
+
+- 訂短租先確認抵達時拿得到鑰匙。
+
+- 把地址、訂房紀錄和路線存到手機，離線也能看。
+
+- 選預付卡先查訊號涵蓋，開通時要核對身分。
+
+### 步驟
+
+[Section permalink](https://www.aussiewhvcompass.com/prep.html#lanrenbao-sim-steps)
+
+- **算抵達時間。**用[官方交通查詢](https://www.aussiewhvcompass.com/prep.html#transport-planners)估算到門口的時間。若班機凌晨抵達，訂房前先問旅宿該訂哪一晚、櫃檯關門後怎麼進去。
+
+- **留好入住資料。**從[住宿入口](https://www.aussiewhvcompass.com/housing.html#book)比較總價和取消條件。訂好後把旅宿電話、入口位置和晚到回覆一起截圖，航班延誤就聯絡旅宿。
+
+- **挑方案。**用電信業者的涵蓋圖分別查住處和預計工作地點，再比流量、使用期限和續費方式。需要收驗證簡訊時，先問方案能否收簡訊。
+
+- **開通並實測。**先問業者接受哪些身分證件，再依業者指示驗證。關掉 Wi-Fi 試開地圖、撥電話和收簡訊，有問題時保留原本的聯絡方式。
+
+### 常見地雷
+
+[Section permalink](https://www.aussiewhvcompass.com/prep.html#lanrenbao-sim-pitfalls)
+
+只看班機落地日期就訂房，可能清晨到門口才發現下午才能入住。也別把連上機場 Wi-Fi 當成 SIM 卡已開通。
+
+官方來源｜2027-01-02 查核・[維州消費者事務局訂房取消條款](https://www.consumer.vic.gov.au/consumers-and-businesses/products-and-services/business-practices/contracts/guidance-for-tourism-businesses)・[ACMA 手機方案](https://www.acma.gov.au/choose-your-mobile-service-carefully)・[ACMA 預付卡驗證](https://www.acma.gov.au/id-checks-prepaid-mobiles)
+
 ## 四、落地 72 小時
 
 [Section permalink](https://www.aussiewhvcompass.com/prep.html#72h)
@@ -244,6 +278,40 @@
 - **休息後安排行政：**確認可收件的方式及到職資料，再看[第一週手續](https://www.aussiewhvcompass.com/prep.html#first-week)。此處「72 小時」是準備框架，不是法定期限。
 
 順序為本站建議；入境時仍依 [ABF 旅客申報](https://www.abf.gov.au/crossing/Pages/incoming-passenger-card.aspx)及航班指示辦理，不把數位申報試辦當成人人適用｜2026-09-17 查核（僅本節與官方入口）。
+
+## 銀行開戶、收件地址與 TFN 懶人包
+
+[Section permalink](https://www.aussiewhvcompass.com/prep.html#lanrenbao-tfn)
+
+### 三行摘要
+
+[Section permalink](https://www.aussiewhvcompass.com/prep.html#lanrenbao-tfn-summary)
+
+- 開戶和申請稅號（TFN）可以分頭準備。
+
+- 先問短租處能否代收信件，以及退房後怎麼領。
+
+- 澳洲稅務局（ATO）會把 TFN 通知寄到申請表上的澳洲郵寄地址。
+
+### 步驟
+
+[Section permalink](https://www.aussiewhvcompass.com/prep.html#lanrenbao-tfn-steps)
+
+- **分清地址。**居住地址（residential address）填實際住處。郵寄地址（postal address）選你在澳洲能安全取信的地方，核對房號、街名、區名和郵遞區號。
+
+- **選帳戶。**比較帳管費、提款費和減免條件。向銀行確認開戶要帶哪些證件、如何驗證身分、金融卡能寄到哪裡，再透過銀行官網或分行辦理。
+
+- **申請 TFN。**持外國護照的打工度假者抵澳後，確認護照連結可工作的有效簽證，再從下方 ATO 入口核對線上申請資格。依護照填資料，送出前重讀郵寄地址，留存申請紀錄。
+
+- **搬家前追蹤。**如果卡片或信件還沒收到，分別向銀行和 ATO 確認如何更新地址及查詢寄送進度。準備上工時再對照[到職檢查清單](https://www.aussiewhvcompass.com/work.html#checklist)。
+
+### 常見地雷
+
+[Section permalink](https://www.aussiewhvcompass.com/prep.html#lanrenbao-tfn-pitfalls)
+
+旅宿願意收一般信件，也要另問能否代收金融卡。別在公開的找房或求職貼文附上 TFN 通知信。
+
+官方來源｜2027-01-02 查核・[Moneysmart 交易帳戶與金融卡](https://moneysmart.gov.au/banking/transaction-accounts-and-debit-cards)・[ATO 外國護照持有人申請 TFN](https://www.ato.gov.au/individuals-and-families/tax-file-number/apply-for-a-tfn/foreign-passport-holders-permanent-migrants-and-temporary-visitors-tfn-application)
 
 ## 五、落地第一週：分清 TFN、銀行、myGov 與 super
 

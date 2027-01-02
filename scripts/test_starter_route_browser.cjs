@@ -24,8 +24,12 @@ function serveLocal(route) {
       "visa.html#first",
       "visa.html#apply",
       "prep.html#lanrenbao-packing",
+      "prep.html#lanrenbao-sim",
+      "prep.html#lanrenbao-tfn",
+      "housing.html#lanrenbao-rent",
     ];
-    const archive = fs.mkdtempSync(path.join(logs, "previous-articles-"));
+
+    let rerun;
     for (const [index, href] of articles.entries()) {
       await mobile.goto("https://route.test/" + href);
       const article = mobile.locator(
@@ -41,15 +45,14 @@ function serveLocal(route) {
         ),
         href,
       );
-      const screenshot = path.join(
+      let screenshot = path.join(
         logs,
         `local-article-${index + 1}-mobile.png`,
       );
-      if (fs.existsSync(screenshot))
-        fs.copyFileSync(
-          screenshot,
-          path.join(archive, path.basename(screenshot)),
-        );
+      if (fs.existsSync(screenshot)) {
+        rerun ??= fs.mkdtempSync(path.join(logs, "article-rerun-"));
+        screenshot = path.join(rerun, path.basename(screenshot));
+      }
       const clip = await article.evaluate((el) => {
         const rect = el.getBoundingClientRect();
         return {

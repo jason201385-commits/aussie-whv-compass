@@ -89,13 +89,16 @@ test("four ordered static checklists with dated government sources", () => {
   assert.match(html, /<button [^>]*id="route-reset"/);
 });
 
-test("stage one guides include three takeaways, actions, pitfalls and dated official sources", () => {
-  for (const href of [
-    "visa.html#first",
-    "visa.html#apply",
-    "prep.html#lanrenbao-packing",
+test("stage one and two guides include three takeaways, actions, pitfalls and dated official sources", () => {
+  for (const [stage, href] of [
+    [0, "visa.html#first"],
+    [0, "visa.html#apply"],
+    [0, "prep.html#lanrenbao-packing"],
+    [1, "prep.html#lanrenbao-sim"],
+    [1, "prep.html#lanrenbao-tfn"],
+    [1, "housing.html#lanrenbao-rent"],
   ]) {
-    assert.ok(stages[0][1].includes(`href="${href}"`), href);
+    assert.ok(stages[stage][1].includes(`href="${href}"`), href);
     const [file, id] = href.split("#");
     const page = readFileSync(file, "utf8");
     const article = page
@@ -114,8 +117,10 @@ test("stage one guides include three takeaways, actions, pitfalls and dated offi
         /首次入境.*12 個月.*多次出入境.*讀書或受訓.*4 個月/,
       );
       assert.match(visible, /台灣護照.*417 首簽沒有名額上限.*不用抽籤/);
+    }
+    if (id === "first" || stage === 1) {
       const main = page.split("<main ")[1].replace(/<[^>]+>/g, "");
-      assert.match(main, /^[^集]*指定工作（俗稱集簽）/);
+      assert.match(main, /^(?:(?!集簽)[\s\S])*指定工作（俗稱集簽）/);
     }
     if (id === "apply") {
       assert.match(visible, /2026-07-01 起.*A\$840/);
@@ -130,12 +135,13 @@ test("stage one guides include three takeaways, actions, pitfalls and dated offi
       assert.match(visible, /拿到書面核准前不要訂機票/);
       assert.match(visible, /自行申請，不必找代辦/);
     }
-    const summary = article.match(
+    const guide = article.replace(/<h3 id="[^"]+">/g, "<h3>");
+    const summary = guide.match(
       /<h3>三行摘要<\/h3>\s*<ul>([\s\S]*?)<\/ul>/,
     )[1];
     assert.equal([...summary.matchAll(/<li>.+?<\/li>/g)].length, 3);
-    assert.match(article, /<h3>步驟<\/h3>\s*<ol[^>]*>\s*<li>.+<\/li>\s*<li>/);
-    assert.match(article, /<h3>常見地雷<\/h3>\s*<p[^>]*>.+<\/p>/);
+    assert.match(guide, /<h3>步驟<\/h3>\s*<ol[^>]*>\s*<li>.+<\/li>\s*<li>/);
+    assert.match(guide, /<h3>常見地雷<\/h3>\s*<p[^>]*>.+<\/p>/);
     assert.match(
       article,
       /官方來源｜2027-01-02 查核.*href="https:\/\/[\w.-]+\.gov\.au\//,
