@@ -38,7 +38,7 @@ function mock(days: number, results: unknown[] = [sample]) {
 }
 const db = env.DB;
 beforeEach(async () => {
-  await db.batch(["job_source_ids", "jobs", "job_sync_runs"].map((t) => db.prepare("DELETE FROM " + t)));
+  await db.batch(["job_source_ids", "jobs", "job_sync_debug", "job_sync_runs"].map((t) => db.prepare("DELETE FROM " + t)));
 });
 const row = () => db.prepare("SELECT status,first_seen,last_seen FROM jobs").first();
 it("strips contact details, validates links and limits excerpts", () => {
@@ -332,7 +332,7 @@ it("resolves matching fingerprints and historical aliases independently of searc
 
 it("rejects contacts in redirect paths, keys, values and fragments after bounded decoding", () => {
   const base = "https://www.adzuna.com.au/land/ad/123";
-  expect(parseAd({ ...sample, redirect_url: "https://www.adzuna.com.au/land/ad/0412345678" })).toBeNull();
+
   for (const suffix of [
     "/person%40example.invalid",
     "#person%2540example.invalid",
@@ -493,4 +493,78 @@ it("keeps both calls charged if D1 rejects the listing batch", async () => {
   } finally {
     await db.prepare("DROP TRIGGER reject_listing").run();
   }
+});
+
+const syntheticAd = {
+  ...sample,
+  id: "4123456789",
+  category: { label: "Farming Jobs", tag: "farming-jobs" },
+  location: { display_name: "Exampleville, Western Australia", area: ["Australia", "Western Australia", "Exampleville"] },
+  salary_max: 62000,
+  description: "Pick fictional fruit in a synthetic orchard near Exampleville.",
+  redirect_url: "https://www.adzuna.com.au/land/ad/4123456789?se=demo_9876543210%3D&utm_medium=api&utm_source=12345678&v=abc1234567890&w=123456789&t=1234567890",
+};
+
+it("preserves official tracking tokens and upgrades only trusted HTTP links", () => {
+  expect(parseAd(syntheticAd)).toMatchObject({
+    source_id: syntheticAd.id, redirect_url: syntheticAd.redirect_url, state: "WA",
+    salary: "AU$50000 – 62000", lat: -33, lng: 116,
+  });
+  for (const host of ["www.adzuna.co.uk", "adzuna.ca", "www.adzuna.com.au"]) {
+    const redirect_url = syntheticAd.redirect_url.replace("www.adzuna.com.au", host);
+    expect(parseAd({ ...syntheticAd, redirect_url: redirect_url.replace("https:", "http:") })?.redirect_url)
+      .toBe(redirect_url);
+  }
+  for (const host of ["adzuna.com.au.evil.example", "fakeadzuna.com", "user@adzuna.com.au", "adzuna.com:8080"]) {
+    expect(parseAd({ ...syntheticAd, redirect_url: "http://" + host + "/land/ad/123" })).toBeNull();
+  }
+  for (const suffix of ["&app_key=secret", "&APP%255fKEY=secret", "&se=app_key%3Dsecret",
+    "&w=person%40example.invalid", "&other=0412345678", "#0412345678"]) {
+    expect(parseAd({ ...syntheticAd, redirect_url: syntheticAd.redirect_url + suffix })).toBeNull();
+  }
+});
+
+it("records rejection totals and a single masked first response even on total rejection", async () => {
+  const invalid = {
+    ...syntheticAd, title: "person@example.invalid", privateField: "privateValue",
+    redirect_url: syntheticAd.redirect_url + "&app_key=secret&privateName=privateValue",
+  };
+  const deps = mock(0);
+  deps.jobsFetch.mockResolvedValueOnce(Response.json({
+    count: 4, results: [invalid, null, {}, { ...sample, redirect_url: "https://example.invalid" }],
+  }));
+  expect(await syncJobs(bindings, "cron", deps)).toMatchObject({ reason: "unusable_ads", reserved: 1 });
+  const debug = () => db.prepare("SELECT response_shape FROM job_sync_debug").all<{response_shape: string}>();
+  const first = await debug();
+  expect(first.results).toHaveLength(1);
+  const raw = first.results[0]!.response_shape;
+  expect(JSON.parse(raw)).toMatchObject({
+    fields: { count: "number", results: [{
+      id: "string", location: { area: ["string"] }, category: { label: "string" }, latitude: "number",
+    }] },
+    redirect: { host: "www.adzuna.com.au", path: "/land/ad/:digits",
+      query: ["se", "utm_medium", "utm_source", "v", "w", "t", "other"] },
+  });
+  expect(raw).not.toMatch(/private|secret|app_key|example|demo|@|\d/i);
+  expect(await syncJobs(bindings, "manual", mock(1, [syntheticAd, { ...sample, title: "" }]))).toMatchObject({
+    status: "success",
+  });
+  expect((await debug()).results).toEqual(first.results);
+  const runs = await db.prepare("SELECT rejection_counts FROM job_sync_runs ORDER BY id").all<{rejection_counts: string}>();
+  expect(runs.results.map(r => JSON.parse(r.rejection_counts))).toEqual([
+    { title_contact: 1, invalid_id: 2, untrusted_host: 1 }, { missing_title: 1 },
+  ]);
+  const response = await createApp().fetch(new Request("https://api.example/api/jobs"), bindings, createExecutionContext());
+  const page = await response.text();
+  expect(page).toContain(syntheticAd.redirect_url);
+  expect(page).not.toContain(syntheticAd.description);
+  expect(page).not.toMatch(/response_shape|:digits|rejection_counts|title_contact/);
+});
+
+it("captures only structure when the first response is an HTTP error", async () => {
+  const deps = mock(0);
+  deps.jobsFetch.mockResolvedValueOnce(Response.json({ error: "private", count: 0 }, { status: 403 }));
+  expect(await syncJobs(bindings, "manual", deps)).toMatchObject({ reason: "http_403" });
+  const raw = await db.prepare("SELECT response_shape FROM job_sync_debug").first<string>("response_shape");
+  expect(JSON.parse(raw!)).toEqual({ fields: { other: true, count: "number" }, redirect: null });
 });
