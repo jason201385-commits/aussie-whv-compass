@@ -20,4 +20,6 @@
 
 [常見工作圖鑑](https://www.aussiewhvcompass.com/job-guides.html) · 比較工作條件與 417／462 集簽資格
 
+求職工具 [英文履歷與求職信](https://www.aussiewhvcompass.com/resume-builder.html) · [採收月曆](https://www.aussiewhvcompass.com/harvest-calendar.html) · [新手常見問題](https://www.aussiewhvcompass.com/faq.html)
+
 417 依職稱、職類與工作地初篩。部分郵遞區號由地名或座標推估，清潔職務需另確認是否屬旅宿業，462 未評估。請向雇主確認實際工作地與職務，並核對[內政部指定工作清單](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/specified-work)。地區符合不代表簽證會核准。

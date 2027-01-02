@@ -2,7 +2,7 @@
 
 - Canonical source: https://www.aussiewhvcompass.com/lang/en/work/
 - Language: en
-- Source content modification date (not a new fact check): 2026-08-30
+- Source content modification date (not a new fact check): 2027-01-02
 - Editorial status: editorial-draft-unreviewed-by-native-domain-professional
 - Evidence scope: no-evidence-card
 - Evidence checked: Not recorded
@@ -157,7 +157,7 @@ NO-TYPING CHECK
 
 [Section permalink](https://www.aussiewhvcompass.com/lang/en/work/#season-title)
 
-Choose a month to see items listed in the available Victoria, Tasmania and Northern Territory government tables. Where this review found no comparable state or territory month table, the result says so instead of filling the gap with private data.
+Choose a month to see items listed in the Western Australian producer profiles and the Victoria, Tasmania and Northern Territory government tables. Where this review found no comparable state or territory month table, the result says so instead of filling the gap with private data.
 
 Sources: [Agriculture Victoria](https://agriculture.vic.gov.au/crops-and-horticulture/Workforce-and-Harvest/how-to-get-a-harvest-job) · [NRE Tasmania](https://nre.tas.gov.au/agriculture/multifaceted-agriculture/harvest-jobs) · [NT Government](https://nt.gov.au/industry/agriculture/food-crops-plants-and-quarantine/fruit-crops/fruit-availability-and-storage) | data retrieved 2026-08-30
 

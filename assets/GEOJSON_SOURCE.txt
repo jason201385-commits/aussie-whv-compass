@@ -17,3 +17,12 @@ Adaptation from full-resolution GeoJSON (EPSG:4326)
   Retained 0.5 km detail around Darwin Harbour. Rounded to 0.001 degrees.
 - Used Shapely to repair polygon rings (including the ACT hole in NSW),
   orient them and check validity and shared boundaries.
+
+Map scope (checked 2027-01-02)
+The STE layer supports state and territory shading only. The specified-work
+lists supply codes and ranges without polygon geometry. ABS Postal Areas
+are statistical areas fixed for an edition and may miss subsequent postcode
+changes. We have no verified, openly licensed set of current postcode
+boundaries matching those lists. Keep the address postcode check separate
+and show seasonal information as a month-filtered list alongside the map.
+https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-4-july-2026-june-2031/non-abs-structures/postal-areas

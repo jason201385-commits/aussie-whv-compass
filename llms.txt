@@ -10,6 +10,8 @@
 
 ## 開始前
 
+- [台灣人澳洲打工度假新手常見問題 FAQ](https://www.aussiewhvcompass.com/faq.html): 從申請簽證、落地找房到第一份工作與離澳，按階段找答案。
+  - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/faq.md)
 - [自我釐清：我為什麼要去打工度假？](https://www.aussiewhvcompass.com/why.html): 用 2 分鐘快思測驗與慢想工作表，從自主動機、人生價值、現實準備與支持底線釐清澳洲打工度假。答案只存在自己的瀏覽器。
   - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/why.md)
 - [簽證與集簽：417 一簽、二簽、三簽官方查核入口](https://www.aussiewhvcompass.com/visa.html): 台灣人申請澳洲打工度假簽證（417）申請流程、二簽三簽登記及過渡期限、88／120／179 天指定工作怎麼算、哪些產業地區可以集簽。
@@ -39,6 +41,10 @@
   - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/free.md)
 - [工作機會在哪裡？求職管道、雇主查核與證照](https://www.aussiewhvcompass.com/work.html): 澳洲打工度假找工作：官方採收月份、四季可能職缺、較適合與高風險的抵達時機，並整理求職管道、雇主查核、薪資權益與常見證照。
   - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/work.md)
+- [英文履歷與求職信產生器](https://www.aussiewhvcompass.com/resume-builder.html): 選擇職務與可上班時段，用英文補上個人資料，即時預覽履歷與應徵信。
+  - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/resume-builder.md)
+- [澳洲採收月曆](https://www.aussiewhvcompass.com/harvest-calendar.html): 先選月份找產區，再問雇主開工日、工時、交通和住宿。採收或供應月份不保證有職缺。
+  - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/harvest-calendar.md)
 - [集簽透明地圖：指定工作地區與採收月份](https://www.aussiewhvcompass.com/map.html): 用官方指定工作郵遞區號與州政府採收月份，視覺化查看澳洲打工度假二簽／三簽可能地區。永久免費、可回查來源，不蒐集雇主名單。
   - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/map.md)
 - [澳洲打工度假職缺](https://www.aussiewhvcompass.com/jobs.html): 免費瀏覽澳洲農場、採收、肉廠、工廠及餐旅職缺，按州別與 417 集簽初篩結果找工作。

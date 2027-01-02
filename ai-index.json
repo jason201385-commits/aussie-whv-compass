@@ -15,7 +15,7 @@
       "riskLevel": "general",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "3372172a452d240b94d76cb908ac4ee376b3b1076dc3d1208c1e7cbf8b322281",
+      "markdownSha256": "8a7a432b20eac236c793208878e0b8bf746842e43a5ed77eb96b59200eb9a920",
       "sections": [
         {
           "title": "澳洲打工度假，你現在在哪一步？",
@@ -227,9 +227,11 @@
         "https://www.aussiewhvcompass.com/english.html#before",
         "https://www.aussiewhvcompass.com/english.html#reality",
         "https://www.aussiewhvcompass.com/english.html#work-english",
+        "https://www.aussiewhvcompass.com/faq.html",
         "https://www.aussiewhvcompass.com/free.html",
         "https://www.aussiewhvcompass.com/free.html#free-board",
         "https://www.aussiewhvcompass.com/free.html#publish",
+        "https://www.aussiewhvcompass.com/harvest-calendar.html",
         "https://www.aussiewhvcompass.com/health.html",
         "https://www.aussiewhvcompass.com/health.html#doctor",
         "https://www.aussiewhvcompass.com/health.html#emergency",
@@ -264,13 +266,14 @@
         "https://www.aussiewhvcompass.com/prep.html#prep-poster",
         "https://www.aussiewhvcompass.com/prep.html#timeline",
         "https://www.aussiewhvcompass.com/prep.html#transport-planners",
+        "https://www.aussiewhvcompass.com/resume-builder.html",
         "https://www.aussiewhvcompass.com/rules-2027.html",
         "https://www.aussiewhvcompass.com/scam.html",
         "https://www.aussiewhvcompass.com/scam.html#defense",
         "https://www.aussiewhvcompass.com/scam.html#help",
         "https://www.aussiewhvcompass.com/scam.html#quiz",
         "https://www.aussiewhvcompass.com/simulator.html",
-        "https://www.aussiewhvcompass.com/third-party-register.json?v=20270102-02",
+        "https://www.aussiewhvcompass.com/third-party-register.json?v=20270102-03",
         "https://www.aussiewhvcompass.com/visa-days.html",
         "https://www.aussiewhvcompass.com/visa.html",
         "https://www.aussiewhvcompass.com/visa.html#apply",
@@ -498,6 +501,169 @@
         "https://www.aussiewhvcompass.com/visa.html#whm-transition",
         "https://www.fairwork.gov.au/find-help-for/visa-holders-migrants",
         "https://www.mara.gov.au/"
+      ]
+    },
+    {
+      "canonicalUrl": "https://www.aussiewhvcompass.com/resume-builder.html",
+      "markdownUrl": "https://www.aussiewhvcompass.com/ai/resume-builder.md",
+      "title": "英文履歷與求職信產生器",
+      "language": "zh-Hant",
+      "sourceContentLastModified": "2027-01-02",
+      "reviewedByDomainProfessional": false,
+      "riskLevel": "medium",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "markdownSha256": "3c88ae54852ebe1c158d6304b5ded735d700fa374cafdb45454ce5e0d59eec64",
+      "sections": [
+        {
+          "title": "英文履歷與求職信產生器",
+          "url": "https://www.aussiewhvcompass.com/resume-builder.html#main-content"
+        },
+        {
+          "title": "履歷預覽",
+          "url": "https://www.aussiewhvcompass.com/resume-builder.html#preview"
+        },
+        {
+          "title": "應徵信預覽",
+          "url": "https://www.aussiewhvcompass.com/resume-builder.html#letter"
+        }
+      ],
+      "sourceLinks": [
+        "https://www.aussiewhvcompass.com/about.html#analytics",
+        "https://www.aussiewhvcompass.com/faq.html",
+        "https://www.aussiewhvcompass.com/job-guides.html",
+        "https://www.aussiewhvcompass.com/jobs.html",
+        "https://www.aussiewhvcompass.com/work.html#resume"
+      ]
+    },
+    {
+      "canonicalUrl": "https://www.aussiewhvcompass.com/harvest-calendar.html",
+      "markdownUrl": "https://www.aussiewhvcompass.com/ai/harvest-calendar.md",
+      "title": "澳洲採收月曆",
+      "language": "zh-Hant",
+      "sourceContentLastModified": "2027-01-02",
+      "reviewedByDomainProfessional": false,
+      "riskLevel": "medium",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "markdownSha256": "e8c2445aeb01d10413eb3cb8e487b5cc72d70a9e83330673acdfa77df84c299c",
+      "sections": [
+        {
+          "title": "澳洲採收月曆",
+          "url": "https://www.aussiewhvcompass.com/harvest-calendar.html#main-content"
+        },
+        {
+          "title": "本月該去哪？",
+          "url": "https://www.aussiewhvcompass.com/harvest-calendar.html#month"
+        },
+        {
+          "title": "月份依據",
+          "url": "https://www.aussiewhvcompass.com/harvest-calendar.html#sources"
+        }
+      ],
+      "sourceLinks": [
+        "https://agriculture.vic.gov.au/crops-and-horticulture/Workforce-and-Harvest/how-to-get-a-harvest-job",
+        "https://nre.tas.gov.au/agriculture/multifaceted-agriculture/harvest-jobs",
+        "https://nt.gov.au/industry/agriculture/food-crops-plants-and-quarantine/fruit-crops/fruit-availability-and-storage",
+        "https://www.aussiewhvcompass.com/job-guide-packing-shed.html",
+        "https://www.aussiewhvcompass.com/job-guide-picking.html",
+        "https://www.aussiewhvcompass.com/job-guide-vineyard.html",
+        "https://www.aussiewhvcompass.com/job-guides.html",
+        "https://www.aussiewhvcompass.com/jobs.html",
+        "https://www.aussiewhvcompass.com/map.html",
+        "https://www.dpird.wa.gov.au/siteassets/documents/businesses/waed/wa-exporter-directory-2026.pdf#page=102",
+        "https://www.dpird.wa.gov.au/siteassets/documents/businesses/waed/wa-exporter-directory-2026.pdf#page=186"
+      ]
+    },
+    {
+      "canonicalUrl": "https://www.aussiewhvcompass.com/faq.html",
+      "markdownUrl": "https://www.aussiewhvcompass.com/ai/faq.md",
+      "title": "台灣人澳洲打工度假新手常見問題 FAQ",
+      "language": "zh-Hant",
+      "sourceContentLastModified": "2027-01-02",
+      "reviewedByDomainProfessional": false,
+      "riskLevel": "high",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "markdownSha256": "089d0d2ba64e54ac3cd3dc494203921e89ba7c9721bddf36f1af4539ecf0a8f4",
+      "sections": [
+        {
+          "title": "台灣人澳洲打工度假新手常見問題 FAQ",
+          "url": "https://www.aussiewhvcompass.com/faq.html#main-content"
+        },
+        {
+          "title": "簽證與集簽",
+          "url": "https://www.aussiewhvcompass.com/faq.html#visa"
+        },
+        {
+          "title": "出發與落地",
+          "url": "https://www.aussiewhvcompass.com/faq.html#arrival"
+        },
+        {
+          "title": "住宿與交通",
+          "url": "https://www.aussiewhvcompass.com/faq.html#housing"
+        },
+        {
+          "title": "履歷與找工",
+          "url": "https://www.aussiewhvcompass.com/faq.html#work"
+        },
+        {
+          "title": "產季與工作現場",
+          "url": "https://www.aussiewhvcompass.com/faq.html#season"
+        },
+        {
+          "title": "回台與離澳",
+          "url": "https://www.aussiewhvcompass.com/faq.html#leave"
+        }
+      ],
+      "sourceLinks": [
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms",
+        "https://www.aussiewhvcompass.com/cost.html#car",
+        "https://www.aussiewhvcompass.com/cost.html#food",
+        "https://www.aussiewhvcompass.com/cost.html#runway",
+        "https://www.aussiewhvcompass.com/cost.html#wage",
+        "https://www.aussiewhvcompass.com/faq.html#arrival",
+        "https://www.aussiewhvcompass.com/faq.html#housing",
+        "https://www.aussiewhvcompass.com/faq.html#leave",
+        "https://www.aussiewhvcompass.com/faq.html#season",
+        "https://www.aussiewhvcompass.com/faq.html#visa",
+        "https://www.aussiewhvcompass.com/faq.html#work",
+        "https://www.aussiewhvcompass.com/harvest-calendar.html",
+        "https://www.aussiewhvcompass.com/harvest-calendar.html#sources",
+        "https://www.aussiewhvcompass.com/housing.html#bond",
+        "https://www.aussiewhvcompass.com/housing.html#book",
+        "https://www.aussiewhvcompass.com/housing.html#contract",
+        "https://www.aussiewhvcompass.com/housing.html#culture",
+        "https://www.aussiewhvcompass.com/housing.html#rural",
+        "https://www.aussiewhvcompass.com/job-guide-packing-shed.html",
+        "https://www.aussiewhvcompass.com/job-guide-picking.html",
+        "https://www.aussiewhvcompass.com/job-guide-vineyard.html",
+        "https://www.aussiewhvcompass.com/job-guides.html",
+        "https://www.aussiewhvcompass.com/jobs.html",
+        "https://www.aussiewhvcompass.com/leave.html#career",
+        "https://www.aussiewhvcompass.com/leave.html#dasp",
+        "https://www.aussiewhvcompass.com/leave.html#super",
+        "https://www.aussiewhvcompass.com/leave.html#tax",
+        "https://www.aussiewhvcompass.com/map.html#tm-postcode-panel",
+        "https://www.aussiewhvcompass.com/prep.html#72h",
+        "https://www.aussiewhvcompass.com/prep.html#first-city",
+        "https://www.aussiewhvcompass.com/prep.html#first-week",
+        "https://www.aussiewhvcompass.com/prep.html#luggage",
+        "https://www.aussiewhvcompass.com/prep.html#timeline",
+        "https://www.aussiewhvcompass.com/resume-builder.html",
+        "https://www.aussiewhvcompass.com/resume-builder.html#letter",
+        "https://www.aussiewhvcompass.com/rules-2027.html",
+        "https://www.aussiewhvcompass.com/scam.html#job",
+        "https://www.aussiewhvcompass.com/scam.html#rent",
+        "https://www.aussiewhvcompass.com/visa-days.html",
+        "https://www.aussiewhvcompass.com/visa.html#apply",
+        "https://www.aussiewhvcompass.com/visa.html#counting",
+        "https://www.aussiewhvcompass.com/visa.html#evidence",
+        "https://www.aussiewhvcompass.com/visa.html#first",
+        "https://www.aussiewhvcompass.com/work.html#certs",
+        "https://www.aussiewhvcompass.com/work.html#resume",
+        "https://www.aussiewhvcompass.com/work.html#verify"
       ]
     },
     {
@@ -1181,7 +1347,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "first-action-only",
       "evidenceCardCheckedAt": "2026-09-01",
-      "markdownSha256": "314f61e996c8b17623755041fad2629e9876bb2bb78da3e0b77becc0eac8d547",
+      "markdownSha256": "cda60a47fe438b01f29b21313908598930a1cae478d173919f94b477977c7a73",
       "sections": [
         {
           "title": "離澳出清 × 初登澳補給站",
@@ -1251,7 +1417,7 @@
         "https://www.aussiewhvcompass.com/market.html#rights",
         "https://www.aussiewhvcompass.com/market.html#safety",
         "https://www.aussiewhvcompass.com/scam.html#help",
-        "https://www.aussiewhvcompass.com/third-party-register.json?v=20270102-02",
+        "https://www.aussiewhvcompass.com/third-party-register.json?v=20270102-03",
         "https://www.ebay.com.au/sch/i.html?_nkw=working+holiday",
         "https://www.facebook.com/help/123884166448529/",
         "https://www.facebook.com/marketplace/search/?query=working%20holiday",
@@ -1317,7 +1483,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "first-action-only",
       "evidenceCardCheckedAt": "2026-08-30",
-      "markdownSha256": "3dbb83f59970af4ab6e3b4e0eb29a5cbf0ad6f192de7be69b834cb937dde8aa3",
+      "markdownSha256": "73c9648b82718cff930367c955fac16f79333c3ffc0f44e967d38863176b3041",
       "sections": [
         {
           "title": "工作機會在哪裡？",
@@ -1428,6 +1594,8 @@
         "https://www.aussiewhvcompass.com/cost.html#tax",
         "https://www.aussiewhvcompass.com/cost.html#wage",
         "https://www.aussiewhvcompass.com/english.html#work-english",
+        "https://www.aussiewhvcompass.com/faq.html",
+        "https://www.aussiewhvcompass.com/harvest-calendar.html",
         "https://www.aussiewhvcompass.com/health.html",
         "https://www.aussiewhvcompass.com/health.html#women",
         "https://www.aussiewhvcompass.com/job-guides.html",
@@ -1435,6 +1603,7 @@
         "https://www.aussiewhvcompass.com/map.html",
         "https://www.aussiewhvcompass.com/map.html#open-job-portals",
         "https://www.aussiewhvcompass.com/official-links.html",
+        "https://www.aussiewhvcompass.com/resume-builder.html",
         "https://www.aussiewhvcompass.com/rules-2027.html",
         "https://www.aussiewhvcompass.com/scam.html",
         "https://www.aussiewhvcompass.com/scam.html#chinese",
@@ -1489,7 +1658,7 @@
       "riskLevel": "general",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "e034bda7ccd25551555c935e2ad5402c876f5e0751a1a0237b065cdd31f070d9",
+      "markdownSha256": "3d45de7b42c515e2b65d12a8f6faef6e3e86d954b78d443128bcb3f3b8465da6",
       "sections": [
         {
           "title": "集簽透明地圖",
@@ -1537,6 +1706,11 @@
         "https://www.arcgis.com/home/item.html?id=fb69aff41552468fad9116e6ee899e1f",
         "https://www.aussiewhvcompass.com/assets/GEOJSON_SOURCE.txt",
         "https://www.aussiewhvcompass.com/cost.html",
+        "https://www.aussiewhvcompass.com/harvest-calendar.html",
+        "https://www.aussiewhvcompass.com/job-guide-packing-shed.html",
+        "https://www.aussiewhvcompass.com/job-guide-picking.html",
+        "https://www.aussiewhvcompass.com/jobs.html?category=farm",
+        "https://www.aussiewhvcompass.com/jobs.html?category=hospitality",
         "https://www.aussiewhvcompass.com/map.html#open-job-portals",
         "https://www.aussiewhvcompass.com/map.html#tm-postcode-panel",
         "https://www.aussiewhvcompass.com/map.html#transparency-map",
@@ -1564,7 +1738,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "296dc204e662d046208c962283093effd9b149fad69dde265b693338e9aa2d11",
+      "markdownSha256": "cbf2d1c6aacc340fa220dd3eb9f154600d732aa1f428f15215b79c51b8c9ffa0",
       "sections": [
         {
           "title": "澳洲打工度假職缺",
@@ -1573,8 +1747,11 @@
       ],
       "sourceLinks": [
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/specified-work",
+        "https://www.aussiewhvcompass.com/faq.html",
+        "https://www.aussiewhvcompass.com/harvest-calendar.html",
         "https://www.aussiewhvcompass.com/job-guides.html",
         "https://www.aussiewhvcompass.com/map.html",
+        "https://www.aussiewhvcompass.com/resume-builder.html",
         "https://www.aussiewhvcompass.com/work.html#channels",
         "https://www.aussiewhvcompass.com/work.html#verify"
       ]
@@ -1589,7 +1766,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "74c28badce6385b7691a5bc6f9ca9c5a5fb0bf7cbd53084c5fad7deb0515f79f",
+      "markdownSha256": "7338f7075a3bfad460d7b33c1378ddedc83ea5b4c47f7f91fad7df15c7e70f4f",
       "sections": [
         {
           "title": "澳打常見工作圖鑑",
@@ -1748,6 +1925,8 @@
         "https://margaretriver.wine/classic-conditions-deliver-standout-margaret-river-vintage-2025/",
         "https://margaretriver.wine/reports-statistics/",
         "https://www.abc.net.au/news/rural/2016-09-22/first-wa-mangoes-for-2016-picked-and-sent-to-perth-markets/7865406",
+        "https://www.aussiewhvcompass.com/faq.html",
+        "https://www.aussiewhvcompass.com/harvest-calendar.html",
         "https://www.aussiewhvcompass.com/job-guide-au-pair.html",
         "https://www.aussiewhvcompass.com/job-guide-barista.html",
         "https://www.aussiewhvcompass.com/job-guide-care.html",
@@ -1770,6 +1949,7 @@
         "https://www.aussiewhvcompass.com/job-guides.html#%E9%9B%86%E7%B0%BD%E6%80%8E%E9%BA%BC%E7%9C%8B",
         "https://www.aussiewhvcompass.com/jobs.html",
         "https://www.aussiewhvcompass.com/map.html",
+        "https://www.aussiewhvcompass.com/resume-builder.html",
         "https://www.aussiewhvcompass.com/rules-2027.html",
         "https://www.aussiewhvcompass.com/visa-days.html",
         "https://www.carnarvon.org.au/things-to-do/carnarvon/carnarvon-fruit-loop-drive-trail/food-trail.aspx",
@@ -3854,7 +4034,7 @@
       "riskLevel": "general",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "d25b4bcfdbab8ea10dc1b25eed569d921d7cdeec66ef8aa08cf8fdd25138c5e4",
+      "markdownSha256": "00d8a40a5ddcc97cb78df87158beb888ba3fff3b2b93c11338dbd0e4f9c6a27c",
       "sections": [
         {
           "title": "各地社團目錄",
@@ -3939,7 +4119,7 @@
       ],
       "sourceLinks": [
         "https://github.com/jason201385-commits/aussie-whv-compass/issues/new?template=community.yml",
-        "https://www.aussiewhvcompass.com/community-directory.json?v=20270102-02",
+        "https://www.aussiewhvcompass.com/community-directory.json?v=20270102-03",
         "https://www.aussiewhvcompass.com/index.html#perth-community",
         "https://www.aussiewhvcompass.com/index.html#support-hub",
         "https://www.aussiewhvcompass.com/scam.html#help",
@@ -4055,7 +4235,7 @@
       "riskLevel": "general",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "594c17331cde6e4a5d90778209a5d5993eb2f94c0a73858105db5095bf1860a3",
+      "markdownSha256": "281fa607e33223a233fa38df5d77bf336c4c7f66124f0bd41cee322d1661b8c1",
       "sections": [
         {
           "title": "關於本站",
@@ -4181,7 +4361,7 @@
         "https://www.aussiewhvcompass.com/about.html#private-contact",
         "https://www.aussiewhvcompass.com/free.html",
         "https://www.aussiewhvcompass.com/free.html#rules",
-        "https://www.aussiewhvcompass.com/third-party-register.json?v=20270102-02",
+        "https://www.aussiewhvcompass.com/third-party-register.json?v=20270102-03",
         "https://www.fairwork.gov.au/",
         "https://www.mara.gov.au/"
       ]
@@ -4638,12 +4818,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/en/work.md",
       "title": "Find work in Australia: pay, job checks and workplace rights | Aussie WHV Compass",
       "language": "en",
-      "sourceContentLastModified": "2026-08-30",
+      "sourceContentLastModified": "2027-01-02",
       "reviewedByDomainProfessional": false,
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "cf8464c124b1b83ed711aff90a5feab07bad827862ae614e99cf0612f76f3b14",
+      "markdownSha256": "8bf9a77af918df3eba8b5b42d4bbaa1aab412ab40dbb2570dc91d9a527ce7035",
       "sections": [
         {
           "title": "Find work and protect your workplace rights",

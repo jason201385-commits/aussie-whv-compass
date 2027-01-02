@@ -1,11 +1,11 @@
 {
   "about.html": {
     "lastModified": "2027-01-02",
-    "sha256": "f447ed30138973c9b54fa50fa0774a238974e64fe5330d25a7a20557a0716620"
+    "sha256": "9b57e732aaf4e46e6aefd708c18c4540dd41a3f37069077e2186fdf0c1bbff58"
   },
   "communities.html": {
     "lastModified": "2027-01-02",
-    "sha256": "29e9af8f3b43d4f2fcfd52a122ba3f3f99c264bb9f2f6da8ce8059549cbb10ce"
+    "sha256": "424b5373d4f1a7db44d08c70e93a0efd1d02892d523c3c9c7d199bb0d09b1903"
   },
   "cost.html": {
     "lastModified": "2026-10-09",
@@ -15,9 +15,17 @@
     "lastModified": "2026-09-04",
     "sha256": "786a9cf3f23e29c1584e7f17c3deef7317e9ce722dd5389716428c1c89a7b94e"
   },
+  "faq.html": {
+    "lastModified": "2027-01-02",
+    "sha256": "ebcc79d71aee3f32fa415ef3e484053f7b9498b65b960de8bef0274902bdb82b"
+  },
   "free.html": {
     "lastModified": "2026-10-09",
     "sha256": "ec9ad7007784d9f698553361dfa0c9493fa4f5d86c7f2aaf851dc075af853a08"
+  },
+  "harvest-calendar.html": {
+    "lastModified": "2027-01-02",
+    "sha256": "23cbc3bbc8fdc53f73c1738693428245efd7b72017368d9d55f0b19df4daf1e9"
   },
   "health.html": {
     "lastModified": "2026-08-31",
@@ -29,7 +37,7 @@
   },
   "index.html": {
     "lastModified": "2027-01-02",
-    "sha256": "6da3a0f455c96cf9c1fb8fe4219a5d47b4500e7771ce1b03ef4705280d2e2a49"
+    "sha256": "531bb3453801dab8f632247e0bbe6cbd40920bf64568eb8fa1d462421d0b2292"
   },
   "job-guide-au-pair.html": {
     "lastModified": "2027-01-02",
@@ -105,11 +113,11 @@
   },
   "job-guides.html": {
     "lastModified": "2027-01-02",
-    "sha256": "dc33e911368fff8301e185a73061532fee095080e8f751b2d5162b69c63367ee"
+    "sha256": "e7a86fe0f7ed54404f706bdf56b044f14966eaafafe0d329cf877a62831f0c6e"
   },
   "jobs.html": {
     "lastModified": "2027-01-02",
-    "sha256": "794586e37321ba321425c328cf6185bd80cf740c17a794403a851dc767a29c4e"
+    "sha256": "2414cf1de7b7fc90868348544595c05778fcad4532d4a60b5ea463320eb30a1c"
   },
   "lang/ar/index.html": {
     "lastModified": "2026-08-30",
@@ -156,8 +164,8 @@
     "sha256": "f0db0573eae0ea4b97cd11f4dcd62c57118883907add6083a2ebdbfd178d9e5a"
   },
   "lang/en/work/index.html": {
-    "lastModified": "2026-08-30",
-    "sha256": "3f35b04716fe38bedc003490f5ff46230b439c1ce421e8f51625b9507e5d3dd6"
+    "lastModified": "2027-01-02",
+    "sha256": "478c33edcdfdbc947b1d780e7bde3d0af36ea7dc0b66f92c106f394a8a5bcada"
   },
   "lang/es/index.html": {
     "lastModified": "2026-08-30",
@@ -261,11 +269,11 @@
   },
   "map.html": {
     "lastModified": "2027-01-02",
-    "sha256": "471b768c7b7a58160c3ae35ac4b5c3a47a9831480fd4398aee99351054b9fc56"
+    "sha256": "09bb0265eea4dfaf298f77f9f699afaa8e4b645ffa35102d13981097d14acdc5"
   },
   "market.html": {
     "lastModified": "2027-01-02",
-    "sha256": "d33065f69a344416d3cd6418e7de83fa6b4e0e58bac0f5d8db962dd3001a0a0a"
+    "sha256": "88c63f9aa4370ea464b9d5cc2230e246668b18cfbf8ada2266b1ef15b35d27ef"
   },
   "news.html": {
     "lastModified": "2026-12-01",
@@ -282,6 +290,10 @@
   "prep.html": {
     "lastModified": "2026-10-09",
     "sha256": "bfb1092c983b0fc77b6f2e739c9b15e440009e721eb352789c59b36bdeda9d9e"
+  },
+  "resume-builder.html": {
+    "lastModified": "2027-01-02",
+    "sha256": "c38c745d3a4b3a24e6d20d43013d0957a180b71e68d7802dbe46ec1c8365a2cc"
   },
   "rules-2027.html": {
     "lastModified": "2027-01-02",
@@ -309,6 +321,6 @@
   },
   "work.html": {
     "lastModified": "2027-01-02",
-    "sha256": "5578819b19949b19e357efa8bfdcaa74197958991cb2eccc6eb6a7244ff18a9f"
+    "sha256": "97ebdeb16201c09941124c29c9cbdc3869795e21ff3e074a63af51975bccc297"
   }
 }

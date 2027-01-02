@@ -10,7 +10,7 @@
 
 > 本站為獨立編輯指南，不是政府或專業判定。請核對原頁相鄰官方來源；純文字匯出不代表重新查核。此版本不含表單、動態使用者刊登或試算結果，不能據此判斷物品庫存或個人資格。
 
-[免費瀏覽澳洲職缺](https://www.aussiewhvcompass.com/jobs.html) · [先看集簽透明地圖](https://www.aussiewhvcompass.com/map.html)：官方郵遞區號圖層＋採收月份參考。
+[免費瀏覽澳洲職缺](https://www.aussiewhvcompass.com/jobs.html) · [先看集簽透明地圖](https://www.aussiewhvcompass.com/map.html)：州別圖層、郵遞區號初篩與採收月份參考。
 
 # 工作機會在哪裡？
 
@@ -19,6 +19,8 @@
 找工作的管道很多，但「查證雇主合法」永遠是第一步——這頁把兩件事一起講。2026-08 查核
 
 集簽工具箱 [常見工作圖鑑](https://www.aussiewhvcompass.com/job-guides.html) · [集簽天數計算器](https://www.aussiewhvcompass.com/visa-days.html) · [2027 集簽新制時間軸](https://www.aussiewhvcompass.com/rules-2027.html) · [澳洲官方連結與急難求助](https://www.aussiewhvcompass.com/official-links.html)
+
+求職工具 [英文履歷與求職信](https://www.aussiewhvcompass.com/resume-builder.html) · [採收月曆](https://www.aussiewhvcompass.com/harvest-calendar.html) · [新手常見問題](https://www.aussiewhvcompass.com/faq.html)
 
 找工作417／462 適用2026-08 查核
 
@@ -217,7 +219,7 @@ Perth 都會區可查 [Transperth JourneyPlanner](https://www.transperth.wa.gov.
 
 [Section permalink](https://www.aussiewhvcompass.com/work.html#season-title)
 
-選一個月份，看 VIC、TAS、NT 官方表列出的採收項目。其他州／領地若找不到同等級官方月表，會直接標示，不用民間資料補空白。
+選一個月份，看 VIC、TAS、NT 官方表及 WA 州政府業者名錄列出的採收項目。其他州／領地若找不到同等級官方月表，會直接標示，不用民間資料補空白。
 
 來源：[Agriculture Victoria](https://agriculture.vic.gov.au/crops-and-horticulture/Workforce-and-Harvest/how-to-get-a-harvest-job)・[NRE Tasmania](https://nre.tas.gov.au/agriculture/multifaceted-agriculture/harvest-jobs)・[NT Government](https://nt.gov.au/industry/agriculture/food-crops-plants-and-quarantine/fruit-crops/fruit-availability-and-storage)｜2026-08-30 查核
 
