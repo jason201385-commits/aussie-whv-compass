@@ -17,10 +17,14 @@ window.compareWorkAreas = function (raw, data) {
     });
   }
   const tourism = data.northern_remote_tourism;
-  const rows417 = [tourism.remote_very_remote, tourism.extra_postcodes, tourism.northern_australia,
-    data.regional, data.bushfire.postcodes, data.disaster.postcodes];
-  const industries417 = ["觀光餐旅", "觀光餐旅追加區號", "觀光餐旅",
-    "動植物栽培、漁業採珠、植林伐木、採礦、營建", "叢林火災復原", "天然災害復原"];
+  const tables417 = [
+    { name: "Table 1: Remote and Very Remote Australia", industries: "觀光餐旅", postcodes: tourism.remote_very_remote },
+    { name: "Table 2: Remote and Very Remote Australia", industries: "觀光餐旅追加區號", postcodes: tourism.extra_postcodes },
+    { name: "Table 3: Northern Australia", industries: "觀光餐旅", postcodes: tourism.northern_australia },
+    { name: "Table 4: Regional Australia", industries: "動植物栽培、漁業採珠、植林伐木、採礦、營建", postcodes: data.regional },
+    { name: "Table 5: Bushfire declared areas", industries: "叢林火災復原", postcodes: data.bushfire.postcodes },
+    { name: "Table 6: Natural disaster declared areas", industries: "天然災害復原", postcodes: data.disaster.postcodes }
+  ];
   function report(visa, source, date, tables) {
     const hits = tables.map(({name, industries, postcodes}) => {
       const states = matches(postcodes);
@@ -32,9 +36,6 @@ window.compareWorkAreas = function (raw, data) {
       ' 表 1–6</a> · 抓取 ' + date + ' · 核對 2027-01-02</p>';
   }
   const other = data.subclass462;
-  const tables417 = rows417.map((postcodes, i) => ({
-    postcodes, industries: industries417[i], name: other.tables[i].name
-  }));
   return report("417", "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417", data.retrieved, tables417) +
     report("462", other.source, other.retrieved, other.tables) +
     '<p>462 漁業採珠、植林伐木限北澳，採礦未列入。全州適用時依區號推估州別，跨州請核對地址。觀光餐旅追加區號適用於 2021-06-22 起的工作及 2022-07-01 起的申請。災後復原另有日期與工作限制。請逐項核對職務、日期、薪資及證據，區號無法判定簽證資格。</p>';

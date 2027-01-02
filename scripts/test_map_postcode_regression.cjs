@@ -259,3 +259,9 @@ test('462 extra tourism, remote, ALL and disaster tables', () => {
   assert.match(lookup('7000'), /TAS.*Table 6/);
   assert.equal(compareWorkAreas('000x', WHV_POSTCODES), '');
 });
+
+test('417 table labels are independent of the 462 tables', () => {
+  const { compareWorkAreas, WHV_POSTCODES } = liveTables();
+  WHV_POSTCODES.subclass462.tables = [];
+  assert.match(compareWorkAreas('2311', WHV_POSTCODES), /採礦、營建.*Table 4: Regional Australia/);
+});

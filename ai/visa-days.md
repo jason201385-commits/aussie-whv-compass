@@ -38,7 +38,7 @@
 
 - 兼職／臨時工只填符合該職務正常班次時數的實做天數，最多為該段日曆天數。官方另有按全職比例折算的例子，估算可能偏低。
 
-- 重疊時依結束日先後，先抵掉區間內已計天數，再從末日往前補足未計日。出勤日不明時取可能的最少相異天數。要精算可按實際工作日分段輸入。
+- 重疊時依結束日先後，先抵掉區間內已計天數，再從末日往前補足未計日。出勤日不明時取可能的最少相異天數。若期間跨過今天或過渡期截止日，推算的出勤日會影響已完成、預計與排除天數。請按實際工作日分段輸入。
 
 [內政部登記與過渡安排](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms) · [417 指定工作](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417) · [462 指定工作](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462) · 2027-01-02 查核
 

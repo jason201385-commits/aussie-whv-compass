@@ -18,7 +18,14 @@
     return ms / DAY;
   }
 
-  function calculate(periods, target) {
+  const lastTransitionDay = day("2027-02-28");
+  function localDate() {
+    const now = new Date();
+    return new Date(now.getTime() - now.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+  }
+
+  function calculate(periods, target, today = localDate()) {
+    const asOf = day(today);
     if (!targets.includes(target)) throw Error("請選擇集簽目標。");
     const rows = periods.map((p, index) => {
       const start = day(p.start), end = day(p.end);
@@ -34,15 +41,24 @@
     // Earlier deadlines first, placing required days as late as possible so
     // later intervals can reuse the maximum number of already marked days.
     const used = new Set();
+    let total = 0, projected = 0, excluded = 0;
     for (const row of [...rows].sort((a, b) => a.end - b.end)) {
       let needed = row.credit;
       for (let d = row.start; d <= row.end; d++) if (used.has(d)) needed--;
-      row.added = Math.max(0, needed);
+      row.added = row.projected = row.excluded = 0;
       for (let d = row.end; needed > 0; d--) {
-        if (!used.has(d)) { used.add(d); needed--; }
+        if (used.has(d)) continue;
+        used.add(d);
+        needed--;
+        if (target === 88 && d > lastTransitionDay) row.excluded++;
+        else if (d > asOf) row.projected++;
+        else row.added++;
       }
+      total += row.added;
+      projected += row.projected;
+      excluded += row.excluded;
     }
-    return { rows, total: used.size, remaining: Math.max(0, target - used.size) };
+    return { rows, total, projected, excluded, remaining: Math.max(0, target - total) };
   }
 
   if (typeof module !== "undefined") module.exports = { calculate, countdown };
@@ -76,23 +92,28 @@
       el("storage").textContent = "已儲存在此瀏覽器。";
     } catch { el("storage").textContent = "無法儲存，關閉前請匯出摘要。"; }
   }
+  let renderedDate;
   function render() {
+    renderedDate = localDate();
     const target = Number(el("target").value);
-    const { total, rows, remaining } = calculate(periods, target);
-    const late = target === 88 && periods.some(p => p.end > "2027-02-28");
-    el("late").hidden = !late;
+    const { total, projected, excluded, rows, remaining } = calculate(periods, target, renderedDate);
+    el("late").hidden = !excluded;
     el("meter").max = target;
     el("meter").value = Math.min(total, target);
-    el("progress-text").textContent = total + " / " + target + " 天估算 · " +
-      (late ? "含截止後紀錄，請調整" : remaining ? "還差 " + remaining + " 天" : "已達估算目標，請核對申請資格");
+    el("progress-text").textContent = "截至 " + renderedDate + "（本機日期）估計已完成 " +
+      total + " / " + target + " 天 · " +
+      (remaining ? "還差 " + remaining + " 天" : "已達估算目標，請核對申請資格") +
+      " · 預計 " + projected + " 天（未計入進度）" +
+      (excluded ? " · 超過 2027-02-28 截止日，已排除 " + excluded + " 天" : "");
     el("history").replaceChildren();
-    rows.forEach(({ index, span, credit, added }) => {
+    rows.forEach(({ index, span, added, projected, excluded }) => {
       const p = periods[index];
       const item = document.createElement("li");
       const text = document.createElement("p");
-      const shifts = p.mode === "full" ? "全職等值，每週 " + p.days + " 天" : "實做 " + p.days + " 天";
+      const shifts = p.mode === "full" ? "全職等值，每週 " + p.days + " 天" : "填報出勤 " + p.days + " 天";
       text.textContent = [p.employer, p.note, p.start + " 至 " + p.end, shifts,
-        "日曆 " + span + " 天，估計 " + credit + " 天，扣重疊後新增 " + added + " 天"].filter(Boolean).join(" · ");
+        "日曆 " + span + " 天，扣重疊後估計新增已完成 " + added + " 天，預計 " + projected + " 天",
+        excluded && "逾期排除 " + excluded + " 天"].filter(Boolean).join(" · ");
       item.append(text);
       function action(label, fn) {
         const button = document.createElement("button");
@@ -122,6 +143,7 @@
     });
   }
   function tick() {
+    if (renderedDate !== localDate()) render();
     el("countdown").textContent = countdown(Date.now());
     el("expired").hidden = Date.now() < cutoff || el("target").value !== "88";
   }
@@ -145,7 +167,6 @@
   } catch { el("storage").textContent = "無法讀取本機紀錄。"; }
   tick();
   setInterval(tick, 1000);
-  render();
   fields.mode.onchange = mode;
   el("cancel-edit").onclick = reset;
   for (const input of [el("visa"), el("target"), ...checks]) input.onchange = () => { tick(); save(); };
@@ -164,6 +185,7 @@
   };
   el("save-period").disabled = false;
   el("download").onclick = () => {
+    tick();
     const lines = ["WHM " + el("visa").value, el("target").selectedOptions[0].textContent,
       el("progress-text").textContent, el("countdown").textContent,
       ...[...el("history").querySelectorAll("p")].map(p => p.textContent),

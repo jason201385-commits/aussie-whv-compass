@@ -202,6 +202,12 @@
 
 或點熱門集簽點：
 
+### 417 指定工作產業對照
+
+[Section permalink](https://www.aussiewhvcompass.com/visa.html#main-content)
+
+下表及表後建議僅適用於 417。持 462 者請參考上方 462 查詢結果與官方表格。
+
 | 產業 | 地區限制 |
 | --- | --- |
 | 動植物栽培（採果、包裝、剪枝、畜牧等——最大宗） | Regional Australia |

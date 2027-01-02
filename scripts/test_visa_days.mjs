@@ -1,7 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import calculator from "../assets/visa-days.js";
-const { calculate, countdown } = calculator;
+const { countdown } = calculator;
+const calculate = (periods, target, today = "2027-03-10") => calculator.calculate(periods, target, today);
 const date = d => "2027-01-" + String(d).padStart(2, "0");
 const full = (a, b) => ({ start: date(a), end: date(b), mode: "full", days: 5 });
 const actual = (a, b, days) => ({ ...full(a, b), mode: "actual", days });
@@ -41,4 +42,34 @@ test("AEDT deadline is 20:59 in Perth, including the final minute", () => {
   assert.match(at("2027-02-27T20:00"), /1 天 1 小時 0 分鐘/);
   assert.match(at("2027-02-28T20:59:59"), /0 天 0 小時 1 分鐘/);
   assert.match(at("2027-02-28T21:00"), /已結束.*120/);
+});
+test("today counts, future work is projected once and cannot meet the target", () => {
+  const result = calculate([full(1, 7), full(6, 10)], 88, date(4));
+  assert.equal(result.total, 4);
+  assert.equal(result.remaining, 84);
+  assert.equal(result.projected, 6);
+  assert.deepEqual(result.rows.map(r => [r.added, r.projected]), [[4, 3], [0, 3]]);
+  const future = calculate([full(2, 7)], 120, date(1));
+  assert.equal(future.total, 0);
+  assert.equal(future.projected, 6);
+  assert.equal(future.remaining, 120);
+});
+test("88 includes February 28 and excludes later days even after the transition", () => {
+  const crossing = { ...full(1, 1), start: "2027-02-27", end: "2027-03-02" };
+  const later = { ...crossing, start: "2027-03-02", end: "2027-03-04" };
+  const result = calculate([crossing, later], 88);
+  assert.equal(result.total, 2);
+  assert.equal(result.remaining, 86);
+  assert.equal(result.excluded, 4);
+  assert.deepEqual(result.rows.map(r => [r.added, r.excluded]), [[2, 2], [0, 2]]);
+  for (const target of [120, 179]) {
+    const other = calculate([crossing, later], target);
+    assert.equal(other.total, 6);
+    assert.equal(other.excluded, 0);
+  }
+});
+test("undated shifts assigned latest first split between completed, planned and excluded", () => {
+  const shifts = { ...actual(1, 4, 3), start: "2027-02-26", end: "2027-03-01" };
+  const result = calculate([shifts], 88, "2027-02-27");
+  assert.deepEqual([result.total, result.projected, result.excluded], [1, 1, 1]);
 });

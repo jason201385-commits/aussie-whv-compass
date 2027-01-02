@@ -704,6 +704,12 @@ Schwartz 的基本價值理論強調價值之間既有相容也有衝突。本�
 
 或點熱門集簽點：
 
+### 417 指定工作產業對照
+
+[Section permalink](https://www.aussiewhvcompass.com/visa.html#main-content)
+
+下表及表後建議僅適用於 417。持 462 者請參考上方 462 查詢結果與官方表格。
+
 | 產業 | 地區限制 |
 | --- | --- |
 | 動植物栽培（採果、包裝、剪枝、畜牧等——最大宗） | Regional Australia |
@@ -826,7 +832,7 @@ Schwartz 的基本價值理論強調價值之間既有相容也有衝突。本�
 
 - 兼職／臨時工只填符合該職務正常班次時數的實做天數，最多為該段日曆天數。官方另有按全職比例折算的例子，估算可能偏低。
 
-- 重疊時依結束日先後，先抵掉區間內已計天數，再從末日往前補足未計日。出勤日不明時取可能的最少相異天數。要精算可按實際工作日分段輸入。
+- 重疊時依結束日先後，先抵掉區間內已計天數，再從末日往前補足未計日。出勤日不明時取可能的最少相異天數。若期間跨過今天或過渡期截止日，推算的出勤日會影響已完成、預計與排除天數。請按實際工作日分段輸入。
 
 [內政部登記與過渡安排](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms) · [417 指定工作](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417) · [462 指定工作](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462) · 2027-01-02 查核
 

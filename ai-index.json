@@ -381,7 +381,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "first-action-only",
       "evidenceCardCheckedAt": "2026-08-30",
-      "markdownSha256": "7edf3fa1a194a4e21c7c37bd6eb193cbec3b54bac662023c85b6c9759374c74c",
+      "markdownSha256": "a460c507743c53b70f08d5a38204e851b0fcfdb20d4c6b65652b22a5a02e5118",
       "sections": [
         {
           "title": "簽證與集簽",
@@ -434,6 +434,10 @@
         {
           "title": "集簽郵遞區號初篩",
           "url": "https://www.aussiewhvcompass.com/visa.html#postcode-tool"
+        },
+        {
+          "title": "417 指定工作產業對照",
+          "url": "https://www.aussiewhvcompass.com/visa.html#main-content"
         },
         {
           "title": "集簽證據：從第一天就開始存",
@@ -502,7 +506,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "f4484e19e834a6dba41ad378f4df301aed83dafe3d531c25d542536e26422aa3",
+      "markdownSha256": "4060339842967baa548e8a120fcdff90f75f8fa40df8da2530c75f0d571ca132",
       "sections": [
         {
           "title": "集簽天數計算器",
