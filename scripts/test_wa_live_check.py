@@ -146,6 +146,21 @@ class Check(unittest.TestCase):
         del live['sources']['N']['contentHash']
         self.assert_invalid_live(live)
 
+    def test_invalid_validator_cannot_retry_away_newer_halt(self):
+        live = self.previous_revision()
+        live['sources']['J']['etag'] = ''
+        live['sources']['N'].update(reviewedAt=NOW, status='403', halted=True)
+        self.assert_invalid_live(live)
+
+    def test_restore_retries_incomplete_json(self):
+        live = self.previous_revision()
+        live['sources']['N'].update(reviewedAt=NOW, status='403', halted=True)
+        get = Mock(side_effect=[(200, {}, '{'), (200, {}, json.dumps(live))])
+        with patch.object(wa.time, 'sleep'):
+            wa.restore(self.base, wa.LIVE, get)
+        self.assertTrue(self.row['halted'])
+        self.assertEqual(self.row['reviewedAt'], NOW)
+
     def test_newer_live_review_with_same_hash(self):
         live = self.previous_revision()
         protection = dict(reviewedAt=NOW, status='403', halted=True,

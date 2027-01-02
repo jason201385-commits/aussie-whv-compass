@@ -166,8 +166,7 @@ def merge(base, live):
     missing = base['sources'].keys() - sources.keys()
     if missing:
         raise UnsafeLiveState(f'missing live sources: {sorted(missing)}')
-    # Check every approval before a retryable validator error can mask a rollback.
-    matching = []
+    updates = {}
     for key, row in base['sources'].items():
         prev = sources[key]
         try:
@@ -185,11 +184,6 @@ def merge(base, live):
             if live_review > repo_review:
                 raise BaselineRollback(f'{key} baseline rollback blocked')
             continue
-        matching.append(key)
-
-    updates = {}
-    for key in matching:
-        row, prev = base['sources'][key], sources[key]
         if prev['reviewState'] not in ('approved', 'pending_review', 'link_only'):
             raise ValueError('state')
         newer = stamp(prev['checkedAt']) >= stamp(row['checkedAt'])
@@ -229,14 +223,19 @@ def restore(base, url, get=request):
                     return
             if code != 200:
                 raise ValueError('live unavailable')
-            merge(base, json.loads(body))
-            return
-        except UnsafeLiveState as exc:
-            raise SystemExit(str(exc)) from exc
+            live = json.loads(body)
+            break
         except (HTTPException, OSError, ValueError, KeyError, TypeError):
             if attempt:
                 raise SystemExit('Cannot validate previous WA state')
             time.sleep(1)
+    # A second snapshot could omit protections already present in this one.
+    try:
+        merge(base, live)
+    except UnsafeLiveState as exc:
+        raise SystemExit(str(exc)) from exc
+    except (ValueError, KeyError, TypeError) as exc:
+        raise SystemExit('Cannot validate previous WA state') from exc
 
 
 def fetch_source(get, url, headers):
