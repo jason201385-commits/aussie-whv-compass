@@ -74,6 +74,7 @@ PAGES = [
     "leave.html",
     "pr.html",
     "communities.html",
+    "starter-route.html",
     "wa-live.html",
     "news.html",
     "jobs.html",
@@ -115,6 +116,7 @@ ALIASES = {
     "pr.html": "永居 移民 PR 雇主擔保 技術移民 留澳",
     "communities.html": "社團 社群 群組 找人 line facebook reddit 在地 認識 朋友 公開討論 微信",
     "news.html": "新聞 消息 最新 今天 本週 本月 工作 租屋 防詐 健康 官方 來源 關鍵字",
+    "starter-route.html": "新手路線 行前清單",
     "wa-live.html": "WA Perth 西澳即時報",
     "jobs.html": "Adzuna 職缺地圖",
     "about.html": "關於 合作 幫忙 聯絡 email 需求單 贊助 授權 免責 回饋",
@@ -389,6 +391,10 @@ def entries_for(page: str) -> list[dict[str, object]]:
         # Map sections repeat controls and navigation. Index their headings,
         # and only include identical section bodies once per page.
         text = str(section["text"])
+        # Community cards repeat the same warnings. Keep the first copy of
+        # each sentence so later destinations also fit the section limit.
+        if page == "communities.html":
+            text = "。".join(dict.fromkeys(part.strip() for part in text.split("。")))
         body = "" if page == "map.html" or text in seen_text else text
         seen_text.add(text)
         output.append(make_entry(page, page_title, str(section["title"]), base_href + anchor, body, ""))

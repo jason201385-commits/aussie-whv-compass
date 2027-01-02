@@ -190,7 +190,7 @@
       "evidenceCardCheckedAt": null,
       "evidenceStatus": "not-applicable",
       "evidenceCheckedAt": null,
-      "lastModified": "2026-10-09"
+      "lastModified": "2027-01-02"
     },
     {
       "url": "https://www.aussiewhvcompass.com/simulator.html",
@@ -718,7 +718,7 @@
       "evidenceCardCheckedAt": "2026-08-30",
       "evidenceStatus": "checked",
       "evidenceCheckedAt": "2026-08-30",
-      "lastModified": "2026-10-09"
+      "lastModified": "2027-01-02"
     },
     {
       "url": "https://www.aussiewhvcompass.com/pr.html",
@@ -749,6 +749,22 @@
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
       "evidenceStatus": "not-applicable",
+      "evidenceCheckedAt": null,
+      "lastModified": "2027-01-02"
+    },
+    {
+      "url": "https://www.aussiewhvcompass.com/starter-route.html",
+      "language": "zh-Hant",
+      "title": "新手路線｜從台灣申請 417 到離澳的四階段清單",
+      "riskLevel": "high",
+      "pageReviewStatus": "human-edited-unreviewed-by-domain-professional",
+      "editorialStatus": "human-edited-unreviewed-by-domain-professional",
+      "reviewedByDomainProfessional": false,
+      "officialVerificationRequired": true,
+      "evidenceCardStatus": "pending-rollout",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "evidenceStatus": "pending-rollout",
       "evidenceCheckedAt": null,
       "lastModified": "2027-01-02"
     },

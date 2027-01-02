@@ -386,7 +386,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "first-action-only",
       "evidenceCardCheckedAt": "2026-08-30",
-      "markdownSha256": "d5a1c296dd0eba195a61c244140d401f1581125deb6eb4199acd326cefb1c82c",
+      "markdownSha256": "72a648331564f399e6dfea5f92f8f6acd160298e04215260a683135372cccdcd",
       "sections": [
         {
           "title": "簽證與集簽",
@@ -483,6 +483,7 @@
         "https://www.aussiewhvcompass.com/official-links.html",
         "https://www.aussiewhvcompass.com/rules-2027.html",
         "https://www.aussiewhvcompass.com/scam.html",
+        "https://www.aussiewhvcompass.com/starter-route.html#prepare",
         "https://www.aussiewhvcompass.com/visa-days.html",
         "https://www.aussiewhvcompass.com/visa.html#apply",
         "https://www.aussiewhvcompass.com/visa.html#changes",
@@ -602,7 +603,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "089d0d2ba64e54ac3cd3dc494203921e89ba7c9721bddf36f1af4539ecf0a8f4",
+      "markdownSha256": "396b0410b1d37c570f3b58f216db3e147b2ac093db59b624b16b7b3acc6684c3",
       "sections": [
         {
           "title": "台灣人澳洲打工度假新手常見問題 FAQ",
@@ -673,6 +674,7 @@
         "https://www.aussiewhvcompass.com/rules-2027.html",
         "https://www.aussiewhvcompass.com/scam.html#job",
         "https://www.aussiewhvcompass.com/scam.html#rent",
+        "https://www.aussiewhvcompass.com/starter-route.html#prepare",
         "https://www.aussiewhvcompass.com/visa-days.html",
         "https://www.aussiewhvcompass.com/visa.html#apply",
         "https://www.aussiewhvcompass.com/visa.html#counting",
@@ -734,7 +736,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "f3b449557bb96bf3c679ff486fb7cb2ebdb8d80e70a91060e720e3c82f6e78f2",
+      "markdownSha256": "662c6974a8aec0166f103cb05f0ac1adeddcbb1887f8a8ce955851e38bcf0c1f",
       "sections": [
         {
           "title": "2027 集簽新制時間軸",
@@ -781,6 +783,7 @@
         "https://online.immi.gov.au/lusc/login",
         "https://www.aussiewhvcompass.com/map.html#tm-postcode-panel",
         "https://www.aussiewhvcompass.com/official-links.html",
+        "https://www.aussiewhvcompass.com/starter-route.html#jobs",
         "https://www.aussiewhvcompass.com/visa-days.html"
       ]
     },
@@ -866,12 +869,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/prep.md",
       "title": "行前準備與落地 SOP",
       "language": "zh-Hant",
-      "sourceContentLastModified": "2026-10-09",
+      "sourceContentLastModified": "2027-01-02",
       "reviewedByDomainProfessional": false,
       "riskLevel": "medium",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "774e920638f0890d037ba50ec01a999f9de87d70e94b020c7f12e33b6fedc536",
+      "markdownSha256": "a24d499abd1a564448f22a89eaf8db352fac16afd396118085fd8c016ae865e4",
       "sections": [
         {
           "title": "行前準備與落地 SOP",
@@ -998,6 +1001,7 @@
         "https://www.aussiewhvcompass.com/prep.html#money",
         "https://www.aussiewhvcompass.com/prep.html#timeline",
         "https://www.aussiewhvcompass.com/prep.html#transport-planners",
+        "https://www.aussiewhvcompass.com/starter-route.html#arrival",
         "https://www.aussiewhvcompass.com/visa.html",
         "https://www.aussiewhvcompass.com/visa.html#changes",
         "https://www.aussiewhvcompass.com/why.html",
@@ -1797,7 +1801,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "eafc33f87c755f8fc2b26558d8c3d96e1a3128b789c627352dab15876d3bbd87",
+      "markdownSha256": "ce3209a990e782401d04f234cb2d9b3cc060cb8ef784d6e2ca0a96e23b62ab88",
       "sections": [
         {
           "title": "澳洲打工度假職缺",
@@ -1813,6 +1817,7 @@
         "https://www.aussiewhvcompass.com/map.html",
         "https://www.aussiewhvcompass.com/processor-directory.html",
         "https://www.aussiewhvcompass.com/resume-builder.html",
+        "https://www.aussiewhvcompass.com/starter-route.html#jobs",
         "https://www.aussiewhvcompass.com/wa-live.html#eligible",
         "https://www.aussiewhvcompass.com/work.html#channels",
         "https://www.aussiewhvcompass.com/work.html#verify"
@@ -1938,7 +1943,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "ee78330e69d52e801f3569b5e98c0ea63bc3f0f01053bf1a43565673205cedaa",
+      "markdownSha256": "8fbe2f46955a3ba730c821ad00bdf060d4f9a701b62aeb8fbd76aeff2310f422",
       "sections": [
         {
           "title": "澳打常見工作圖鑑",
@@ -3961,12 +3966,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/leave.md",
       "title": "報稅、退休金與離澳",
       "language": "zh-Hant",
-      "sourceContentLastModified": "2026-10-09",
+      "sourceContentLastModified": "2027-01-02",
       "reviewedByDomainProfessional": false,
       "riskLevel": "high",
       "evidenceCardScope": "first-action-only",
       "evidenceCardCheckedAt": "2026-08-30",
-      "markdownSha256": "f0ae4a0a4099b965a477cd5bbaf6e957b62510839317f9ac6c757544a13d0255",
+      "markdownSha256": "7f2c23aec77592ab5ca98e18403faafc9c3ca339aa27958a12839dabbf544713",
       "sections": [
         {
           "title": "報稅、退休金與離澳",
@@ -4040,6 +4045,7 @@
         "https://www.aussiewhvcompass.com/pr.html",
         "https://www.aussiewhvcompass.com/scam.html#job",
         "https://www.aussiewhvcompass.com/scam.html#visa-scam",
+        "https://www.aussiewhvcompass.com/starter-route.html#departure",
         "https://www.aussiewhvcompass.com/why.html",
         "https://www.tpb.gov.au/finding-and-using-tax-practitioner"
       ]
@@ -4242,6 +4248,129 @@
       ]
     },
     {
+      "canonicalUrl": "https://www.aussiewhvcompass.com/starter-route.html",
+      "markdownUrl": "https://www.aussiewhvcompass.com/ai/starter-route.md",
+      "title": "新手路線｜從台灣申請 417 到離澳的四階段清單",
+      "language": "zh-Hant",
+      "sourceContentLastModified": "2027-01-02",
+      "reviewedByDomainProfessional": false,
+      "riskLevel": "high",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "markdownSha256": "88464c44aa5a823aa85c7e0cc48eebabc546e86f67be6bc6e67f268fee055e16",
+      "sections": [
+        {
+          "title": "新手路線",
+          "url": "https://www.aussiewhvcompass.com/starter-route.html#main-content"
+        },
+        {
+          "title": "在台灣準備與申請簽證",
+          "url": "https://www.aussiewhvcompass.com/starter-route.html#prepare"
+        },
+        {
+          "title": "待辦清單",
+          "url": "https://www.aussiewhvcompass.com/starter-route.html#prepare-tasks"
+        },
+        {
+          "title": "站內工具與攻略",
+          "url": "https://www.aussiewhvcompass.com/starter-route.html#prepare-tools"
+        },
+        {
+          "title": "官方來源 2027-01-02 查核",
+          "url": "https://www.aussiewhvcompass.com/starter-route.html#prepare-sources"
+        },
+        {
+          "title": "落地前 30 天",
+          "url": "https://www.aussiewhvcompass.com/starter-route.html#arrival"
+        },
+        {
+          "title": "待辦清單",
+          "url": "https://www.aussiewhvcompass.com/starter-route.html#arrival-tasks"
+        },
+        {
+          "title": "站內工具與攻略",
+          "url": "https://www.aussiewhvcompass.com/starter-route.html#arrival-tools"
+        },
+        {
+          "title": "官方來源 2027-01-02 查核",
+          "url": "https://www.aussiewhvcompass.com/starter-route.html#arrival-sources"
+        },
+        {
+          "title": "找工作與指定工作（俗稱集簽）",
+          "url": "https://www.aussiewhvcompass.com/starter-route.html#jobs"
+        },
+        {
+          "title": "待辦清單",
+          "url": "https://www.aussiewhvcompass.com/starter-route.html#jobs-tasks"
+        },
+        {
+          "title": "站內工具與攻略",
+          "url": "https://www.aussiewhvcompass.com/starter-route.html#jobs-tools"
+        },
+        {
+          "title": "官方來源 2027-01-02 查核",
+          "url": "https://www.aussiewhvcompass.com/starter-route.html#jobs-sources"
+        },
+        {
+          "title": "離開澳洲",
+          "url": "https://www.aussiewhvcompass.com/starter-route.html#departure"
+        },
+        {
+          "title": "待辦清單",
+          "url": "https://www.aussiewhvcompass.com/starter-route.html#departure-tasks"
+        },
+        {
+          "title": "站內工具與攻略",
+          "url": "https://www.aussiewhvcompass.com/starter-route.html#departure-tools"
+        },
+        {
+          "title": "官方來源 2027-01-02 查核",
+          "url": "https://www.aussiewhvcompass.com/starter-route.html#departure-sources"
+        }
+      ],
+      "sourceLinks": [
+        "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/health/arrange-your-health-examinations",
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462",
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/first-working-holiday-417",
+        "https://immi.homeaffairs.gov.au/visas/visa-pricing-estimator",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462",
+        "https://moneysmart.gov.au/banking/transaction-accounts-and-debit-cards",
+        "https://www.acma.gov.au/choose-your-mobile-service-carefully",
+        "https://www.ato.gov.au/individuals-and-families/coming-to-australia-or-going-overseas/coming-to-australia/working-holiday-makers",
+        "https://www.ato.gov.au/individuals-and-families/tax-file-number/apply-for-a-tfn/foreign-passport-holders-permanent-migrants-and-temporary-visitors-tfn-application",
+        "https://www.ato.gov.au/myGov_DASP",
+        "https://www.ato.gov.au/tax-rates-and-codes/tax-rates-working-holiday-makers",
+        "https://www.aussiewhvcompass.com/bunbury.html",
+        "https://www.aussiewhvcompass.com/communities.html",
+        "https://www.aussiewhvcompass.com/cost.html",
+        "https://www.aussiewhvcompass.com/english.html",
+        "https://www.aussiewhvcompass.com/faq.html",
+        "https://www.aussiewhvcompass.com/free.html",
+        "https://www.aussiewhvcompass.com/harvest-calendar.html",
+        "https://www.aussiewhvcompass.com/health.html",
+        "https://www.aussiewhvcompass.com/housing.html",
+        "https://www.aussiewhvcompass.com/job-guides.html",
+        "https://www.aussiewhvcompass.com/jobs.html",
+        "https://www.aussiewhvcompass.com/leave.html",
+        "https://www.aussiewhvcompass.com/map.html",
+        "https://www.aussiewhvcompass.com/market.html",
+        "https://www.aussiewhvcompass.com/official-links.html",
+        "https://www.aussiewhvcompass.com/pr.html",
+        "https://www.aussiewhvcompass.com/prep.html",
+        "https://www.aussiewhvcompass.com/processor-directory.html",
+        "https://www.aussiewhvcompass.com/resume-builder.html",
+        "https://www.aussiewhvcompass.com/rules-2027.html",
+        "https://www.aussiewhvcompass.com/scam.html",
+        "https://www.aussiewhvcompass.com/simulator.html",
+        "https://www.aussiewhvcompass.com/visa-days.html",
+        "https://www.aussiewhvcompass.com/visa.html",
+        "https://www.aussiewhvcompass.com/wa-live.html",
+        "https://www.consumerprotection.wa.gov.au/rental-bonds",
+        "https://www.servicesaustralia.gov.au/when-reciprocal-health-care-agreements-apply-and-you-visit-australia?context=22481"
+      ]
+    },
+    {
       "canonicalUrl": "https://www.aussiewhvcompass.com/wa-live.html",
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/wa-live.md",
       "title": "西澳即時報｜417 職缺、學生簽、天氣與活動",
@@ -4251,7 +4380,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "c858095bf75109c98e2b780cac71692670855c7e19afe347d015cf32a001c12e",
+      "markdownSha256": "2791894d85ab1d33c17da9ed452fbc6fc1e7ebfade48807f4e77bace1c43b6e0",
       "sections": [
         {
           "title": "西澳即時報",
@@ -4286,7 +4415,9 @@
           "url": "https://www.aussiewhvcompass.com/wa-live.html#places"
         }
       ],
-      "sourceLinks": []
+      "sourceLinks": [
+        "https://www.aussiewhvcompass.com/starter-route.html#jobs"
+      ]
     },
     {
       "canonicalUrl": "https://www.aussiewhvcompass.com/news.html",

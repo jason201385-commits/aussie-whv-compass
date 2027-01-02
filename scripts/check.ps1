@@ -159,9 +159,9 @@ foreach ($p in $pages) {
     $links = ($nav -split '<a ').Count - 1
     $expectedNavLinks = 13
     if ($links -ne $expectedNavLinks) { Write-Output "FAIL [$p] nav 連結數=$links（應為 $expectedNavLinks；工具頁不進全站 nav，見 docs/SPEC.md §1.1）"; $errors++ }
-    if ($nav -match 'href="(?:faq|processor-directory|harvest-calendar|resume-builder|simulator|market|communities|map|news|wa-live|jobs|job-guides|job-guide-[a-z-]+)\.html"') { Write-Output "FAIL [$p] 全站 nav 不得含 simulator.html、market.html、communities.html、map.html、news.html、jobs.html 或工作圖鑑（工具／動態資訊頁不進 nav）"; $errors++ }
+    if ($nav -match 'href="(?:bunbury|faq|processor-directory|harvest-calendar|resume-builder|simulator|market|communities|map|news|starter-route|wa-live|jobs|job-guides|job-guide-[a-z-]+)\.html"') { Write-Output "FAIL [$p] 全站 nav 不得含 simulator.html、market.html、communities.html、map.html、news.html、jobs.html 或工作圖鑑（工具／動態資訊頁不進 nav）"; $errors++ }
   }
-  $offNavPages = @('faq.html', 'processor-directory.html', 'harvest-calendar.html', 'resume-builder.html', 'visa-days.html', 'rules-2027.html', 'official-links.html', 'simulator.html', 'market.html', 'communities.html', 'map.html', 'news.html', 'wa-live.html', 'jobs.html', 'job-guides.html')
+  $offNavPages = @('bunbury.html', 'faq.html', 'processor-directory.html', 'harvest-calendar.html', 'resume-builder.html', 'visa-days.html', 'rules-2027.html', 'official-links.html', 'simulator.html', 'market.html', 'communities.html', 'map.html', 'news.html', 'starter-route.html', 'wa-live.html', 'jobs.html', 'job-guides.html')
   if ($p -in $offNavPages -or $p -like 'job-guide-*.html') {
     if ([regex]::Matches($t, 'aria-current="page"').Count -ne 0) {
       Write-Output "FAIL [$p] 不在全站 nav 的工具頁不得標 aria-current=page"; $errors++
@@ -1791,6 +1791,8 @@ if ($LASTEXITCODE -ne 0) {
   Write-Output 'FAIL 公開求職篩選導流測試失敗（scripts/test_job_router.mjs）'
   $errors++
 }
+& node --test (Join-Path $dir 'scripts/test_starter_route.mjs')
+if ($LASTEXITCODE -ne 0) { Write-Output 'FAIL 新手路線驗收失敗'; $errors++ }
 & node (Join-Path $dir 'scripts\test_search.mjs')
 if ($LASTEXITCODE -ne 0) {
   Write-Output 'FAIL 站內搜尋驗收失敗（scripts/test_search.mjs；OPTIMIZATION_PLAN P0-9 驗收 1–2）'
@@ -2342,15 +2344,15 @@ if (-not $searchJump.Success -or $searchJump.Index -le $indexText.IndexOf('<sect
 }
 $entryCards = [regex]::Match($indexText, '(?s)<nav class="home-entry-cards" aria-label="接下來可以去">.*?</nav>')
 if (-not $entryCards.Success) {
-  Write-Output 'FAIL [index.html] 缺五張入口卡 nav.home-entry-cards'
+  Write-Output 'FAIL [index.html] 缺六張入口卡 nav.home-entry-cards'
   $errors++
 } else {
   $entryHrefs = @([regex]::Matches($entryCards.Value, '<a class="home-entry-card"[^>]*href="([^"]+)"') | ForEach-Object { $_.Groups[1].Value })
-  if ($entryHrefs.Count -ne 5 -or ($entryHrefs -join ',') -ne 'news.html,wa-live.html,communities.html,#games,#journey-resume') {
-    Write-Output "FAIL [index.html] 入口卡必須恰好五張且依序連 news.html、wa-live.html、communities.html、#games、#journey-resume；目前：$($entryHrefs -join ', ')"
+  if ($entryHrefs.Count -ne 6 -or ($entryHrefs -join ',') -ne 'starter-route.html,news.html,wa-live.html,communities.html,#games,#journey-resume') {
+    Write-Output "FAIL [index.html] 入口卡必須恰好六張且依序連 starter-route.html、news.html、wa-live.html、communities.html、#games、#journey-resume；目前：$($entryHrefs -join ', ')"
     $errors++
   }
-  foreach ($entryCardNeedle in @('近期變更與重要提醒', '先看適用地區、生效日期與下一步，再回官方原文查證。', '找在地公開討論', '不配對、不代聊', '先在安全的地方試一次', '只在你的裝置上跑', '<a class="home-entry-card" id="home-entry-resume" href="#journey-resume" hidden>')) {
+  foreach ($entryCardNeedle in @('新手路線', '近期變更與重要提醒', '先看適用地區、生效日期與下一步，再回官方原文查證。', '找在地公開討論', '不配對、不代聊', '先在安全的地方試一次', '只在你的裝置上跑', '<a class="home-entry-card" id="home-entry-resume" href="#journey-resume" hidden>')) {
     if (-not $entryCards.Value.Contains($entryCardNeedle)) { Write-Output "FAIL [index.html] 入口卡文案或續讀卡預設 hidden 缺失：$entryCardNeedle"; $errors++ }
   }
   if ($entryCards.Index -le $indexText.IndexOf('id="assist"') -or $entryCards.Index -ge $indexText.IndexOf('id="communities"')) {

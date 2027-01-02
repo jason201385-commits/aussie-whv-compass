@@ -14,6 +14,8 @@
 
 [Section permalink](https://www.aussiewhvcompass.com/faq.html#main-content)
 
+[新手路線｜四階段清單](https://www.aussiewhvcompass.com/starter-route.html#prepare)
+
 從申請簽證、落地找房到第一份工作與離澳，按階段找答案。 2027-01-02 查核
 
 [簽證與集簽](https://www.aussiewhvcompass.com/faq.html#visa) · [出發與落地](https://www.aussiewhvcompass.com/faq.html#arrival) · [住宿與交通](https://www.aussiewhvcompass.com/faq.html#housing) · [履歷與找工](https://www.aussiewhvcompass.com/faq.html#work) · [產季與工作現場](https://www.aussiewhvcompass.com/faq.html#season) · [回台與離澳](https://www.aussiewhvcompass.com/faq.html#leave)

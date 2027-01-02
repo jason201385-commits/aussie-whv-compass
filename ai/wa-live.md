@@ -26,6 +26,8 @@
 
 [Section permalink](https://www.aussiewhvcompass.com/wa-live.html#outside)
 
+[新手路線｜找工作與集簽](https://www.aussiewhvcompass.com/starter-route.html#jobs)
+
 ## 學生簽證（subclass 500）
 
 [Section permalink](https://www.aussiewhvcompass.com/wa-live.html#student)

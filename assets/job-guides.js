@@ -19,11 +19,12 @@
           (row.textContent + cards[i].textContent)
             .toLowerCase()
             .includes(query) &&
-          Object.entries(columns).every(([name, col]) =>
-            row.cells[col].textContent
-              .trim()
-              .startsWith(form.elements[name].value),
-          );
+          Object.entries(columns).every(([name, col]) => {
+            // Keep existing filter URLs while comparing the visible text labels.
+            const field = form.elements[name];
+            return !field.value || row.cells[col].textContent.trim()
+              .startsWith(field.selectedOptions[0].textContent);
+          });
         row.hidden = cards[i].hidden = !match;
         if (match) count++;
       });

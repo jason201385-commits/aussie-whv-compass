@@ -177,7 +177,11 @@ class Reading:
         if tag == 'pre':
             return '\n\n' + body.strip() + '\n\n'
         if tag == 'li':
-            return '\n- ' + tidy(body).replace('\n', '\n  ') + '\n'
+            checkbox = any(item.tag == 'input' and item.attrs.get('type') == 'checkbox'
+                           for label in node.children if isinstance(label, Node) and label.tag == 'label'
+                           for item in walk(label))
+            marker = '- [ ] ' if checkbox else '- '
+            return '\n' + marker + tidy(body).replace('\n', '\n  ') + '\n'
         if tag == 'dt':
             return '\n\n**' + body.strip() + '**\n'
         if tag == 'dd':

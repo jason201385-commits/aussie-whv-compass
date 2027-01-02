@@ -10,6 +10,8 @@
 
 ## 開始前
 
+- [新手路線｜從台灣申請 417 到離澳的四階段清單](https://www.aussiewhvcompass.com/starter-route.html): 從台灣出發，依序勾選簽證、落地、找工作與離澳待辦事項，對照官方資料與站內工具。
+  - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/starter-route.md)
 - [台灣人澳洲打工度假新手常見問題 FAQ](https://www.aussiewhvcompass.com/faq.html): 從申請簽證、落地找房到第一份工作與離澳，按階段找答案。
   - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/faq.md)
 - [自我釐清：我為什麼要去打工度假？](https://www.aussiewhvcompass.com/why.html): 用 2 分鐘快思測驗與慢想工作表，從自主動機、人生價值、現實準備與支持底線釐清澳洲打工度假。答案只存在自己的瀏覽器。

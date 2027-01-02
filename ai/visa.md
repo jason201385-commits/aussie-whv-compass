@@ -14,6 +14,8 @@
 
 [Section permalink](https://www.aussiewhvcompass.com/visa.html#main-content)
 
+[新手路線｜行前準備](https://www.aussiewhvcompass.com/starter-route.html#prepare)
+
 [西澳即時報｜417 職缺、學生簽證、天氣與活動](https://www.aussiewhvcompass.com/wa-live.html#student)
 
 台灣護照目前使用 Working Holiday visa（subclass 417）；本頁依內政部公開資料整理，個人結果仍以官方系統與核准信為準。2026-08-30 查核

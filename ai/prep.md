@@ -2,7 +2,7 @@
 
 - 原始網頁: https://www.aussiewhvcompass.com/prep.html
 - 語言: zh-Hant
-- 來源內容修改日期（不是本次事實查核）: 2026-10-09
+- 來源內容修改日期（不是本次事實查核）: 2027-01-02
 - 編輯狀態: human-edited-unreviewed-by-domain-professional
 - 證據卡範圍: no-evidence-card
 - 證據卡查核日期: 未記錄
@@ -13,6 +13,8 @@
 # 行前準備與落地 SOP
 
 [Section permalink](https://www.aussiewhvcompass.com/prep.html#main-content)
+
+[新手路線｜落地安頓](https://www.aussiewhvcompass.com/starter-route.html#arrival)
 
 最多人卡關的不是簽證，是落地第一週的手續順序。這頁把時間軸攤開來。2026-08 查核
 

@@ -30,28 +30,28 @@
 
 | 工作 | 辛苦度 | 穩定度 | 收入潛力 | 門檻 | 417 可集簽 | 462 可集簽 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [採果與農場](https://www.aussiewhvcompass.com/job-guide-picking.html) | 高 | 低 | 中 | 低 | ✅ 限 Regional Australia | ✅ 限北澳或另列 regional 區 |
-| [果蔬包裝廠](https://www.aussiewhvcompass.com/job-guide-packing-shed.html) | 中 | 低 | 中 | 低 | ✅ 限 Regional Australia 蔬果包裝 | ✅ 限北澳或另列 regional 區 蔬果包裝 |
-| [肉廠](https://www.aussiewhvcompass.com/job-guide-meat-works.html) | 高 | 高 | 高 | 中 | ✅ 限 Regional Australia 屠宰初加工 | ✅ 限北澳或另列 regional 區 屠宰初加工 |
-| [海鮮、漁業與珍珠場](https://www.aussiewhvcompass.com/job-guide-seafood.html) | 高 | 中 | 中 | 中 | ⚠️ 捕撈／珍珠限 Regional，一般養殖與岸上加工待確認 | ⚠️ 捕撈／珍珠限北澳，一般養殖與岸上加工待確認 |
-| [葡萄園與釀酒季](https://www.aussiewhvcompass.com/job-guide-vineyard.html) | 高 | 低 | 高 | 中 | ⚠️ 採收等限 Regional，釀酒排除 | ⚠️ 採收等限北澳或另列 regional，釀酒排除 |
-| [咖啡師](https://www.aussiewhvcompass.com/job-guide-barista.html) | 中 | 中 | 中 | 中 | ⚠️ 限北澳／偏遠／極偏遠或另列四郵區 | ⚠️ 限北澳／偏遠／極偏遠或另列四郵區 |
-| [餐廳外場與吧台](https://www.aussiewhvcompass.com/job-guide-front-of-house.html) | 中 | 中 | 中 | 中 | ⚠️ 限北澳／偏遠／極偏遠或另列四郵區 | ⚠️ 限北澳／偏遠／極偏遠或另列四郵區 |
-| [廚房助手與廚師](https://www.aussiewhvcompass.com/job-guide-kitchen.html) | 高 | 中 | 中 | 中 | ⚠️ 限北澳／偏遠／極偏遠或另列四郵區 | ⚠️ 限北澳／偏遠／極偏遠或另列四郵區 |
-| [飯店房務](https://www.aussiewhvcompass.com/job-guide-housekeeping.html) | 高 | 中 | 中 | 低 | ⚠️ 限北澳／偏遠／極偏遠或另列四郵區 | ⚠️ 限北澳／偏遠／極偏遠或另列四郵區 |
-| [商業與居家清潔](https://www.aussiewhvcompass.com/job-guide-cleaning.html) | 高 | 中 | 中 | 低 | ⚠️ 一般清潔不列，商業房務限北澳／偏遠／極偏遠或另列四郵區 | ⚠️ 一般清潔不列，商業房務限北澳／偏遠／極偏遠或另列四郵區 |
-| [工地雜工](https://www.aussiewhvcompass.com/job-guide-construction.html) | 高 | 中 | 高 | 中 | ✅ 限 Regional Australia | ✅ 限北澳或另列 regional 區 |
-| [倉庫與工廠](https://www.aussiewhvcompass.com/job-guide-warehouse.html) | 中 | 高 | 中 | 低 | ❌ 一般不列入 | ❌ 一般不列入 |
-| [長照與身障支持](https://www.aussiewhvcompass.com/job-guide-care.html) | 高 | 高 | 中 | 高 | ❌ 一般不列入 | ❌ 一般不列入 |
-| [礦區營地餐旅](https://www.aussiewhvcompass.com/job-guide-fifo-camp.html) | 高 | 中 | 高 | 中 | ⚠️ 限北澳／偏遠／極偏遠或另列四郵區，採礦支援另審 | ⚠️ 限北澳／偏遠／極偏遠或另列四郵區，無採礦類別 |
-| [旅遊業](https://www.aussiewhvcompass.com/job-guide-tourism.html) | 中 | 低 | 中 | 高 | ⚠️ 限北澳／偏遠／極偏遠或另列四郵區 | ⚠️ 限北澳／偏遠／極偏遠或另列四郵區 |
-| [住家保母與農場換宿](https://www.aussiewhvcompass.com/job-guide-au-pair.html) | 中 | 低 | 低 | 中 | ❌ 一般保母、無薪換宿不列 | ❌ 一般保母、無薪換宿不列 |
-| [搬家與送貨](https://www.aussiewhvcompass.com/job-guide-delivery.html) | 高 | 中 | 中 | 中 | ❌ 一般不列入 | ❌ 一般不列入 |
-| [零售門市](https://www.aussiewhvcompass.com/job-guide-retail.html) | 中 | 中 | 低 | 低 | ❌ 一般不列入 | ❌ 一般不列入 |
+| [採果與農場](https://www.aussiewhvcompass.com/job-guide-picking.html) | 高 | 低 | 中 | 低 | 有列名 限 Regional Australia | 有列名 限北澳或另列 regional 區 |
+| [果蔬包裝廠](https://www.aussiewhvcompass.com/job-guide-packing-shed.html) | 中 | 低 | 中 | 低 | 有列名 限 Regional Australia 蔬果包裝 | 有列名 限北澳或另列 regional 區 蔬果包裝 |
+| [肉廠](https://www.aussiewhvcompass.com/job-guide-meat-works.html) | 高 | 高 | 高 | 中 | 有列名 限 Regional Australia 屠宰初加工 | 有列名 限北澳或另列 regional 區 屠宰初加工 |
+| [海鮮、漁業與珍珠場](https://www.aussiewhvcompass.com/job-guide-seafood.html) | 高 | 中 | 中 | 中 | 須細查 捕撈／珍珠限 Regional，一般養殖與岸上加工待確認 | 須細查 捕撈／珍珠限北澳，一般養殖與岸上加工待確認 |
+| [葡萄園與釀酒季](https://www.aussiewhvcompass.com/job-guide-vineyard.html) | 高 | 低 | 高 | 中 | 須細查 採收等限 Regional，釀酒排除 | 須細查 採收等限北澳或另列 regional，釀酒排除 |
+| [咖啡師](https://www.aussiewhvcompass.com/job-guide-barista.html) | 中 | 中 | 中 | 中 | 須細查 限北澳／偏遠／極偏遠或另列四郵區 | 須細查 限北澳／偏遠／極偏遠或另列四郵區 |
+| [餐廳外場與吧台](https://www.aussiewhvcompass.com/job-guide-front-of-house.html) | 中 | 中 | 中 | 中 | 須細查 限北澳／偏遠／極偏遠或另列四郵區 | 須細查 限北澳／偏遠／極偏遠或另列四郵區 |
+| [廚房助手與廚師](https://www.aussiewhvcompass.com/job-guide-kitchen.html) | 高 | 中 | 中 | 中 | 須細查 限北澳／偏遠／極偏遠或另列四郵區 | 須細查 限北澳／偏遠／極偏遠或另列四郵區 |
+| [飯店房務](https://www.aussiewhvcompass.com/job-guide-housekeeping.html) | 高 | 中 | 中 | 低 | 須細查 限北澳／偏遠／極偏遠或另列四郵區 | 須細查 限北澳／偏遠／極偏遠或另列四郵區 |
+| [商業與居家清潔](https://www.aussiewhvcompass.com/job-guide-cleaning.html) | 高 | 中 | 中 | 低 | 須細查 一般清潔不列，商業房務限北澳／偏遠／極偏遠或另列四郵區 | 須細查 一般清潔不列，商業房務限北澳／偏遠／極偏遠或另列四郵區 |
+| [工地雜工](https://www.aussiewhvcompass.com/job-guide-construction.html) | 高 | 中 | 高 | 中 | 有列名 限 Regional Australia | 有列名 限北澳或另列 regional 區 |
+| [倉庫與工廠](https://www.aussiewhvcompass.com/job-guide-warehouse.html) | 中 | 高 | 中 | 低 | 不適用 一般不列入 | 不適用 一般不列入 |
+| [長照與身障支持](https://www.aussiewhvcompass.com/job-guide-care.html) | 高 | 高 | 中 | 高 | 不適用 一般不列入 | 不適用 一般不列入 |
+| [礦區營地餐旅](https://www.aussiewhvcompass.com/job-guide-fifo-camp.html) | 高 | 中 | 高 | 中 | 須細查 限北澳／偏遠／極偏遠或另列四郵區，採礦支援另審 | 須細查 限北澳／偏遠／極偏遠或另列四郵區，無採礦類別 |
+| [旅遊業](https://www.aussiewhvcompass.com/job-guide-tourism.html) | 中 | 低 | 中 | 高 | 須細查 限北澳／偏遠／極偏遠或另列四郵區 | 須細查 限北澳／偏遠／極偏遠或另列四郵區 |
+| [住家保母與農場換宿](https://www.aussiewhvcompass.com/job-guide-au-pair.html) | 中 | 低 | 低 | 中 | 不適用 一般保母、無薪換宿不列 | 不適用 一般保母、無薪換宿不列 |
+| [搬家與送貨](https://www.aussiewhvcompass.com/job-guide-delivery.html) | 高 | 中 | 中 | 中 | 不適用 一般不列入 | 不適用 一般不列入 |
+| [零售門市](https://www.aussiewhvcompass.com/job-guide-retail.html) | 中 | 中 | 低 | 低 | 不適用 一般不列入 | 不適用 一般不列入 |
 
 這是編輯依各篇工作內容、缺點、薪資和條件做的相對判斷，無薪資統計或錄取率排名。辛苦度看搬重、氣候、重複動作和輪班。穩定度看季節、天候、訂單及固定班。收入潛力看可排時數、技能職級和加班機會，還沒扣食宿、交通與工具。門檻看英文、經驗、證照與交通。合併職種以常見入門班為主，獨立掌廚和機具操作另看資格。
 
-✅ 有直接列名的常見工作，仍須核區域。⚠️ 餐旅與旅遊須查專用郵區，其他標警示的工作則要分工序、簽證類別或個案判斷。❌ 一般情況不宜拿來規劃集簽。兩類各自依內政部 [417](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417)、[462](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462)（查核 2027-01-02）。
+有列名 有直接列名的常見工作，仍須核區域。須細查 餐旅與旅遊須查專用郵區，其他標警示的工作則要分工序、簽證類別或個案判斷。不適用 一般情況不宜拿來規劃集簽。兩類各自依內政部 [417](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417)、[462](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462)（查核 2027-01-02）。
 
 - [採果與農場 Picking, Pruning & Thinning](https://www.aussiewhvcompass.com/job-guide-picking.html) — 採果看熟度，疏果看間距，剪枝前先請領班示範哪一枝要留。
 
