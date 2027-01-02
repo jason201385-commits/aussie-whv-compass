@@ -1236,12 +1236,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/housing.md",
       "title": "住宿與租屋：找房、押金、Share House 生存",
       "language": "zh-Hant",
-      "sourceContentLastModified": "2026-10-09",
+      "sourceContentLastModified": "2027-01-02",
       "reviewedByDomainProfessional": false,
       "riskLevel": "high",
       "evidenceCardScope": "first-action-only",
       "evidenceCardCheckedAt": "2026-08-30",
-      "markdownSha256": "87f79e71eb96b74cd559655f1c07fc925f1c6be8f57c0d7b9b47efd8b86c699e",
+      "markdownSha256": "913a7d6dedb8cfa54497fd3c65150bfbfcbabac3fcab24d004c1fef3e7ac440c",
       "sections": [
         {
           "title": "住宿與租屋",
@@ -1302,6 +1302,7 @@
         "https://flatmates.com.au/rooms/perth",
         "https://github.com/jason201385-commits/aussie-whv-compass/issues/new?template=report.yml&page=housing.html%23bond&title=%5B%E7%AD%94%E6%A1%88%E5%8D%A1%5D+%E6%8A%BC%E9%87%91%E5%8F%AF%E4%BB%A5%E5%85%88%E4%BB%98%E5%97%8E%EF%BC%9F",
         "https://www.act.gov.au/housing-planning-and-property/renting",
+        "https://www.aussiewhvcompass.com/bunbury.html",
         "https://www.aussiewhvcompass.com/cost.html#rent",
         "https://www.aussiewhvcompass.com/english.html#exchange",
         "https://www.aussiewhvcompass.com/free.html#free-board",
@@ -1335,6 +1336,40 @@
         "https://www.rta.qld.gov.au/before-renting/choosing-a-rental-property/rental-scams",
         "https://www.rta.qld.gov.au/starting-a-tenancy",
         "https://www.sa.gov.au/topics/housing/renting-and-letting/renting-privately"
+      ]
+    },
+    {
+      "canonicalUrl": "https://www.aussiewhvcompass.com/bunbury.html",
+      "markdownUrl": "https://www.aussiewhvcompass.com/ai/bunbury.md",
+      "title": "Bunbury 在地租屋與二手車",
+      "language": "zh-Hant",
+      "sourceContentLastModified": "2027-01-02",
+      "reviewedByDomainProfessional": false,
+      "riskLevel": "high",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "markdownSha256": "f5b4caa49e78f7502cc4eaf5a92bfa6c7ff146c1cd661c299135971933080e0f",
+      "sections": [
+        {
+          "title": "Bunbury 在地",
+          "url": "https://www.aussiewhvcompass.com/bunbury.html#main-content"
+        },
+        {
+          "title": "租屋",
+          "url": "https://www.aussiewhvcompass.com/bunbury.html#rooms"
+        },
+        {
+          "title": "二手車",
+          "url": "https://www.aussiewhvcompass.com/bunbury.html#cars"
+        }
+      ],
+      "sourceLinks": [
+        "https://cars.easyknowai.com/",
+        "https://rent.easyknowai.com/",
+        "https://wa-whv.pages.dev/",
+        "https://www.aussiewhvcompass.com/bunbury.html#cars",
+        "https://www.aussiewhvcompass.com/bunbury.html#rooms",
+        "https://www.aussiewhvcompass.com/housing.html#bond"
       ]
     },
     {
@@ -1483,7 +1518,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "first-action-only",
       "evidenceCardCheckedAt": "2026-08-30",
-      "markdownSha256": "73c9648b82718cff930367c955fac16f79333c3ffc0f44e967d38863176b3041",
+      "markdownSha256": "24048d0de2571ba676c1555ef51d48c4ef7e6cf46d62929ebdbc07be89f12417",
       "sections": [
         {
           "title": "工作機會在哪裡？",
@@ -1589,6 +1624,7 @@
         "https://ols.oir.qld.gov.au/licence-register/",
         "https://www.abc.net.au/news/2024-06-11/harvest-trail-services-axed-after-26-years/103952646",
         "https://www.abc.net.au/news/2025-01-31/working-holidaymaker-visas-employment-travel/104798716",
+        "https://www.aussiewhvcompass.com/bunbury.html",
         "https://www.aussiewhvcompass.com/cost.html#car-checklist",
         "https://www.aussiewhvcompass.com/cost.html#math",
         "https://www.aussiewhvcompass.com/cost.html#tax",
@@ -1738,7 +1774,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "6337f2e17d8227f057dce2a28c4b533f62b6cc77e7839f8a0cc6ec7fd2188ca0",
+      "markdownSha256": "7bb3cb70b6934e80af80e62b444a8af119bf12ccb7cbfccfb6662f2ecdeec17c",
       "sections": [
         {
           "title": "澳洲打工度假職缺",
@@ -1747,6 +1783,7 @@
       ],
       "sourceLinks": [
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/specified-work",
+        "https://www.aussiewhvcompass.com/bunbury.html",
         "https://www.aussiewhvcompass.com/faq.html",
         "https://www.aussiewhvcompass.com/harvest-calendar.html",
         "https://www.aussiewhvcompass.com/job-guides.html",

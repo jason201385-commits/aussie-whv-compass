@@ -12,6 +12,8 @@
 
 [免費瀏覽澳洲職缺](https://www.aussiewhvcompass.com/jobs.html) · [先看集簽透明地圖](https://www.aussiewhvcompass.com/map.html)：州別圖層、郵遞區號初篩與採收月份參考。
 
+[Bunbury 在地租屋與二手車](https://www.aussiewhvcompass.com/bunbury.html)
+
 # 工作機會在哪裡？
 
 [Section permalink](https://www.aussiewhvcompass.com/work.html#main-content)

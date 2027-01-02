@@ -16,6 +16,8 @@
 
 以西澳為主，精選全澳職缺。免費查看，點選職缺前往原站應徵。
 
+[Bunbury 在地租屋與二手車](https://www.aussiewhvcompass.com/bunbury.html)
+
 [查核雇主與薪資](https://www.aussiewhvcompass.com/work.html#verify) · [集簽透明地圖](https://www.aussiewhvcompass.com/map.html) · [其他求職管道](https://www.aussiewhvcompass.com/work.html#channels)
 
 [肉廠／加工廠名錄](https://www.aussiewhvcompass.com/processor-directory.html) · [常見工作圖鑑](https://www.aussiewhvcompass.com/job-guides.html) · 比較工作條件與 417／462 集簽資格
