@@ -94,8 +94,23 @@ class Check(unittest.TestCase):
                 wa.check('N', base['sources']['N'], NOW, get)
                 get.assert_not_called()
 
+    def test_cross_revision_rejects_older_baseline(self):
+        live = self.previous_revision()
+        self.row['reviewedAt'] = '2027-01-02T09:00:00+08:00'
+        live['sources']['N'].update(baselineHash='a' * 64, contentHash='a' * 64,
+                                    reviewedAt='2027-01-02T01:01:00+00:00', checkedAt=NOW,
+                                    reviewState='pending_review', pendingHash='b' * 64,
+                                    halted=True, status='403')
+        expected = copy.deepcopy(self.base)
+        get = Mock(side_effect=[(200, {}, json.dumps(live)), (200, {}, json.dumps(self.base))])
+        with self.assertRaisesRegex(SystemExit, 'N baseline rollback'):
+            wa.restore(self.base, wa.LIVE, get)
+        get.assert_called_once()
+        self.assertEqual(self.base, expected)
+
     def test_cross_revision_reapproval(self):
-        for approval in ({'baselineHash': 'a' * 64, 'contentHash': 'a' * 64}, {'reviewedAt': NOW}):
+        changed = {'baselineHash': 'a' * 64, 'contentHash': 'a' * 64}
+        for approval in (changed, {**changed, 'reviewedAt': NOW}, {'reviewedAt': NOW}):
             with self.subTest(approval=approval):
                 base = copy.deepcopy(self.base)
                 live = self.previous_revision()
@@ -106,6 +121,13 @@ class Check(unittest.TestCase):
                 wa.merge(base, live)
                 self.assertEqual(base['sources']['N'], expected)
                 self.assertEqual(base['sources']['N']['reviewState'], 'approved')
+
+    def test_changed_baseline_without_live_review_time(self):
+        live = self.previous_revision()
+        del live['sources']['N']['reviewedAt']
+        live['sources']['N'].update(baselineHash='a' * 64, reviewState='pending_review')
+        wa.merge(self.base, live)
+        self.assertEqual(self.row['reviewState'], 'approved')
 
     def test_retry_once(self):
         for first in ((503, {}, ''), TimeoutError(), wa.URLError(TimeoutError())):

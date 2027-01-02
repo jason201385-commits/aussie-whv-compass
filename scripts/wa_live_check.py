@@ -146,6 +146,10 @@ def baseline(row):
     return row.get('baselineHash', row['contentHash'])
 
 
+class BaselineRollback(ValueError):
+    """A deployed approval supersedes this revision's baseline."""
+
+
 def merge(base, live):
     if live['schemaVersion'] != base['schemaVersion'] or not live['revision']:
         raise ValueError('schema')
@@ -156,7 +160,11 @@ def merge(base, live):
         if key not in live['sources'] and live['revision'] != base['revision']:
             continue  # Newly registered source.
         prev = live['sources'][key]
-        if prev['url'] != row['url'] or baseline(prev) != baseline(row):
+        if baseline(prev) != baseline(row):
+            if prev.get('reviewedAt') is not None and stamp(row['reviewedAt']) < stamp(prev['reviewedAt']):
+                raise BaselineRollback(f'{key} baseline rollback blocked')
+            continue
+        if prev['url'] != row['url']:
             continue
         if stamp(row['reviewedAt']) > stamp(prev['reviewedAt']):
             continue
@@ -201,6 +209,9 @@ def restore(base, url, get=request):
                 raise ValueError('live unavailable')
             merge(base, json.loads(body))
             return
+        except BaselineRollback as exc:
+            # A stale retry must not override evidence of a newer approval.
+            raise SystemExit(str(exc)) from exc
         except (HTTPException, OSError, ValueError, KeyError, TypeError):
             if attempt:
                 raise SystemExit('Cannot validate previous WA state')
