@@ -349,10 +349,10 @@ async function syncOneSource(
 
 // Each redirect costs another external subrequest. Reserve all normal feed
 // and article requests so a redirect loop cannot starve later sources.
-function boundedNewsFetch(transport: typeof fetch, limit: number): typeof fetch {
+function boundedNewsFetch(transport: typeof fetch, limit: number): (source: NewsSource) => typeof fetch {
   let redirects = limit - NEWS_SOURCES.length * (1 + MAX_ITEMS_PER_SOURCE);
   let remaining = limit;
-  return async (input, init) => {
+  return (source) => async (input, init) => {
     let url = input instanceof Request ? input.url : String(input);
     for (;;) {
       if (remaining-- <= 0) throw new Error("news_request_limit");
@@ -361,7 +361,11 @@ function boundedNewsFetch(transport: typeof fetch, limit: number): typeof fetch 
       if (!location || ![301, 302, 303, 307, 308].includes(response.status)) return response;
       void response.body?.cancel().catch(() => {});
       if (redirects-- <= 0) throw new Error("news_redirect_limit");
-      url = new URL(location, url).href;
+      const destination = new URL(location, url);
+      if (destination.protocol !== "https:" || !source.allowedArticleHosts.includes(destination.hostname)) {
+        throw new Error("news_redirect_disallowed");
+      }
+      url = destination.href;
     }
   };
 }
@@ -370,13 +374,10 @@ export async function syncOfficialNews(
   db: D1Database,
   dependencies: NewsDependencies = {},
 ): Promise<NewsSyncResult[]> {
-  const fetchNews = dependencies.newsFetch ?? fetch;
-  const transport = dependencies.maxNewsRequests === undefined
-    ? fetchNews
-    : boundedNewsFetch(fetchNews, dependencies.maxNewsRequests);
+  const fetchForSource = boundedNewsFetch(dependencies.newsFetch ?? fetch, dependencies.maxNewsRequests ?? 50);
   const now = dependencies.now?.() ?? new Date();
   const results: NewsSyncResult[] = [];
-  for (const source of NEWS_SOURCES) results.push(await syncOneSource(db, source, transport, now));
+  for (const source of NEWS_SOURCES) results.push(await syncOneSource(db, source, fetchForSource(source), now));
   if (results.every((result) => result.status === "failed")) throw new Error("all_news_sources_failed");
   return results;
 }
