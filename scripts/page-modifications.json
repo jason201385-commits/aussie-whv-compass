@@ -23,6 +23,10 @@
     "lastModified": "2027-01-02",
     "sha256": "bc8ed06930381e99316548fca29048af87a97edc57a05e1bef42d93583b8e92c"
   },
+  "forum.html": {
+    "lastModified": "2027-01-02",
+    "sha256": "28240e157f8c5b4d92bb9c705a62fcf30593a0f2223ac65645c19e2ebdc01bb9"
+  },
   "free.html": {
     "lastModified": "2026-10-09",
     "sha256": "ec9ad7007784d9f698553361dfa0c9493fa4f5d86c7f2aaf851dc075af853a08"
@@ -41,7 +45,7 @@
   },
   "index.html": {
     "lastModified": "2027-01-02",
-    "sha256": "a9d52f268943bbe231c796d0b307e1e68d2c60b354794442c9e53d45a57a0612"
+    "sha256": "87ecfbd24ab559250b839c3fb64654c8bbf03ed458c20501fe8afa28c01f00d9"
   },
   "job-guide-au-pair.html": {
     "lastModified": "2027-01-02",
@@ -317,7 +321,7 @@
   },
   "starter-route.html": {
     "lastModified": "2027-01-02",
-    "sha256": "bd6b69f5a6b81acd35cf6f21144d3b01092361eafab8881898bfd304215afc04"
+    "sha256": "cb93b311102c16305e227d09fce0c1648d50d1e468a137e1f3752072143af8d2"
   },
   "visa-days.html": {
     "lastModified": "2027-01-02",

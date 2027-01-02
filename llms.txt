@@ -65,6 +65,8 @@
   - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/health.md)
 - [各地社團目錄：依地區與需求找公開入口](https://www.aussiewhvcompass.com/communities.html): 依地區與需求查詢澳洲打工度假的公開社群入口。高風險需求只提供平台搜尋轉接，不列特定社團；本站不經營、不管理、不背書任何社群，也不代為聯繫。
   - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/communities.md)
+- [澳打論壇｜澳洲打工度假問答與經驗分享](https://www.aussiewhvcompass.com/forum.html): 免費、非商業的澳洲打工度假論壇。查看 GitHub Discussions 分類與社群守則，交流找工作、住宿與交通經驗。
+  - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/forum.md)
 
 ## 常見工作圖鑑
 
