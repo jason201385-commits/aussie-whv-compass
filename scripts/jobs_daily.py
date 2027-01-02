@@ -251,12 +251,13 @@ def build(previous, now, check, sources=SOURCES):
     return state
 
 
-def card(job):
+def card(job, compact=False):
+    attr = ' class="wa-verdict"' if compact else ""
     j = {k: escape(v) for k, v in job.items() if isinstance(v, str)}
     warning = " · 可能已下架" if job["stale"] else ""
     return (f'<article><strong><a href="{j["url"]}">{j["title"]}</a> · {j["employer"]}</strong>'
             f'<p>{j["location"]} WA · 郵遞區號 {j["postcode"] or "待確認"}{warning}</p>'
-            f'<p>{LABELS[j["status"]]} · {j["reason"]}</p>'
+            f'<p{attr}>{LABELS[j["status"]]} · {j["reason"]}</p>'
             f'<small>首次發現 {j["firstSeen"][:10]} · 最後查核 {j["lastChecked"][:16].replace("T", " ")}</small></article>')
 
 
@@ -290,11 +291,11 @@ def render(state, compact):
         parts.append(f'<li><a href="{escape(s["url"])}">{escape(s["name"])}</a> · {escape(s["location"])} · {status}</li>')
     parts.append('</ul>')
     if compact:
-        parts.extend(map(card, eligible))
+        parts.extend(card(j, True) for j in eligible)
         possible = [j for j in jobs if j["status"] == "possible"]
         if possible:
             parts.append("<h3>雇主直徵 · 待確認</h3>")
-            parts.extend(map(card, possible))
+            parts.extend(card(j, True) for j in possible)
             parts.append(f'<p><a href="jobs.html#daily">查看「可能」職缺（{len(possible)} 筆）</a>，請核對工作地與職務。</p>')
         else:
             parts.append('<p><a href="jobs.html#daily">查看每日職缺清單</a></p>')
@@ -325,8 +326,8 @@ def publish(root, state):
         _, after = rest.split(end)
         html = before + start + render(state, page == "wa-live.html") + end + after
         if page == "wa-live.html" and "<!-- outside:start -->" in html:
-            rows = [card(j) for j in state["jobs"] if j["status"] == "not"]
-            block = f'<h3>雇主直徵 · 不可集簽工作（初篩不符，{len(rows)} 筆）</h3>' + "\n".join(rows)
+            rows = [card(j, True) for j in state["jobs"] if j["status"] == "not"]
+            block = f'<h3 class="wa-verdict">雇主直徵 · 不可集簽工作（初篩不符，{len(rows)} 筆）</h3>' + "\n".join(rows)
             html = re.sub(r"<!-- outside:start -->.*?<!-- outside:end -->",
                           lambda _: "<!-- outside:start -->" + block + "<!-- outside:end -->", html, flags=re.S)
         target.write_text(html)

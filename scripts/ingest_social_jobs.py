@@ -25,11 +25,65 @@ def mask(text, private=()):
     for token in sorted(private, key=len, reverse=True):
         if token:
             text = re.sub(re.escape(token), "［已遮蔽］", text, flags=re.I)
-    text = re.sub(r"\[masked\]|[\w.+%-]+[@＠][\w.-]+\.\w+|[@＠][\w.-]+", "［已遮蔽］", text, flags=re.I | re.ASCII)
+    text = re.sub(r"\[masked\]|[\w.+%-]+[@＠][\w.-]+\.\w+", "［已遮蔽］", text, flags=re.I | re.ASCII)
     text = re.sub(r"[@＠][\w.-]+", "［已遮蔽］", text)
-    text = re.sub(r"(?<!\d)(?:\+?61[ .-]?(?:\(0\))?|0|\(0)(?:[23478]\)?)(?:[ .-]?\d){8}(?!\d)",
-                  "［已遮蔽］", text)
-    return re.sub(r"(?<!\d)(?!20\d\d-\d\d-\d\d\b)\+?\(?(?:\d[ ().-]*){7,14}\d(?!\d)", "［已遮蔽］", text)
+    # Match on a same-length copy so whitespace outside phone spans stays verbatim.
+    for pattern in (r"(?<!\d)(?:\+?61[ .-]*(?:\(0\))?|0|\(0)[23478]\)?(?:[ .-]*\d){8}(?!\d)",
+                    r"(?<!\d)(?!\d{4}-\d\d-\d\d(?!\d))\+?\(?(?:\d[ ().-]*){7,14}\d(?!\d)"):
+        normalized = re.sub(r"\s", " ", text)
+        for match in reversed(list(re.finditer(pattern, normalized))):
+            text = text[:match.start()] + "［已遮蔽］" + text[match.end():]
+    return text
+
+
+def read_review(path):
+    raw = path.read_text()
+    if path.suffix.lower() == ".md":
+        blocks = re.findall(r"^```json[ \t]*\n(.*?)^```[ \t]*$", raw, re.M | re.S)
+        if len(blocks) != 1:
+            raise ValueError("Verification Markdown requires one fenced json block")
+        raw = blocks[0]
+    return json.loads(raw)
+
+
+def read_muse(path, review):
+    raw = path.read_text()
+    if path.suffix.lower() != ".md":
+        return json.loads(raw)
+    stamp = re.match(r"# Muse run (\d{4}-\d\d-\d\d \d\d:\d\d) AWST\b", raw)
+    if not stamp:
+        raise ValueError("Missing Muse capture timestamp")
+    captured = datetime.fromisoformat(stamp[1]).replace(tzinfo=AWST)
+    if captured != datetime.fromisoformat(review["capturedAt"]):
+        raise ValueError("Muse and review capture times differ")
+    # Muse bullets are summaries. Require the reviewer to supply the actual post.
+    leads = {}
+    for block in re.split(r"(?=^\d+ )", raw, flags=re.M)[1:]:
+        number, rest = block.split(" ", 1)
+        if number in leads:
+            raise ValueError("Duplicate Muse lead")
+        leads[number] = rest
+    rows = {row["id"]: row for row in review["posts"]}
+    if len(rows) != len(review["posts"]):
+        raise ValueError("Duplicate reviewed post")
+    posts = []
+    for key, decision in review["decisions"].items():
+        if decision.get("decision") != "publish":
+            continue
+        row = rows[key]
+        number = re.fullmatch(r"(\d+)[a-z]?", key)
+        lead = leads.get(number[1], "") if number else ""
+        url = row["postUrl"]
+        # Muse may abbreviate a repost in the same group as .../post-id/.
+        prefix, _, slug = url.rstrip("/").rpartition("/")
+        links = {token.rstrip("/") for token in lead.split()}
+        linked = url.rstrip("/") in links or (
+            any(link.startswith(prefix + "/") for link in links) and ".../" + slug in links)
+        if (lead.partition("|")[0].strip() != row["employer"] or row["postedAt"] not in lead
+                or not linked or not row["text"].strip()):
+            raise ValueError(f"Missing original or mismatched Muse lead {key}")
+        posts.append(row)
+    return {"capturedAt": captured.isoformat(), "posts": posts}
 
 
 def valid_link(platform, url):
@@ -114,18 +168,24 @@ def card(post, compact):
     j = {k: escape(v) for k, v in post.items() if isinstance(v, str)}
     place = j["town"] or "西澳，城鎮待確認"
     title = f'{j["employer"]} · {j["industry"]}'
-    body = f'<p>{place} {j["postcode"] or "（郵遞區號待確認）"} · {j["eligibility"]}</p>'
+    verdict = f' · {j["eligibility"]}'
+    if compact:
+        verdict = f'<span class="wa-verdict">{verdict}</span>'
+    body = f'<p>{place} {j["postcode"] or "（郵遞區號待確認）"}{verdict}</p>'
     if j["payWarning"]:
         body += f'<p>{j["payWarning"]}</p>'
     if compact:
         return f'<article><a href="jobs.html#post-{j["id"]}">{title}</a>{body}</article>'
     source = "（日期依 Muse）" if j["platform"] == "Facebook" else ""
-    label = "原文節錄" if post["excerpt"] else "貼文摘要"
+    label = "貼文原文（已遮蔽個資）"
+    if post["excerpt"]:
+        label = "原文節錄（Facebook 公開頁僅顯示開頭）" if source else "原文節錄"
+    original = j["text"].replace(" \n", "&#32;\n")
     stamp = datetime.fromisoformat(j["capturedAt"]).astimezone(AWST).strftime("%Y-%m-%d %H:%M")
     return (f'<article id="post-{j["id"]}"><strong>{title}</strong>{body}'
             f'<small>{j["platform"]} · {j["postedAt"]} 刊登{source}<br>擷取於 {stamp} AWST</small>'
             f'<p>{j["verifiedAt"]} · {j["verification"]}</p>'
-            f'<details><summary>{label}（已遮蔽個資）</summary><p>{j["text"]}</p></details>'
+            f'<details><summary>{label}</summary><p>{original}</p></details>'
             f'<a href="{j["postUrl"]}" rel="noopener noreferrer">查看 {j["platform"]} 原文 ↗</a></article>')
 
 
@@ -136,7 +196,8 @@ def render(posts, section):
             continue
         rows = [post for post in posts if post["group"] == key]
         prefix = "" if section == "social" else "社群職缺 · "
-        parts.append(f'<h3>{prefix}{heading}（{len(rows)}）</h3><div class="social-cards">')
+        attr = ' class="wa-verdict"' if prefix else ""
+        parts.append(f'<h3{attr}>{prefix}{heading}（{len(rows)}）</h3><div class="social-cards">')
         parts.extend(card(post, section != "social") for post in rows)
         parts.append('</div>')
     return "\n".join(parts)
@@ -163,4 +224,5 @@ if __name__ == "__main__":
     parser.add_argument("verification", type=Path)
     parser.add_argument("--as-of", type=date.fromisoformat, default=datetime.now(AWST).date())
     args = parser.parse_args()
-    publish(ROOT, ingest(json.loads(args.muse.read_text()), json.loads(args.verification.read_text()), args.as_of))
+    review = read_review(args.verification)
+    publish(ROOT, ingest(read_muse(args.muse, review), review, args.as_of))

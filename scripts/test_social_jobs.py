@@ -38,6 +38,49 @@ class SocialJobs(unittest.TestCase):
         self.assertEqual(posts[0]["text"], "聯絡 " + "［已遮蔽］ " * 6 + "<tag>")
         self.assertIn("&lt;tag&gt;", social.card(posts[0], False))
 
+    def test_unicode_contacts_and_dates(self):
+        for number in ("0412\u00a0345\u00a0678", "+61\u202f412\u2009345\u3000678",
+                       "9123\t4567", "@abc陳", "＠陳abc", "test@example.org"):
+            self.assertEqual(social.mask("電話\n" + number + "\n\n開工"), "電話\n［已遮蔽］\n\n開工")
+        text = "2027-01-04開工\n\n2027-01-25  另徵一人"
+        self.assertEqual(social.mask(text), text)
+
+    def test_originals(self):
+        posts = self.ingest()
+        for row, post in zip(self.muse["posts"], posts, strict=True):
+            self.assertEqual(row["text"], post["text"])
+            self.assertEqual(post["excerpt"], post["platform"] == "Facebook")
+            if post["excerpt"]:
+                self.assertTrue(post["text"].endswith("..."))
+                self.assertIn("原文節錄（Facebook 公開頁僅顯示開頭）", social.card(post, False))
+            else:
+                self.assertEqual(post["text"].count("［已遮蔽］"), 1)
+        self.assertEqual(posts[0]["text"].count("NESTLABOUR WA"), 1)
+        self.assertIn("Proof of Q-Fever vaccination is required.", posts[3]["text"])
+
+    def test_markdown(self):
+        with TemporaryDirectory() as tmp:
+            muse, review = Path(tmp) / "muse.md", Path(tmp) / "review.md"
+            rows = self.muse["posts"]
+            leads = ["# Muse run 2027-01-02 23:05 AWST — thread"]
+            for row in rows:
+                url = row["postUrl"]
+                if row["id"] == "6":
+                    url = url.rsplit("/", 2)[0] + "/10176887717865457/ and .../" + url.split("/")[-2] + "/"
+                leads.append(f'{row["id"].rstrip("b")} {row["employer"]} | WA | {row["platform"]}\n'
+                             f'  - {row["postedAt"]} summary\n    links: {url}')
+            leads.append("5 Down to Earth Agribusiness | filled")
+            muse.write_text("\n".join(leads))
+            review.write_text("# 查核\n```json\n" + json.dumps({**self.muse, **self.review}) + "\n```\n")
+            verified = social.read_review(review)
+            self.assertEqual(social.ingest(social.read_muse(muse, verified), verified, DAY), self.ingest())
+            muse.write_text(muse.read_text().replace("DgrNDzNGoBI", "DgrNDzNGoBIx"))
+            with self.assertRaises(ValueError):
+                social.read_muse(muse, verified)
+            review.write_text("Publish.")
+            with self.assertRaises(ValueError):
+                social.read_review(review)
+
     def test_mixed_dates(self):
         self.assertEqual(social.mask("聯絡 test＠example.com"), "聯絡 ［已遮蔽］")
         self.muse["posts"][0]["capturedAt"] = "2026-12-09T10:30:00+08:00"

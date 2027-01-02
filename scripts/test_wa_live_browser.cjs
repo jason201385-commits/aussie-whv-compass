@@ -162,6 +162,10 @@ const assert = require("node:assert/strict");
           await page.locator(".wa-verdict").first().isVisible(),
           !pending,
         );
+        assert.deepEqual(await page.locator("#job-tabs button").allTextContents(),
+          pending ? ["待複核 A", "待複核 B"] : ["初步符合與待確認", "初篩不符"]);
+        assert.equal(await page.locator("h3.wa-verdict:has(+ .social-cards)").first().isVisible(), !pending);
+        assert.equal(await page.locator("#eligible-api .wa-verdict").first().isVisible(), !pending);
         await page.locator("#weather").scrollIntoViewIfNeeded();
         await page.locator("#forecast .temp").waitFor();
         assert.match(await page.innerText("#forecast"), /22°C/);
