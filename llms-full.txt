@@ -3697,6 +3697,8 @@ ABS 圖層只有州／領地界線。本站尚無經核對、可用於指定工�
 
 西澳雇主直徵 · 每天 09:17（西澳時間）排程更新。依[內政部 417 規則](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417)核對固定工作地郵遞區號與蔬果採收、包裝或肉品初級加工職務。462 未評估。
 
+自動查核 4 家雇主，另有 2 家僅提供連結。請參閱[每日職缺資料與各來源查核時間（JSON）](https://www.aussiewhvcompass.com/data/jobs-eligible/latest.json)。
+
 ## 全澳職缺查詢 · Adzuna
 
 [Section permalink](https://www.aussiewhvcompass.com/jobs.html#all-jobs)
@@ -9452,6 +9454,8 @@ Broome
 找工作先核對指定工作（俗稱集簽）條件，再查學生簽證（subclass 500）與生活資訊。
 
 請向雇主確認實際工作地、職務與期間，清潔工作須核對是否屬旅宿業。能否計入由 Department of Home Affairs 認定。462 未評估。
+
+西澳直徵清單自動查核 4 家雇主。請參閱[每日職缺資料與各來源查核時間（JSON）](https://www.aussiewhvcompass.com/data/jobs-eligible/latest.json)。
 
 ## 417 職缺｜初步符合
 

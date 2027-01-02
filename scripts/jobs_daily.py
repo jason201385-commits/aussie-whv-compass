@@ -7,9 +7,10 @@ import json
 from pathlib import Path
 import re
 import time
+from jobs_employers import vacancies
+from urllib.error import HTTPError
 from urllib.parse import urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
-from urllib.robotparser import RobotFileParser
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = Path("data/jobs-eligible/latest.json")
@@ -22,6 +23,12 @@ LABELS = {"eligible": "可集簽（依地點與行業判斷，仍以官方為準
 
 
 def classify(title, postcode):
+    if not re.fullmatch(r"(?:[0-9]{4})?", postcode):
+        raise ValueError("Invalid work-site postcode")
+    if not re.fullmatch(r"(?:fruit|vegetable) (?:picker|packer)|(?:meat|beef|lamb) (?:boner|slicer)"
+                        r"|process workers?|abattoir worker|skilled meat worker|packing and admin assistant",
+                        title, re.I):
+        return "not", "未辨識出蔬果採收、包裝或肉品初級加工職務"
     regional = any(r.split("-")[0] <= postcode <= r.split("-")[-1] for r in REGIONS)
     if postcode and not regional:
         return "not", "郵遞區號不在 417 農牧業地區清單"
@@ -63,6 +70,17 @@ def official(url, source):
 
 
 def parse(html, source, now):
+    if source.get("parser"):
+        jobs = {}
+        for title, town, code, url, closes in vacancies(html, source):
+            if closes and closes < now.date():
+                continue
+            if not title or not official(url, source) or url in jobs:
+                raise ValueError("Invalid vacancy")
+            status, reason = classify(title, code)
+            jobs[url] = dict(title=title, location=town, postcode=code, url=url, status=status,
+                             reason=reason, expires=closes.isoformat() if closes else None)
+        return jobs
     parser = Listings()
     parser.feed(html)
     parser.close()
@@ -89,7 +107,8 @@ def parse(html, source, now):
             raise ValueError("Unknown region")
         if post.get("jobLocationType") or post.get("applicantLocationRequirements"):
             continue
-        if post.get("validThrough") and datetime.fromisoformat(post["validThrough"]).date() < now.date():
+        expiry = post.get("validThrough")
+        if expiry and datetime.fromisoformat(expiry).date() < now.date():
             continue
         title = post["title"].strip()
         town = address["addressLocality"].strip()
@@ -97,7 +116,7 @@ def parse(html, source, now):
         if not title or not town or not re.fullmatch(r"(?:[0-9]{4})?", code):
             raise ValueError("Bad job data")
         status, reason = classify(title, code)
-        jobs[url] = dict(title=title, location=town, postcode=code, url=url, status=status, reason=reason)
+        jobs[url] = dict(title=title, location=town, postcode=code, url=url, status=status, reason=reason, expires=expiry)
     return jobs
 
 
@@ -107,30 +126,82 @@ class NoRedirect(HTTPRedirectHandler):
 
 
 def read(url):
-    with build_opener(NoRedirect).open(Request(url, headers={"User-Agent": UA}), timeout=6) as response:
+    with build_opener(NoRedirect).open(Request(url, headers={"User-Agent": UA}), timeout=15) as response:
         body = response.read(2_000_001)
         if response.status != 200 or len(body) > 2_000_000:
             raise ValueError("Invalid response")
         return body.decode("utf-8-sig")
 
 
+def robots_delay(policy, url):
+    """Handle literal paths for the approved pages. Reject unsupported restrictions."""
+    groups = []
+    agents = []
+    directives = []
+    for raw in policy.splitlines():
+        line = raw.split("#", 1)[0].strip()
+        if not line:
+            continue
+        key, sep, value = line.partition(":")
+        key, value = key.strip().lower(), value.strip()
+        if not sep:
+            raise ValueError("Invalid robots policy")
+        if key == "sitemap":
+            continue
+        if key == "user-agent":
+            if not value:
+                raise ValueError("Missing robots agent")
+            if directives:
+                groups.append((agents, directives))
+                agents, directives = [], []
+            agents.append(value.lower())
+        elif agents and key in ("allow", "disallow", "crawl-delay", "request-rate"):
+            directives.append((key, value))
+        else:
+            raise ValueError("Unsupported robots directive")
+    groups.append((agents, directives))
+
+    agent = UA.split()[0].lower()
+    applicable = [rules for names, rules in groups if agent in names]
+    if not applicable:
+        applicable = [rules for names, rules in groups if "*" in names]
+    delay = 0
+    path = urlsplit(url).path
+    matches = [(0, True)]
+    for rules in applicable:
+        for key, value in rules:
+            if key == "crawl-delay" and value.isdecimal() and int(value) <= 10:
+                delay = max(delay, int(value))
+            elif key in ("allow", "disallow"):
+                if not value:
+                    continue
+                if not value.startswith("/") or re.search(r"[*$%]", value):
+                    raise ValueError("Unsupported robots path")
+                if path.startswith(value):
+                    matches.append((len(value), key == "allow"))
+            else:
+                raise PermissionError("Unsupported crawl rate")
+    # Most specific rule wins, with Allow taking precedence on an exact tie.
+    if not max(matches)[1]:
+        raise PermissionError("robots.txt")
+    return delay
+
+
 def fetch(source, now):
     url = source["url"]
-    robots = RobotFileParser()
-    policy = read("https://" + urlsplit(url).netloc + "/robots.txt")
-    if not re.search(r"(?im)^\s*user-agent:", policy) or re.search(r"(?im)^\s*disallow:.*[*$]", policy):
-        raise ValueError("Unsupported robots policy")
-    robots.parse(policy.splitlines())
-    delay = robots.crawl_delay(UA) or robots.crawl_delay("*") or 0
-    if not robots.can_fetch(UA, url) or delay > 10 or robots.request_rate(UA):
-        raise PermissionError("robots.txt")
-    time.sleep(max(2, delay))
+    try:
+        policy = read("https://" + urlsplit(url).netloc + "/robots.txt")
+    except HTTPError as error:
+        if error.code != 404:
+            raise
+        policy = ""
+    time.sleep(max(2, robots_delay(policy, url)))
     return parse(read(url), source, now)
 
 
 def build(previous, now, check, sources=SOURCES):
     stamp = now.isoformat(timespec="seconds")
-    state = dict(updated=stamp, sources=[], jobs=[], counts={"eligible": 0, "possible": 0, "not": 0})
+    state = dict(builtAt=stamp, checkedCount=0, activeSources=0, sources=[], jobs=[], counts={"eligible": 0, "possible": 0, "not": 0})
     for source in sources:
         if source["scope"] != "WA":
             continue
@@ -142,7 +213,8 @@ def build(previous, now, check, sources=SOURCES):
         old = next((s for s in previous.get("sources", []) if s["url"] == url), {})
         prior = {j["url"]: j for j in previous.get("jobs", [])
                  if j["source"] == url and official(j["url"], source)}
-        entry.update(linkOnly=False, lastAttempt=old.get("lastAttempt"), failedAt=old.get("failedAt"))
+        state["activeSources"] += 1
+        entry.update(linkOnly=False, lastSuccess=old.get("lastSuccess"), lastAttempt=old.get("lastAttempt"), failedAt=old.get("failedAt"))
         rows = prior
         if check and (not entry["lastAttempt"] or entry["lastAttempt"][:10] < stamp[:10]):
             entry["lastAttempt"] = stamp
@@ -151,7 +223,11 @@ def build(previous, now, check, sources=SOURCES):
                 for key, job in fresh.items():
                     job.update(source=url, employer=entry["name"], firstSeen=prior.get(key, {}).get("firstSeen", stamp),
                                lastSeen=stamp, lastChecked=stamp)
+                # JSON escapes can decode into invalid Unicode even from valid UTF-8.
+                json.dumps(fresh, ensure_ascii=False).encode("utf-8")
                 rows = fresh
+                entry["lastSuccess"] = stamp
+                state["checkedCount"] += 1
                 entry["failedAt"] = None
             except Exception as error:
                 print(entry["name"], type(error).__name__)
@@ -159,6 +235,8 @@ def build(previous, now, check, sources=SOURCES):
         if entry["failedAt"]:
             entry["linkOnly"] = True
         for job in rows.values():
+            if job.get("expires") and datetime.fromisoformat(job["expires"]).date() < now.date():
+                continue
             job = job.copy()
             job["stale"] = now - datetime.fromisoformat(job["lastSeen"]) >= timedelta(hours=72)
             state["jobs"].append(job)
@@ -178,13 +256,26 @@ def card(job):
 def render(state, compact):
     jobs = [j for j in state["jobs"] if j["status"] in LABELS]
     eligible = [j for j in jobs if j["status"] == "eligible"]
-    date = state["updated"]
-    parts = [f'<p>清單更新 {date[:10]} {date[11:16]}（西澳時間）</p>']
+    date = state["builtAt"]
+    parts = [f'<p>本次成功查核 {state["checkedCount"]} 家（西澳時間）</p>'
+             if state["checkedCount"] else '<p>本次沒有成功查核任何雇主，請至招募頁確認。</p>']
+
+    def display(value):
+        return escape(value[:16].replace("T", " "))
+
     if state.get("mergeFailedAt"):
-        parts.append('<p>本次未能讀取線上舊清單，資料可能不完整。</p>')
+        parts.append(f'<p>{display(state["mergeFailedAt"])} 未能讀取線上舊清單，資料可能不完整。</p>')
+    parts.append('<ul>')
     for s in state["sources"]:
+        status = "僅提供連結，請至招募頁確認"
+        if s.get("lastSuccess"):
+            status = "上次成功查核 " + display(s["lastSuccess"])
+        elif not s["linkOnly"] or s.get("failedAt"):
+            status = "尚無成功查核紀錄"
         if s.get("failedAt"):
-            parts.append(f'<p>{escape(s["name"])} {escape(s["failedAt"][:16])} 讀取失敗，請至招募頁確認。</p>')
+            status += " · " + display(s["failedAt"]) + " 讀取失敗，請至招募頁確認"
+        parts.append(f'<li><a href="{escape(s["url"])}">{escape(s["name"])}</a> · {escape(s["location"])} · {status}</li>')
+    parts.append('</ul>')
     if compact:
         parts.extend(map(card, eligible))
         if not eligible:
@@ -198,11 +289,7 @@ def render(state, compact):
             parts.append(f'<div><h3>{heading}（{len(rows)}）</h3>')
             parts.extend(map(card, rows))
             parts.append('</div>')
-        parts.append('</div><h3>雇主官網 · 請至招募頁確認</h3><p>僅提供連結的雇主不列入統計，清單為空時仍可能有職缺。</p><ul>')
-        for s in state["sources"]:
-            if s["linkOnly"]:
-                parts.append(f'<li><a href="{escape(s["url"])}">{escape(s["name"])}</a> · {escape(s["location"])}</li>')
-        parts.append('</ul><p>其他求職管道 · <a href="https://www.workforceaustralia.gov.au/individuals/jobs/">Workforce Australia</a>（Harvest Trail 舊服務已結束）</p>')
+        parts.append('</div><p>僅提供連結的雇主不列入統計，清單為空時仍可能有職缺。</p><p>其他求職管道 · <a href="https://www.workforceaustralia.gov.au/individuals/jobs/">Workforce Australia</a>（Harvest Trail 舊服務已結束）</p>')
     return "\n".join(parts)
 
 
@@ -222,14 +309,17 @@ def validate_saved(state):
     """Check all carried fields before making any requests to employer sites."""
     if not isinstance(state["sources"], list) or not isinstance(state["jobs"], list):
         raise ValueError("Invalid saved lists")
-    datetime.fromisoformat(state["updated"])
+    json.dumps(state, ensure_ascii=False).encode("utf-8")
+    if "builtAt" not in state:
+        state["builtAt"] = state.pop("updated")
+    datetime.fromisoformat(state["builtAt"])
     approved = {s["url"]: s for s in SOURCES if s["scope"] == "WA" and s["allowStore"]}
     for entry in state["sources"]:
         if not isinstance(entry["url"], str):
             raise ValueError("Invalid source")
-        for field in ("failedAt", "lastAttempt"):
-            if entry.get(field):
-                datetime.fromisoformat(entry[field])
+        for field in ("failedAt", "lastAttempt", "lastSuccess"):
+            if entry.get(field) is not None and datetime.fromisoformat(entry[field]).utcoffset() != timedelta(hours=8):
+                raise ValueError("Invalid source timestamp")
     for job in state["jobs"]:
         source = approved.get(job["source"])
         if source is None:
@@ -242,6 +332,8 @@ def validate_saved(state):
         for field in ("firstSeen", "lastChecked", "lastSeen"):
             if datetime.fromisoformat(job[field]).utcoffset() != timedelta(hours=8):
                 raise ValueError("Invalid saved timestamp")
+        if job.get("expires") is not None:
+            datetime.fromisoformat(job["expires"])
         job["status"], job["reason"] = classify(job["title"], job["postcode"])
     return state
 
@@ -253,7 +345,7 @@ def restore(local, url):
         live = validate_saved(json.loads(read(url)))
         # A recent cache may be ahead of Pages while deployment propagates.
         if (any(s.get("lastAttempt") for s in local.get("sources", []))
-                and local["updated"] > live["updated"]):
+                and local["builtAt"] > live["builtAt"]):
             return local, False
         return live, False
     except Exception as error:
@@ -278,7 +370,7 @@ def main():
     previous, failed = restore(local, args.merge_live_url)
     state = build(previous, now, args.check)
     if failed:
-        state["mergeFailedAt"] = state["updated"]
+        state["mergeFailedAt"] = state["builtAt"]
     publish(args.site, state)
     print(state["counts"])
 

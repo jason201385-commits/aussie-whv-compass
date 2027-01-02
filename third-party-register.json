@@ -271,7 +271,7 @@
       "termsUrl": "https://www.harvestroad.com/legal/terms-of-use",
       "robots": "200 僅 Sitemap",
       "checked": "2027-01-02",
-      "reason": "超出條款列明用途須洽書面授權，未取得轉載許可"
+      "reason": "Harvest Road 使用條款限制下載及再利用，僅外連"
     },
     {
       "name": "V&V Walsh",
@@ -283,31 +283,33 @@
       "termsUrl": null,
       "robots": "200 禁止 /wp-admin/",
       "checked": "2027-01-02",
-      "reason": "僅查到採購條款，未查到網站自動讀取與保存授權"
+      "reason": "公開頁只有職缺入口，導向 SEEK，無官網清單可解析，僅外連"
     },
     {
       "name": "Fletcher International Exports",
       "location": "Narrikup",
-      "url": "https://fletchint.com.au/working-holiday-jobs/",
+      "url": "https://fletchint.com.au/advertised-positions/",
       "scope": "WA",
-      "allowFetch": false,
-      "allowStore": false,
+      "allowFetch": true,
+      "allowStore": true,
       "termsUrl": null,
       "robots": "404 無規則",
       "checked": "2027-01-02",
-      "reason": "僅查到倉儲合約，未查到網站自動讀取與保存授權"
+      "reason": "招募路徑開放，未找到禁止自動讀取的網站條款。每日只讀公開列表，僅存事實欄位。僅讀 Albany Plant, WA 表格，排除過期職缺。",
+      "parser": "fletcher"
     },
     {
       "name": "WAMMCO",
       "location": "Katanning",
       "url": "https://wammco.com.au/jobs/",
       "scope": "WA",
-      "allowFetch": false,
-      "allowStore": false,
+      "allowFetch": true,
+      "allowStore": true,
       "termsUrl": null,
       "robots": "200 Disallow 空白",
       "checked": "2027-01-02",
-      "reason": "未查到網站自動讀取與保存授權"
+      "reason": "招募路徑開放，未找到禁止自動讀取的網站條款。每日只讀公開列表，僅存事實欄位。本次 HTTP 200，僅取 Current Vacancies，遇 429 當日不重試。",
+      "parser": "wammco"
     },
     {
       "name": "JBS",
@@ -384,26 +386,28 @@
     {
       "name": "Karragullen Cool Storage",
       "location": "Kirup、Karragullen",
-      "url": "https://karragullencoolstorage.com.au/employment/",
+      "url": "https://karragullencoolstorage.com.au/current-jobs/",
       "scope": "WA",
-      "allowFetch": false,
-      "allowStore": false,
+      "allowFetch": true,
+      "allowStore": true,
       "termsUrl": null,
       "robots": "200 禁止 /wp-admin/",
       "checked": "2027-01-02",
-      "reason": "未查到網站自動讀取與保存授權"
+      "reason": "招募路徑開放，未找到禁止自動讀取的網站條款。每日只讀公開列表，僅存事實欄位。目前明示無缺，若版型改變須重新確認。",
+      "parser": "karragullen"
     },
     {
       "name": "Ceres Farm",
       "location": "Kununurra",
       "url": "https://ceresfarm.com.au/employment/",
       "scope": "WA",
-      "allowFetch": false,
-      "allowStore": false,
-      "termsUrl": null,
+      "allowFetch": true,
+      "allowStore": true,
+      "termsUrl": "https://ceresfarm.com.au/terms-of-service/",
       "robots": "200 Allow /",
       "checked": "2027-01-02",
-      "reason": "未查到網站自動讀取與保存授權"
+      "reason": "條款第 3 節允許閱覽與分享連結，未禁止自動讀取。僅記錄公開職缺事實及站內連結，不轉載文案、不讀 Hive。空清單提示有 hidden，依 Now hiring 與 data-closes 判斷。",
+      "parser": "ceres"
     },
     {
       "name": "Workforce Australia",

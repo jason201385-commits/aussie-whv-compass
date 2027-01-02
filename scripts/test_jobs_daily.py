@@ -1,10 +1,15 @@
 import json
+import re
 import unittest
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from urllib.error import HTTPError
 from datetime import datetime, timedelta
 from unittest.mock import patch
 
 import jobs_daily as daily
 
+FIX = Path(__file__).parent / "fixtures/jobs_daily"
 NOW = datetime(2027, 1, 2, 10, tzinfo=daily.AWST)
 SOURCE = dict(name="Fixture", url="https://fixture.test/jobs", scope="WA",
               location="WA", listingName="Current vacancies", allowFetch=True, allowStore=True)
@@ -22,23 +27,95 @@ def fixture(*posts):
 
 class Daily(unittest.TestCase):
     def test_register(self):
-        with patch.object(daily, "read") as read:
-            state = daily.build({}, NOW, True)
-            read.assert_not_called()
-        self.assertEqual(len(state["sources"]), 6)
-        self.assertEqual(len(daily.SOURCES), 14)
-        self.assertEqual(state["jobs"], [])
+        active = [s for s in daily.SOURCES if s["scope"] == "WA" and s["allowFetch"] and s["allowStore"]]
         for source in daily.SOURCES:
-            self.assertTrue(source["robots"] and source["reason"])
-            self.assertEqual(source["checked"], "2027-01-02")
-        self.assertIn("jobs.html#daily", (daily.ROOT / "ai/jobs.md").read_text())
+            self.assertTrue(source["robots"] and source["reason"] and source["checked"])
+        for page in ("jobs", "wa-live"):
+            ai = (daily.ROOT / f"ai/{page}.md").read_text()
+            self.assertIn("data/jobs-eligible/latest.json", ai)
+            self.assertIn(f"自動查核 {len(active)} 家", ai)
+
+    def test_disabled(self):
+        with patch.object(daily, "read") as read:
+            state = daily.build({}, NOW, True, [dict(SOURCE, allowFetch=False),
+                                                dict(SOURCE, allowStore=False), dict(SOURCE, scope="NSW")])
+            read.assert_not_called()
+        self.assertEqual(len(state["sources"]), 2)
+        self.assertFalse(state["jobs"])
+        self.assertIn("沒有成功查核", daily.render(state, False))
+
+    @patch.object(daily.time, "sleep")
+    def test_employers(self, sleep):
+        for name, count in [("ceres", 3), ("fletcher", 0), ("karragullen", 0), ("wammco", 5)]:
+            source = next(s for s in daily.SOURCES if s.get("parser") == name)
+            page = (FIX / (name + ".html")).read_text()
+            with patch.object(daily, "read", side_effect=["Sitemap: https://fixture.test/map", page]):
+                state = daily.build({}, NOW, True, [source])
+            self.assertEqual(state["checkedCount"], 1, name)
+            self.assertEqual(len(state["jobs"]), count)
+            if name == "fletcher":
+                rows = daily.parse(page, source, NOW.replace(year=2026, month=11, day=30))
+                self.assertEqual(len(rows), 2)
+                self.assertTrue(all("Albany" in j["location"] for j in rows.values()))
+            if name == "ceres":
+                self.assertEqual(state["counts"]["possible"], 1)
+                self.assertIn("Packing and Admin Assistant", daily.render(state, False))
+                self.assertNotIn("Executive Assistant", daily.render(state, False))
+                located = page.replace("Kununurra WA", "Kununurra WA 6743")
+                self.assertTrue(all(j["postcode"] == "6743" for j in daily.parse(located, source, NOW).values()))
+                with self.assertRaises(ValueError):
+                    daily.parse(page.replace(' hidden=""', ''), source, NOW)
+                empty = re.sub(r"<article .*?</article>|<li>.*?</li>", "", page, flags=re.S)
+                with patch.object(daily, "read", side_effect=["", empty]):
+                    cleared = daily.build(state, NOW + timedelta(days=1), True, [source])
+                self.assertEqual(cleared["jobs"], [])
+                self.assertEqual(cleared["checkedCount"], 1)
+                expired = page.replace('<article ', '<article data-closes="2027-01-01" ')
+                self.assertFalse(daily.parse(expired, source, NOW))
+            if name == "karragullen":
+                with self.assertRaises(ValueError):
+                    daily.parse(page.replace("no job openings", "openings"), source, NOW)
+
+    @patch.object(daily.time, "sleep")
+    def test_missing_robots(self, sleep):
+        for policy in ("", HTTPError("robots", 404, "", {}, None)):
+            with patch.object(daily, "read", side_effect=[policy, fixture()]):
+                self.assertEqual(daily.fetch(SOURCE, NOW), {})
+        for policy in ("<html>blocked</html>", HTTPError("robots", 403, "", {}, None), TimeoutError()):
+            with patch.object(daily, "read", side_effect=[policy]) as read:
+                self.assertTrue(daily.build({}, NOW, True, [SOURCE])["sources"][0]["failedAt"])
+                self.assertEqual(read.call_count, 1)
+
+    @patch.object(daily.time, "sleep")
+    def test_invalid_unicode(self, sleep):
+        with patch.object(daily, "read", side_effect=["", fixture(POST), "", (FIX / "invalid.html").read_text()]):
+            old = daily.build({}, NOW, True, [SOURCE])
+            state = daily.build(old, NOW + timedelta(days=1), True, [SOURCE])
+        self.assertEqual(old["jobs"], state["jobs"])
+        self.assertTrue(state["sources"][0]["failedAt"])
+        with patch.object(daily, "read", return_value=json.dumps(state).replace("Fruit Picker", r"\ud800")):
+            self.assertEqual(daily.restore(old, daily.LIVE), (old, True))
+        with TemporaryDirectory() as folder:
+            root = Path(folder)
+            for name in ("jobs.html", "wa-live.html"):
+                (root / name).write_text("<!-- daily:start --><!-- daily:end -->")
+            daily.publish(root, state)
+            self.assertIn("Fruit Picker", (root / "jobs.html").read_text())
 
     def test_417(self):
         for code in ["6041", "6044", "6250"]:
             self.assertEqual(daily.classify("Meat Boner", code)[0], "eligible")
         self.assertEqual(daily.classify("Fruit Picker", "6000")[0], "not")
         self.assertEqual(daily.classify("Fruit Picker", "")[0], "possible")
-        self.assertEqual(daily.classify("Meat Sales", "6250")[0], "possible")
+        for title in ("Meat Sales", "Mechanic", "Farm Manager", "Executive Assistant"):
+            self.assertEqual(daily.classify(title, "6250")[0], "not")
+
+    def test_robots_specificity(self):
+        rules = "User-agent: *\nAllow: /\nDisallow: /jobs"
+        with self.assertRaises(PermissionError):
+            daily.robots_delay(rules, SOURCE["url"])
+        self.assertEqual(daily.robots_delay(rules + "\nAllow: /jobs/open\nCrawl-delay: 5",
+                                            SOURCE["url"] + "/open"), 5)
 
     def test_merge_offline(self):
         saved = daily.build({}, NOW, False)
@@ -47,8 +124,18 @@ class Daily(unittest.TestCase):
         with patch.object(daily, "read", return_value=json.dumps(saved)):
             self.assertEqual(daily.restore({}, daily.LIVE), (saved, False))
             empty = daily.build({}, NOW + timedelta(days=1), False)
-            empty["sources"][0]["lastAttempt"] = empty["updated"]
+            empty["sources"][0]["lastAttempt"] = empty["builtAt"]
             self.assertEqual(daily.restore(empty, daily.LIVE), (empty, False))
+
+    def test_invalid_saved_postcode(self):
+        for code in ("62a3", "6250extra"):
+            with self.assertRaises(ValueError):
+                daily.classify("Fruit Picker", code)
+        with patch.object(daily, "SOURCES", [SOURCE]), patch.object(daily.time, "sleep"), patch.object(
+                daily, "read", side_effect=["", fixture(POST)]) as read:
+            old = daily.build({}, NOW, True, [SOURCE])
+            read.side_effect = [json.dumps(old).replace('"6250"', '"62a3"')]
+            self.assertEqual(daily.restore(old, daily.LIVE), (old, True))
 
     def test_scope(self):
         for html in [fixture(POST).replace('"AU"', '"US"'), fixture(POST).replace("Fixture", "Other")]:
@@ -74,6 +161,8 @@ class Daily(unittest.TestCase):
         first = run({}, 0, fixture(POST))
         same = run(first, 1, fixture())
         sleep.assert_called_once()
+        self.assertIn("沒有成功查核", daily.render(same, False))
+        self.assertIn("上次成功查核 2027-01-02 10:00", daily.render(same, False))
         next_day = run(same, 24, fixture(POST))
         self.assertEqual(first["jobs"][0]["firstSeen"], next_day["jobs"][0]["firstSeen"])
         self.assertIn("今日新增（0）", daily.render(next_day, False))
@@ -83,6 +172,17 @@ class Daily(unittest.TestCase):
         self.assertIn("可能已下架", daily.render(failed, False))
         self.assertIn("讀取失敗", daily.render(failed, True))
         self.assertEqual(run(failed, 120, fixture())["jobs"], [])
+
+
+def browser_state():
+    with patch.object(daily.time, "sleep"), patch.object(daily, "read", side_effect=[
+            "", fixture(POST, dict(POST, title="Expired role", url="https://fixture.test/2",
+                                   validThrough="2027-01-03")), "", TimeoutError()]):
+        first = daily.build({}, NOW, True, [SOURCE])
+        failed = daily.build(first, NOW + timedelta(hours=72), True, [SOURCE])
+    assert len(first["jobs"]) == 2 and len(failed["jobs"]) == 1
+    failed["mergeFailedAt"] = failed["builtAt"]
+    return failed
 
 
 if __name__ == "__main__":

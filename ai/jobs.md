@@ -34,6 +34,8 @@
 
 西澳雇主直徵 · 每天 09:17（西澳時間）排程更新。依[內政部 417 規則](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417)核對固定工作地郵遞區號與蔬果採收、包裝或肉品初級加工職務。462 未評估。
 
+自動查核 4 家雇主，另有 2 家僅提供連結。請參閱[每日職缺資料與各來源查核時間（JSON）](https://www.aussiewhvcompass.com/data/jobs-eligible/latest.json)。
+
 ## 全澳職缺查詢 · Adzuna
 
 [Section permalink](https://www.aussiewhvcompass.com/jobs.html#all-jobs)
