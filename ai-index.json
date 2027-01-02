@@ -386,7 +386,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "first-action-only",
       "evidenceCardCheckedAt": "2026-08-30",
-      "markdownSha256": "0fe71b797fa9fa71487fbd57de95c3648a07eac2f9ae3091de05244a22e8ab21",
+      "markdownSha256": "cf137b036fae0fa330097f77167a5018518b7302029c1ee2914d54a99a540d88",
       "sections": [
         {
           "title": "簽證與指定工作（俗稱集簽）",
@@ -453,6 +453,22 @@
           "url": "https://www.aussiewhvcompass.com/visa.html#counting"
         },
         {
+          "title": "工作地點、職務與集簽證明懶人包",
+          "url": "https://www.aussiewhvcompass.com/visa.html#lanrenbao-evidence"
+        },
+        {
+          "title": "三行摘要",
+          "url": "https://www.aussiewhvcompass.com/visa.html#lanrenbao-evidence-summary"
+        },
+        {
+          "title": "步驟",
+          "url": "https://www.aussiewhvcompass.com/visa.html#lanrenbao-evidence-steps"
+        },
+        {
+          "title": "常見地雷",
+          "url": "https://www.aussiewhvcompass.com/visa.html#lanrenbao-evidence-pitfalls"
+        },
+        {
           "title": "哪些工作、哪些地區可以集簽",
           "url": "https://www.aussiewhvcompass.com/visa.html#where"
         },
@@ -506,6 +522,8 @@
         "https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms",
         "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions",
         "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/6-month-work-limitation",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462",
         "https://online.immi.gov.au/",
         "https://www.abc.net.au/news/2026-08-18/australia-working-holiday-maker-visa-program-pause/107046986",
         "https://www.aussiewhvcompass.com/cost.html#runway",
@@ -515,6 +533,7 @@
         "https://www.aussiewhvcompass.com/official-links.html",
         "https://www.aussiewhvcompass.com/prep.html#lanrenbao-packing",
         "https://www.aussiewhvcompass.com/rules-2027.html",
+        "https://www.aussiewhvcompass.com/rules-2027.html#lanrenbao-transition",
         "https://www.aussiewhvcompass.com/scam.html",
         "https://www.aussiewhvcompass.com/starter-route.html#prepare",
         "https://www.aussiewhvcompass.com/visa-days.html",
@@ -524,6 +543,7 @@
         "https://www.aussiewhvcompass.com/visa.html#evidence",
         "https://www.aussiewhvcompass.com/visa.html#first",
         "https://www.aussiewhvcompass.com/visa.html#full-contents",
+        "https://www.aussiewhvcompass.com/visa.html#lanrenbao-evidence",
         "https://www.aussiewhvcompass.com/visa.html#postcode-tool",
         "https://www.aussiewhvcompass.com/visa.html#protect",
         "https://www.aussiewhvcompass.com/visa.html#rights",
@@ -535,6 +555,7 @@
         "https://www.aussiewhvcompass.com/visa.html#whm-transition",
         "https://www.aussiewhvcompass.com/wa-live.html#student",
         "https://www.fairwork.gov.au/find-help-for/visa-holders-migrants",
+        "https://www.fairwork.gov.au/pay-and-wages/paying-wages/pay-slips",
         "https://www.legislation.gov.au/F1996B03551/latest/text",
         "https://www.legislation.gov.au/F2026L00874/asmade/2026-06-30/text/original/pdf#page=51",
         "https://www.legislation.gov.au/F2026L00878/latest/text",
@@ -772,11 +793,27 @@
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "662c6974a8aec0166f103cb05f0ac1adeddcbb1887f8a8ce955851e38bcf0c1f",
+      "markdownSha256": "af07c4aeec37738e9dcb54c58ab14340703ba948274a7e600214fd890d68fff2",
       "sections": [
         {
-          "title": "2027 集簽新制時間軸",
+          "title": "2027 指定工作（俗稱集簽）新制時間軸",
           "url": "https://www.aussiewhvcompass.com/rules-2027.html#main-content"
+        },
+        {
+          "title": "2027 二簽與三簽過渡期、登記與邀請懶人包",
+          "url": "https://www.aussiewhvcompass.com/rules-2027.html#lanrenbao-transition"
+        },
+        {
+          "title": "三行摘要",
+          "url": "https://www.aussiewhvcompass.com/rules-2027.html#lanrenbao-transition-summary"
+        },
+        {
+          "title": "步驟",
+          "url": "https://www.aussiewhvcompass.com/rules-2027.html#lanrenbao-transition-steps"
+        },
+        {
+          "title": "常見地雷",
+          "url": "https://www.aussiewhvcompass.com/rules-2027.html#lanrenbao-transition-pitfalls"
         },
         {
           "title": "2026-11-28 ｜二簽、三簽修法生效",
@@ -820,7 +857,8 @@
         "https://www.aussiewhvcompass.com/map.html#tm-postcode-panel",
         "https://www.aussiewhvcompass.com/official-links.html",
         "https://www.aussiewhvcompass.com/starter-route.html#jobs",
-        "https://www.aussiewhvcompass.com/visa-days.html"
+        "https://www.aussiewhvcompass.com/visa-days.html",
+        "https://www.aussiewhvcompass.com/visa.html#lanrenbao-evidence"
       ]
     },
     {
@@ -1655,7 +1693,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "first-action-only",
       "evidenceCardCheckedAt": "2026-08-30",
-      "markdownSha256": "07c8cff8eb0f9ec214260a6e4b4df88b70aba0685ee3119604c847da956acd7a",
+      "markdownSha256": "3f899f9631b10736ea6b18e3e814dc1b032f0e02a0d175e7f93c8a3d00b50dea",
       "sections": [
         {
           "title": "工作機會在哪裡？",
@@ -1664,6 +1702,22 @@
         {
           "title": "接工作前先核對雇主登記（ABN）與適用的最低薪資",
           "url": "https://www.aussiewhvcompass.com/work.html#work-first-action"
+        },
+        {
+          "title": "選職種、寫履歷與找職缺懶人包",
+          "url": "https://www.aussiewhvcompass.com/work.html#lanrenbao-jobs"
+        },
+        {
+          "title": "三行摘要",
+          "url": "https://www.aussiewhvcompass.com/work.html#lanrenbao-jobs-summary"
+        },
+        {
+          "title": "步驟",
+          "url": "https://www.aussiewhvcompass.com/work.html#lanrenbao-jobs-steps"
+        },
+        {
+          "title": "常見地雷",
+          "url": "https://www.aussiewhvcompass.com/work.html#lanrenbao-jobs-pitfalls"
         },
         {
           "title": "一、求職管道",
@@ -1785,6 +1839,7 @@
         "https://www.aussiewhvcompass.com/scam.html#job",
         "https://www.aussiewhvcompass.com/visa-days.html",
         "https://www.aussiewhvcompass.com/visa.html#evidence",
+        "https://www.aussiewhvcompass.com/visa.html#lanrenbao-evidence",
         "https://www.aussiewhvcompass.com/visa.html#sixmonth",
         "https://www.aussiewhvcompass.com/wa-live.html#eligible",
         "https://www.aussiewhvcompass.com/work.html#certs",
@@ -1792,6 +1847,7 @@
         "https://www.aussiewhvcompass.com/work.html#checklist",
         "https://www.aussiewhvcompass.com/work.html#full-contents",
         "https://www.aussiewhvcompass.com/work.html#injury",
+        "https://www.aussiewhvcompass.com/work.html#lanrenbao-jobs",
         "https://www.aussiewhvcompass.com/work.html#resume",
         "https://www.aussiewhvcompass.com/work.html#seasons",
         "https://www.aussiewhvcompass.com/work.html#verify",
@@ -1810,6 +1866,7 @@
         "https://www.fairwork.gov.au/pay-and-wages/paying-wages/pay-slips",
         "https://www.gumtree.com.au/jobs",
         "https://www.jobsandskills.gov.au/news/slight-uplift-recruitment-activity-november",
+        "https://www.jobsandskills.wa.gov.au/sites/default/files/uploads/Jobs%26Careers/Your_resume_toolkit_online.pdf",
         "https://www.labourhireauthority.vic.gov.au/check-a-provider-s-licence-status/",
         "https://www.mdpi.com/2037-0164/14/4/68",
         "https://www.perisher.com.au/perisher-jobs",
@@ -4373,7 +4430,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "5b6f3e6dd150bc2df739fc0f22e98402623131c423de5e401035399587f7eb9c",
+      "markdownSha256": "7acce095b898ff0d22115c183a1d56eb11511b230a07ae7701c915d1960cf2d1",
       "sections": [
         {
           "title": "新手路線",
@@ -4426,6 +4483,10 @@
         {
           "title": "待辦清單",
           "url": "https://www.aussiewhvcompass.com/starter-route.html#jobs-tasks"
+        },
+        {
+          "title": "找工作與集簽懶人包",
+          "url": "https://www.aussiewhvcompass.com/starter-route.html#main-content"
         },
         {
           "title": "站內工具與攻略",
@@ -4489,13 +4550,16 @@
         "https://www.aussiewhvcompass.com/processor-directory.html",
         "https://www.aussiewhvcompass.com/resume-builder.html",
         "https://www.aussiewhvcompass.com/rules-2027.html",
+        "https://www.aussiewhvcompass.com/rules-2027.html#lanrenbao-transition",
         "https://www.aussiewhvcompass.com/scam.html",
         "https://www.aussiewhvcompass.com/simulator.html",
         "https://www.aussiewhvcompass.com/visa-days.html",
         "https://www.aussiewhvcompass.com/visa.html",
         "https://www.aussiewhvcompass.com/visa.html#apply",
         "https://www.aussiewhvcompass.com/visa.html#first",
+        "https://www.aussiewhvcompass.com/visa.html#lanrenbao-evidence",
         "https://www.aussiewhvcompass.com/wa-live.html",
+        "https://www.aussiewhvcompass.com/work.html#lanrenbao-jobs",
         "https://www.consumerprotection.wa.gov.au/rental-bonds",
         "https://www.servicesaustralia.gov.au/when-reciprocal-health-care-agreements-apply-and-you-visit-australia?context=22481"
       ]

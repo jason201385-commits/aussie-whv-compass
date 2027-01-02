@@ -10,13 +10,47 @@
 
 > 本站為獨立編輯指南，不是政府或專業判定。請核對原頁相鄰官方來源；純文字匯出不代表重新查核。此版本不含表單、動態使用者刊登或試算結果，不能據此判斷物品庫存或個人資格。
 
-# 2027 集簽新制時間軸
+# 2027 指定工作（俗稱集簽）新制時間軸
 
 [Section permalink](https://www.aussiewhvcompass.com/rules-2027.html#main-content)
 
 [新手路線｜找工作與集簽](https://www.aussiewhvcompass.com/starter-route.html#jobs)
 
 417／462 二簽、三簽從登記到有效送件，先分清三個期限。 2027-01-02 查核
+
+## 2027 二簽與三簽過渡期、登記與邀請懶人包
+
+[Section permalink](https://www.aussiewhvcompass.com/rules-2027.html#lanrenbao-transition)
+
+### 三行摘要
+
+[Section permalink](https://www.aussiewhvcompass.com/rules-2027.html#lanrenbao-transition-summary)
+
+- 417／462 二簽與三簽能否走過渡安排，要看何時完成指定工作並有效送件。
+
+- 2027-03-01 起須先登記、獲邀才能申請，二簽改為 120 天，三簽維持 179 天。
+
+- 持英國護照申請者免指定工作、登記和邀請，仍須符合其他資格。
+
+### 步驟
+
+[Section permalink](https://www.aussiewhvcompass.com/rules-2027.html#lanrenbao-transition-steps)
+
+- **先核對送件日。**若能在 2027-02-28（含）前完成二簽 88 天或三簽 179 天的指定工作，符合其他資格並在該期限內透過 ImmiAccount 有效送件，可直接申請，免登記與邀請。
+
+- **趕不上過渡期就先登記。**不必等到做滿天數。在 ImmiAccount 選 Visa pre-application registration，按 417／462 和二簽／三簽選表。送出後確認電子信箱和護照資料正確，留意隨機抽選通知。
+
+- **收到邀請就記下核發日。**邀請自核發日起有效 12 個月。若在 2027 年 1 月或 2 月獲邀，走新制須等到 3 月 1 日才能送件。核對[工作證明](https://www.aussiewhvcompass.com/visa.html#lanrenbao-evidence)與其他資格後，在邀請有效期內另送簽證申請。
+
+- **另查目前簽證到期日。**登記或獲邀都不會延長停留期限。若到期前還無法申請，也沒有其他允許停留的簽證，須在到期前離澳。離澳後仍可能獲邀。
+
+### 常見地雷
+
+[Section permalink](https://www.aussiewhvcompass.com/rules-2027.html#lanrenbao-transition-pitfalls)
+
+二簽已做滿 88 天，卻未在過渡期內有效送件，走新制就要補足 120 天。先前合格天數可累計，可用[天數計算器](https://www.aussiewhvcompass.com/visa-days.html)整理紀錄，別把班次直接當成合格日曆日。
+
+官方來源｜2027-01-02 查核・[澳洲內政部（Home Affairs）過渡安排](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462)・[登記與邀請流程](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms)
 
 ## 2026-11-28 ｜二簽、三簽修法生效
 

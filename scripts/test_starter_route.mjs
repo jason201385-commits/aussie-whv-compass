@@ -89,7 +89,7 @@ test("four ordered static checklists with dated government sources", () => {
   assert.match(html, /<button [^>]*id="route-reset"/);
 });
 
-test("stage one and two guides include three takeaways, actions, pitfalls and dated official sources", () => {
+test("starter route guides include three takeaways, actions, pitfalls and dated official sources", () => {
   for (const [stage, href] of [
     [0, "visa.html#first"],
     [0, "visa.html#apply"],
@@ -97,6 +97,9 @@ test("stage one and two guides include three takeaways, actions, pitfalls and da
     [1, "prep.html#lanrenbao-sim"],
     [1, "prep.html#lanrenbao-tfn"],
     [1, "housing.html#lanrenbao-rent"],
+    [2, "work.html#lanrenbao-jobs"],
+    [2, "visa.html#lanrenbao-evidence"],
+    [2, "rules-2027.html#lanrenbao-transition"],
   ]) {
     assert.ok(stages[stage][1].includes(`href="${href}"`), href);
     const [file, id] = href.split("#");
@@ -118,7 +121,7 @@ test("stage one and two guides include three takeaways, actions, pitfalls and da
       );
       assert.match(visible, /台灣護照.*417 首簽沒有名額上限.*不用抽籤/);
     }
-    if (id === "first" || stage === 1) {
+    if (id === "first" || stage >= 1) {
       const main = page.split("<main ")[1].replace(/<[^>]+>/g, "");
       assert.match(main, /^(?:(?!集簽)[\s\S])*指定工作（俗稱集簽）/);
     }

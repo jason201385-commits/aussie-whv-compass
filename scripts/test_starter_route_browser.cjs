@@ -27,6 +27,9 @@ function serveLocal(route) {
       "prep.html#lanrenbao-sim",
       "prep.html#lanrenbao-tfn",
       "housing.html#lanrenbao-rent",
+      "work.html#lanrenbao-jobs",
+      "visa.html#lanrenbao-evidence",
+      "rules-2027.html#lanrenbao-transition",
     ];
 
     let rerun;

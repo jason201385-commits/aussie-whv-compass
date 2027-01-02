@@ -54,7 +54,7 @@
 
 簽證規則與費用可能調整。申請前請親自打開 [內政部 417 官方頁面](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417)核對當下條件與金額；個人狀態另以 ImmiAccount 與核准信為準。
 
-**完整內容與參考資料** [這份工作到底能不能算二簽或三簽？](https://www.aussiewhvcompass.com/visa.html#where) [首簽](https://www.aussiewhvcompass.com/visa.html#first) [申請流程](https://www.aussiewhvcompass.com/visa.html#apply) [簽證能做什麼](https://www.aussiewhvcompass.com/visa.html#rights) [二簽與三簽（集簽）](https://www.aussiewhvcompass.com/visa.html#second) [天數怎麼算](https://www.aussiewhvcompass.com/visa.html#counting) [哪些工作與地區](https://www.aussiewhvcompass.com/visa.html#where) [證據保存](https://www.aussiewhvcompass.com/visa.html#evidence) [同雇主 6 個月限制](https://www.aussiewhvcompass.com/visa.html#sixmonth) [被剝削怎麼辦](https://www.aussiewhvcompass.com/visa.html#protect) [近年變動總整理](https://www.aussiewhvcompass.com/visa.html#changes)
+**完整內容與參考資料** [這份工作到底能不能算二簽或三簽？](https://www.aussiewhvcompass.com/visa.html#where) [首簽](https://www.aussiewhvcompass.com/visa.html#first) [申請流程](https://www.aussiewhvcompass.com/visa.html#apply) [簽證能做什麼](https://www.aussiewhvcompass.com/visa.html#rights) [二簽與三簽（集簽）](https://www.aussiewhvcompass.com/visa.html#second) [天數怎麼算](https://www.aussiewhvcompass.com/visa.html#counting) [工作查核與存證](https://www.aussiewhvcompass.com/visa.html#lanrenbao-evidence) [哪些工作與地區](https://www.aussiewhvcompass.com/visa.html#where) [證據保存](https://www.aussiewhvcompass.com/visa.html#evidence) [同雇主 6 個月限制](https://www.aussiewhvcompass.com/visa.html#sixmonth) [被剝削怎麼辦](https://www.aussiewhvcompass.com/visa.html#protect) [近年變動總整理](https://www.aussiewhvcompass.com/visa.html#changes)
 
 ## 台灣護照與 417 首簽資格懶人包
 
@@ -231,6 +231,40 @@
 - 輪班制（如礦場做二休二、全程支薪）：整段可計入。
 
 - 移民署**可能打電話向雇主查證**，也會核對你的薪資紀錄——這就是為什麼證據保存（下方）這麼重要。
+
+## 工作地點、職務與集簽證明懶人包
+
+[Section permalink](https://www.aussiewhvcompass.com/visa.html#lanrenbao-evidence)
+
+### 三行摘要
+
+[Section permalink](https://www.aussiewhvcompass.com/visa.html#lanrenbao-evidence-summary)
+
+- 先問實際上班地址，派遣公司的辦公室可能在另一個城鎮。
+
+- 依簽證類別查工作內容，再對照該類工作的適用地區。
+
+- 按工作期間整理班表、薪資單和銀行對帳單。
+
+### 步驟
+
+[Section permalink](https://www.aussiewhvcompass.com/visa.html#lanrenbao-evidence-steps)
+
+- **接工作前問清楚。**可直接問「What is the worksite address and postcode, and what tasks will I do each day?」請對方回覆實際場址、郵遞區號和每天要做的事。
+
+- **分兩次核對。**依自己的 417 或 462 類別查下方官方來源，先比對職務，再查對應地區。可用[地圖初篩](https://www.aussiewhvcompass.com/map.html)，再看[工作類別與地區說明](https://www.aussiewhvcompass.com/visa.html#where)。換場址或調職時重新核對。
+
+- **每天記一筆。**用「日期、場址、工作內容、上下班時間」記錄每班，保存班表。若同週在不同農場工作，分開記錄，方便回查[天數怎麼算](https://www.aussiewhvcompass.com/visa.html#counting)。
+
+- **發薪後對帳。**按雇主和薪資期間建立資料夾，核對薪資單與銀行入帳，缺漏就請雇主補發或說明。離職前依[證明清單](https://www.aussiewhvcompass.com/visa.html#evidence)檢查每段工作，送件前再查[過渡期與邀請流程](https://www.aussiewhvcompass.com/rules-2027.html#lanrenbao-transition)。
+
+### 常見地雷
+
+[Section permalink](https://www.aussiewhvcompass.com/visa.html#lanrenbao-evidence-pitfalls)
+
+郵遞區號符合某類工作，不代表當地所有職務都符合。只留入帳截圖也難以說明工作內容。請保存完整對帳單和職務說明，依申請時的官方文件清單備齊資料。
+
+官方來源｜2027-01-02 查核・[澳洲內政部（Home Affairs）417 指定工作](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417)・[462 指定工作](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462)・[417 三簽佐證文件](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/third-working-holiday-417)・[Fair Work 薪資單](https://www.fairwork.gov.au/pay-and-wages/paying-wages/pay-slips)
 
 ## 哪些工作、哪些地區可以集簽
 

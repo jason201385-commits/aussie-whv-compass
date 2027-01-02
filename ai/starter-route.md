@@ -126,6 +126,12 @@
 
 - [ ] 按日期整理班表、薪資單與入帳紀錄，對照簽證到期日規劃送件時間。
 
+### 找工作與集簽懶人包
+
+[Section permalink](https://www.aussiewhvcompass.com/starter-route.html#main-content)
+
+[選職種、英文履歷與找職缺](https://www.aussiewhvcompass.com/work.html#lanrenbao-jobs) [工作地點、職務與集簽證明](https://www.aussiewhvcompass.com/visa.html#lanrenbao-evidence) [2027 二簽與三簽過渡期、登記與邀請](https://www.aussiewhvcompass.com/rules-2027.html#lanrenbao-transition)
+
 ### 站內工具與攻略
 
 [Section permalink](https://www.aussiewhvcompass.com/starter-route.html#jobs-tools)

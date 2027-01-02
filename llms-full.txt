@@ -556,7 +556,7 @@ Schwartz 的基本價值理論強調價值之間既有相容也有衝突。本�
 
 簽證規則與費用可能調整。申請前請親自打開 [內政部 417 官方頁面](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417)核對當下條件與金額；個人狀態另以 ImmiAccount 與核准信為準。
 
-**完整內容與參考資料** [這份工作到底能不能算二簽或三簽？](https://www.aussiewhvcompass.com/visa.html#where) [首簽](https://www.aussiewhvcompass.com/visa.html#first) [申請流程](https://www.aussiewhvcompass.com/visa.html#apply) [簽證能做什麼](https://www.aussiewhvcompass.com/visa.html#rights) [二簽與三簽（集簽）](https://www.aussiewhvcompass.com/visa.html#second) [天數怎麼算](https://www.aussiewhvcompass.com/visa.html#counting) [哪些工作與地區](https://www.aussiewhvcompass.com/visa.html#where) [證據保存](https://www.aussiewhvcompass.com/visa.html#evidence) [同雇主 6 個月限制](https://www.aussiewhvcompass.com/visa.html#sixmonth) [被剝削怎麼辦](https://www.aussiewhvcompass.com/visa.html#protect) [近年變動總整理](https://www.aussiewhvcompass.com/visa.html#changes)
+**完整內容與參考資料** [這份工作到底能不能算二簽或三簽？](https://www.aussiewhvcompass.com/visa.html#where) [首簽](https://www.aussiewhvcompass.com/visa.html#first) [申請流程](https://www.aussiewhvcompass.com/visa.html#apply) [簽證能做什麼](https://www.aussiewhvcompass.com/visa.html#rights) [二簽與三簽（集簽）](https://www.aussiewhvcompass.com/visa.html#second) [天數怎麼算](https://www.aussiewhvcompass.com/visa.html#counting) [工作查核與存證](https://www.aussiewhvcompass.com/visa.html#lanrenbao-evidence) [哪些工作與地區](https://www.aussiewhvcompass.com/visa.html#where) [證據保存](https://www.aussiewhvcompass.com/visa.html#evidence) [同雇主 6 個月限制](https://www.aussiewhvcompass.com/visa.html#sixmonth) [被剝削怎麼辦](https://www.aussiewhvcompass.com/visa.html#protect) [近年變動總整理](https://www.aussiewhvcompass.com/visa.html#changes)
 
 ## 台灣護照與 417 首簽資格懶人包
 
@@ -733,6 +733,40 @@ Schwartz 的基本價值理論強調價值之間既有相容也有衝突。本�
 - 輪班制（如礦場做二休二、全程支薪）：整段可計入。
 
 - 移民署**可能打電話向雇主查證**，也會核對你的薪資紀錄——這就是為什麼證據保存（下方）這麼重要。
+
+## 工作地點、職務與集簽證明懶人包
+
+[Section permalink](https://www.aussiewhvcompass.com/visa.html#lanrenbao-evidence)
+
+### 三行摘要
+
+[Section permalink](https://www.aussiewhvcompass.com/visa.html#lanrenbao-evidence-summary)
+
+- 先問實際上班地址，派遣公司的辦公室可能在另一個城鎮。
+
+- 依簽證類別查工作內容，再對照該類工作的適用地區。
+
+- 按工作期間整理班表、薪資單和銀行對帳單。
+
+### 步驟
+
+[Section permalink](https://www.aussiewhvcompass.com/visa.html#lanrenbao-evidence-steps)
+
+- **接工作前問清楚。**可直接問「What is the worksite address and postcode, and what tasks will I do each day?」請對方回覆實際場址、郵遞區號和每天要做的事。
+
+- **分兩次核對。**依自己的 417 或 462 類別查下方官方來源，先比對職務，再查對應地區。可用[地圖初篩](https://www.aussiewhvcompass.com/map.html)，再看[工作類別與地區說明](https://www.aussiewhvcompass.com/visa.html#where)。換場址或調職時重新核對。
+
+- **每天記一筆。**用「日期、場址、工作內容、上下班時間」記錄每班，保存班表。若同週在不同農場工作，分開記錄，方便回查[天數怎麼算](https://www.aussiewhvcompass.com/visa.html#counting)。
+
+- **發薪後對帳。**按雇主和薪資期間建立資料夾，核對薪資單與銀行入帳，缺漏就請雇主補發或說明。離職前依[證明清單](https://www.aussiewhvcompass.com/visa.html#evidence)檢查每段工作，送件前再查[過渡期與邀請流程](https://www.aussiewhvcompass.com/rules-2027.html#lanrenbao-transition)。
+
+### 常見地雷
+
+[Section permalink](https://www.aussiewhvcompass.com/visa.html#lanrenbao-evidence-pitfalls)
+
+郵遞區號符合某類工作，不代表當地所有職務都符合。只留入帳截圖也難以說明工作內容。請保存完整對帳單和職務說明，依申請時的官方文件清單備齊資料。
+
+官方來源｜2027-01-02 查核・[澳洲內政部（Home Affairs）417 指定工作](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417)・[462 指定工作](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462)・[417 三簽佐證文件](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/third-working-holiday-417)・[Fair Work 薪資單](https://www.fairwork.gov.au/pay-and-wages/paying-wages/pay-slips)
 
 ## 哪些工作、哪些地區可以集簽
 
@@ -1270,13 +1304,47 @@ Manjimup 有業者列出 6 月到 8 月下旬為黑松露供應季。是否有�
 
 > 本站為獨立編輯指南，不是政府或專業判定。請核對原頁相鄰官方來源；純文字匯出不代表重新查核。此版本不含表單、動態使用者刊登或試算結果，不能據此判斷物品庫存或個人資格。
 
-# 2027 集簽新制時間軸
+# 2027 指定工作（俗稱集簽）新制時間軸
 
 [Section permalink](https://www.aussiewhvcompass.com/rules-2027.html#main-content)
 
 [新手路線｜找工作與集簽](https://www.aussiewhvcompass.com/starter-route.html#jobs)
 
 417／462 二簽、三簽從登記到有效送件，先分清三個期限。 2027-01-02 查核
+
+## 2027 二簽與三簽過渡期、登記與邀請懶人包
+
+[Section permalink](https://www.aussiewhvcompass.com/rules-2027.html#lanrenbao-transition)
+
+### 三行摘要
+
+[Section permalink](https://www.aussiewhvcompass.com/rules-2027.html#lanrenbao-transition-summary)
+
+- 417／462 二簽與三簽能否走過渡安排，要看何時完成指定工作並有效送件。
+
+- 2027-03-01 起須先登記、獲邀才能申請，二簽改為 120 天，三簽維持 179 天。
+
+- 持英國護照申請者免指定工作、登記和邀請，仍須符合其他資格。
+
+### 步驟
+
+[Section permalink](https://www.aussiewhvcompass.com/rules-2027.html#lanrenbao-transition-steps)
+
+- **先核對送件日。**若能在 2027-02-28（含）前完成二簽 88 天或三簽 179 天的指定工作，符合其他資格並在該期限內透過 ImmiAccount 有效送件，可直接申請，免登記與邀請。
+
+- **趕不上過渡期就先登記。**不必等到做滿天數。在 ImmiAccount 選 Visa pre-application registration，按 417／462 和二簽／三簽選表。送出後確認電子信箱和護照資料正確，留意隨機抽選通知。
+
+- **收到邀請就記下核發日。**邀請自核發日起有效 12 個月。若在 2027 年 1 月或 2 月獲邀，走新制須等到 3 月 1 日才能送件。核對[工作證明](https://www.aussiewhvcompass.com/visa.html#lanrenbao-evidence)與其他資格後，在邀請有效期內另送簽證申請。
+
+- **另查目前簽證到期日。**登記或獲邀都不會延長停留期限。若到期前還無法申請，也沒有其他允許停留的簽證，須在到期前離澳。離澳後仍可能獲邀。
+
+### 常見地雷
+
+[Section permalink](https://www.aussiewhvcompass.com/rules-2027.html#lanrenbao-transition-pitfalls)
+
+二簽已做滿 88 天，卻未在過渡期內有效送件，走新制就要補足 120 天。先前合格天數可累計，可用[天數計算器](https://www.aussiewhvcompass.com/visa-days.html)整理紀錄，別把班次直接當成合格日曆日。
+
+官方來源｜2027-01-02 查核・[澳洲內政部（Home Affairs）過渡安排](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462)・[登記與邀請流程](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms)
 
 ## 2026-11-28 ｜二簽、三簽修法生效
 
@@ -2957,7 +3025,7 @@ ACCC 說明：若是兩名私人個人之間的一次性交易，且賣方不是
 
 > 本站為獨立編輯指南，不是政府或專業判定。請核對原頁相鄰官方來源；純文字匯出不代表重新查核。此版本不含表單、動態使用者刊登或試算結果，不能據此判斷物品庫存或個人資格。
 
-[免費瀏覽澳洲職缺](https://www.aussiewhvcompass.com/jobs.html) · [先看集簽透明地圖](https://www.aussiewhvcompass.com/map.html)：州別圖層、郵遞區號初篩與採收月份參考。
+[免費瀏覽澳洲職缺](https://www.aussiewhvcompass.com/jobs.html) · [指定工作（俗稱集簽）地圖](https://www.aussiewhvcompass.com/map.html)：州別圖層、郵遞區號初篩與採收月份參考。
 
 [Bunbury 在地租屋與二手車](https://www.aussiewhvcompass.com/bunbury.html)
 
@@ -3003,7 +3071,41 @@ ACCC 說明：若是兩名私人個人之間的一次性交易，且賣方不是
 
  [以上都不是？看完整內容與參考資料](https://www.aussiewhvcompass.com/work.html#full-contents)
 
-**完整內容與參考資料** [我拿到 offer，但不知道雇主是否合法](https://www.aussiewhvcompass.com/work.html#verify) [求職管道](https://www.aussiewhvcompass.com/work.html#channels) [合法性查核](https://www.aussiewhvcompass.com/work.html#verify) [證照](https://www.aussiewhvcompass.com/work.html#certs) [履歷與推薦人](https://www.aussiewhvcompass.com/work.html#resume) [採收季節與淡旺季](https://www.aussiewhvcompass.com/work.html#seasons) [到職檢查清單](https://www.aussiewhvcompass.com/work.html#checklist) [受傷了怎麼辦](https://www.aussiewhvcompass.com/work.html#injury)
+**完整內容與參考資料** [我拿到 offer，但不知道雇主是否合法](https://www.aussiewhvcompass.com/work.html#verify) [選職種與投履歷](https://www.aussiewhvcompass.com/work.html#lanrenbao-jobs) [求職管道](https://www.aussiewhvcompass.com/work.html#channels) [合法性查核](https://www.aussiewhvcompass.com/work.html#verify) [證照](https://www.aussiewhvcompass.com/work.html#certs) [履歷與推薦人](https://www.aussiewhvcompass.com/work.html#resume) [採收季節與淡旺季](https://www.aussiewhvcompass.com/work.html#seasons) [到職檢查清單](https://www.aussiewhvcompass.com/work.html#checklist) [受傷了怎麼辦](https://www.aussiewhvcompass.com/work.html#injury)
+
+## 選職種、寫履歷與找職缺懶人包
+
+[Section permalink](https://www.aussiewhvcompass.com/work.html#lanrenbao-jobs)
+
+### 三行摘要
+
+[Section permalink](https://www.aussiewhvcompass.com/work.html#lanrenbao-jobs-summary)
+
+- 先用交通方式和可上班時段篩選職種。
+
+- 英文履歷開頭放聯絡方式，再寫與職缺最相關的經驗。
+
+- 投遞後留存廣告，接到回電時核對班別、地點和薪資。
+
+### 步驟
+
+[Section permalink](https://www.aussiewhvcompass.com/work.html#lanrenbao-jobs-steps)
+
+- **從能到班的工作挑起。**打開[工作圖鑑](https://www.aussiewhvcompass.com/job-guides.html)比較廚房助手和飯店房務等職種。沒開車的話，先試查首班車能否趕上早班、晚班結束後怎麼回家。
+
+- **找一則想投的廣告。**到[職缺頁](https://www.aussiewhvcompass.com/jobs.html)先選州別，再用英文職稱搜尋，例如 kitchen hand。把必備條件、工作內容和應徵方式分開記下來，也可比較[其他求職管道](https://www.aussiewhvcompass.com/work.html#channels)。
+
+- **把經驗寫成動作。**用[英文履歷產生器](https://www.aussiewhvcompass.com/resume-builder.html)填姓名、電話和電子信箱。若做過備料和清潔，可寫「Prepared vegetables and cleaned workstations after each shift.」依實際經驗修改，再補上可到職日和排班時段。
+
+- **照廣告指示投遞。**記下日期、公司和聯絡人。收到邀約後，先[查雇主與薪資](https://www.aussiewhvcompass.com/work.html#verify)，再請對方用文字確認工作地址、班別和費用。
+
+### 常見地雷
+
+[Section permalink](https://www.aussiewhvcompass.com/work.html#lanrenbao-jobs-pitfalls)
+
+把「可輪班」寫成隨時能上班，可能接到無法配合的班。若想累積集簽天數，別只看廣告標籤，先[核對實際工作地點與職務](https://www.aussiewhvcompass.com/visa.html#lanrenbao-evidence)。
+
+官方來源｜2027-01-02 查核・[西澳 Jobs and Skills WA 履歷指南（PDF）](https://www.jobsandskills.wa.gov.au/sites/default/files/uploads/Jobs%26Careers/Your_resume_toolkit_online.pdf)
 
 ## 一、求職管道
 
@@ -8756,6 +8858,12 @@ Reddit平台搜尋轉接一般
 - [ ] 接受職缺前，請雇主以書面確認薪資、工時、住宿費和接送費。
 
 - [ ] 按日期整理班表、薪資單與入帳紀錄，對照簽證到期日規劃送件時間。
+
+### 找工作與集簽懶人包
+
+[Section permalink](https://www.aussiewhvcompass.com/starter-route.html#main-content)
+
+[選職種、英文履歷與找職缺](https://www.aussiewhvcompass.com/work.html#lanrenbao-jobs) [工作地點、職務與集簽證明](https://www.aussiewhvcompass.com/visa.html#lanrenbao-evidence) [2027 二簽與三簽過渡期、登記與邀請](https://www.aussiewhvcompass.com/rules-2027.html#lanrenbao-transition)
 
 ### 站內工具與攻略
 
