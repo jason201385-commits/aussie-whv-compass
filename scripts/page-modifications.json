@@ -1,11 +1,11 @@
 {
   "about.html": {
-    "lastModified": "2026-10-11",
-    "sha256": "4cf87b6d199917ffc7068a94db8504fd6d75ac07d0a5a90d0eca5a11e7441254"
+    "lastModified": "2027-01-02",
+    "sha256": "1ce959da5282e3345aa3890948785e4a39218234484c29030c7bb1c8f9d2b776"
   },
   "communities.html": {
     "lastModified": "2027-01-02",
-    "sha256": "0e4042fbb23ae473d4ab25f5a834bd5fab444f4fa0f89b686efd9ea4b4a2daa7"
+    "sha256": "819b0be64d16659807d31d45be7646e381eee5a5555f038b1c3d963eada52691"
   },
   "cost.html": {
     "lastModified": "2026-10-09",
@@ -29,7 +29,7 @@
   },
   "index.html": {
     "lastModified": "2027-01-02",
-    "sha256": "530d68e4d214ef835536cd096c2b31c90f552df621ddb7f2415fc1409ab47ae5"
+    "sha256": "dbac044deb086938496c26581ce8ac438eaa39668f591b9d24b83356c691cae0"
   },
   "jobs.html": {
     "lastModified": "2027-01-02",
@@ -188,8 +188,8 @@
     "sha256": "5d8350b657fed276196f0e7d11e596916a757d9c0e07d24c83959d84f690fa05"
   },
   "market.html": {
-    "lastModified": "2026-10-11",
-    "sha256": "85f0a7ec7e152339cab6e01989e1da28c1a6ddfbe8b41acf129f1ab27fbff011"
+    "lastModified": "2027-01-02",
+    "sha256": "9aa14c51f021d6354e943e768bb9808e98b901504372196ebf10d9dc431e53a8"
   },
   "news.html": {
     "lastModified": "2026-12-01",

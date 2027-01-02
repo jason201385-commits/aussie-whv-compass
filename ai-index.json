@@ -15,7 +15,7 @@
       "riskLevel": "general",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "e0888eb574bdbf54aae63b7d6bc0998c1d0a150fc85913c97f2ef6158a280329",
+      "markdownSha256": "088530b901f29430b106d2301da81592ea2a5e193cc7c52fd65eb1cbadab2c68",
       "sections": [
         {
           "title": "澳洲打工度假，你現在在哪一步？",
@@ -269,7 +269,7 @@
         "https://www.aussiewhvcompass.com/scam.html#help",
         "https://www.aussiewhvcompass.com/scam.html#quiz",
         "https://www.aussiewhvcompass.com/simulator.html",
-        "https://www.aussiewhvcompass.com/third-party-register.json?v=20261011-01",
+        "https://www.aussiewhvcompass.com/third-party-register.json?v=20270102-01",
         "https://www.aussiewhvcompass.com/visa-days.html",
         "https://www.aussiewhvcompass.com/visa.html",
         "https://www.aussiewhvcompass.com/visa.html#apply",
@@ -1172,12 +1172,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/market.md",
       "title": "離澳出清 × 初登澳補給站",
       "language": "zh-Hant",
-      "sourceContentLastModified": "2026-10-11",
+      "sourceContentLastModified": "2027-01-02",
       "reviewedByDomainProfessional": false,
       "riskLevel": "high",
       "evidenceCardScope": "first-action-only",
       "evidenceCardCheckedAt": "2026-09-01",
-      "markdownSha256": "2ababeb127bf453973f0552fba46a6aefe8308d90963dd51ae2f7fb8bb7ee633",
+      "markdownSha256": "64df60f8f08eae6d7e4c485b07aab75405e45d629018ac7c58a56b2486b18561",
       "sections": [
         {
           "title": "離澳出清 × 初登澳補給站",
@@ -1247,7 +1247,7 @@
         "https://www.aussiewhvcompass.com/market.html#rights",
         "https://www.aussiewhvcompass.com/market.html#safety",
         "https://www.aussiewhvcompass.com/scam.html#help",
-        "https://www.aussiewhvcompass.com/third-party-register.json?v=20261011-01",
+        "https://www.aussiewhvcompass.com/third-party-register.json?v=20270102-01",
         "https://www.ebay.com.au/sch/i.html?_nkw=working+holiday",
         "https://www.facebook.com/help/123884166448529/",
         "https://www.facebook.com/marketplace/search/?query=working%20holiday",
@@ -2052,7 +2052,7 @@
       "riskLevel": "general",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "dea138cbc7453d228c15435636ece048109e67fa49a4481db7e7aa4b74b1353b",
+      "markdownSha256": "9cb2ca4fd23b127d182cdf95409fb4666a3832c2a54bc9364c77c01747f4949d",
       "sections": [
         {
           "title": "各地社團目錄",
@@ -2137,7 +2137,7 @@
       ],
       "sourceLinks": [
         "https://github.com/jason201385-commits/aussie-whv-compass/issues/new?template=community.yml",
-        "https://www.aussiewhvcompass.com/community-directory.json?v=20261011-01",
+        "https://www.aussiewhvcompass.com/community-directory.json?v=20270102-01",
         "https://www.aussiewhvcompass.com/index.html#perth-community",
         "https://www.aussiewhvcompass.com/index.html#support-hub",
         "https://www.aussiewhvcompass.com/scam.html#help",
@@ -2248,12 +2248,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/about.md",
       "title": "關於本站・資料來源・聯絡",
       "language": "zh-Hant",
-      "sourceContentLastModified": "2026-10-11",
+      "sourceContentLastModified": "2027-01-02",
       "reviewedByDomainProfessional": false,
       "riskLevel": "general",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "112fa58a92db684fa9096bd7b897886249380a5f7d562839b0d105668dc46c2a",
+      "markdownSha256": "c2cb52f22312a81f52412ea0930dd9e0a41411b5aff87f6d514e449fe6113b0d",
       "sections": [
         {
           "title": "關於本站",
@@ -2379,7 +2379,7 @@
         "https://www.aussiewhvcompass.com/about.html#private-contact",
         "https://www.aussiewhvcompass.com/free.html",
         "https://www.aussiewhvcompass.com/free.html#rules",
-        "https://www.aussiewhvcompass.com/third-party-register.json?v=20261011-01",
+        "https://www.aussiewhvcompass.com/third-party-register.json?v=20270102-01",
         "https://www.fairwork.gov.au/",
         "https://www.mara.gov.au/"
       ]
