@@ -164,21 +164,21 @@ def merge(base, live):
         raise UnsafeLiveState('invalid live sources')
     # No per-source addition marker exists in this schema.
     missing = base['sources'].keys() - sources.keys()
-    if missing and live['revision'] != base['revision']:
+    if missing:
         raise UnsafeLiveState(f'missing live sources: {sorted(missing)}')
     updates = {}
     for key, row in base['sources'].items():
-        if key in missing:
-            continue
         prev = sources[key]
         try:
             live_review = stamp(prev['reviewedAt'])
         except (KeyError, TypeError, ValueError) as exc:
             raise UnsafeLiveState(f'{key} invalid live reviewedAt') from exc
         repo_review = stamp(row['reviewedAt'])
-        if live_review > repo_review:
-            raise BaselineRollback(f'{key} baseline rollback blocked')
-        if live_review < repo_review or prev['url'] != row['url'] or baseline(prev) != baseline(row):
+        if live_review < repo_review:
+            continue
+        if prev['url'] != row['url'] or baseline(prev) != baseline(row):
+            if live_review > repo_review:
+                raise BaselineRollback(f'{key} baseline rollback blocked')
             continue
         if prev['reviewState'] not in ('approved', 'pending_review', 'link_only'):
             raise ValueError('state')

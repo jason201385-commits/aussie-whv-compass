@@ -97,16 +97,13 @@ class Check(unittest.TestCase):
                 with self.subTest(revision=revision, sources=sources):
                     self.assert_invalid_live(dict(live, revision=revision, sources=sources))
 
-    def test_missing_source_requires_same_revision(self):
+    def test_missing_source_rejected_for_any_revision(self):
         live = self.previous_revision()
         del live['sources']['J']
         live['sources']['N'].update(status='403', halted=True)
         self.assert_invalid_live(live)
         live['revision'] = self.base['revision']
-        expected = self.base['sources']['J'].copy()
-        wa.merge(self.base, live)
-        self.assertEqual(self.base['sources']['J'], expected)
-        self.assertTrue(self.row['halted'])
+        self.assert_invalid_live(live)
 
     def test_cross_revision_halt(self):
         for halt in ({'status': '403'}, {'halted': True}):
@@ -135,8 +132,18 @@ class Check(unittest.TestCase):
 
     def test_newer_live_review_with_same_hash(self):
         live = self.previous_revision()
+        protection = dict(reviewedAt=NOW, status='403', halted=True,
+                          reviewState='pending_review', pendingHash='b' * 64)
+        live['sources']['N'].update(protection)
+        self.row['checkedAt'] = NOW
+        wa.merge(self.base, live)
+        for field, value in protection.items():
+            self.assertEqual(self.row[field], value, field)
+        self.assertEqual(self.row['checkedAt'], NOW)
+
+    def test_newer_live_review_with_changed_url(self):
+        live = self.previous_revision()
         live['sources']['N'].update(reviewedAt=NOW, status='403', halted=True)
-        self.assert_invalid_live(live)
         live['sources']['N']['url'] += '/previous'
         self.assert_invalid_live(live)
 
