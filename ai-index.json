@@ -546,7 +546,7 @@
       "riskLevel": "medium",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "e8c2445aeb01d10413eb3cb8e487b5cc72d70a9e83330673acdfa77df84c299c",
+      "markdownSha256": "0ab5a552263779198ea784e2a467b8f3248da1137f0a6777db627c22bdfe77e4",
       "sections": [
         {
           "title": "澳洲採收月曆",
@@ -559,10 +559,24 @@
         {
           "title": "月份依據",
           "url": "https://www.aussiewhvcompass.com/harvest-calendar.html#sources"
+        },
+        {
+          "title": "西澳甜椒採收紀錄（2027-01-02 查核）",
+          "url": "https://www.aussiewhvcompass.com/harvest-calendar.html#main-content"
+        },
+        {
+          "title": "西澳業者自述",
+          "url": "https://www.aussiewhvcompass.com/harvest-calendar.html#main-content"
+        },
+        {
+          "title": "其他州與領地",
+          "url": "https://www.aussiewhvcompass.com/harvest-calendar.html#main-content"
         }
       ],
       "sourceLinks": [
         "https://agriculture.vic.gov.au/crops-and-horticulture/Workforce-and-Harvest/how-to-get-a-harvest-job",
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://library.dpird.wa.gov.au/hc_researchart/1/",
         "https://nre.tas.gov.au/agriculture/multifaceted-agriculture/harvest-jobs",
         "https://nt.gov.au/industry/agriculture/food-crops-plants-and-quarantine/fruit-crops/fruit-availability-and-storage",
         "https://www.aussiewhvcompass.com/job-guide-packing-shed.html",
@@ -572,7 +586,9 @@
         "https://www.aussiewhvcompass.com/jobs.html",
         "https://www.aussiewhvcompass.com/map.html",
         "https://www.dpird.wa.gov.au/siteassets/documents/businesses/waed/wa-exporter-directory-2026.pdf#page=102",
-        "https://www.dpird.wa.gov.au/siteassets/documents/businesses/waed/wa-exporter-directory-2026.pdf#page=186"
+        "https://www.dpird.wa.gov.au/siteassets/documents/businesses/waed/wa-exporter-directory-2026.pdf#page=186",
+        "https://www.dpird.wa.gov.au/terms-of-use/",
+        "https://www.mdpi.com/2037-0164/14/4/68"
       ]
     },
     {
@@ -1518,7 +1534,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "first-action-only",
       "evidenceCardCheckedAt": "2026-08-30",
-      "markdownSha256": "24048d0de2571ba676c1555ef51d48c4ef7e6cf46d62929ebdbc07be89f12417",
+      "markdownSha256": "3f2e355219e583b81f9a0b09491d416326d4047e7ac91512b2a399675fe4aa73",
       "sections": [
         {
           "title": "工作機會在哪裡？",
@@ -1615,6 +1631,7 @@
         "https://au.indeed.com/",
         "https://au.jora.com/",
         "https://calculate.fairwork.gov.au/",
+        "https://creativecommons.org/licenses/by/4.0/",
         "https://github.com/jason201385-commits/aussie-whv-compass/issues/new?template=report.yml&page=work.html%23channels&title=%5B%E7%AD%94%E6%A1%88%E5%8D%A1%5D+%E6%B2%92%E8%BB%8A%E3%80%81%E8%8B%B1%E6%96%87%E4%B8%8D%E5%A5%BD%EF%BC%8C%E6%80%8E%E9%BA%BC%E9%96%8B%E5%A7%8B%E6%89%BE%E5%B7%A5%E4%BD%9C%EF%BC%9F",
         "https://github.com/jason201385-commits/aussie-whv-compass/issues/new?template=report.yml&page=work.html%23verify&title=%5B%E7%AD%94%E6%A1%88%E5%8D%A1%5D+%E6%8E%A5%E5%B7%A5%E4%BD%9C%E5%89%8D%E5%85%88%E6%9F%A5%E4%BB%80%E9%BA%BC%EF%BC%9F",
         "https://immunisationhandbook.health.gov.au/contents/vaccine-preventable-diseases/q-fever",
@@ -1632,6 +1649,7 @@
         "https://www.aussiewhvcompass.com/english.html#work-english",
         "https://www.aussiewhvcompass.com/faq.html",
         "https://www.aussiewhvcompass.com/harvest-calendar.html",
+        "https://www.aussiewhvcompass.com/harvest-calendar.html#sources",
         "https://www.aussiewhvcompass.com/health.html",
         "https://www.aussiewhvcompass.com/health.html#women",
         "https://www.aussiewhvcompass.com/job-guides.html",
@@ -1663,6 +1681,7 @@
         "https://www.bom.gov.au/resources/learn-and-explore/fire-weather-knowledge-centre/fire-weather-seasons",
         "https://www.business.qld.gov.au/industries/hospitality-tourism-sport/liquor-gaming/liquor/training/rsa/certification",
         "https://www.cbs.sa.gov.au/find-a-licence-holder",
+        "https://www.dpird.wa.gov.au/siteassets/documents/businesses/waed/wa-exporter-directory-2026.pdf",
         "https://www.fairwork.gov.au/employment-conditions/workers-compensation",
         "https://www.fairwork.gov.au/find-help-for/visa-holders-migrants",
         "https://www.fairwork.gov.au/pay-and-wages",
@@ -1670,6 +1689,7 @@
         "https://www.gumtree.com.au/jobs",
         "https://www.jobsandskills.gov.au/news/slight-uplift-recruitment-activity-november",
         "https://www.labourhireauthority.vic.gov.au/check-a-provider-s-licence-status/",
+        "https://www.mdpi.com/2037-0164/14/4/68",
         "https://www.perisher.com.au/perisher-jobs",
         "https://www.seek.com.au/",
         "https://www.service.nsw.gov.au/transaction/apply-for-an-rsa-or-rcg-competency-card",
@@ -1694,7 +1714,7 @@
       "riskLevel": "general",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "3d45de7b42c515e2b65d12a8f6faef6e3e86d954b78d443128bcb3f3b8465da6",
+      "markdownSha256": "a3b82a92241c555807bbcdd5b22888f61f3714101deb929afa989fc83ced17ea",
       "sections": [
         {
           "title": "集簽透明地圖",
@@ -1709,7 +1729,7 @@
           "url": "https://www.aussiewhvcompass.com/map.html#tm-heading"
         },
         {
-          "title": "該州採收月份參考",
+          "title": "該州季節工作與供應月份",
           "url": "https://www.aussiewhvcompass.com/map.html#transparency-map"
         },
         {
@@ -1914,7 +1934,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "7338f7075a3bfad460d7b33c1378ddedc83ea5b4c47f7f91fad7df15c7e70f4f",
+      "markdownSha256": "ee78330e69d52e801f3569b5e98c0ea63bc3f0f01053bf1a43565673205cedaa",
       "sections": [
         {
           "title": "澳打常見工作圖鑑",
@@ -1923,78 +1943,6 @@
         {
           "title": "工作索引與比較",
           "url": "https://www.aussiewhvcompass.com/job-guides.html#%E5%B7%A5%E4%BD%9C%E7%B4%A2%E5%BC%95%E8%88%87%E6%AF%94%E8%BC%83"
-        },
-        {
-          "title": "採果與農場 Picking, Pruning & Thinning",
-          "url": "https://www.aussiewhvcompass.com/job-guides.html#guide-cards"
-        },
-        {
-          "title": "果蔬包裝廠 Packing Shed",
-          "url": "https://www.aussiewhvcompass.com/job-guides.html#guide-cards"
-        },
-        {
-          "title": "肉廠 Meat Works / Abattoir",
-          "url": "https://www.aussiewhvcompass.com/job-guides.html#guide-cards"
-        },
-        {
-          "title": "海鮮、漁業與珍珠場 Seafood, Fishing & Pearling",
-          "url": "https://www.aussiewhvcompass.com/job-guides.html#guide-cards"
-        },
-        {
-          "title": "葡萄園與釀酒季 Vineyard / Vintage",
-          "url": "https://www.aussiewhvcompass.com/job-guides.html#guide-cards"
-        },
-        {
-          "title": "咖啡師 Barista",
-          "url": "https://www.aussiewhvcompass.com/job-guides.html#guide-cards"
-        },
-        {
-          "title": "餐廳外場與吧台 Front of House / Bar Staff",
-          "url": "https://www.aussiewhvcompass.com/job-guides.html#guide-cards"
-        },
-        {
-          "title": "廚房助手與廚師 Kitchen Hand / Cook / Chef",
-          "url": "https://www.aussiewhvcompass.com/job-guides.html#guide-cards"
-        },
-        {
-          "title": "飯店房務 Housekeeping / Room Attendant",
-          "url": "https://www.aussiewhvcompass.com/job-guides.html#guide-cards"
-        },
-        {
-          "title": "商業與居家清潔 Cleaner",
-          "url": "https://www.aussiewhvcompass.com/job-guides.html#guide-cards"
-        },
-        {
-          "title": "工地雜工 Construction Labourer",
-          "url": "https://www.aussiewhvcompass.com/job-guides.html#guide-cards"
-        },
-        {
-          "title": "倉庫與工廠 Warehouse / Factory Hand",
-          "url": "https://www.aussiewhvcompass.com/job-guides.html#guide-cards"
-        },
-        {
-          "title": "長照與身障支持 Aged Care / Disability Support",
-          "url": "https://www.aussiewhvcompass.com/job-guides.html#guide-cards"
-        },
-        {
-          "title": "礦區營地餐旅 FIFO Camp Hospitality",
-          "url": "https://www.aussiewhvcompass.com/job-guides.html#guide-cards"
-        },
-        {
-          "title": "旅遊業 Tourism / Tour Guide",
-          "url": "https://www.aussiewhvcompass.com/job-guides.html#guide-cards"
-        },
-        {
-          "title": "住家保母與農場換宿 Au Pair / WWOOF",
-          "url": "https://www.aussiewhvcompass.com/job-guides.html#guide-cards"
-        },
-        {
-          "title": "搬家與送貨 Removalist / Delivery Driver",
-          "url": "https://www.aussiewhvcompass.com/job-guides.html#guide-cards"
-        },
-        {
-          "title": "零售門市 Retail Assistant",
-          "url": "https://www.aussiewhvcompass.com/job-guides.html#guide-cards"
         },
         {
           "title": "集簽怎麼看",
@@ -4973,7 +4921,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "8bf9a77af918df3eba8b5b42d4bbaa1aab412ab40dbb2570dc91d9a527ce7035",
+      "markdownSha256": "0053a94dc4dbcaa2e22d48131d5a215d8b0c4c727fad22c2361a6d8448a9f5f0",
       "sections": [
         {
           "title": "Find work and protect your workplace rights",
@@ -5063,6 +5011,7 @@
         "https://au.indeed.com/",
         "https://au.jora.com/",
         "https://calculate.fairwork.gov.au/",
+        "https://creativecommons.org/licenses/by/4.0/",
         "https://github.com/jason201385-commits/aussie-whv-compass/issues/new?template=report.yml&title=%5Bi18n%20en%5D%20Work%20guide",
         "https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/check-conditions-online",
         "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions",
@@ -5077,6 +5026,8 @@
         "https://www.bom.gov.au/climate/cyclones/australia/",
         "https://www.bom.gov.au/news-and-media/solstices-equinoxes-and-the-seasons",
         "https://www.bom.gov.au/resources/learn-and-explore/fire-weather-knowledge-centre/fire-weather-seasons",
+        "https://www.dpird.wa.gov.au/siteassets/documents/businesses/waed/wa-exporter-directory-2026.pdf",
+        "https://www.dpird.wa.gov.au/terms-of-use/",
         "https://www.fairwork.gov.au/employment-conditions/awards/award-and-agreement-free-wages-and-conditions",
         "https://www.fairwork.gov.au/find-help-for/independent-contractors/sham-contracting",
         "https://www.fairwork.gov.au/find-help-for/visa-holders-migrants",
@@ -5088,6 +5039,7 @@
         "https://www.fairwork.gov.au/workplace-problems/common-workplace-problems/im-not-getting-pay-slips",
         "https://www.fairwork.gov.au/workplace-problems/fixing-a-workplace-problem",
         "https://www.jobsandskills.gov.au/news/slight-uplift-recruitment-activity-november",
+        "https://www.mdpi.com/2037-0164/14/4/68",
         "https://www.perisher.com.au/perisher-jobs",
         "https://www.safeworkaustralia.gov.au/law-and-regulation/whs-regulators-and-workers-compensation-authorities-contact-information",
         "https://www.safeworkaustralia.gov.au/safety-topic/managing-health-and-safety/licences",

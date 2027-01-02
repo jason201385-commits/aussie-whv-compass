@@ -27,6 +27,13 @@ class Renderer(unittest.TestCase):
         self.assertIn(ORIGIN+'/prep.html#first-week', links)
         self.assertEqual(sections[-1]['title'], 'How')
 
+    def test_job_cards_have_one_flat_link_per_line(self):
+        text = (ROOT / 'ai/job-guides.md').read_text(encoding='utf-8')
+        links = re.findall(r'^- \[[^\[\]\n]+\]\(([^)]+/job-guide-[^)/]+\.html)\) — .+$', text, re.M)
+        self.assertEqual(len(links), 18)
+        self.assertEqual(len(set(links)), 18)
+        self.assertNotIn('[Section permalink](' + ORIGIN + '/job-guides.html#guide-cards)', text)
+
     def test_form_values_and_scripts_are_not_exported(self):
         s=self.text('<form><p>PRIVATE_FORM</p><input value="SECRET_VALUE"><textarea>SECRET_NOTE</textarea></form><script>SECRET_SCRIPT</script><style>SECRET_STYLE</style><template>SECRET_TEMPLATE</template>')
         for word in ('PRIVATE_FORM','SECRET_VALUE','SECRET_NOTE','SECRET_SCRIPT','SECRET_STYLE','SECRET_TEMPLATE'):self.assertNotIn(word,s)

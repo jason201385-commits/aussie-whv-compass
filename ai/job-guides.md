@@ -53,7 +53,41 @@
 
 ✅ 有直接列名的常見工作，仍須核區域。⚠️ 餐旅與旅遊須查專用郵區，其他標警示的工作則要分工序、簽證類別或個案判斷。❌ 一般情況不宜拿來規劃集簽。兩類各自依內政部 [417](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417)、[462](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462)（查核 2027-01-02）。
 
-[### 採果與農場 Picking, Pruning & Thinning [Section permalink](https://www.aussiewhvcompass.com/job-guides.html#guide-cards) 採果看熟度，疏果看間距，剪枝前先請領班示範哪一枝要留。](https://www.aussiewhvcompass.com/job-guide-picking.html) [### 果蔬包裝廠 Packing Shed [Section permalink](https://www.aussiewhvcompass.com/job-guides.html#guide-cards) 怕曬可以先看包裝線，能不能排滿班還是得看田裡送來多少貨。](https://www.aussiewhvcompass.com/job-guide-packing-shed.html) [### 肉廠 Meat Works / Abattoir [Section permalink](https://www.aussiewhvcompass.com/job-guides.html#guide-cards) 想找規律班表，先問在哪條線，裝箱和持刀剔骨的門檻差很多。](https://www.aussiewhvcompass.com/job-guide-meat-works.html) [### 海鮮、漁業與珍珠場 Seafood, Fishing & Pearling [Section permalink](https://www.aussiewhvcompass.com/job-guides.html#guide-cards) 先分清你會在船上起網、養殖場刷貝，還是岸上分裝。](https://www.aussiewhvcompass.com/job-guide-seafood.html) [### 葡萄園與釀酒季 Vineyard / Vintage [Section permalink](https://www.aussiewhvcompass.com/job-guides.html#guide-cards) 同樣寫 vintage，剪葡萄和進酒窖發酵，集簽判斷差很大。](https://www.aussiewhvcompass.com/job-guide-vineyard.html) [### 咖啡師 Barista [Section permalink](https://www.aussiewhvcompass.com/job-guides.html#guide-cards) 準備試做時，除了拉花，也練習一邊聽單一邊排出杯順序。](https://www.aussiewhvcompass.com/job-guide-barista.html) [### 餐廳外場與吧台 Front of House / Bar Staff [Section permalink](https://www.aussiewhvcompass.com/job-guides.html#guide-cards) 會確認過敏原、處理漏單，比背熟整本菜單更實用。](https://www.aussiewhvcompass.com/job-guide-front-of-house.html) [### 廚房助手與廚師 Kitchen Hand / Cook / Chef [Section permalink](https://www.aussiewhvcompass.com/job-guides.html#guide-cards) 先問是洗碗備料還是獨立顧爐，這會影響你該核對的職級。](https://www.aussiewhvcompass.com/job-guide-kitchen.html) [### 飯店房務 Housekeeping / Room Attendant [Section permalink](https://www.aussiewhvcompass.com/job-guides.html#guide-cards) 想知道一間房有多累，先問退房大清和續住房各占多少。](https://www.aussiewhvcompass.com/job-guide-housekeeping.html) [### 商業與居家清潔 Cleaner [Section permalink](https://www.aussiewhvcompass.com/job-guides.html#guide-cards) 固定一棟辦公樓和一晚跑好幾戶，算完交通才知道哪份划算。](https://www.aussiewhvcompass.com/job-guide-cleaning.html) [### 工地雜工 Construction Labourer [Section permalink](https://www.aussiewhvcompass.com/job-guides.html#guide-cards) 拿到白卡後，還要確認工地在哪、跟哪個工班、要操作什麼。](https://www.aussiewhvcompass.com/job-guide-construction.html) [### 倉庫與工廠 Warehouse / Factory Hand [Section permalink](https://www.aussiewhvcompass.com/job-guides.html#guide-cards) 看到 picker 先看地點，倉庫揀貨和果園採果做的是兩件事。](https://www.aussiewhvcompass.com/job-guide-warehouse.html) [### 長照與身障支持 Aged Care / Disability Support [Section permalink](https://www.aussiewhvcompass.com/job-guides.html#guide-cards) 先問會不會單獨到宅、協助移位或處理個人照護，別只看陪伴兩字。](https://www.aussiewhvcompass.com/job-guide-care.html) [### 礦區營地餐旅 FIFO Camp Hospitality [Section permalink](https://www.aussiewhvcompass.com/job-guides.html#guide-cards) 看到包機票先問從哪裡飛，再問休假那段有沒有薪水。](https://www.aussiewhvcompass.com/job-guide-fifo-camp.html) [### 旅遊業 Tourism / Tour Guide [Section permalink](https://www.aussiewhvcompass.com/job-guides.html#guide-cards) 能把行程講得有趣，也要能在天候改變時清楚交代備案。](https://www.aussiewhvcompass.com/job-guide-tourism.html) [### 住家保母與農場換宿 Au Pair / WWOOF [Section permalink](https://www.aussiewhvcompass.com/job-guides.html#guide-cards) 先把每天要做的事和休息時間寫下來，再判斷是文化交流、志工還是受僱。](https://www.aussiewhvcompass.com/job-guide-au-pair.html) [### 搬家與送貨 Removalist / Delivery Driver [Section permalink](https://www.aussiewhvcompass.com/job-guides.html#guide-cards) 算收入前，先扣掉自己負擔的油錢、保險和空車回程成本。](https://www.aussiewhvcompass.com/job-guide-delivery.html) [### 零售門市 Retail Assistant [Section permalink](https://www.aussiewhvcompass.com/job-guides.html#guide-cards) 沒車想在市區起步，可以先挑通勤方便、排班清楚的門市。](https://www.aussiewhvcompass.com/job-guide-retail.html)
+- [採果與農場 Picking, Pruning & Thinning](https://www.aussiewhvcompass.com/job-guide-picking.html) — 採果看熟度，疏果看間距，剪枝前先請領班示範哪一枝要留。
+
+- [果蔬包裝廠 Packing Shed](https://www.aussiewhvcompass.com/job-guide-packing-shed.html) — 怕曬可以先看包裝線，能不能排滿班還是得看田裡送來多少貨。
+
+- [肉廠 Meat Works / Abattoir](https://www.aussiewhvcompass.com/job-guide-meat-works.html) — 想找規律班表，先問在哪條線，裝箱和持刀剔骨的門檻差很多。
+
+- [海鮮、漁業與珍珠場 Seafood, Fishing & Pearling](https://www.aussiewhvcompass.com/job-guide-seafood.html) — 先分清你會在船上起網、養殖場刷貝，還是岸上分裝。
+
+- [葡萄園與釀酒季 Vineyard / Vintage](https://www.aussiewhvcompass.com/job-guide-vineyard.html) — 同樣寫 vintage，剪葡萄和進酒窖發酵，集簽判斷差很大。
+
+- [咖啡師 Barista](https://www.aussiewhvcompass.com/job-guide-barista.html) — 準備試做時，除了拉花，也練習一邊聽單一邊排出杯順序。
+
+- [餐廳外場與吧台 Front of House / Bar Staff](https://www.aussiewhvcompass.com/job-guide-front-of-house.html) — 會確認過敏原、處理漏單，比背熟整本菜單更實用。
+
+- [廚房助手與廚師 Kitchen Hand / Cook / Chef](https://www.aussiewhvcompass.com/job-guide-kitchen.html) — 先問是洗碗備料還是獨立顧爐，這會影響你該核對的職級。
+
+- [飯店房務 Housekeeping / Room Attendant](https://www.aussiewhvcompass.com/job-guide-housekeeping.html) — 想知道一間房有多累，先問退房大清和續住房各占多少。
+
+- [商業與居家清潔 Cleaner](https://www.aussiewhvcompass.com/job-guide-cleaning.html) — 固定一棟辦公樓和一晚跑好幾戶，算完交通才知道哪份划算。
+
+- [工地雜工 Construction Labourer](https://www.aussiewhvcompass.com/job-guide-construction.html) — 拿到白卡後，還要確認工地在哪、跟哪個工班、要操作什麼。
+
+- [倉庫與工廠 Warehouse / Factory Hand](https://www.aussiewhvcompass.com/job-guide-warehouse.html) — 看到 picker 先看地點，倉庫揀貨和果園採果做的是兩件事。
+
+- [長照與身障支持 Aged Care / Disability Support](https://www.aussiewhvcompass.com/job-guide-care.html) — 先問會不會單獨到宅、協助移位或處理個人照護，別只看陪伴兩字。
+
+- [礦區營地餐旅 FIFO Camp Hospitality](https://www.aussiewhvcompass.com/job-guide-fifo-camp.html) — 看到包機票先問從哪裡飛，再問休假那段有沒有薪水。
+
+- [旅遊業 Tourism / Tour Guide](https://www.aussiewhvcompass.com/job-guide-tourism.html) — 能把行程講得有趣，也要能在天候改變時清楚交代備案。
+
+- [住家保母與農場換宿 Au Pair / WWOOF](https://www.aussiewhvcompass.com/job-guide-au-pair.html) — 先把每天要做的事和休息時間寫下來，再判斷是文化交流、志工還是受僱。
+
+- [搬家與送貨 Removalist / Delivery Driver](https://www.aussiewhvcompass.com/job-guide-delivery.html) — 算收入前，先扣掉自己負擔的油錢、保險和空車回程成本。
+
+- [零售門市 Retail Assistant](https://www.aussiewhvcompass.com/job-guide-retail.html) — 沒車想在市區起步，可以先挑通勤方便、排班清楚的門市。
 
 ## 集簽怎麼看
 

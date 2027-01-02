@@ -221,9 +221,11 @@ Perth 都會區可查 [Transperth JourneyPlanner](https://www.transperth.wa.gov.
 
 [Section permalink](https://www.aussiewhvcompass.com/work.html#season-title)
 
-選一個月份，看 VIC、TAS、NT 官方表及 WA 州政府業者名錄列出的採收項目。其他州／領地若找不到同等級官方月表，會直接標示，不用民間資料補空白。
+選月份查看 VIC、TAS 季節工作與 NT 果品供應期。WA 只列試驗站採收紀錄和個別業者自述。供應月份不能用來推算採收日期。
 
 來源：[Agriculture Victoria](https://agriculture.vic.gov.au/crops-and-horticulture/Workforce-and-Harvest/how-to-get-a-harvest-job)・[NRE Tasmania](https://nre.tas.gov.au/agriculture/multifaceted-agriculture/harvest-jobs)・[NT Government](https://nt.gov.au/industry/agriculture/food-crops-plants-and-quarantine/fruit-crops/fruit-availability-and-storage)｜2026-08-30 查核
+
+西澳 DPIRD・2027-01-02 查核｜[Nguyen 與 Lantzke（2023）甜椒試驗 §3.3](https://www.mdpi.com/2037-0164/14/4/68)（摘譯，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）・[2026 出口業者名錄](https://www.dpird.wa.gov.au/siteassets/documents/businesses/waed/wa-exporter-directory-2026.pdf)（© 西澳州政府）・[月份依據與使用條款](https://www.aussiewhvcompass.com/harvest-calendar.html#sources)
 
 先看職缺，再決定抵達日
 

@@ -867,7 +867,7 @@ Schwartz 的基本價值理論強調價值之間既有相容也有衝突。本�
 
  計畫出發月份
 
-預設為裝置所在月份。維州與塔州列出季節工作，北領地只有果品供應期。西澳僅列個別業者資料，其他州與領地待確認。
+預設為裝置所在月份。維州與塔州列出季節工作，北領地只有果品供應期。西澳分列試驗站紀錄與個別業者資料，其他州與領地待確認。
 
 [採果](https://www.aussiewhvcompass.com/job-guide-picking.html) · [包裝](https://www.aussiewhvcompass.com/job-guide-packing-shed.html) · [葡萄園](https://www.aussiewhvcompass.com/job-guide-vineyard.html) · [工作圖鑑](https://www.aussiewhvcompass.com/job-guides.html) · [瀏覽職缺](https://www.aussiewhvcompass.com/jobs.html) · [地圖查郵區](https://www.aussiewhvcompass.com/map.html)
 
@@ -875,13 +875,31 @@ Schwartz 的基本價值理論強調價值之間既有相容也有衝突。本�
 
 [Section permalink](https://www.aussiewhvcompass.com/harvest-calendar.html#sources)
 
+### 西澳甜椒採收紀錄（2027-01-02 查核）
+
+[Section permalink](https://www.aussiewhvcompass.com/harvest-calendar.html#main-content)
+
+西澳州政府 [DPIRD 的 Carnarvon 試驗站](https://library.dpird.wa.gov.au/hc_researchart/1/)在 2022 年分三批種植甜椒，各批首次採收日為 5 月 17 日、7 月 7 日及 9 月 15 日。4 月 8 日是定植日，4 月採收待確認。這些紀錄只適用於該次設施栽培試驗，不能據此推算連續採收期或今年的開工日。
+
+依 [Nguyen 與 Lantzke（2023）第 3.3 節](https://www.mdpi.com/2037-0164/14/4/68)摘譯並按月整理，© 2023 作者，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
+
+### 西澳業者自述
+
+[Section permalink](https://www.aussiewhvcompass.com/harvest-calendar.html#main-content)
+
 西澳州政府 DPIRD《Western Australian Exporter Directory 2026》收錄的業者自述（2027-01-02 查核）僅適用於這兩個例子，不能推論全區都在招工。
 
 - [Eastbrook · Bendotti Avocado（PDF 第 102 頁）](https://www.dpird.wa.gov.au/siteassets/documents/businesses/waed/wa-exporter-directory-2026.pdf#page=102)列出 10 月至隔年 3 月為酪梨採收期。
 
 - [Manjimup Truffles（PDF 第 186 頁）](https://www.dpird.wa.gov.au/siteassets/documents/businesses/waed/wa-exporter-directory-2026.pdf#page=186)列出 6 月至 8 月下旬為黑松露供應季，採收職缺待確認。
 
-其他月份沿用本站 2026-08-30 查核的[維州採收指南](https://agriculture.vic.gov.au/crops-and-horticulture/Workforce-and-Harvest/how-to-get-a-harvest-job)、[塔州工作表](https://nre.tas.gov.au/agriculture/multifaceted-agriculture/harvest-jobs)與[北領地果品表](https://nt.gov.au/industry/agriculture/food-crops-plants-and-quarantine/fruit-crops/fruit-availability-and-storage)。品種與天氣會影響實際日期。
+名錄 © State of Western Australia (DPIRD) 2026。本站僅列個別事實及連結。依[DPIRD 使用條款](https://www.dpird.wa.gov.au/terms-of-use/)，除另有授權或法定例外，商業重用須事先取得書面許可。
+
+### 其他州與領地
+
+[Section permalink](https://www.aussiewhvcompass.com/harvest-calendar.html#main-content)
+
+其他州與領地沿用本站 2026-08-30 查核的[維州採收指南](https://agriculture.vic.gov.au/crops-and-horticulture/Workforce-and-Harvest/how-to-get-a-harvest-job)、[塔州工作表](https://nre.tas.gov.au/agriculture/multifaceted-agriculture/harvest-jobs)與[北領地果品表](https://nt.gov.au/industry/agriculture/food-crops-plants-and-quarantine/fruit-crops/fruit-availability-and-storage)。品種與天氣會影響實際日期。
 
 
 ---
@@ -2942,9 +2960,11 @@ Perth 都會區可查 [Transperth JourneyPlanner](https://www.transperth.wa.gov.
 
 [Section permalink](https://www.aussiewhvcompass.com/work.html#season-title)
 
-選一個月份，看 VIC、TAS、NT 官方表及 WA 州政府業者名錄列出的採收項目。其他州／領地若找不到同等級官方月表，會直接標示，不用民間資料補空白。
+選月份查看 VIC、TAS 季節工作與 NT 果品供應期。WA 只列試驗站採收紀錄和個別業者自述。供應月份不能用來推算採收日期。
 
 來源：[Agriculture Victoria](https://agriculture.vic.gov.au/crops-and-horticulture/Workforce-and-Harvest/how-to-get-a-harvest-job)・[NRE Tasmania](https://nre.tas.gov.au/agriculture/multifaceted-agriculture/harvest-jobs)・[NT Government](https://nt.gov.au/industry/agriculture/food-crops-plants-and-quarantine/fruit-crops/fruit-availability-and-storage)｜2026-08-30 查核
+
+西澳 DPIRD・2027-01-02 查核｜[Nguyen 與 Lantzke（2023）甜椒試驗 §3.3](https://www.mdpi.com/2037-0164/14/4/68)（摘譯，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）・[2026 出口業者名錄](https://www.dpird.wa.gov.au/siteassets/documents/businesses/waed/wa-exporter-directory-2026.pdf)（© 西澳州政府）・[月份依據與使用條款](https://www.aussiewhvcompass.com/harvest-calendar.html#sources)
 
 先看職缺，再決定抵達日
 
@@ -3109,11 +3129,11 @@ Perth 都會區可查 [Transperth JourneyPlanner](https://www.transperth.wa.gov.
 
 ABS 圖層只有州／領地界線。本站尚無經核對、可用於指定工作的郵遞區號多邊形，因此不繪製郵區陰影。請用[實際上工郵遞區號初篩](https://www.aussiewhvcompass.com/map.html#tm-postcode-panel)。
 
-### 該州採收月份參考
+### 該州季節工作與供應月份
 
 [Section permalink](https://www.aussiewhvcompass.com/map.html#transparency-map)
 
-依月份比較各州採收地區
+依月份比較各州採收與供應地區
 
  月份
 
@@ -3469,7 +3489,41 @@ Naracoorte（SA）** · 牛肉
 
 ✅ 有直接列名的常見工作，仍須核區域。⚠️ 餐旅與旅遊須查專用郵區，其他標警示的工作則要分工序、簽證類別或個案判斷。❌ 一般情況不宜拿來規劃集簽。兩類各自依內政部 [417](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417)、[462](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462)（查核 2027-01-02）。
 
-[### 採果與農場 Picking, Pruning & Thinning [Section permalink](https://www.aussiewhvcompass.com/job-guides.html#guide-cards) 採果看熟度，疏果看間距，剪枝前先請領班示範哪一枝要留。](https://www.aussiewhvcompass.com/job-guide-picking.html) [### 果蔬包裝廠 Packing Shed [Section permalink](https://www.aussiewhvcompass.com/job-guides.html#guide-cards) 怕曬可以先看包裝線，能不能排滿班還是得看田裡送來多少貨。](https://www.aussiewhvcompass.com/job-guide-packing-shed.html) [### 肉廠 Meat Works / Abattoir [Section permalink](https://www.aussiewhvcompass.com/job-guides.html#guide-cards) 想找規律班表，先問在哪條線，裝箱和持刀剔骨的門檻差很多。](https://www.aussiewhvcompass.com/job-guide-meat-works.html) [### 海鮮、漁業與珍珠場 Seafood, Fishing & Pearling [Section permalink](https://www.aussiewhvcompass.com/job-guides.html#guide-cards) 先分清你會在船上起網、養殖場刷貝，還是岸上分裝。](https://www.aussiewhvcompass.com/job-guide-seafood.html) [### 葡萄園與釀酒季 Vineyard / Vintage [Section permalink](https://www.aussiewhvcompass.com/job-guides.html#guide-cards) 同樣寫 vintage，剪葡萄和進酒窖發酵，集簽判斷差很大。](https://www.aussiewhvcompass.com/job-guide-vineyard.html) [### 咖啡師 Barista [Section permalink](https://www.aussiewhvcompass.com/job-guides.html#guide-cards) 準備試做時，除了拉花，也練習一邊聽單一邊排出杯順序。](https://www.aussiewhvcompass.com/job-guide-barista.html) [### 餐廳外場與吧台 Front of House / Bar Staff [Section permalink](https://www.aussiewhvcompass.com/job-guides.html#guide-cards) 會確認過敏原、處理漏單，比背熟整本菜單更實用。](https://www.aussiewhvcompass.com/job-guide-front-of-house.html) [### 廚房助手與廚師 Kitchen Hand / Cook / Chef [Section permalink](https://www.aussiewhvcompass.com/job-guides.html#guide-cards) 先問是洗碗備料還是獨立顧爐，這會影響你該核對的職級。](https://www.aussiewhvcompass.com/job-guide-kitchen.html) [### 飯店房務 Housekeeping / Room Attendant [Section permalink](https://www.aussiewhvcompass.com/job-guides.html#guide-cards) 想知道一間房有多累，先問退房大清和續住房各占多少。](https://www.aussiewhvcompass.com/job-guide-housekeeping.html) [### 商業與居家清潔 Cleaner [Section permalink](https://www.aussiewhvcompass.com/job-guides.html#guide-cards) 固定一棟辦公樓和一晚跑好幾戶，算完交通才知道哪份划算。](https://www.aussiewhvcompass.com/job-guide-cleaning.html) [### 工地雜工 Construction Labourer [Section permalink](https://www.aussiewhvcompass.com/job-guides.html#guide-cards) 拿到白卡後，還要確認工地在哪、跟哪個工班、要操作什麼。](https://www.aussiewhvcompass.com/job-guide-construction.html) [### 倉庫與工廠 Warehouse / Factory Hand [Section permalink](https://www.aussiewhvcompass.com/job-guides.html#guide-cards) 看到 picker 先看地點，倉庫揀貨和果園採果做的是兩件事。](https://www.aussiewhvcompass.com/job-guide-warehouse.html) [### 長照與身障支持 Aged Care / Disability Support [Section permalink](https://www.aussiewhvcompass.com/job-guides.html#guide-cards) 先問會不會單獨到宅、協助移位或處理個人照護，別只看陪伴兩字。](https://www.aussiewhvcompass.com/job-guide-care.html) [### 礦區營地餐旅 FIFO Camp Hospitality [Section permalink](https://www.aussiewhvcompass.com/job-guides.html#guide-cards) 看到包機票先問從哪裡飛，再問休假那段有沒有薪水。](https://www.aussiewhvcompass.com/job-guide-fifo-camp.html) [### 旅遊業 Tourism / Tour Guide [Section permalink](https://www.aussiewhvcompass.com/job-guides.html#guide-cards) 能把行程講得有趣，也要能在天候改變時清楚交代備案。](https://www.aussiewhvcompass.com/job-guide-tourism.html) [### 住家保母與農場換宿 Au Pair / WWOOF [Section permalink](https://www.aussiewhvcompass.com/job-guides.html#guide-cards) 先把每天要做的事和休息時間寫下來，再判斷是文化交流、志工還是受僱。](https://www.aussiewhvcompass.com/job-guide-au-pair.html) [### 搬家與送貨 Removalist / Delivery Driver [Section permalink](https://www.aussiewhvcompass.com/job-guides.html#guide-cards) 算收入前，先扣掉自己負擔的油錢、保險和空車回程成本。](https://www.aussiewhvcompass.com/job-guide-delivery.html) [### 零售門市 Retail Assistant [Section permalink](https://www.aussiewhvcompass.com/job-guides.html#guide-cards) 沒車想在市區起步，可以先挑通勤方便、排班清楚的門市。](https://www.aussiewhvcompass.com/job-guide-retail.html)
+- [採果與農場 Picking, Pruning & Thinning](https://www.aussiewhvcompass.com/job-guide-picking.html) — 採果看熟度，疏果看間距，剪枝前先請領班示範哪一枝要留。
+
+- [果蔬包裝廠 Packing Shed](https://www.aussiewhvcompass.com/job-guide-packing-shed.html) — 怕曬可以先看包裝線，能不能排滿班還是得看田裡送來多少貨。
+
+- [肉廠 Meat Works / Abattoir](https://www.aussiewhvcompass.com/job-guide-meat-works.html) — 想找規律班表，先問在哪條線，裝箱和持刀剔骨的門檻差很多。
+
+- [海鮮、漁業與珍珠場 Seafood, Fishing & Pearling](https://www.aussiewhvcompass.com/job-guide-seafood.html) — 先分清你會在船上起網、養殖場刷貝，還是岸上分裝。
+
+- [葡萄園與釀酒季 Vineyard / Vintage](https://www.aussiewhvcompass.com/job-guide-vineyard.html) — 同樣寫 vintage，剪葡萄和進酒窖發酵，集簽判斷差很大。
+
+- [咖啡師 Barista](https://www.aussiewhvcompass.com/job-guide-barista.html) — 準備試做時，除了拉花，也練習一邊聽單一邊排出杯順序。
+
+- [餐廳外場與吧台 Front of House / Bar Staff](https://www.aussiewhvcompass.com/job-guide-front-of-house.html) — 會確認過敏原、處理漏單，比背熟整本菜單更實用。
+
+- [廚房助手與廚師 Kitchen Hand / Cook / Chef](https://www.aussiewhvcompass.com/job-guide-kitchen.html) — 先問是洗碗備料還是獨立顧爐，這會影響你該核對的職級。
+
+- [飯店房務 Housekeeping / Room Attendant](https://www.aussiewhvcompass.com/job-guide-housekeeping.html) — 想知道一間房有多累，先問退房大清和續住房各占多少。
+
+- [商業與居家清潔 Cleaner](https://www.aussiewhvcompass.com/job-guide-cleaning.html) — 固定一棟辦公樓和一晚跑好幾戶，算完交通才知道哪份划算。
+
+- [工地雜工 Construction Labourer](https://www.aussiewhvcompass.com/job-guide-construction.html) — 拿到白卡後，還要確認工地在哪、跟哪個工班、要操作什麼。
+
+- [倉庫與工廠 Warehouse / Factory Hand](https://www.aussiewhvcompass.com/job-guide-warehouse.html) — 看到 picker 先看地點，倉庫揀貨和果園採果做的是兩件事。
+
+- [長照與身障支持 Aged Care / Disability Support](https://www.aussiewhvcompass.com/job-guide-care.html) — 先問會不會單獨到宅、協助移位或處理個人照護，別只看陪伴兩字。
+
+- [礦區營地餐旅 FIFO Camp Hospitality](https://www.aussiewhvcompass.com/job-guide-fifo-camp.html) — 看到包機票先問從哪裡飛，再問休假那段有沒有薪水。
+
+- [旅遊業 Tourism / Tour Guide](https://www.aussiewhvcompass.com/job-guide-tourism.html) — 能把行程講得有趣，也要能在天候改變時清楚交代備案。
+
+- [住家保母與農場換宿 Au Pair / WWOOF](https://www.aussiewhvcompass.com/job-guide-au-pair.html) — 先把每天要做的事和休息時間寫下來，再判斷是文化交流、志工還是受僱。
+
+- [搬家與送貨 Removalist / Delivery Driver](https://www.aussiewhvcompass.com/job-guide-delivery.html) — 算收入前，先扣掉自己負擔的油錢、保險和空車回程成本。
+
+- [零售門市 Retail Assistant](https://www.aussiewhvcompass.com/job-guide-retail.html) — 沒車想在市區起步，可以先挑通勤方便、排班清楚的門市。
 
 ## 集簽怎麼看
 
@@ -9860,9 +9914,11 @@ NO-TYPING CHECK
 
 [Section permalink](https://www.aussiewhvcompass.com/lang/en/work/#season-title)
 
-Choose a month to see items listed in the Western Australian producer profiles and the Victoria, Tasmania and Northern Territory government tables. Where this review found no comparable state or territory month table, the result says so instead of filling the gap with private data.
+Choose a month to see seasonal work in Victoria and Tasmania and fruit availability in the Northern Territory. Western Australia shows individual producers and a 2022 capsicum trial at Carnarvon Research Station. The first picks for three separate plantings fell in May, July and September. Supply dates alone do not establish harvest dates.
 
 Sources: [Agriculture Victoria](https://agriculture.vic.gov.au/crops-and-horticulture/Workforce-and-Harvest/how-to-get-a-harvest-job) · [NRE Tasmania](https://nre.tas.gov.au/agriculture/multifaceted-agriculture/harvest-jobs) · [NT Government](https://nt.gov.au/industry/agriculture/food-crops-plants-and-quarantine/fruit-crops/fruit-availability-and-storage) | data retrieved 2026-08-30
+
+WA DPIRD · checked 2027-01-02 · Adapted from [Nguyen and Lantzke (2023), section 3.3](https://www.mdpi.com/2037-0164/14/4/68) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [2026 Exporter Directory](https://www.dpird.wa.gov.au/siteassets/documents/businesses/waed/wa-exporter-directory-2026.pdf) (PDF pages 102 and 186) is © State of Western Australia. See [DPIRD reuse terms](https://www.dpird.wa.gov.au/terms-of-use/).
 
 CHECK THE ROLE BEFORE CHOOSING AN ARRIVAL DATE
 

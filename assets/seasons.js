@@ -11,6 +11,14 @@
   window.WHV_SEASONS = {
     retrieved: "2026-08-30",
     sources: {
+      WA_TRIAL: {
+        name: "WA DPIRD — Nguyen & Lantzke (2023), §3.3",
+        url: "https://www.mdpi.com/2037-0164/14/4/68",
+        pageDate: "2023-10-19",
+        checked: "2027-01-02",
+        licence: "CC BY 4.0",
+        evidenceType: "research-trial"
+      },
       WA: {
         name: "WA DPIRD — Western Australian Exporter Directory (PDF pp. 102, 186)",
         url: "https://www.dpird.wa.gov.au/siteassets/documents/businesses/waed/wa-exporter-directory-2026.pdf",
@@ -59,8 +67,9 @@
       { code: "QLD", name: "昆士蘭州", entries: [] },
       { code: "SA", name: "南澳州", entries: [] },
       { code: "WA", name: "西澳州", entries: [
+        { crop: "甜椒分批首次採收（2022 年試驗）", region: "Carnarvon Research Station", months: [5, 7, 9], source: "WA_TRIAL" },
         { crop: "酪梨採收", region: "Eastbrook (Bendotti Avocado)", months: [10, 11, 12, 1, 2, 3], source: "WA" },
-        { crop: "黑松露供應", region: "Manjimup (Manjimup Truffles)", months: [6, 7, 8], source: "WA" }
+        { crop: "黑松露供應（採收待確認）", region: "Manjimup (Manjimup Truffles)", months: [6, 7, 8], source: "WA" }
       ] },
       {
         code: "TAS",
