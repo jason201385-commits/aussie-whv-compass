@@ -143,7 +143,7 @@ def stamp(s):
 
 def baseline(row):
     # Earlier snapshots only stored the approved digest in contentHash.
-    return row.get('baselineHash', row['contentHash'])
+    return row['baselineHash'] if 'baselineHash' in row else row['contentHash']
 
 
 class UnsafeLiveState(ValueError):
@@ -176,7 +176,11 @@ def merge(base, live):
         repo_review = stamp(row['reviewedAt'])
         if live_review < repo_review:
             continue
-        if prev['url'] != row['url'] or baseline(prev) != baseline(row):
+        try:
+            changed = prev['url'] != row['url'] or baseline(prev) != baseline(row)
+        except KeyError as exc:
+            raise UnsafeLiveState(f'{key} missing URL or baseline') from exc
+        if changed:
             if live_review > repo_review:
                 raise BaselineRollback(f'{key} baseline rollback blocked')
             continue

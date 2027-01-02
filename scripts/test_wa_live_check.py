@@ -130,6 +130,15 @@ class Check(unittest.TestCase):
         get.assert_called_once()
         self.assertEqual(self.base, expected)
 
+    def test_newer_live_review_without_content_hash_cannot_retry(self):
+        live = self.previous_revision()
+        row = live['sources']['N']
+        row.update(reviewedAt=NOW, baselineHash='a' * 64)
+        del row['contentHash']
+        self.assert_invalid_live(live)
+        del row['baselineHash']
+        self.assert_invalid_live(live)
+
     def test_newer_live_review_with_same_hash(self):
         live = self.previous_revision()
         protection = dict(reviewedAt=NOW, status='403', halted=True,
