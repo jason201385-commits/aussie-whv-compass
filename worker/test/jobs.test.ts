@@ -174,6 +174,8 @@ it("screens contacts before persistence or fingerprinting", () => {
     "name [at] example (dot) invalid",
     "0412-345-678",
     "0412–345•678",
+    "0412&#8206;345&#8206;678",
+    "0412\u2060345\ufe0f678",
     "+61 (0) 412 345 678",
     "name＠example.invalid",
   ]) {
@@ -707,12 +709,20 @@ it("requires local evidence and discloses inference even for negative results", 
   });
   expect(ad("Fictionville, WA", -33.843, 117.6401)?.postcode).toBe("6318");
   for (const job of [
+    ad("Unknown, WA", -33.843, 117.64),
+    ad("Peel, WA", -33.843, 117.64),
+    ad("Great Southern, WA", -33.843, 117.64),
+    ad("Broomehill, Kings Park, WA", -33.843, 117.64),
+    ad("Near Broomehill, WA", -33.843, 117.64),
+    ad("Glenroy, NSW", -35.877, 148.164),
     ad("Perth, WA"),
     ad("Perth, WA", -31.951, 115.86),
     ad("Unknown, WA", -20, 110),
     ad("South West Region, WA", -33.843, 117.64),
   ])
     expect(job).toMatchObject({ postcode: "", eligibility: "maybe" });
+  expect(parseAd({ ...sample, location: { area: ["WA", "Kings Park, Broomehill"] } }))
+    .toMatchObject({ postcode: "", eligibility: "maybe" });
   expect(ad("Kings Park, WA")).toMatchObject({ eligibility: "not", reason: expect.stringContaining("推估") });
 });
 
@@ -726,11 +736,23 @@ it("classifies hands-on jobs and rejects senior or unsupported roles", () => {
     "Trade Assistant": "construction",
   }))
     expect(parseAd({ ...sample, title })?.category).toBe(expected);
+  for (const title of ["Farm", "Warehouse", "Farm Economist", "Warehouse Risk Modeller"])
+    expect(parseAd({ ...sample, title })).toBeNull();
   for (const category of [{ tag: "construction-jobs" }, { label: "Construction Jobs" }])
     expect(parseAd({ ...sample, title: "Labourer", category })?.category).toBe("construction");
   for (const title of [
     "Business Development Manager",
     "Farm Sales Officer",
+    "Farm Agronomist",
+    "Farm Underwriter",
+    "Warehouse Buyer",
+    "Warehouse IT Support",
+    "Warehouse IT Assistant",
+    "Farm Accounts Assistant",
+    "Warehouse Helpdesk Assistant",
+    "Farm Procurement Assistant",
+    "Warehouse Systems Technician",
+    "Farm Specialist",
     "Warehouse Team Lead",
     "Construction Engineer",
   ]) {
@@ -840,4 +862,40 @@ it("rotates by daily reservation even after a fully filtered manual page", async
   );
   expect(queries.map((q) => q.get("where"))).toEqual(["Western Australia", null]);
   expect(new Set(queries.map((q) => q.get("what_or"))).size).toBe(2);
+});
+
+it("preserves unmatched angle brackets and screens the suffix across a full page", () => {
+  const description = "<b>Work</b>" + "<".repeat(2000);
+  expect(parseAd({ ...sample, description })?.snippet).toBe("Work " + "<".repeat(174) + "…");
+  for (let i = 0; i < 50; i++)
+    expect(parseAd({ ...sample, description: description + "0412345678" })?.snippet).toBe("");
+});
+
+it("keeps inferred postcode attribution for same-ID and historical alias conflicts", async () => {
+  const positive = { ...sample, location: { display_name: "Broomehill, WA" } };
+  const negative = { ...sample, location: { display_name: "Kings Park, WA" } };
+  await syncJobs(bindings, "cron", mock(0, [positive, { ...positive, id: "alias" }]));
+  for (const [day, id] of [sample.id, "alias"].entries()) {
+    await syncJobs(bindings, "cron", mock(day + 1, [positive, { ...negative, id }]));
+    const query = db.prepare("SELECT postcode,eligibility,reason FROM jobs");
+    const result = await query.all();
+    expect(result.results).toEqual([{
+      postcode: parseAd(negative)!.postcode,
+      eligibility: "maybe",
+      reason: expect.stringMatching(/^同一職缺.*依地點推估郵遞區號 \d{4}/),
+    }]);
+    await retagBatch(db, 0);
+    expect((await query.all()).results).toEqual(result.results);
+  }
+});
+
+it("removes previously stored invisible phone numbers when retagging", async () => {
+  await syncJobs(bindings, "cron", mock(0));
+  await db.prepare("UPDATE jobs SET company=?,snippet=?").bind("0412\u200e345\u200e678", "0412&#8206;345&#8206;678").run();
+  await retagBatch(db, 0);
+  expect(await db.prepare("SELECT company,snippet,fingerprint FROM jobs").first()).toEqual({
+    company: "",
+    snippet: "",
+    fingerprint: "id:fiction1",
+  });
 });

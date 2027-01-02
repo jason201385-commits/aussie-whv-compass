@@ -122,6 +122,21 @@ const entities: Record<string, string> = {
   ndash: "–",
   mdash: "—",
 };
+function stripTags(text: string) {
+  let from = 0;
+  const parts: string[] = [];
+  for (;;) {
+    const start = text.indexOf("<", from);
+    if (start < 0) break;
+    const end = text.indexOf(">", start + 1);
+    if (end < 0) break; // Preserve unmatched text without rescanning its suffix.
+    parts.push(text.slice(from, start), " ");
+    from = end + 1;
+  }
+  parts.push(text.slice(from));
+  return parts.join("");
+}
+
 function clean(value: unknown) {
   if (typeof value !== "string") return "";
   let text = value.slice(0, 2048);
@@ -134,7 +149,7 @@ function clean(value: unknown) {
       const n = Number(key.slice(1).replace(/^x/i, "0x"));
       return n > 0 && n <= 0x10ffff && !(n >= 0xd800 && n <= 0xdfff) ? String.fromCodePoint(n) : "�";
     });
-  if (text.includes("<")) text = text.replace(/<[^>]*>/g, " ");
+  if (text.includes("<")) text = stripTags(text);
   if (/[^\S ]|  /.test(text)) text = text.replace(/\s+/g, " ");
   if (/['’]/.test(text)) text = text.replace(/(\w)\s*(['’])\s*(re|ve|ll|d|s|m|t)\b/gi, "$1$2$3");
   return text.trim().replace(/ +([,.!?;:])/g, "$1");
@@ -161,7 +176,7 @@ function hasContact(value: string) {
   if (!/[^\x00-\x7f]|[@%&0-9]|\bat\b/i.test(value)) return false;
   const text = value
     .normalize("NFKC")
-    .replace(/[\u200b-\u200d\ufeff]/g, "")
+    .replace(/[\p{Cf}\p{Default_Ignorable_Code_Point}]/gu, "")
     .replace(/[\p{Pd}•·−]/gu, "-");
   return /@|&#|&commat;|%40|\bat\b.{0,64}(?:\bdot\b|\.\s*[a-z]{2,}\b)|(?:\d[\s().+/_-]*){7}/i.test(text);
 }
@@ -265,24 +280,30 @@ function unsafeRedirect(url: URL) {
 }
 
 const professional =
-  /\b(manager|management|business development|engineer(?:ing)?|lead(?:er|ing)?|director|executive|accountant|lawyer|solicitor|nurs(?:e|ing)|doctor|analyst|consultant|coordinator|architect|developer|head of|principal|superintendent|sales|marketing|hr|human resources|finance|officer|senior|supervisor|administrator|administration|recruiter|specialist|estimator|planner|advisor|adviser|inspector|trainer|teacher|strategist|receptionist|bookkeeper|payroll|designer|software|data|project|procurement|surveyor|foreman|clerk|professional services|auditor|representative|technician|wind farm|solar farm|showroom|admin|accounting|recruitment|business partner|broker|psychologist|therapist|pharmacist|scientist|researcher|veterinarian|managerial)s?\b/i;
+  /\b(manager|management|business development|engineer(?:ing)?|lead(?:er|ing)?|director|executive|accountant|lawyer|solicitor|nurs(?:e|ing)|doctor|analyst|consultant|coordinator|architect|developer|head of|principal|superintendent|sales|marketing|hr|human resources|finance|officer|senior|supervisor|administrator|administration|recruiter|specialist|estimator|planner|advisor|adviser|inspector|trainer|teacher|strategist|receptionist|bookkeeper|payroll|designer|software|data|project|procurement|surveyor|foreman|clerk|professional services|auditor|representative|technician|wind farm|solar farm|showroom|admin|accounting|recruitment|business partner|broker|psychologist|therapist|pharmacist|scientist|researcher|veterinarian|managerial|agronomist|agronomy|underwriter|underwriting|buyer|purchasing|account|i\.?t|ict|information technology|help ?desk|service desk|office|clerical|insurance|compliance)s?\b/i;
 
 function classify(title: string, hint: string) {
-  title = title.replace(/[-_]+/g, " ");
+  title = title.replace(/[-_\s]+/g, " ");
   if (professional.test(title)) return "irrelevant_role";
   if (/\b(cleaners?|cleaning|housekeep(?:ing|ers?)|room attendants?)\b/i.test(title)) return "cleaning";
+  const handsOn =
+    /\b(?:attendant|crew|hand|labourer|worker|picker|packer|operator|team member|driver|loader|sorter|pruner|harvester|farmhand|storeperson|storeman)s?\b|\b(?:picking|packing|pruning|harvesting|milking|forklift)\b/i.test(title) ||
+    /(?:^|\b(?:farm|warehouse|factory|kitchen|hospitality|bar|meat|abattoir|production|orchard|vineyard|harvest|food (?:and|&) beverage) )(?:assistants?|staff)\b/i.test(title);
   const hospitality =
-    /\b(hospitality|chefs?|cooks?|kitchen|wait(?:ers?|ress(?:es)?|staff)|baristas?|bartenders?|bar staff|food (?:and|&) beverage|dishwasher|front of house)\b/i.test(
-      title,
-    );
+    /\b(chefs?|cooks?|wait(?:ers?|ress(?:es)?|staff)|baristas?|bartenders?|dishwashers?|front of house)\b/i.test(title) ||
+    (handsOn && /\b(hospitality|kitchen|bar|food (?:and|&) beverage)\b/i.test(title));
   const farm =
     /\b(farm(?:hand|ing|s)?|orchard|agricultur(?:e|al)|harvest(?:er|ing)?|(?:fruit|vegetable|berry|grape|apple|citrus) (?:pick|pack)\w*|vineyard|station hand|horticulture)\b/i.test(
       title,
     );
   if (farm && hospitality) return "uncategorized_role";
   if (hospitality) return "hospitality";
-  if (/\b(meat|abattoir|boner|slaughterer|butcher|poultry process\w*)\b/i.test(title)) return "meat";
-  if (farm) return "farm";
+  if (
+    /\b(boner|slaughterer|butcher)s?\b/i.test(title) ||
+    (handsOn && /\b(meat|abattoir|poultry process\w*)\b/i.test(title))
+  )
+    return "meat";
+  if (farm && handsOn) return "farm";
   if (
     /\b(process|production|processing) (?:worker|operator|hand)s?\b/i.test(title) &&
     /\b(meat|abattoir|poultry)\b/i.test(hint)
@@ -295,17 +316,14 @@ function classify(title: string, hint: string) {
   )
     return "construction";
   if (
+    handsOn &&
     /\b(factory|warehouse|pick packer|storeperson|forklift|production (?:worker|operator|hand)|process worker|assembly worker)\b/i.test(
       title,
     )
   )
     return "factory";
   // A sector alone doesn't establish hands-on duties.
-  if (
-    /\b(attendant|crew|hand|labourer|worker|picker|packer|packing|operator|assistant|team member)\b/i.test(
-      title,
-    )
-  ) {
+  if (handsOn) {
     if (/\b(farm(?:ing)?|agriculture|harvest|orchard)\b/i.test(hint)) return "farm";
     if (/\b(meat|abattoir)\b/i.test(hint)) return "meat";
     if (/\b(construction|civil works)\b/i.test(hint)) return "construction";
@@ -415,9 +433,11 @@ function locate(ad: Ad, category: string, title: string) {
 
   const detected = new Set<string>();
   const codes = new Set<string>();
+  let multiple = false;
   let displayed = "",
     deepest = "";
   for (const [index, value] of evidence.entries()) {
+    let firstPart = "";
     for (const token of value.split(",")) {
       let part = token.trim().toUpperCase();
       if (/\d/.test(part)) {
@@ -435,8 +455,19 @@ function locate(ad: Ad, category: string, title: string) {
         part = part.slice(0, suffix.index).trim();
       }
       if (!part || part === "AUSTRALIA") continue;
-      if (index === 0) displayed ||= part;
-      else if (index <= area.length) deepest = part;
+      if (index === 0) {
+        // A parent region repeated in the area hierarchy is not a second suburb.
+        if (
+          displayed && part !== displayed &&
+          !(/\b(?:AREA|REGION|DISTRICT|SHIRE)$/.test(part) && area.some((name) => name.toUpperCase() === part))
+        )
+          multiple = true;
+        displayed ||= part;
+      } else if (index <= area.length) {
+        if (!displayed && firstPart && firstPart !== part) multiple = true;
+        firstPart ||= part;
+        deepest = part;
+      }
     }
   }
   const locality = displayed || deepest;
@@ -456,15 +487,17 @@ function locate(ad: Ad, category: string, title: string) {
     hasLocality(state, displayed) &&
     hasLocality(state, deepest);
   const local =
+    !multiple &&
     !conflicting &&
     !!locality &&
     /[A-Z]/.test(locality) &&
     !stateNames.has(locality) &&
-    !/\b(REGION|DISTRICT|AREA|SHIRE|GREATER|OUTBACK|REGIONAL|AUSTRALIA|PILBARA|KIMBERLEY|WHEATBELT|SOUTH WEST|GOLDFIELDS|MID WEST|GASCOYNE|COAST|VALLEY|HIGHLANDS|RIVERINA|HUNTER|METRO|SURROUNDS|REMOTE|WIDE)\b/.test(
+    !/^(?:UNKNOWN|UNSPECIFIED|UNDEFINED|VARIES|TBA|TBD|TBC|NA|NULL|NORTH|SOUTH|EAST|WEST)$/.test(locality) &&
+    !/\b(REGION|DISTRICT|AREA|SHIRE|GREATER|OUTBACK|REGIONAL|AUSTRALIA|GREAT SOUTHERN|GIPPSLAND|SUNRAYSIA|WIMMERA|RIVERLAND|BAROSSA|MALLEE|PEEL|PILBARA|KIMBERLEY|WHEATBELT|SOUTH WEST|GOLDFIELDS|MID WEST|GASCOYNE|COAST|VALLEY|HIGHLANDS|RIVERINA|HUNTER|METRO|SURROUNDS|REMOTE|WIDE)\b/.test(
       locality,
     ) &&
     !evidence.some((value) =>
-      /\b(near(?:by|est)?|various|multiple|surround(?:ing|ings|s)?|around|within|across|approx(?:imately|imate)?|vicinity|outskirts|environs|between|outside|close to|greater|several|different|locations|sites|anywhere|statewide|nationwide|radius|kms?|kilometres?|or|and)\b|[\/&~]/i.test(
+      /\b(near(?:by|est)?|various|multiple|surround(?:ing|ings|s)?|around|within|across|approx(?:imately|imate)?|vicinity|roughly|outskirts|environs|between|outside|close to|greater|several|different|locations|sites|anywhere|statewide|nationwide|radius|kms?|kilometres?|or|and)\b|[\/&~;|+]/i.test(
         value.normalize("NFKC"),
       ),
     );
@@ -512,6 +545,7 @@ export interface StoredJob {
 export function retag(row: StoredJob) {
   const title = clean(row.title);
   const text = clean(row.snippet);
+  const company = hasContact(clean(row.company)) ? "" : row.company;
   const category = classify(title, row.category + " " + text);
   if (!title || hasContact(title) || category === "irrelevant_role" || category === "uncategorized_role")
     return null;
@@ -537,7 +571,7 @@ export function retag(row: StoredJob) {
     : place;
   const fingerprint = identify(
     row.source_id,
-    row.company,
+    company,
     row.title,
     row.location,
     row.state,
@@ -545,6 +579,7 @@ export function retag(row: StoredJob) {
     !preserve && place.specific,
   );
   return {
+    company,
     category,
     postcode,
     fingerprint,

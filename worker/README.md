@@ -223,7 +223,7 @@ curl -X POST https://api.aussiewhvcompass.com/api/jobs/sync \
 
 地名與郵遞區號索引改編自 [GeoNames](https://www.geonames.org/) 的 [AU.zip](https://download.geonames.org/export/zip/AU.zip)（2027-01-02 下載）。依[資料集授權聲明](https://download.geonames.org/export/zip/readme.txt)採用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，可署名再散布。本站將地名轉為大寫、合併重複資料，並將座標分格與取整。
 
-在 worker 目錄執行 `node generate-localities.mjs /path/to/AU.zip`，需要 unzip。加上 `--check` 可離線檢查生成檔。腳本驗證此次下載的 SHA-256。上游若已更新，請先核對來源、授權、內容與日期，再同步更新摘要值、索引及署名。僅在州別明確、地點具體且未提供郵遞區號時推估。州別與地名唯一對應時優先採用，否則檢查附近九格中精度等級至少 4 的座標，8 公里內必須只有一個一致的郵遞區號。地名中心點不代表實際工作地址。
+在 worker 目錄執行 `node generate-localities.mjs /path/to/AU.zip`，需要 unzip。加上 `--check` 可離線檢查生成檔。腳本驗證此次下載的 SHA-256。上游若已更新，請先核對來源、授權、內容與日期，再同步更新摘要值、索引及署名。僅在州別明確、地點具體且未提供郵遞區號時推估。州別與地名唯一對應時優先採用，同名多碼時維持待確認。僅在索引查無地名且地名為單一英文字詞時，才檢查附近九格中精度等級至少 4 的座標，8 公里內必須只有一個一致的郵遞區號。地名中心點不代表實際工作地址。
 
 `POST /api/jobs/retag` 沿用手動同步的 Origin 與 Bearer 驗證，無須 Adzuna 金鑰，不呼叫外部服務或變更同步帳本。每批透過內部 Worker 綁定讀取及更新最多 85 筆，試用上限 1,250 筆最多 15 批。依既存職稱、類別、摘要及地點重判 active 與 pending 資料，無法復原原廣告未保存的欄位。不相關或無法分類者轉為 hidden，其餘保留狀態及時間。回傳 `{ok, scanned, updated, hidden}`。分批提交，中斷可重跑。
 

@@ -65,7 +65,10 @@ function upsert(db: D1Database, ads: Listing[], now: string, cutoff: string) {
   const updates = fields.map((key) => {
     if (key === "eligibility")
       return `eligibility=CASE WHEN ${conflict} THEN 'maybe' ELSE excluded.eligibility END`;
-    if (key === "reason") return `reason=CASE WHEN ${conflict} THEN ? ELSE excluded.reason END`;
+    if (key === "reason")
+      return `reason=CASE WHEN ${conflict} THEN ? ||
+        CASE WHEN excluded.reason LIKE '依地點推估%' THEN '依地點推估郵遞區號 ' || excluded.postcode || '。'
+        ELSE '' END ELSE excluded.reason END`;
     return key + "=excluded." + key;
   });
   return [
@@ -249,7 +252,8 @@ export async function syncJobs(env: JobBindings, trigger: "manual" | "cron", dep
       if (seen.has("eligible") && seen.has("not")) {
         const ad = ads.get(id)!;
         ad.eligibility = "maybe";
-        ad.reason = conflictReason;
+        ad.reason = conflictReason +
+          (ad.reason.startsWith("依地點推估") ? "依地點推估郵遞區號 " + ad.postcode + "。" : "");
       }
     }
     // Different IDs can also resolve to the same row by fingerprint or
@@ -370,6 +374,7 @@ export async function retagBatch(db: D1Database, after: number) {
   // Never overwrite a newer sync or re-enable a hidden listing.
   const { results: written } = await db.prepare(`UPDATE jobs AS j SET
     status=CASE WHEN edit IS NULL THEN 'hidden' ELSE status END,
+    company=coalesce(edit->>'company',company),
     fingerprint=coalesce(edit->>'fingerprint',fingerprint),
     category=coalesce(edit->>'category',category), postcode=coalesce(edit->>'postcode',postcode),
     eligibility=coalesce(edit->>'eligibility',eligibility), reason=coalesce(edit->>'reason',reason),

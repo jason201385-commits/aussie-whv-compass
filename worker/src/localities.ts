@@ -7,7 +7,9 @@ const cells: Record<string, string> = data.cells;
 // Require every locality within 8 km to agree, including across state borders.
 export function infer(state: string, locality: string, lat?: number, lng?: number) {
   const exact = names[state + ":" + locality];
-  if (exact && !exact.includes(",")) return exact;
+  // Coordinates cannot disambiguate an indexed name or an unrecognised phrase.
+  if (exact) return exact.includes(",") ? "" : exact;
+  if (!/^[A-Z]+$/.test(locality)) return "";
   if (lat == null || lng == null || lat < -44 || lat > -10 || lng < 112 || lng > 154) return "";
   const y = Math.floor(lat * 8),
     x = Math.floor(lng * 8);
@@ -21,7 +23,7 @@ export function infer(state: string, locality: string, lat?: number, lng?: numbe
         if (!row) continue;
         const [region, code, a, b] = row.split(",");
         if (((Number(a) / 1000 - lat) * 111) ** 2 + ((Number(b) / 1000 - lng) * scale) ** 2 > 64) continue;
-        if (region !== state || (found && found !== code) || (exact && !exact.split(",").includes(code!)))
+        if (region !== state || (found && found !== code))
           return "";
         found = code!;
       }
