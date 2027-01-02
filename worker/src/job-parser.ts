@@ -1,6 +1,5 @@
 import lists from "./job-postcodes.json";
 
-export const keywords = ["farm", "harvest", "meat works", "factory", "hospitality"] as const;
 const states = {
   WA: "Western Australia",
   SA: "South Australia",
@@ -95,13 +94,11 @@ export function assess(
 }
 
 function clean(value: unknown) {
-  return typeof value === "string"
-    ? value
-        .slice(0, 2048)
-        .replace(/<[^>]*>/g, " ")
-        .replace(/\s+/g, " ")
-        .trim()
-    : "";
+  if (typeof value !== "string") return "";
+  let text = value.slice(0, 2048);
+  if (text.includes("<")) text = text.replace(/<[^>]*>/g, " ");
+  if (/[^\S ]|  /.test(text)) text = text.replace(/\s+/g, " ");
+  return text.trim();
 }
 
 interface Ad {
@@ -120,6 +117,8 @@ interface Ad {
 }
 
 function hasContact(value: string) {
+  // Most fields contain plain ASCII. Avoid allocating normalized copies for them.
+  if (!/[^\x00-\x7f]|[@%&0-9]|\bat\b/i.test(value)) return false;
   const text = value
     .normalize("NFKC")
     .replace(/[\u200b-\u200d\ufeff]/g, "")
@@ -153,13 +152,29 @@ export const trackingKeys = new Set([
   "utm_term", "utm_id", "campaign_id", "ad_id", "click_id",
 ]);
 
+// Preserve the exact encoding and order of other tracking parameters.
+export function publicRedirect(href: string) {
+  const end = href.indexOf("#");
+  const base = end < 0 ? href : href.slice(0, end);
+  const start = base.indexOf("?");
+  if (start < 0) return href;
+  const query = base.slice(start + 1).split("&").filter((pair) => {
+    const key = decoded(pair.split("=", 1)[0]!);
+    return key !== null && !/^(utm_source|app_id)$/i.test(key);
+  }).join("&");
+  return base.slice(0, start) + (query ? "?" + query : "") + href.slice(base.length);
+}
+
 function unsafeRedirect(url: URL) {
+  // Common API link has only a fixed medium and a source we discard.
+  if (/^\/(?:land\/ad|details)\/\d+$/.test(url.pathname) && !url.hash &&
+      /^\?utm_medium=api&utm_source=[A-Za-z0-9-]+$/.test(url.search)) return false;
   const href = decoded(url.href);
   if (href === null || /app_key/i.test(href)) return true;
   const path = decoded(url.pathname)!;
   const fragment = decoded(url.hash)!;
   // Numeric IDs may coincide with an Australian phone format.
-  if (hasContact(path.replace(/^\/land\/ad\/\d+(?=\/|$)/, "/land/ad/id")) || hasContact(fragment))
+  if (hasContact(path.replace(/^\/(?:land\/ad|details)\/\d+\/?$/, "/id")) || hasContact(fragment))
     return true;
   for (const [rawKey, rawValue] of url.searchParams) {
     const key = decoded(rawKey);
@@ -207,7 +222,7 @@ export function parseAd(ad: Ad, onReject?: (reason: Rejection) => void) {
   if (!url || !["https:", "http:"].includes(url.protocol) || url.port || url.username || url.password)
     return reject("invalid_redirect");
   if (!officialHost(url.hostname)) return reject("untrusted_host");
-  url.protocol = "https:";
+  if (url.protocol === "http:") url.protocol = "https:";
   if (url.href.length > 2048 || unsafeRedirect(url)) return reject("unsafe_redirect");
   const employer = clean(ad.company?.display_name);
   const company = hasContact(employer) ? "" : employer.slice(0, 120);
@@ -217,28 +232,35 @@ export function parseAd(ad: Ad, onReject?: (reason: Rejection) => void) {
   if (evidence.some(hasContact)) return reject("location_contact");
   const location = (display || area.at(-1) || "").slice(0, 160);
   const detected = new Set<string>();
-  const parts = evidence
-    .flatMap((value) => value.split(","))
-    .map((value) => {
-      const part = value
-        .replace(/\b\d{4}\b/g, "")
-        .trim()
-        .toUpperCase();
-      // Also handle "Town SA 5000" without a comma before the state.
-      return part
-        .replace(stateSuffix, (_, name: string) => {
-          detected.add(stateNames.get(name)!);
+  const codes = new Set<string>();
+  let locality = "";
+  for (const value of evidence) {
+    for (const token of value.split(",")) {
+      let part = token.trim().toUpperCase();
+      if (/\d/.test(part)) {
+        part = part.replace(/\b\d{4}\b/g, (code) => {
+          codes.add(code);
           return "";
-        })
-        .trim();
-    });
-  const codes = new Set(evidence.flatMap((value) => value.match(/\b\d{4}\b/g) ?? []));
+        }).trim();
+      }
+      // Also handle "Town SA 5000" without a comma before the state.
+      const suffix = stateSuffix.exec(part);
+      if (suffix) {
+        detected.add(stateNames.get(suffix[1]!)!);
+        part = part.slice(0, suffix.index).trim();
+      }
+      // Area runs from country to suburb. Prefer the first display token,
+      // otherwise the deepest named area when display_name is absent.
+      if (display ? value === display && !locality : !!part) locality = part;
+    }
+  }
   const postcode = codes.size === 1 ? [...codes][0]! : "";
   const state =
     detected.size === 1 ? [...detected][0]! : !detected.size && postcode === "2899" ? "NORFOLK" : "";
-  const locality = display ? parts[0] : parts.at(-2);
+  const coordinates = Number.isFinite(ad.latitude) && Math.abs(ad.latitude!) <= 90 &&
+    Number.isFinite(ad.longitude) && Math.abs(ad.longitude!) <= 180;
   const specific =
-    !!locality &&
+    !!postcode && !!locality &&
     /[A-Z]/.test(locality) &&
     !stateNames.has(locality) &&
     !/\b(REGION|DISTRICT|AREA|SHIRE|GREATER|OUTBACK|REGIONAL|AUSTRALIA|PILBARA|KIMBERLEY|WHEATBELT|SOUTH WEST|GOLDFIELDS|MID WEST|GASCOYNE|COAST|VALLEY|HIGHLANDS|RIVERINA|HUNTER|METRO|SURROUNDS|REMOTE|WIDE)\b/.test(
@@ -250,7 +272,17 @@ export function parseAd(ad: Ad, onReject?: (reason: Rejection) => void) {
       ),
     ) &&
     consistent(state, postcode);
-  const [eligibility, reason] = assess(state, postcode, specific, category, title);
+  let uncertainty = "";
+  if (codes.size > 1) uncertainty = "職缺列出多個郵遞區號，請確認實際工作地。";
+  else if (detected.size > 1) uncertainty = "地點資料的州別不一致，請向雇主確認。";
+  else if (!postcode) {
+    if (!state) uncertainty = "缺少州別及郵遞區號，請確認實際工作地址。";
+    else if (coordinates) uncertainty = "未提供郵遞區號，僅憑地名與座標無法確認，請向雇主查詢。";
+    else uncertainty = "缺少郵遞區號及有效座標，請向雇主確認工作地址。";
+  }
+  const [eligibility, reason] = uncertainty
+    ? ["maybe", uncertainty] as const
+    : assess(state, postcode, specific, category, title);
   const text = clean(ad.description);
   // Omit contact-bearing text altogether. Only keep an excerpt, even for short ads.
   const snippet = hasContact(text)
@@ -284,9 +316,9 @@ export function parseAd(ad: Ad, onReject?: (reason: Rejection) => void) {
     category,
     salary,
     snippet,
-    redirect_url: url.href,
-    lat: Number.isFinite(ad.latitude) ? ad.latitude! : null,
-    lng: Number.isFinite(ad.longitude) ? ad.longitude! : null,
+    redirect_url: publicRedirect(url.href),
+    lat: coordinates ? ad.latitude! : null,
+    lng: coordinates ? ad.longitude! : null,
     posted_at: Number.isFinite(posted) ? new Date(posted).toISOString() : null,
     eligibility,
     reason,
