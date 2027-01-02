@@ -305,7 +305,7 @@
   },
   "rules-2027.html": {
     "lastModified": "2027-01-02",
-    "sha256": "26f4ca0c1880b35600b0e91e8f84d3d3f74906ddf01d2a921a5feb9372af16d4"
+    "sha256": "379b2bb3f26e5f8bd3e95af29e2fabc0344ab0b184dbf6227d6e277ff303e814"
   },
   "scam.html": {
     "lastModified": "2026-09-03",
@@ -317,7 +317,7 @@
   },
   "starter-route.html": {
     "lastModified": "2027-01-02",
-    "sha256": "020376cb09743c2c59142468fe745abb887bd11256adbe74403d08f7fe8b0ec4"
+    "sha256": "2081086fe8e1d0a48c84bef42dab41204af7f123884e4b5954bd8d022031dd18"
   },
   "visa-days.html": {
     "lastModified": "2027-01-02",
@@ -325,7 +325,7 @@
   },
   "visa.html": {
     "lastModified": "2027-01-02",
-    "sha256": "d727fe2376a7ea2174a5f27f07453f5225dc528882665484f489398737ddff64"
+    "sha256": "69111d07125dc7c508e755791c46363430099ebc8eb6831c164e58b8c9b1b326"
   },
   "wa-live.html": {
     "lastModified": "2027-01-02",
@@ -337,6 +337,6 @@
   },
   "work.html": {
     "lastModified": "2027-01-02",
-    "sha256": "168882b6343a54c5d144f647914e1df46ec9b7b258665ccca19fdd681715cb0e"
+    "sha256": "65c31b4665108bc9ccc2c0aa932fb211b1dc51b6bc4702d348d3ee5e0fe6722b"
   }
 }

@@ -10,7 +10,7 @@
 
 > 本站為獨立編輯指南，不是政府或專業判定。請核對原頁相鄰官方來源；純文字匯出不代表重新查核。此版本不含表單、動態使用者刊登或試算結果，不能據此判斷物品庫存或個人資格。
 
-[免費瀏覽澳洲職缺](https://www.aussiewhvcompass.com/jobs.html) · [先看集簽透明地圖](https://www.aussiewhvcompass.com/map.html)：州別圖層、郵遞區號初篩與採收月份參考。
+[免費瀏覽澳洲職缺](https://www.aussiewhvcompass.com/jobs.html) · [指定工作（俗稱集簽）地圖](https://www.aussiewhvcompass.com/map.html)：州別圖層、郵遞區號初篩與採收月份參考。
 
 [Bunbury 在地租屋與二手車](https://www.aussiewhvcompass.com/bunbury.html)
 
@@ -56,7 +56,41 @@
 
  [以上都不是？看完整內容與參考資料](https://www.aussiewhvcompass.com/work.html#full-contents)
 
-**完整內容與參考資料** [我拿到 offer，但不知道雇主是否合法](https://www.aussiewhvcompass.com/work.html#verify) [求職管道](https://www.aussiewhvcompass.com/work.html#channels) [合法性查核](https://www.aussiewhvcompass.com/work.html#verify) [證照](https://www.aussiewhvcompass.com/work.html#certs) [履歷與推薦人](https://www.aussiewhvcompass.com/work.html#resume) [採收季節與淡旺季](https://www.aussiewhvcompass.com/work.html#seasons) [到職檢查清單](https://www.aussiewhvcompass.com/work.html#checklist) [受傷了怎麼辦](https://www.aussiewhvcompass.com/work.html#injury)
+**完整內容與參考資料** [我拿到 offer，但不知道雇主是否合法](https://www.aussiewhvcompass.com/work.html#verify) [選職種與投履歷](https://www.aussiewhvcompass.com/work.html#lanrenbao-jobs) [求職管道](https://www.aussiewhvcompass.com/work.html#channels) [合法性查核](https://www.aussiewhvcompass.com/work.html#verify) [證照](https://www.aussiewhvcompass.com/work.html#certs) [履歷與推薦人](https://www.aussiewhvcompass.com/work.html#resume) [採收季節與淡旺季](https://www.aussiewhvcompass.com/work.html#seasons) [到職檢查清單](https://www.aussiewhvcompass.com/work.html#checklist) [受傷了怎麼辦](https://www.aussiewhvcompass.com/work.html#injury)
+
+## 選職種、寫履歷與找職缺懶人包
+
+[Section permalink](https://www.aussiewhvcompass.com/work.html#lanrenbao-jobs)
+
+### 三行摘要
+
+[Section permalink](https://www.aussiewhvcompass.com/work.html#lanrenbao-jobs-summary)
+
+- 先用交通方式和可上班時段篩選職種。
+
+- 英文履歷開頭放聯絡方式，再寫與職缺最相關的經驗。
+
+- 投遞後留存廣告，接到回電時核對班別、地點和薪資。
+
+### 步驟
+
+[Section permalink](https://www.aussiewhvcompass.com/work.html#lanrenbao-jobs-steps)
+
+- **從能到班的工作挑起。**打開[工作圖鑑](https://www.aussiewhvcompass.com/job-guides.html)比較廚房助手和飯店房務等職種。沒開車的話，先試查首班車能否趕上早班、晚班結束後怎麼回家。
+
+- **找一則想投的廣告。**到[職缺頁](https://www.aussiewhvcompass.com/jobs.html)先選州別，再用英文職稱搜尋，例如 kitchen hand。把必備條件、工作內容和應徵方式分開記下來，也可比較[其他求職管道](https://www.aussiewhvcompass.com/work.html#channels)。
+
+- **把經驗寫成動作。**用[英文履歷產生器](https://www.aussiewhvcompass.com/resume-builder.html)填姓名、電話和電子信箱。若做過備料和清潔，可寫「Prepared vegetables and cleaned workstations after each shift.」依實際經驗修改，再補上可到職日和排班時段。
+
+- **照廣告指示投遞。**記下日期、公司和聯絡人。收到邀約後，先[查雇主與薪資](https://www.aussiewhvcompass.com/work.html#verify)，再請對方用文字確認工作地址、班別和費用。
+
+### 常見地雷
+
+[Section permalink](https://www.aussiewhvcompass.com/work.html#lanrenbao-jobs-pitfalls)
+
+把「可輪班」寫成隨時能上班，可能接到無法配合的班。若想累積集簽天數，別只看廣告標籤，先[核對實際工作地點與職務](https://www.aussiewhvcompass.com/visa.html#lanrenbao-evidence)。
+
+官方來源｜2027-01-02 查核・[西澳 Jobs and Skills WA 履歷指南（PDF）](https://www.jobsandskills.wa.gov.au/sites/default/files/uploads/Jobs%26Careers/Your_resume_toolkit_online.pdf)
 
 ## 一、求職管道
 

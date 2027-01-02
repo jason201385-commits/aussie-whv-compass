@@ -332,7 +332,11 @@ class PageParser(HTMLParser):
     def finish_section(self) -> None:
         if self.current is None:
             return
-        text = compact(" ".join(self.current["parts"]))
+        parts = self.current["parts"]
+        if self.page == "communities.html" and self.current["id"] == "community-results-title":
+            # Deduplicate card notices before joining them to distinct headings.
+            parts = dict.fromkeys(parts)
+        text = compact(" ".join(parts))
         self.sections.append({"title": self.current["title"], "id": self.current["id"], "text": text})
         self.current = None
 

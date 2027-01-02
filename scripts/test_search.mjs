@@ -135,6 +135,10 @@ ok(owedHrefs.includes("visa.html#protect"), "「欠薪」前 3 名應含 visa.ht
 ok(!owedHrefs.some((href) => /-first-action$/.test(href)), "「欠薪」前 3 名不得是 evidence-card 入口段，實際 " + owedHrefs.join(", "));
 
 /* 6. 索引契約：462 英文頁與 21 個首頁出口都在索引裡 */
+const communityText = entries.find((entry) => entry.href === "communities.html#community-results-title")?.text || "";
+for (const notice of ["本站只建立搜尋連結，搜尋結果不是本站挑選或背書的。", "本站不在群裡，也不代你聯繫或處理糾紛。"]) {
+  ok(communityText.split(notice).length === 2, "社群聲明應只收錄一次：" + notice);
+}
 ok(entries.some((entry) => entry.href === "lang/en/visa/" && entry.pageTitle === "462 Work and Holiday（英文）"), "索引缺 lang/en/visa/ 總覽（頁名 462 Work and Holiday（英文））");
 ok(entries.filter((entry) => entry.href.startsWith("index.html#exit-") && entry.hub === 1).length === 21, "索引應有 21 個首頁出口 hub 項");
 ok(entries.filter((entry) => typeof entry.synonyms === "string" && entry.synonyms).length >= 48, "索引 synonyms 欄位應至少覆蓋 48 題");
