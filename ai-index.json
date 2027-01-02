@@ -381,7 +381,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "first-action-only",
       "evidenceCardCheckedAt": "2026-08-30",
-      "markdownSha256": "a460c507743c53b70f08d5a38204e851b0fcfdb20d4c6b65652b22a5a02e5118",
+      "markdownSha256": "0ae5ab790fa50ed59eeb3298406473c769e86485aa1d4390c12537807a308747",
       "sections": [
         {
           "title": "簽證與集簽",
@@ -458,6 +458,7 @@
       ],
       "sourceLinks": [
         "https://github.com/jason201385-commits/aussie-whv-compass/issues/new?template=report.yml&page=visa.html%23where&title=%5B%E7%AD%94%E6%A1%88%E5%8D%A1%5D+%E9%80%99%E4%BB%BD%E5%B7%A5%E4%BD%9C%E8%83%BD%E9%9B%86%E7%B0%BD%E5%97%8E%EF%BC%9F",
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462",
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-activity-408/australian-government-endorsed-events-workplace-justice-pilot",
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417",
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/first-working-holiday-417",
@@ -506,7 +507,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "4060339842967baa548e8a120fcdff90f75f8fa40df8da2530c75f0d571ca132",
+      "markdownSha256": "689abea2deece9cae470ccb7ceb3f12f7e24544c6fe3ee9430390599a12741fe",
       "sections": [
         {
           "title": "集簽天數計算器",
@@ -526,6 +527,7 @@
         }
       ],
       "sourceLinks": [
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462",
         "https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms",
         "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417",
         "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462",
@@ -545,7 +547,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "3291c74763a479bf3f647ada14378f52423f323310e5d2e8a6b6d7f3c734afd2",
+      "markdownSha256": "f3b449557bb96bf3c679ff486fb7cb2ebdb8d80e70a91060e720e3c82f6e78f2",
       "sections": [
         {
           "title": "2027 集簽新制時間軸",
@@ -585,6 +587,7 @@
         }
       ],
       "sourceLinks": [
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462",
         "https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms",
         "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417",
         "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462",
@@ -604,7 +607,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "3201622f7982d556429da00f39db3ec79f266dfb3d56f039d91fb7888102280c",
+      "markdownSha256": "67ece5bfeefe9195509b4165f5e05281291d5dec451de1691a0e207abdd9a4dd",
       "sections": [
         {
           "title": "澳洲官方連結與急難求助",
@@ -637,6 +640,7 @@
         "https://consumeraffairs.nt.gov.au/for-consumers/residential-tenancies",
         "https://immi.homeaffairs.gov.au",
         "https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/check-conditions-online",
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462",
         "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417",
         "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462",
         "https://my.gov.au",
@@ -2390,7 +2394,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "d1fcd2e8bfd8fdfdf73b35dfd2c44d43024501eb20d5e09827bf90ce8d2873ef",
+      "markdownSha256": "287e49a4d4c2271ec47c0b386044efe3f469c7124bea207449b3718e294d67c9",
       "sections": [
         {
           "title": "Working Holiday visas and specified work",
@@ -2469,6 +2473,7 @@
         "https://github.com/jason201385-commits/aussie-whv-compass/issues/new?template=report.yml&title=%5Bi18n%20en%5D%20Visa%20guide",
         "https://immi.homeaffairs.gov.au/help-support/who-can-help-with-your-application",
         "https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/check-conditions-online",
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462",
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/first-working-holiday-417",
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/second-working-holiday-417",
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/specified-work",

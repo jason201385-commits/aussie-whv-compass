@@ -26,6 +26,10 @@
 
 查簽證類別與申請條件
 
+**[2027 年 417／462 二簽與三簽新制](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462)**immi.homeaffairs.gov.au
+
+查過渡期限、指定工作天數、登記邀請及簽證到期規定
+
 **[ImmiAccount](https://online.immi.gov.au/lusc/login)**online.immi.gov.au
 
 登記、送件及補交文件

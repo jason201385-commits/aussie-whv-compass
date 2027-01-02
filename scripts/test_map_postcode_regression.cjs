@@ -265,3 +265,16 @@ test('417 table labels are independent of the 462 tables', () => {
   WHV_POSTCODES.subclass462.tables = [];
   assert.match(compareWorkAreas('2311', WHV_POSTCODES), /採礦、營建.*Table 4: Regional Australia/);
 });
+
+test('comparison escapes dataset values and keeps official link targets', () => {
+  const { compareWorkAreas, WHV_POSTCODES: data } = liveTables();
+  data.retrieved = '<img>';
+  data.subclass462.source = 'javascript:alert(1)';
+  data.subclass462.retrieved = '<script>';
+  data.subclass462.tables = [{
+    name: '<table>', industries: '"A&B"', postcodes: { '<state>': ['2311'] }
+  }];
+  const html = compareWorkAreas('2311', data);
+  assert.doesNotMatch(html, /javascript:|<img>|<script>|<state>|<table>/);
+  assert.match(html, /&lt;img&gt;.*&quot;A&amp;B&quot;（&lt;state&gt;） · &lt;table&gt;.*specified-work-462".*&lt;script&gt;/);
+});

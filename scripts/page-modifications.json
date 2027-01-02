@@ -77,7 +77,7 @@
   },
   "lang/en/visa/index.html": {
     "lastModified": "2027-01-02",
-    "sha256": "f53eaa1492c7c9630468207d903d62bf1c998da4cb8f72b82502bf91f46d503b"
+    "sha256": "f0db0573eae0ea4b97cd11f4dcd62c57118883907add6083a2ebdbfd178d9e5a"
   },
   "lang/en/work/index.html": {
     "lastModified": "2026-08-30",
@@ -197,7 +197,7 @@
   },
   "official-links.html": {
     "lastModified": "2027-01-02",
-    "sha256": "826ef063518c82dfd7d1efe350cfbb22eba1d9f3c2ce4822ac80d101d97f697b"
+    "sha256": "4745f7ae5573d9e61271bbd1976cc7f25cad46c1e40aa2e0dcd4182898777552"
   },
   "pr.html": {
     "lastModified": "2026-08-31",
@@ -209,7 +209,7 @@
   },
   "rules-2027.html": {
     "lastModified": "2027-01-02",
-    "sha256": "e78572faa55af4ee32bd742463f31fa0d117639a33abef9cef4a64aa15598220"
+    "sha256": "4914f8fe2b343eadac72ef9dedcf8c42718323802be2fbe2b10a0f3dd1825465"
   },
   "scam.html": {
     "lastModified": "2026-09-03",
@@ -221,11 +221,11 @@
   },
   "visa-days.html": {
     "lastModified": "2027-01-02",
-    "sha256": "879bdb07e9f38cdec41dc8966872549e55184ffc25e9c0e9cc03e9733cc0b39d"
+    "sha256": "e5451ae97399ed0f34352cfcdbd09a4a669034d5e901d19f280d84f69c54eca9"
   },
   "visa.html": {
     "lastModified": "2027-01-02",
-    "sha256": "2ab81195c556971e34af329b01707953534f02e958283c71c4d914d50cfe634b"
+    "sha256": "205f889f7f8b9ad964a7cfb209aa00a620cd65e881bf124454fd24996f1f1af8"
   },
   "why.html": {
     "lastModified": "2026-08-31",

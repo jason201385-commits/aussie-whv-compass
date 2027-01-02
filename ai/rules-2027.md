@@ -20,9 +20,9 @@
 
 [Section permalink](https://www.aussiewhvcompass.com/rules-2027.html#date-2026-11-28)
 
-417 和 462 二簽、三簽適用新流程。首簽不在本次變動內。使用英國護照申請者免登記、邀請及指定工作，仍須符合其他條件。
+417／462 二簽、三簽的新申請流程自 2027-03-01 起適用。首簽不在本次變動內。使用英國護照申請者免登記、邀請及指定工作，仍須符合其他條件。
 
-[內政部登記與過渡安排](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms) · 2027-01-02 查核
+[內政部 417／462 新制總覽](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462) · [修法生效日](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms) · 2027-01-02 查核
 
 ## 2026-12-01 ｜四類登記開放
 
@@ -30,31 +30,35 @@
 
 在 ImmiAccount 選 Visa pre-application registration，依 417／462 和二簽／三簽選表。每類只登記一次，費用 A$25 不退。尚未開始或完成指定工作也能登記。
 
-[內政部登記與過渡安排](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms) · 2027-01-02 查核
+[內政部 417／462 新制總覽](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462) · [登記方式與費用](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms) · 2027-01-02 查核
 
 ## 2027-01-18、02-15 ｜預定首兩輪抽選
 
 [Section permalink](https://www.aussiewhvcompass.com/rules-2027.html#date-2027-01-18)
 
-登記不保證獲邀。即使提早收到邀請，仍須等到 3 月 1 日才能依新制申請，並於邀請發出後 12 個月內符合資格並送件。登記或獲邀不會延長現有簽證。
+每月抽選，首兩輪在 1 月中旬及 2 月中旬。登記不保證獲邀。即使在 1 月或 2 月獲邀，仍須等到 3 月 1 日才能依新制申請，並於邀請發出後 12 個月內符合資格並送件。
 
-[內政部登記與過渡安排](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms) · 2027-01-02 查核
+**先查簽證到期日。**登記或獲邀不會延長現有簽證，也不會讓你取得過橋簽證申請資格。若現有簽證會在你能申請下一張簽證前到期，除非另持允許留澳的簽證，否則必須在到期前離開澳洲。
+
+[內政部 417／462 新制總覽](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462) · [預定抽選日期](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms) · 2027-01-02 查核
 
 ## 2027-02-28 ｜直接申請的最後一天
 
 [Section permalink](https://www.aussiewhvcompass.com/rules-2027.html#date-2027-02-28)
 
-在澳東夏令時間 23:59（伯斯及台灣 20:59）前完成有效送件，且符合其他條件，可免登記及邀請。二簽須滿 3 個月（88 天），三簽須滿 6 個月（179 天）。只有做滿天數、尚未送件，無法保留過渡資格。
+須先完成指定工作（二簽 88 天、三簽 179 天）並符合其他資格，最遲於 2027-02-28 澳東夏令時間 23:59（伯斯及台灣 20:59）有效送件，才可依過渡安排免登記及邀請。只有做滿天數、尚未送件，無法保留過渡資格。
 
-[內政部登記與過渡安排](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms) · 2027-01-02 查核
+[內政部 417／462 新制總覽](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462) · [送件截止時間](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms) · 2027-01-02 查核
 
 ## 2027-03-01 ｜二簽改為 120 天
 
 [Section permalink](https://www.aussiewhvcompass.com/rules-2027.html#date-2027-03-01)
 
-非英國護照持有人須先登記、獲選及收到邀請。二簽須在首簽期間完成 4 個月（120 天），三簽仍須在二簽期間完成 6 個月（179 天）。先前合格的工作仍可累計，二簽已累積 88 天就還差 32 天。
+除英國護照持有人外，申請 417／462 二簽或三簽都須先登記並獲邀。依 2027-03-01 起的新制，申請和核簽時須同在澳洲境內或同在境外。
 
-[內政部登記與過渡安排](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms) · 2027-01-02 查核
+二簽的 120 天按合格日曆日計算，不能直接用班次數代替。3 月 1 日前完成的合格指定工作可累計。三簽指定工作維持 179 天。二簽已累積 88 天就還差 32 天。
+
+[內政部 417／462 新制總覽](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462) · 2027-01-02 查核
 
 ## 2027-06-14 ｜本年度登記截止
 
@@ -62,7 +66,7 @@
 
 須於截止前完成登記及付款。未獲選且仍有效的登記可繼續參加本年度後續抽選。
 
-[內政部登記與過渡安排](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms) · 2027-01-02 查核
+[內政部 417／462 新制總覽](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462) · [登記截止日](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms) · 2027-01-02 查核
 
 ## 2027-06-30 ｜本輪登記失效
 
@@ -70,7 +74,7 @@
 
 未獲選的登記不會自動延續。想參加下一年度抽選，請自 7 月 1 日起重新登記。
 
-[內政部登記與過渡安排](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms) · 2027-01-02 查核
+[內政部 417／462 新制總覽](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462) · [登記失效日](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms) · 2027-01-02 查核
 
 ## 你現在該做什麼
 
@@ -84,6 +88,6 @@
 
 - 適用新制者備好護照與前次簽證核准號碼，前往 [ImmiAccount](https://online.immi.gov.au/lusc/login) 登記。
 
-[內政部登記與過渡安排](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms) · [417 指定工作](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417) · [462 指定工作](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462) · 2027-01-02 查核
+[內政部 417／462 新制總覽](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462) · [417 指定工作](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417) · [462 指定工作](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462) · 2027-01-02 查核
 
 集簽工具箱 [集簽天數計算器](https://www.aussiewhvcompass.com/visa-days.html) · [澳洲官方連結與急難求助](https://www.aussiewhvcompass.com/official-links.html)

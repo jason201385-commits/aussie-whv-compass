@@ -281,6 +281,12 @@ runCase("postcode chip 0800 fills the input and checks tourism as NT", () => {
   expect(verdictOf(out) === "YES", `expected YES for 0800/tourism: ${out.textContent}`);
   expect(out.textContent.includes("郵遞區號 0800（NT）"), out.textContent);
 });
+runCase("tourism includes work on 22 June 2021 in both languages", () => {
+  const zh = checkPostcode(harness, "7215", "tourism");
+  const en = checkPostcode(createHarness("en"), "7215", "tourism");
+  expect(zh.textContent.includes("2021-06-22 起的工作（含當日）"), zh.textContent);
+  expect(en.textContent.includes("on or after 22 June 2021"), en.textContent);
+});
 runCase("postcode tool fails closed when postcodes.js is missing", () => {
   const bare = createHarness("zh-Hant", { loadPostcodes: false });
   const out = bare.elements["pc-result"];

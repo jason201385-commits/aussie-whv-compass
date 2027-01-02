@@ -16,7 +16,9 @@
 
 估算 417／462 二簽或三簽進度，記下每段工作與已備妥的證明。 2027-01-02 查核
 
-過渡期有效送件截止為 2027-02-28 澳東夏令時間 23:59（伯斯／台灣 20:59）。非英國護照持有人自 3 月 1 日起須先登記、獲選並取得邀請。使用英國護照申請者免指定工作和登記邀請要求。[查看適用條件](https://www.aussiewhvcompass.com/rules-2027.html)
+過渡期須先完成指定工作（二簽 88 天、三簽 179 天）並符合其他資格，最遲有效送件時間為 2027-02-28 澳東夏令時間 23:59（伯斯／台灣 20:59）。如期有效送件可免登記及邀請。
+
+2027-03-01 起，非英國護照持有人申請二簽或三簽須先登記並獲邀。二簽的 120 天按合格日曆日計算，不能直接用班次數代替。3 月 1 日前完成的合格指定工作可累計。三簽指定工作維持 179 天。使用英國護照申請者免指定工作和登記邀請要求。[查看適用條件](https://www.aussiewhvcompass.com/rules-2027.html)
 
 ## 我的集簽進度
 
@@ -40,7 +42,7 @@
 
 - 重疊時依結束日先後，先抵掉區間內已計天數，再從末日往前補足未計日。出勤日不明時取可能的最少相異天數。若期間跨過今天或過渡期截止日，推算的出勤日會影響已完成、預計與排除天數。請按實際工作日分段輸入。
 
-[內政部登記與過渡安排](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms) · [417 指定工作](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417) · [462 指定工作](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462) · 2027-01-02 查核
+[內政部 417／462 新制總覽](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462) · [送件截止時間](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms) · [417 指定工作](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417) · [462 指定工作](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462) · 2027-01-02 查核
 
 ## 薪資與證據清單
 

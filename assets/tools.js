@@ -89,8 +89,8 @@
         ok = checkGroup(pc, st, t.remote_very_remote) || checkGroup(pc, st, t.northern_australia)
           || inList(pc, (t.extra_postcodes.QLD || []).concat(t.extra_postcodes.TAS || []));
         extraNote = pcEnglish
-          ? "Tourism and hospitality work must have been performed after 21 June 2021."
-          : "觀光餐旅類：工作須於 2021-06-22 之後進行。";
+          ? "Tourism and hospitality work must have been performed on or after 22 June 2021."
+          : "觀光餐旅類：適用於 2021-06-22 起的工作（含當日）。";
       } else if (cat === "bushfire") {
         ok = checkGroup(pc, st, D.bushfire.postcodes);
         extraNote = pcEnglish
