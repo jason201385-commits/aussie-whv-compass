@@ -195,7 +195,7 @@ def card(post, compact):
     return (f'<article id="post-{j["id"]}"><strong>{title}</strong>{body}'
             f'<small>{j["platform"]} · {j["postedAt"]} 刊登{source}<br>擷取於 {stamp} AWST</small>'
             f'<p>{j["verifiedAt"]} · {j["verification"]}</p>'
-            f'<details><summary>{label}</summary><p>{original}</p></details>'
+            f'<details><summary>{label}</summary><p class="social-original">{original}</p></details>'
             f'<a href="{j["postUrl"]}" rel="noopener noreferrer">查看 {j["platform"]} 原文 ↗</a></article>')
 
 

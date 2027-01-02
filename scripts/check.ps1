@@ -2106,6 +2106,10 @@ if (-not (Test-Path $seoBuilder)) {
 $scanTargets = (Get-ChildItem (Join-Path $dir '*.html')) + (Get-ChildItem (Join-Path $dir 'lang\*.html') -Recurse) + (Get-ChildItem (Join-Path $dir 'assets\*.js'))
 foreach ($f in $scanTargets) {
   $t = [System.IO.File]::ReadAllText($f.FullName, [System.Text.Encoding]::UTF8)
+  # 保留社群貼文原有符號。test_social_jobs.py 會比對產生的 HTML 與公開 JSON。
+  if ($f.Name -eq 'jobs.html') {
+    $t = $t -replace '<p class="social-original">[^<]*</p>', ''
+  }
   $m = [regex]::Matches($t, '[\uD83C-\uD83E][\uDC00-\uDFFF]|[☀-➿]|️')
   if ($m.Count -gt 0) {
     $chars = ($m | ForEach-Object { $_.Value } | Select-Object -Unique) -join ' '

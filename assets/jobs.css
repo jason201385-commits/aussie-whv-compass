@@ -142,5 +142,5 @@
 }
 .social-cards p { margin: .5rem 0; }
 .social-cards details { margin: .8rem 0; padding: .6rem; background: var(--green-soft); border-radius: .5rem; }
-.social-cards details p { white-space: pre-wrap; }
+.social-original { white-space: pre-wrap; }
 .social-cards summary { cursor: pointer; }
