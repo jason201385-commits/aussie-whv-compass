@@ -22,29 +22,58 @@ LINKS = {
 }
 
 
+CONTACT_CHARS = {code: code - 0xFEE0 for code in range(0xFF01, 0xFF5F)}
+CONTACT_CHARS.update(str.maketrans("‐‑‒–—−。｡", "------.."))
+INVISIBLE = frozenset("\u200b\u200c\u200d\ufeff\u2060")
+EMAIL_LOCAL = r"[\w.!#$%&'*+/=?^_`{|}~-]"
+DATE = r"(?<!\d)(?:\d{4}-\d{2}-\d{2}|\d{1,2}([./-])\d{1,2}\1\d{4})(?!\d)"
+RATES = (r"\$\s*\d{1,3}(?:\.\d{2})?(?:\s*-\s*\$?\d{1,3}(?:\.\d{2})?)?(?!\d)"
+         r"|(?<!\d)\d{2,3}\.\d{2}\s*-\s*\d{2,3}\.\d{2}(?!\d)")
+# A date or wage before a dotted handle is not an email local part.
+EMAIL_OR_HANDLE = (rf"(?<!{EMAIL_LOCAL})(?!(?:{DATE}|A?{RATES}) +@)"
+                   rf"{EMAIL_LOCAL}+ *@ *(?:[\w-]+\.)+[\w-]+|@[\w.-]+")
+# Only a recognized Australian prefix allows a number to span lines.
+AU_PHONE = (r"(?<!\d)(?:\+?61[\s./-]*(?:\(0\)[\s./-]*)?\(?|\(?0)"
+            r"[23478]\)?(?:[\s./-]*\d){8}(?!\d)")
+PHONE = r"(?<!\d)\+?\(?(?:\d[ ()/.-]*){7,14}\d(?!\d)"
+
+
 def protect_date(match):
     try:
-        date.fromisoformat(match[0])
+        if match[1]:
+            day, month, year = match[0].split(match[1])
+            date(int(year), int(month), int(day))
+        else:
+            date.fromisoformat(match[0])
     except ValueError:
         return match[0]
     return "X" * len(match[0])
 
 
-# One-to-one substitutions keep match offsets valid in the original string.
-CONTACT_CHARS = {code: code - 0xFEE0 for code in range(0xFF01, 0xFF5F)}
-CONTACT_CHARS.update(str.maketrans("‐‑‒–—−", "------"))
+def contact_copy(text):
+    # Keep original indices so ignored characters inside a match are removed
+    # with it, while all characters outside the match survive verbatim.
+    chars, offsets = [], []
+    for index, char in enumerate(text.translate(CONTACT_CHARS)):
+        if char in INVISIBLE:
+            continue
+        if unicodedata.category(char).startswith("M"):
+            char = "_"
+        elif char == "\t" or unicodedata.category(char) == "Zs":
+            char = " "
+        chars.append(char)
+        offsets.append(index)
+    return "".join(chars), offsets
 
 
-def phone_copy(text):
-    normalized = re.sub(r"\s", " ", text.translate(CONTACT_CHARS))
-    # A match can start before a date or inside it, especially across lines.
-    return re.sub(r"(?<!\d)\d{4}-\d\d-\d\d(?!\d)", protect_date, normalized)
-
-
-def mask_matches(text, normalized, pattern):
-    for match in reversed(list(re.finditer(pattern, normalized))):
-        text = text[:match.start()] + "［已遮蔽］" + text[match.end():]
-    return text
+def mask_matches(text, normalized, offsets, pattern):
+    parts = []
+    start = 0
+    for match in re.finditer(pattern, normalized):
+        parts.extend((text[start:offsets[match.start()]], "［已遮蔽］"))
+        start = offsets[match.end() - 1] + 1
+    parts.append(text[start:])
+    return "".join(parts)
 
 
 def mask(text, private=()):
@@ -52,17 +81,15 @@ def mask(text, private=()):
         if token:
             text = re.sub(re.escape(token), "［已遮蔽］", text, flags=re.I)
     text = re.sub(r"\[masked\]", "［已遮蔽］", text, flags=re.I)
-    # Combining marks belong to the email local part but are outside regex \w.
-    normalized = "".join("_" if unicodedata.category(c).startswith("M") else c
-                         for c in text.translate(CONTACT_CHARS))
-    text = mask_matches(text, normalized, r"[\w.+%'-]+@(?:[\w-]+\.)+[a-zA-Z]+|@[\w.-]+")
-    australian = r"(?<!\d)(?:\+?61[ ./-]*(?:\(0\)[ ./-]*)?|0|\(0)[23478]\)?(?:[ ./-]*\d){8}(?!\d)"
-    text = mask_matches(text, phone_copy(text), australian)
+    normalized, offsets = contact_copy(text)
+    text = mask_matches(text, normalized, offsets, EMAIL_OR_HANDLE)
+    normalized, offsets = contact_copy(text)
+    text = mask_matches(text, re.sub(DATE, protect_date, normalized), offsets, AU_PHONE)
     # Keep the broad fallback from joining hourly rates to nearby numbers.
-    rates = (r"\$\s*\d{1,3}(?:\.\d{2})?(?:\s*-\s*\$?\d{1,3}(?:\.\d{2})?)?(?!\d)"
-             r"|(?<!\d)\d{2,3}\.\d{2}\s*-\s*\d{2,3}\.\d{2}(?!\d)")
-    normalized = re.sub(rates, lambda m: "X" * len(m[0]), phone_copy(text))
-    return mask_matches(text, normalized, r"(?<!\d)\+?\(?(?:\d[ ().-]*){7,14}\d(?!\d)")
+    normalized, offsets = contact_copy(text)
+    normalized = re.sub(DATE, protect_date, normalized)
+    normalized = re.sub(RATES, lambda m: "X" * len(m[0]), normalized)
+    return mask_matches(text, normalized, offsets, PHONE)
 
 
 def read_review(path):

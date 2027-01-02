@@ -60,6 +60,28 @@ class SocialJobs(unittest.TestCase):
         for rate in ("A$32.18", "$32.18–38.50", "32.18-38.50"):
             self.assertEqual(social.mask(rate + " 9123 4567"), rate + " ［已遮蔽］")
 
+    def test_invisible_contacts(self):
+        for char in "\u200b\u200c\u200d\ufeff\u2060":
+            for contact in ("0412 345 678", "0412345678", "jane.doe@example.com", "王小明@例子.公司"):
+                with self.subTest(char=repr(char), contact=contact):
+                    text = "保留" + char + "：" + char.join(contact) + "，完"
+                    self.assertEqual(social.mask(text), "保留" + char + "：［已遮蔽］，完")
+
+    def test_landlines_and_email_addresses(self):
+        for contact in ("0412\n345\n678", "9123/4567", "+61 (8) 9123/4567", "(08) 9123 4567",
+                        "jane.doe @ example.com", "王小明@例子.公司", "jane@example。com",
+                        "jane&doe@example.com", "jane@jobs.example。公司", "王&明　＠　例子。公司"):
+            with self.subTest(contact=contact):
+                self.assertEqual(social.mask("聯絡：" + contact + "，謝謝"), "聯絡：［已遮蔽］，謝謝")
+
+    def test_phone_boundaries(self):
+        for value in ("10-12-2026", "10/12/2026", "04.01.2027", "2027-01-04", "A$32.18", "$34.96"):
+            with self.subTest(value=value):
+                self.assertEqual(social.mask(value + " 9123/4567"), value + " ［已遮蔽］")
+                self.assertEqual(social.mask(value + " @jane.doe"), value + " ［已遮蔽］")
+        self.assertEqual(social.mask("6251\n9123 4567"), "6251\n［已遮蔽］")
+        self.assertEqual(social.mask("31/02/2027"), "［已遮蔽］")
+
     def test_approval_identity(self):
         row = self.muse["posts"][0]
         decision = self.review["decisions"][row["id"]]
@@ -83,6 +105,7 @@ class SocialJobs(unittest.TestCase):
             else:
                 self.assertEqual(post["text"].count("［已遮蔽］"), 1)
         self.assertEqual(posts[0]["text"].count("NESTLABOUR WA"), 1)
+        self.assertIn("10/12/2026", posts[0]["text"])
         self.assertIn("Proof of Q-Fever vaccination is required.", posts[3]["text"])
 
     def test_markdown(self):
