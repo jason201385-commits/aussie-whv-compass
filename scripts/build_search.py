@@ -38,6 +38,8 @@ MAX_INDEX_BYTES = 232580
 INDEX_PREFIX = "window.WHV_SEARCH_INDEX = "
 INDEX_SUFFIX = (
     ";(function(i){i.entries.forEach(function(e){var p=i.pages[e.page];"
+    "if(e.f){e.title=e.f[0];e.href=(e.f[1][0]==='#'?p[0]:'')+e.f[1];"
+    "e.text=e.f[2];e.keywords=e.f[3]||'';delete e.f;}"
     "e.page=p[0];e.pageTitle=p[1];});delete i.pages;})(window.WHV_SEARCH_INDEX);\n"
 )
 INACTIVE_UI_SENTINELS = {
@@ -50,6 +52,9 @@ INACTIVE_UI_SENTINELS = {
 PAGES = [
     "why.html",
     "visa.html",
+    "visa-days.html",
+    "rules-2027.html",
+    "official-links.html",
     "prep.html",
     "simulator.html",
     "cost.html",
@@ -77,6 +82,9 @@ ALIASES = {
     "free.html": "離澳免費二手版 免費二手板 免費贈送 送物 搬家 出清 同城 面交 二手 生活補給 giveaway free stuff",
     "index.html": "澳洲打工度假 WHV 攻略 導覽 工具 搜尋",
     "why.html": "適不適合 自我探索 價值觀 心理 快思 慢想 決定 出發",
+    "visa-days.html": "集簽計算機 88天 120天 179天 出勤 薪資單",
+    "rules-2027.html": "二簽三簽 登記 抽選 邀請 過渡期 2027 新制",
+    "official-links.html": "官方網站 申訴 急難救助 Bond DASP VEVO",
     "visa.html": "417 首簽 一簽 二簽 三簽 集簽 88天 120天 179天 指定工作 郵遞區號",
     "prep.html": "出發 行李 TFN 銀行 開戶 手機 SIM 落地 清單",
     "simulator.html": "澳洲打工度假 模擬器 生存遊戲 抵澳30天 情境 租屋 找工作 payslip 緊急 預算",
@@ -367,7 +375,7 @@ def build_payload() -> dict[str, object]:
 
 
 def render_payload(payload: dict[str, object]) -> str:
-    """Deduplicate only page metadata; preserve entry order, all fields and input values."""
+    """Pack common fields and deduplicate page metadata; preserve entry order, all fields and input values."""
     if "pages" in payload:
         raise ValueError("pages is reserved for encoded page metadata")
     pages: list[list[str]] = []
@@ -383,6 +391,14 @@ def render_payload(payload: dict[str, object]) -> str:
         encoded = dict(entry)
         encoded["page"] = page_ids[pair]
         del encoded["pageTitle"]
+        fields = ("title", "href", "text", "keywords")
+        if "f" in encoded:
+            raise ValueError("f is reserved for packed search fields")
+        if all(isinstance(encoded.get(k), str) for k in fields) and not encoded["href"].startswith("#"):
+            title, href, text, keywords = (encoded.pop(k) for k in fields)
+            if href.startswith(pair[0] + "#"):
+                href = href[len(pair[0]):]
+            encoded["f"] = [title, href, text] + ([keywords] if keywords else [])
         entries.append(encoded)
     encoded_payload = {**payload, "pages": pages, "entries": entries}
     return INDEX_PREFIX + json.dumps(encoded_payload, ensure_ascii=False, separators=(",", ":")) + INDEX_SUFFIX
@@ -410,6 +426,14 @@ def parse_index(source: str) -> dict[str, object]:
             raise ValueError("invalid search page id")
         restored = dict(entry)
         restored["page"], restored["pageTitle"] = pages[page_id]
+        if "f" in restored:
+            values = restored.pop("f")
+            if not isinstance(values, list) or len(values) not in (3, 4) or not all(isinstance(v, str) for v in values):
+                raise ValueError("invalid packed search fields")
+            title, href, text = values[:3]
+            if href.startswith("#"):
+                href = restored["page"] + href
+            restored.update(title=title, href=href, text=text, keywords=values[3] if len(values) == 4 else "")
         entries.append(restored)
     return {key: entries if key == "entries" else value for key, value in encoded.items() if key != "pages"}
 

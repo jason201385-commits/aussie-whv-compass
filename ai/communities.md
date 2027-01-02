@@ -2,7 +2,7 @@
 
 - 原始網頁: https://www.aussiewhvcompass.com/communities.html
 - 語言: zh-Hant
-- 來源內容修改日期（不是本次事實查核）: 2026-10-11
+- 來源內容修改日期（不是本次事實查核）: 2027-01-02
 - 編輯狀態: human-edited-unreviewed-by-domain-professional
 - 證據卡範圍: no-evidence-card
 - 證據卡查核日期: 未記錄
@@ -36,11 +36,11 @@
 
 [Section permalink](https://www.aussiewhvcompass.com/communities.html#reddit-act-canberra)
 
-Reddit公開群組入口一般
+Reddit平台搜尋轉接一般
 
-[開啟公開入口](https://www.reddit.com/r/canberra/)
+[開啟平台搜尋](https://www.reddit.com/search/?q=canberra&type=communities)
 
-- 這是當地的一般公開討論區，不是打工度假專屬社群。
+- 本站只建立搜尋連結，搜尋結果不是本站挑選或背書的。
 
 - 本站不在群裡，也不代你聯繫或處理糾紛。
 
@@ -48,17 +48,17 @@ Reddit公開群組入口一般
 
 **不是本站客服・不是緊急支援・不是專業轉介**
 
-查核日 2026-09-04；此登錄於 2026-12-03 到期，逾期會改為平台搜尋轉接。
+2027-01-02 改用平台搜尋，2027-07-01 到期。
 
 ### r/sydney
 
 [Section permalink](https://www.aussiewhvcompass.com/communities.html#reddit-nsw-sydney)
 
-Reddit公開群組入口一般
+Reddit平台搜尋轉接一般
 
-[開啟公開入口](https://www.reddit.com/r/sydney/)
+[開啟平台搜尋](https://www.reddit.com/search/?q=sydney&type=communities)
 
-- 這是當地的一般公開討論區，不是打工度假專屬社群。
+- 本站只建立搜尋連結，搜尋結果不是本站挑選或背書的。
 
 - 本站不在群裡，也不代你聯繫或處理糾紛。
 
@@ -66,17 +66,17 @@ Reddit公開群組入口一般
 
 **不是本站客服・不是緊急支援・不是專業轉介**
 
-查核日 2026-09-04；此登錄於 2026-12-03 到期，逾期會改為平台搜尋轉接。
+2027-01-02 改用平台搜尋，2027-07-01 到期。
 
 ### r/darwin
 
 [Section permalink](https://www.aussiewhvcompass.com/communities.html#reddit-nt-darwin)
 
-Reddit公開群組入口一般
+Reddit平台搜尋轉接一般
 
-[開啟公開入口](https://www.reddit.com/r/darwin/)
+[開啟平台搜尋](https://www.reddit.com/search/?q=darwin&type=communities)
 
-- 這是當地的一般公開討論區，不是打工度假專屬社群。
+- 本站只建立搜尋連結，搜尋結果不是本站挑選或背書的。
 
 - 本站不在群裡，也不代你聯繫或處理糾紛。
 
@@ -84,17 +84,17 @@ Reddit公開群組入口一般
 
 **不是本站客服・不是緊急支援・不是專業轉介**
 
-查核日 2026-09-04；此登錄於 2026-12-03 到期，逾期會改為平台搜尋轉接。
+2027-01-02 改用平台搜尋，2027-07-01 到期。
 
 ### r/brisbane
 
 [Section permalink](https://www.aussiewhvcompass.com/communities.html#reddit-qld-brisbane)
 
-Reddit公開群組入口一般
+Reddit平台搜尋轉接一般
 
-[開啟公開入口](https://www.reddit.com/r/brisbane/)
+[開啟平台搜尋](https://www.reddit.com/search/?q=brisbane&type=communities)
 
-- 這是當地的一般公開討論區，不是打工度假專屬社群。
+- 本站只建立搜尋連結，搜尋結果不是本站挑選或背書的。
 
 - 本站不在群裡，也不代你聯繫或處理糾紛。
 
@@ -102,17 +102,17 @@ Reddit公開群組入口一般
 
 **不是本站客服・不是緊急支援・不是專業轉介**
 
-查核日 2026-09-04；此登錄於 2026-12-03 到期，逾期會改為平台搜尋轉接。
+2027-01-02 改用平台搜尋，2027-07-01 到期。
 
 ### r/Adelaide
 
 [Section permalink](https://www.aussiewhvcompass.com/communities.html#reddit-sa-adelaide)
 
-Reddit公開群組入口一般
+Reddit平台搜尋轉接一般
 
-[開啟公開入口](https://www.reddit.com/r/Adelaide/)
+[開啟平台搜尋](https://www.reddit.com/search/?q=Adelaide&type=communities)
 
-- 這是當地的一般公開討論區，不是打工度假專屬社群。
+- 本站只建立搜尋連結，搜尋結果不是本站挑選或背書的。
 
 - 本站不在群裡，也不代你聯繫或處理糾紛。
 
@@ -120,17 +120,17 @@ Reddit公開群組入口一般
 
 **不是本站客服・不是緊急支援・不是專業轉介**
 
-查核日 2026-09-04；此登錄於 2026-12-03 到期，逾期會改為平台搜尋轉接。
+2027-01-02 改用平台搜尋，2027-07-01 到期。
 
 ### r/tasmania
 
 [Section permalink](https://www.aussiewhvcompass.com/communities.html#reddit-tas-hobart)
 
-Reddit公開群組入口一般
+Reddit平台搜尋轉接一般
 
-[開啟公開入口](https://www.reddit.com/r/tasmania/)
+[開啟平台搜尋](https://www.reddit.com/search/?q=tasmania&type=communities)
 
-- 這是當地的一般公開討論區，不是打工度假專屬社群。
+- 本站只建立搜尋連結，搜尋結果不是本站挑選或背書的。
 
 - 本站不在群裡，也不代你聯繫或處理糾紛。
 
@@ -138,17 +138,17 @@ Reddit公開群組入口一般
 
 **不是本站客服・不是緊急支援・不是專業轉介**
 
-查核日 2026-09-04；此登錄於 2026-12-03 到期，逾期會改為平台搜尋轉接。
+2027-01-02 改用平台搜尋，2027-07-01 到期。
 
 ### r/melbourne
 
 [Section permalink](https://www.aussiewhvcompass.com/communities.html#reddit-vic-melbourne)
 
-Reddit公開群組入口一般
+Reddit平台搜尋轉接一般
 
-[開啟公開入口](https://www.reddit.com/r/melbourne/)
+[開啟平台搜尋](https://www.reddit.com/search/?q=melbourne&type=communities)
 
-- 這是當地的一般公開討論區，不是打工度假專屬社群。
+- 本站只建立搜尋連結，搜尋結果不是本站挑選或背書的。
 
 - 本站不在群裡，也不代你聯繫或處理糾紛。
 
@@ -156,17 +156,17 @@ Reddit公開群組入口一般
 
 **不是本站客服・不是緊急支援・不是專業轉介**
 
-查核日 2026-09-04；此登錄於 2026-12-03 到期，逾期會改為平台搜尋轉接。
+2027-01-02 改用平台搜尋，2027-07-01 到期。
 
 ### r/perth
 
 [Section permalink](https://www.aussiewhvcompass.com/communities.html#reddit-wa-perth)
 
-Reddit公開群組入口一般
+Reddit平台搜尋轉接一般
 
-[開啟公開入口](https://www.reddit.com/r/perth/)
+[開啟平台搜尋](https://www.reddit.com/search/?q=perth&type=communities)
 
-- 這是當地的一般公開討論區，不是打工度假專屬社群。
+- 本站只建立搜尋連結，搜尋結果不是本站挑選或背書的。
 
 - 本站不在群裡，也不代你聯繫或處理糾紛。
 
@@ -174,7 +174,7 @@ Reddit公開群組入口一般
 
 **不是本站客服・不是緊急支援・不是專業轉介**
 
-查核日 2026-09-04；此登錄於 2026-12-03 到期，逾期會改為平台搜尋轉接。
+2027-01-02 改用平台搜尋，2027-07-01 到期。
 
 ### 西澳 Perth 享受生活互相交流
 
@@ -356,6 +356,6 @@ Reddit平台搜尋轉接一般
 
 [回報或推薦公開入口（公開於 GitHub）](https://github.com/jason201385-commits/aussie-whv-compass/issues/new?template=community.yml)
 
-機器可讀版本：[community-directory.json](https://www.aussiewhvcompass.com/community-directory.json?v=20261011-01)。每筆都有查核日與到期日；直連入口 90 天、平台搜尋 180 天、說明 365 天到期，逾期會降級為搜尋轉接。
+機器可讀版本：[community-directory.json](https://www.aussiewhvcompass.com/community-directory.json?v=20270102-01)。每筆都有查核日與到期日；直連入口 90 天、平台搜尋 180 天、說明 365 天到期，逾期會降級為搜尋轉接。
 
 **不管在哪個群，這幾件事一樣成立。**沒有任何合法工作需要你先付錢才能上工；沒看過房、沒見過人之前不要付訂金；簽證與集簽規定以[官方頁](https://www.aussiewhvcompass.com/visa.html)為準，不看群裡轉述；被威脅、被扣證件或已經匯款，先走[中招救濟包](https://www.aussiewhvcompass.com/scam.html#help)。

@@ -78,7 +78,55 @@
       "evidenceCardCheckedAt": "2026-08-30",
       "evidenceStatus": "checked",
       "evidenceCheckedAt": "2026-08-30",
-      "lastModified": "2026-12-01"
+      "lastModified": "2027-01-02"
+    },
+    {
+      "url": "https://www.aussiewhvcompass.com/visa-days.html",
+      "language": "zh-Hant",
+      "title": "集簽天數計算器",
+      "riskLevel": "high",
+      "pageReviewStatus": "human-edited-unreviewed-by-domain-professional",
+      "editorialStatus": "human-edited-unreviewed-by-domain-professional",
+      "reviewedByDomainProfessional": false,
+      "officialVerificationRequired": true,
+      "evidenceCardStatus": "pending-rollout",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "evidenceStatus": "pending-rollout",
+      "evidenceCheckedAt": null,
+      "lastModified": "2027-01-02"
+    },
+    {
+      "url": "https://www.aussiewhvcompass.com/rules-2027.html",
+      "language": "zh-Hant",
+      "title": "2027 集簽新制時間軸",
+      "riskLevel": "high",
+      "pageReviewStatus": "human-edited-unreviewed-by-domain-professional",
+      "editorialStatus": "human-edited-unreviewed-by-domain-professional",
+      "reviewedByDomainProfessional": false,
+      "officialVerificationRequired": true,
+      "evidenceCardStatus": "pending-rollout",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "evidenceStatus": "pending-rollout",
+      "evidenceCheckedAt": null,
+      "lastModified": "2027-01-02"
+    },
+    {
+      "url": "https://www.aussiewhvcompass.com/official-links.html",
+      "language": "zh-Hant",
+      "title": "澳洲官方連結與急難求助",
+      "riskLevel": "high",
+      "pageReviewStatus": "human-edited-unreviewed-by-domain-professional",
+      "editorialStatus": "human-edited-unreviewed-by-domain-professional",
+      "reviewedByDomainProfessional": false,
+      "officialVerificationRequired": true,
+      "evidenceCardStatus": "pending-rollout",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "evidenceStatus": "pending-rollout",
+      "evidenceCheckedAt": null,
+      "lastModified": "2027-01-02"
     },
     {
       "url": "https://www.aussiewhvcompass.com/prep.html",
@@ -158,7 +206,7 @@
       "evidenceCardCheckedAt": "2026-09-01",
       "evidenceStatus": "checked",
       "evidenceCheckedAt": "2026-09-01",
-      "lastModified": "2026-10-11"
+      "lastModified": "2027-01-02"
     },
     {
       "url": "https://www.aussiewhvcompass.com/free.html",
@@ -318,7 +366,7 @@
       "evidenceCardCheckedAt": null,
       "evidenceStatus": "not-applicable",
       "evidenceCheckedAt": null,
-      "lastModified": "2026-10-11"
+      "lastModified": "2027-01-02"
     },
     {
       "url": "https://www.aussiewhvcompass.com/news.html",
@@ -350,7 +398,7 @@
       "evidenceCardCheckedAt": null,
       "evidenceStatus": "not-applicable",
       "evidenceCheckedAt": null,
-      "lastModified": "2026-10-11"
+      "lastModified": "2027-01-02"
     }
   ],
   "fullEnglishGuides": [
@@ -368,7 +416,7 @@
       "evidenceCardCheckedAt": null,
       "evidenceStatus": "pending-rollout",
       "evidenceCheckedAt": null,
-      "lastModified": "2026-12-01"
+      "lastModified": "2027-01-02"
     },
     {
       "url": "https://www.aussiewhvcompass.com/lang/en/prep/",

@@ -34,7 +34,7 @@
   var channelData = null;
   var hubLayer = null;
   var selectedHubId = null;
-  var CACHE_V = "20261011-01";
+  var CACHE_V = "20270102-01";
 
   var STATE_CODES = ["NSW", "VIC", "QLD", "WA", "SA", "TAS", "NT", "ACT", "NORFOLK"];
 
@@ -455,7 +455,7 @@
     html += "<p class=\"section-eyebrow\">目前圖層</p>";
     html += "<h3>" + escapeHtml(layer.label) + "</h3>";
     html += "<p>" + escapeHtml(layer.hint) + "</p>";
-    html += '<p class="note"><strong>417 清單初篩：</strong>目前僅比對本站收錄的 417 指定工作資料，不提供 462 資格判定。此圖為<strong>州別概覽，不是合資格邊界圖</strong>；部分區段列入不代表全州都符合。</p>';
+    html += '<p class="note"><strong>417 清單初篩：</strong>圖層只顯示 417，請用下方郵遞區號查詢比較 462。此圖為<strong>州別概覽，不是合資格邊界圖</strong>；部分區段列入不代表全州都符合。</p>';
     html += '<p class="fact-meta">郵遞區號資料抓取：' + escapeHtml(D.retrieved || "") +
       ' ・ <a href="' + escapeHtml(D.source || "#") + '" rel="noopener">內政部 specified-work 官方頁</a></p>';
     html += '<p class="fact-meta">地圖底圖：OpenStreetMap ・ 州界 GeoJSON 開源資料（見 assets 說明）</p>';
@@ -495,6 +495,7 @@
 
   // Approximate display / ALL fallback only; not an address validator.
   function stateFromPostcode(pc) {
+    if (pc === 2899) return "NORFOLK";
     if (pc >= 1000 && pc <= 1999) return "NSW";
     if (pc >= 2000 && pc <= 2599) return "NSW";
     if (pc >= 2619 && pc <= 2899) return "NSW";
@@ -527,21 +528,22 @@
     // Keep the displayed layer and lookup category aligned. Multiple table
     // matches stay in the overview instead of claiming a unique state.
     if (layerSelect) layerSelect.value = cat;
-    setActiveState(matches.length === 1 ? matches[0] : "ALL");
+    setActiveState(matches.length === 1 && matches[0] !== "NORFOLK" ? matches[0] : "ALL");
     var label = escapeHtml(layer.label);
     if (matches.length) {
-      pcOut.innerHTML = '<p class="result-verdict result-ok">郵遞區號 <strong>' + raw +
+      pcOut.innerHTML = '<p class="result-verdict result-ok">417 郵遞區號 <strong>' + raw +
         '</strong> 在「' + label + '」清單中<strong>有對應</strong>（對應清單：' +
         escapeHtml(matches.join("、")) + '）。</p>';
       if (matches.length > 1) {
         pcOut.innerHTML += '<p class="fact-meta">此郵遞區號對應多個州／領地清單，請核對實際工作地址，不要只依郵遞區號推定州別。</p>';
       }
     } else {
-      pcOut.innerHTML = '<p class="result-verdict result-no">郵遞區號 <strong>' + raw +
+      pcOut.innerHTML = '<p class="result-verdict result-no">417 郵遞區號 <strong>' + raw +
         '</strong> 在「' + label + '」本站收錄清單中<strong>未找到對應</strong>。</p>';
     }
-    pcOut.innerHTML += '<p class="fact-meta">這只是本站 417 資料的地區初篩，不驗證地址是否存在，也不是 462 或簽證資格判定。請核對實際工作地址、職務、日期、支薪與出勤證據，並以 <a href="' +
+    pcOut.innerHTML += '<p class="fact-meta">上方是所選 417 圖層的初篩，不驗證地址是否存在。請核對實際工作地址、職務、日期、支薪與出勤證據，並以 <a href="' +
       escapeHtml(D.source || "#") + '" rel="noopener">內政部官方清單</a>為準。</p>';
+    if (window.compareWorkAreas) pcOut.innerHTML += window.compareWorkAreas(raw, D);
   }
 
   function clearPostcodeResult() {

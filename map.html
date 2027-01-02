@@ -26,7 +26,7 @@
 <meta name="twitter:image:alt" content="澳打指南針：澳洲打工度假開源攻略">
 <link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hant">
 <link rel="alternate" type="text/markdown" href="https://www.aussiewhvcompass.com/llms.txt" title="澳打指南針 AI 導覽">
-<link rel="alternate" type="application/json" href="https://www.aussiewhvcompass.com/content-status.json?v=20261011-01" title="澳打指南針內容狀態">
+<link rel="alternate" type="application/json" href="https://www.aussiewhvcompass.com/content-status.json?v=20270102-01" title="澳打指南針內容狀態">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -86,7 +86,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&display=optional">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
-<link rel="stylesheet" href="assets/style.css?v=20261011-01">
+<link rel="stylesheet" href="assets/style.css?v=20270102-01">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23c05621' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='12' r='10'/><polygon points='16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76'/></svg>">
 <!-- AI_READING_BEGIN -->
 <link rel="alternate" type="text/markdown" href="https://www.aussiewhvcompass.com/ai/map.md" title="本頁純文字（Markdown）">
@@ -120,6 +120,7 @@
 <main id="main-content" tabindex="-1">
   <h1 class="page-title">集簽透明地圖</h1>
   <p class="page-sub">把內政部公開的指定工作郵遞區號，畫在可縮放的澳洲地圖上；點州／領地或橘色樞紐，會列出該地<strong>公開求職管道</strong>（政府職缺板、州官方說明、Seek／Indeed／Jora 搜尋深連結），再疊上採收月份。永久免費、不上傳你的查詢、不爬雇主名單。<span class="updated-tag">2026-09-05 上線</span></p>
+  <p class="note">集簽工具箱　<a href="visa-days.html">集簽天數計算器</a> · <a href="rules-2027.html">2027 集簽新制時間軸</a> · <a href="official-links.html">澳洲官方連結與急難求助</a></p>
 
   <div class="note">本頁<strong>不提供雇主名單、職缺配對或付費點數</strong>。地區符合 ≠ 工作符合 ≠ 簽證核准。申請前請打開<a href="https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/specified-work" rel="noopener">內政部 specified-work 官方頁</a>核對現行清單。</div>
 
@@ -177,11 +178,11 @@
 
   <section id="tm-postcode-panel" aria-labelledby="tm-pc-heading">
     <h2 id="tm-pc-heading">郵遞區號初篩</h2>
-    <p>與簽證頁同一套官方郵遞區號資料；結果只留在這個分頁。</p>
+    <p>先看所選 417 圖層，再比較 417 與 462 六張表對應的產業。查詢只在瀏覽器內進行。<a href="https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417">417 表 1–6</a>、<a href="https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462">462 表 1–6</a> · 2027-01-02 核對。</p>
     <div class="tm-pc-form">
       <label for="tm-postcode">郵遞區號</label>
       <input id="tm-postcode" name="postcode" inputmode="numeric" maxlength="4" placeholder="例：4870" autocomplete="off">
-      <label for="tm-category">要比對的類別</label>
+      <label for="tm-category">417 地圖類別</label>
       <select id="tm-category">
         <option value="regional">區域澳洲指定工作</option>
         <option value="tourism">觀光旅宿餐飲（偏遠／北澳）</option>
@@ -268,15 +269,16 @@
 <!-- AI_READING_FOOTER_END -->
 </footer>
 
-<script src="assets/analytics-config.js?v=20261011-01" defer></script>
-<script src="assets/analytics.js?v=20261011-01" defer></script>
-<script src="assets/i18n.js?v=20261011-01" defer></script>
-<script src="assets/api-config.js?v=20261011-01" defer></script>
+<script src="assets/analytics-config.js?v=20270102-01" defer></script>
+<script src="assets/analytics.js?v=20270102-01" defer></script>
+<script src="assets/i18n.js?v=20270102-01" defer></script>
+<script src="assets/api-config.js?v=20270102-01" defer></script>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
-<script src="assets/main.js?v=20261011-01" defer></script>
-<script src="assets/postcodes.js?v=20261011-01" defer></script>
-<script src="assets/seasons.js?v=20261011-01" defer></script>
-<script src="assets/map-transparency.js?v=20261011-01" defer></script>
-<script src="assets/job-router.js?v=20261011-01" defer></script>
+<script src="assets/main.js?v=20270102-01" defer></script>
+<script src="assets/postcodes.js?v=20270102-01" defer></script>
+<script src="assets/postcode-comparison.js?v=20270102-01" defer></script>
+<script src="assets/seasons.js?v=20270102-01" defer></script>
+<script src="assets/map-transparency.js?v=20270102-01" defer></script>
+<script src="assets/job-router.js?v=20270102-01" defer></script>
 </body>
 </html>

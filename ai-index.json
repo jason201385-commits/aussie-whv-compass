@@ -15,7 +15,7 @@
       "riskLevel": "general",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "c8c18031104f64a869f48546577cc1f81ae0ac8421e371734fcabe988800d0b6",
+      "markdownSha256": "088530b901f29430b106d2301da81592ea2a5e193cc7c52fd65eb1cbadab2c68",
       "sections": [
         {
           "title": "澳洲打工度假，你現在在哪一步？",
@@ -252,6 +252,7 @@
         "https://www.aussiewhvcompass.com/map.html",
         "https://www.aussiewhvcompass.com/market.html#market-tool",
         "https://www.aussiewhvcompass.com/market.html#platforms",
+        "https://www.aussiewhvcompass.com/official-links.html",
         "https://www.aussiewhvcompass.com/pr.html",
         "https://www.aussiewhvcompass.com/pr.html#overview",
         "https://www.aussiewhvcompass.com/prep.html",
@@ -262,12 +263,14 @@
         "https://www.aussiewhvcompass.com/prep.html#prep-poster",
         "https://www.aussiewhvcompass.com/prep.html#timeline",
         "https://www.aussiewhvcompass.com/prep.html#transport-planners",
+        "https://www.aussiewhvcompass.com/rules-2027.html",
         "https://www.aussiewhvcompass.com/scam.html",
         "https://www.aussiewhvcompass.com/scam.html#defense",
         "https://www.aussiewhvcompass.com/scam.html#help",
         "https://www.aussiewhvcompass.com/scam.html#quiz",
         "https://www.aussiewhvcompass.com/simulator.html",
-        "https://www.aussiewhvcompass.com/third-party-register.json?v=20261011-01",
+        "https://www.aussiewhvcompass.com/third-party-register.json?v=20270102-01",
+        "https://www.aussiewhvcompass.com/visa-days.html",
         "https://www.aussiewhvcompass.com/visa.html",
         "https://www.aussiewhvcompass.com/visa.html#apply",
         "https://www.aussiewhvcompass.com/visa.html#counting",
@@ -373,12 +376,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/visa.md",
       "title": "簽證與集簽：417 一簽、二簽、三簽官方查核入口",
       "language": "zh-Hant",
-      "sourceContentLastModified": "2026-12-01",
+      "sourceContentLastModified": "2027-01-02",
       "reviewedByDomainProfessional": false,
       "riskLevel": "high",
       "evidenceCardScope": "first-action-only",
       "evidenceCardCheckedAt": "2026-08-30",
-      "markdownSha256": "d19fcde4213429c41ada173eba487c3e6afecd800f3fcbf437a2a8dced72d2c3",
+      "markdownSha256": "0ae5ab790fa50ed59eeb3298406473c769e86485aa1d4390c12537807a308747",
       "sections": [
         {
           "title": "簽證與集簽",
@@ -433,6 +436,10 @@
           "url": "https://www.aussiewhvcompass.com/visa.html#postcode-tool"
         },
         {
+          "title": "417 指定工作產業對照",
+          "url": "https://www.aussiewhvcompass.com/visa.html#main-content"
+        },
+        {
           "title": "集簽證據：從第一天就開始存",
           "url": "https://www.aussiewhvcompass.com/visa.html#evidence"
         },
@@ -451,6 +458,7 @@
       ],
       "sourceLinks": [
         "https://github.com/jason201385-commits/aussie-whv-compass/issues/new?template=report.yml&page=visa.html%23where&title=%5B%E7%AD%94%E6%A1%88%E5%8D%A1%5D+%E9%80%99%E4%BB%BD%E5%B7%A5%E4%BD%9C%E8%83%BD%E9%9B%86%E7%B0%BD%E5%97%8E%EF%BC%9F",
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462",
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-activity-408/australian-government-endorsed-events-workplace-justice-pilot",
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417",
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/first-working-holiday-417",
@@ -466,7 +474,10 @@
         "https://www.abc.net.au/news/2026-08-18/australia-working-holiday-maker-visa-program-pause/107046986",
         "https://www.aussiewhvcompass.com/english.html",
         "https://www.aussiewhvcompass.com/map.html",
+        "https://www.aussiewhvcompass.com/official-links.html",
+        "https://www.aussiewhvcompass.com/rules-2027.html",
         "https://www.aussiewhvcompass.com/scam.html",
+        "https://www.aussiewhvcompass.com/visa-days.html",
         "https://www.aussiewhvcompass.com/visa.html#apply",
         "https://www.aussiewhvcompass.com/visa.html#changes",
         "https://www.aussiewhvcompass.com/visa.html#counting",
@@ -484,6 +495,183 @@
         "https://www.aussiewhvcompass.com/visa.html#whm-transition",
         "https://www.fairwork.gov.au/find-help-for/visa-holders-migrants",
         "https://www.mara.gov.au/"
+      ]
+    },
+    {
+      "canonicalUrl": "https://www.aussiewhvcompass.com/visa-days.html",
+      "markdownUrl": "https://www.aussiewhvcompass.com/ai/visa-days.md",
+      "title": "集簽天數計算器",
+      "language": "zh-Hant",
+      "sourceContentLastModified": "2027-01-02",
+      "reviewedByDomainProfessional": false,
+      "riskLevel": "high",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "markdownSha256": "689abea2deece9cae470ccb7ceb3f12f7e24544c6fe3ee9430390599a12741fe",
+      "sections": [
+        {
+          "title": "集簽天數計算器",
+          "url": "https://www.aussiewhvcompass.com/visa-days.html#main-content"
+        },
+        {
+          "title": "我的集簽進度",
+          "url": "https://www.aussiewhvcompass.com/visa-days.html#goal"
+        },
+        {
+          "title": "天數怎麼算？",
+          "url": "https://www.aussiewhvcompass.com/visa-days.html#method"
+        },
+        {
+          "title": "薪資與證據清單",
+          "url": "https://www.aussiewhvcompass.com/visa-days.html#records"
+        }
+      ],
+      "sourceLinks": [
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462",
+        "https://www.aussiewhvcompass.com/map.html#tm-postcode-panel",
+        "https://www.aussiewhvcompass.com/official-links.html",
+        "https://www.aussiewhvcompass.com/rules-2027.html",
+        "https://www.aussiewhvcompass.com/visa.html#evidence"
+      ]
+    },
+    {
+      "canonicalUrl": "https://www.aussiewhvcompass.com/rules-2027.html",
+      "markdownUrl": "https://www.aussiewhvcompass.com/ai/rules-2027.md",
+      "title": "2027 集簽新制時間軸",
+      "language": "zh-Hant",
+      "sourceContentLastModified": "2027-01-02",
+      "reviewedByDomainProfessional": false,
+      "riskLevel": "high",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "markdownSha256": "f3b449557bb96bf3c679ff486fb7cb2ebdb8d80e70a91060e720e3c82f6e78f2",
+      "sections": [
+        {
+          "title": "2027 集簽新制時間軸",
+          "url": "https://www.aussiewhvcompass.com/rules-2027.html#main-content"
+        },
+        {
+          "title": "2026-11-28 ｜二簽、三簽修法生效",
+          "url": "https://www.aussiewhvcompass.com/rules-2027.html#date-2026-11-28"
+        },
+        {
+          "title": "2026-12-01 ｜四類登記開放",
+          "url": "https://www.aussiewhvcompass.com/rules-2027.html#date-2026-12-01"
+        },
+        {
+          "title": "2027-01-18、02-15 ｜預定首兩輪抽選",
+          "url": "https://www.aussiewhvcompass.com/rules-2027.html#date-2027-01-18"
+        },
+        {
+          "title": "2027-02-28 ｜直接申請的最後一天",
+          "url": "https://www.aussiewhvcompass.com/rules-2027.html#date-2027-02-28"
+        },
+        {
+          "title": "2027-03-01 ｜二簽改為 120 天",
+          "url": "https://www.aussiewhvcompass.com/rules-2027.html#date-2027-03-01"
+        },
+        {
+          "title": "2027-06-14 ｜本年度登記截止",
+          "url": "https://www.aussiewhvcompass.com/rules-2027.html#date-2027-06-14"
+        },
+        {
+          "title": "2027-06-30 ｜本輪登記失效",
+          "url": "https://www.aussiewhvcompass.com/rules-2027.html#date-2027-06-30"
+        },
+        {
+          "title": "你現在該做什麼",
+          "url": "https://www.aussiewhvcompass.com/rules-2027.html#next"
+        }
+      ],
+      "sourceLinks": [
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462",
+        "https://online.immi.gov.au/lusc/login",
+        "https://www.aussiewhvcompass.com/map.html#tm-postcode-panel",
+        "https://www.aussiewhvcompass.com/official-links.html",
+        "https://www.aussiewhvcompass.com/visa-days.html"
+      ]
+    },
+    {
+      "canonicalUrl": "https://www.aussiewhvcompass.com/official-links.html",
+      "markdownUrl": "https://www.aussiewhvcompass.com/ai/official-links.md",
+      "title": "澳洲官方連結與急難求助",
+      "language": "zh-Hant",
+      "sourceContentLastModified": "2027-01-02",
+      "reviewedByDomainProfessional": false,
+      "riskLevel": "high",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "markdownSha256": "67ece5bfeefe9195509b4165f5e05281291d5dec451de1691a0e207abdd9a4dd",
+      "sections": [
+        {
+          "title": "澳洲官方連結與急難求助",
+          "url": "https://www.aussiewhvcompass.com/official-links.html#main-content"
+        },
+        {
+          "title": "簽證與移民",
+          "url": "https://www.aussiewhvcompass.com/official-links.html#group-1"
+        },
+        {
+          "title": "薪資與勞權",
+          "url": "https://www.aussiewhvcompass.com/official-links.html#group-2"
+        },
+        {
+          "title": "報稅與退休金",
+          "url": "https://www.aussiewhvcompass.com/official-links.html#group-3"
+        },
+        {
+          "title": "租屋與消費權益",
+          "url": "https://www.aussiewhvcompass.com/official-links.html#group-4"
+        },
+        {
+          "title": "健康、駕照與緊急求助",
+          "url": "https://www.aussiewhvcompass.com/official-links.html#group-5"
+        }
+      ],
+      "sourceLinks": [
+        "https://calculate.fairwork.gov.au",
+        "https://cbos.tas.gov.au/topics/housing/renting",
+        "https://consumeraffairs.nt.gov.au/for-consumers/residential-tenancies",
+        "https://immi.homeaffairs.gov.au",
+        "https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/check-conditions-online",
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462",
+        "https://my.gov.au",
+        "https://my.gov.au/en/services/work/currently-employed/tax-when-you-work/getting-a-tax-file-number",
+        "https://nt.gov.au/driving",
+        "https://online.immi.gov.au/lusc/login",
+        "https://www.accc.gov.au/consumers",
+        "https://www.accesscanberra.act.gov.au/driving-transport-and-parking",
+        "https://www.act.gov.au/housing-planning-and-property/renting",
+        "https://www.ato.gov.au",
+        "https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/temporary-residents-and-superannuation/departing-australia-superannuation-payment-dasp",
+        "https://www.aussiewhvcompass.com/official-links.html#group-5",
+        "https://www.aussiewhvcompass.com/rules-2027.html",
+        "https://www.aussiewhvcompass.com/visa-days.html",
+        "https://www.boca.gov.tw/sp-foof-countrycp-03-17-c471c-03-1.html",
+        "https://www.consumer.vic.gov.au/housing/renting",
+        "https://www.consumerprotection.wa.gov.au/rental-bonds",
+        "https://www.fairwork.gov.au",
+        "https://www.fairwork.gov.au/workplace-problems/fixing-a-workplace-problem",
+        "https://www.healthdirect.gov.au",
+        "https://www.healthdirect.gov.au/healthcare-and-services/emergency-and-urgent-care/calling-triple-zero",
+        "https://www.nsw.gov.au/driving-boating-and-transport/driver-and-rider-licences",
+        "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live",
+        "https://www.qld.gov.au/transport/licensing",
+        "https://www.rta.qld.gov.au",
+        "https://www.sa.gov.au/topics/driving-and-transport",
+        "https://www.sa.gov.au/topics/housing/renting-and-letting/renting-privately",
+        "https://www.scamwatch.gov.au",
+        "https://www.transport.tas.gov.au",
+        "https://www.transport.wa.gov.au",
+        "https://www.vicroads.vic.gov.au/licences"
       ]
     },
     {
@@ -984,12 +1172,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/market.md",
       "title": "離澳出清 × 初登澳補給站",
       "language": "zh-Hant",
-      "sourceContentLastModified": "2026-10-11",
+      "sourceContentLastModified": "2027-01-02",
       "reviewedByDomainProfessional": false,
       "riskLevel": "high",
       "evidenceCardScope": "first-action-only",
       "evidenceCardCheckedAt": "2026-09-01",
-      "markdownSha256": "2ababeb127bf453973f0552fba46a6aefe8308d90963dd51ae2f7fb8bb7ee633",
+      "markdownSha256": "64df60f8f08eae6d7e4c485b07aab75405e45d629018ac7c58a56b2486b18561",
       "sections": [
         {
           "title": "離澳出清 × 初登澳補給站",
@@ -1059,7 +1247,7 @@
         "https://www.aussiewhvcompass.com/market.html#rights",
         "https://www.aussiewhvcompass.com/market.html#safety",
         "https://www.aussiewhvcompass.com/scam.html#help",
-        "https://www.aussiewhvcompass.com/third-party-register.json?v=20261011-01",
+        "https://www.aussiewhvcompass.com/third-party-register.json?v=20270102-01",
         "https://www.ebay.com.au/sch/i.html?_nkw=working+holiday",
         "https://www.facebook.com/help/123884166448529/",
         "https://www.facebook.com/marketplace/search/?query=working%20holiday",
@@ -1125,7 +1313,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "first-action-only",
       "evidenceCardCheckedAt": "2026-08-30",
-      "markdownSha256": "5ed02fb04cc2f6fa5ef6a80462acee68aceda014a87630268fd7b0f2241352e5",
+      "markdownSha256": "941481d5f12185ea175bf14c1e8c7a0dab7ce8d44289c28678fe282572808658",
       "sections": [
         {
           "title": "工作機會在哪裡？",
@@ -1241,9 +1429,12 @@
         "https://www.aussiewhvcompass.com/jobs.html",
         "https://www.aussiewhvcompass.com/map.html",
         "https://www.aussiewhvcompass.com/map.html#open-job-portals",
+        "https://www.aussiewhvcompass.com/official-links.html",
+        "https://www.aussiewhvcompass.com/rules-2027.html",
         "https://www.aussiewhvcompass.com/scam.html",
         "https://www.aussiewhvcompass.com/scam.html#chinese",
         "https://www.aussiewhvcompass.com/scam.html#job",
+        "https://www.aussiewhvcompass.com/visa-days.html",
         "https://www.aussiewhvcompass.com/visa.html#evidence",
         "https://www.aussiewhvcompass.com/visa.html#sixmonth",
         "https://www.aussiewhvcompass.com/work.html#certs",
@@ -1293,7 +1484,7 @@
       "riskLevel": "general",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "6ccd9766a70043cbbad845e09e36f4b45f00146f450dadff6332d78dfb04e1c8",
+      "markdownSha256": "da966d77059161cd4e8ce492958aedf135edc07ab11063c22c6950163ea2c08a",
       "sections": [
         {
           "title": "集簽透明地圖",
@@ -1336,13 +1527,18 @@
         "https://github.com/rowanhogan/australian-states",
         "https://horticulture.fairwork.gov.au/working-the-harvest-trail",
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/specified-work",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462",
         "https://www.aussiewhvcompass.com/assets/GEOJSON_SOURCE.txt",
         "https://www.aussiewhvcompass.com/cost.html",
         "https://www.aussiewhvcompass.com/map.html#open-job-portals",
         "https://www.aussiewhvcompass.com/map.html#tm-postcode-panel",
         "https://www.aussiewhvcompass.com/map.html#transparency-map",
+        "https://www.aussiewhvcompass.com/official-links.html",
+        "https://www.aussiewhvcompass.com/rules-2027.html",
         "https://www.aussiewhvcompass.com/scam.html",
         "https://www.aussiewhvcompass.com/simulator.html",
+        "https://www.aussiewhvcompass.com/visa-days.html",
         "https://www.aussiewhvcompass.com/visa.html#evidence",
         "https://www.aussiewhvcompass.com/visa.html#postcode-tool",
         "https://www.aussiewhvcompass.com/work.html",
@@ -1851,12 +2047,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/communities.md",
       "title": "各地社團目錄：依地區與需求找公開入口",
       "language": "zh-Hant",
-      "sourceContentLastModified": "2026-10-11",
+      "sourceContentLastModified": "2027-01-02",
       "reviewedByDomainProfessional": false,
       "riskLevel": "general",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "cceed9d7e362ba6860f7c447702882d4c3f09862af43019e202f8f2745a9aa2e",
+      "markdownSha256": "9cb2ca4fd23b127d182cdf95409fb4666a3832c2a54bc9364c77c01747f4949d",
       "sections": [
         {
           "title": "各地社團目錄",
@@ -1941,7 +2137,7 @@
       ],
       "sourceLinks": [
         "https://github.com/jason201385-commits/aussie-whv-compass/issues/new?template=community.yml",
-        "https://www.aussiewhvcompass.com/community-directory.json?v=20261011-01",
+        "https://www.aussiewhvcompass.com/community-directory.json?v=20270102-01",
         "https://www.aussiewhvcompass.com/index.html#perth-community",
         "https://www.aussiewhvcompass.com/index.html#support-hub",
         "https://www.aussiewhvcompass.com/scam.html#help",
@@ -1950,14 +2146,14 @@
         "https://www.facebook.com/search/groups/?q=Australia%20backpacker%20jobs",
         "https://www.facebook.com/search/groups/?q=Australia%20share%20house",
         "https://www.facebook.com/search/groups/?q=Australia%20working%20holiday",
-        "https://www.reddit.com/r/Adelaide/",
-        "https://www.reddit.com/r/brisbane/",
-        "https://www.reddit.com/r/canberra/",
-        "https://www.reddit.com/r/darwin/",
-        "https://www.reddit.com/r/melbourne/",
-        "https://www.reddit.com/r/perth/",
-        "https://www.reddit.com/r/sydney/",
-        "https://www.reddit.com/r/tasmania/",
+        "https://www.reddit.com/search/?q=Adelaide&type=communities",
+        "https://www.reddit.com/search/?q=brisbane&type=communities",
+        "https://www.reddit.com/search/?q=canberra&type=communities",
+        "https://www.reddit.com/search/?q=darwin&type=communities",
+        "https://www.reddit.com/search/?q=melbourne&type=communities",
+        "https://www.reddit.com/search/?q=perth&type=communities",
+        "https://www.reddit.com/search/?q=sydney&type=communities",
+        "https://www.reddit.com/search/?q=tasmania&type=communities",
         "https://www.reddit.com/search/?q=working%20holiday&type=communities"
       ]
     },
@@ -2052,12 +2248,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/about.md",
       "title": "關於本站・資料來源・聯絡",
       "language": "zh-Hant",
-      "sourceContentLastModified": "2026-10-11",
+      "sourceContentLastModified": "2027-01-02",
       "reviewedByDomainProfessional": false,
       "riskLevel": "general",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "112fa58a92db684fa9096bd7b897886249380a5f7d562839b0d105668dc46c2a",
+      "markdownSha256": "c2cb52f22312a81f52412ea0930dd9e0a41411b5aff87f6d514e449fe6113b0d",
       "sections": [
         {
           "title": "關於本站",
@@ -2183,7 +2379,7 @@
         "https://www.aussiewhvcompass.com/about.html#private-contact",
         "https://www.aussiewhvcompass.com/free.html",
         "https://www.aussiewhvcompass.com/free.html#rules",
-        "https://www.aussiewhvcompass.com/third-party-register.json?v=20261011-01",
+        "https://www.aussiewhvcompass.com/third-party-register.json?v=20270102-01",
         "https://www.fairwork.gov.au/",
         "https://www.mara.gov.au/"
       ]
@@ -2193,12 +2389,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/en/visa.md",
       "title": "Australian Working Holiday visas: 417, 462 and specified work | Aussie WHV Compass",
       "language": "en",
-      "sourceContentLastModified": "2026-12-01",
+      "sourceContentLastModified": "2027-01-02",
       "reviewedByDomainProfessional": false,
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "6ee52ffed430bccb33d2f1e82e3257afad79728bac235cf1deb024cb36d0f2bf",
+      "markdownSha256": "287e49a4d4c2271ec47c0b386044efe3f469c7124bea207449b3718e294d67c9",
       "sections": [
         {
           "title": "Working Holiday visas and specified work",
@@ -2277,6 +2473,7 @@
         "https://github.com/jason201385-commits/aussie-whv-compass/issues/new?template=report.yml&title=%5Bi18n%20en%5D%20Visa%20guide",
         "https://immi.homeaffairs.gov.au/help-support/who-can-help-with-your-application",
         "https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/check-conditions-online",
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462",
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/first-working-holiday-417",
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/second-working-holiday-417",
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/specified-work",

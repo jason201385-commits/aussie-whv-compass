@@ -304,7 +304,7 @@
       "question": "這份工作能集簽嗎？",
       "summary": "先分清 417／462，再核對工作內容、地區、日期與證據；只看郵遞區號不足以判定。",
       "scope": "需要核對二簽／三簽指定工作者；部分護照另有例外。",
-      "conditions": "需確認自己的適用規則。本站郵遞區號工具只使用留存的 417 資料，不做 462 資格判定。",
+      "conditions": "需確認自己的適用規則。本站郵遞區號工具分列 417 與 462 清單，只供地區初篩。",
       "action": {
         "label": "先選 417／462 官方工作規則",
         "href": "visa.html#specified-work-options"
@@ -321,8 +321,8 @@
       ],
       "kind": "editorial",
       "status": "source-checked",
-      "sourceCheckedAt": "2026-09-17",
-      "reviewDue": "2026-10-17",
+      "sourceCheckedAt": "2027-01-02",
+      "reviewDue": "2027-02-01",
       "reviewedByDomainProfessional": false
     },
     {

@@ -16,6 +16,8 @@
 
 把內政部公開的指定工作郵遞區號，畫在可縮放的澳洲地圖上；點州／領地或橘色樞紐，會列出該地**公開求職管道**（政府職缺板、州官方說明、Seek／Indeed／Jora 搜尋深連結），再疊上採收月份。永久免費、不上傳你的查詢、不爬雇主名單。2026-09-05 上線
 
+集簽工具箱 [集簽天數計算器](https://www.aussiewhvcompass.com/visa-days.html) · [2027 集簽新制時間軸](https://www.aussiewhvcompass.com/rules-2027.html) · [澳洲官方連結與急難求助](https://www.aussiewhvcompass.com/official-links.html)
+
 本頁**不提供雇主名單、職缺配對或付費點數**。地區符合 ≠ 工作符合 ≠ 簽證核准。申請前請打開[內政部 specified-work 官方頁](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/specified-work)核對現行清單。
 
 集簽透明官方郵遞區號2026-08 抓取
@@ -54,9 +56,9 @@
 
 [Section permalink](https://www.aussiewhvcompass.com/map.html#tm-pc-heading)
 
-與簽證頁同一套官方郵遞區號資料；結果只留在這個分頁。
+先看所選 417 圖層，再比較 417 與 462 六張表對應的產業。查詢只在瀏覽器內進行。[417 表 1–6](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417)、[462 表 1–6](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462) · 2027-01-02 核對。
 
-郵遞區號  要比對的類別
+郵遞區號  417 地圖類別
 
 ## 公開求職篩選導流
 

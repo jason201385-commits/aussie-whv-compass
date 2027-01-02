@@ -58,7 +58,7 @@ function boot(data = fixture(), options = {}) {
   if (options.noRoot) delete ids['transparency-map'];
   let fetchCount = 0;
   const context = vm.createContext({
-    window: { WHV_POSTCODES: data },
+    window: { WHV_POSTCODES: data, compareWorkAreas: options.compareWorkAreas },
     document: { getElementById(id) { return ids[id] || null; } },
     // Leaflet is intentionally absent: postcode lookup must still work.
     fetch() {
@@ -213,4 +213,68 @@ test('malformed range tokens and metadata cannot accidentally match', () => {
   const data = fixture();
   data.regional = { NSW: ['2618oops', '2739-2618'], _source_table: ['2618'] };
   assertNoMatch(boot(data).check('2618'));
+});
+
+function liveTables() {
+  const context = vm.createContext({ window: {} });
+  for (const file of ['postcodes.js', 'postcode-comparison.js']) {
+    vm.runInContext(fs.readFileSync(path.join(__dirname, '../assets', file), 'utf8'), context);
+  }
+  return context.window;
+}
+
+test('462 source, six official tables and explicit token counts', () => {
+  const data = liveTables().WHV_POSTCODES.subclass462;
+  assert.equal(data.retrieved, '2027-01-02');
+  assert.match(data.source, /immi\.homeaffairs\.gov\.au\/.*specified-work-462$/);
+  assert.deepEqual(Array.from(data.tables, t =>
+    Object.values(t.postcodes).filter(Array.isArray).flat().length), [153, 4, 56, 47, 492, 561]);
+});
+
+test('dual map lookup separates 462 northern industries and 417 regional mining', () => {
+  const { WHV_POSTCODES, compareWorkAreas } = liveTables();
+  const app = boot(WHV_POSTCODES, { compareWorkAreas });
+  const initialRequests = app.fetchCount;
+  const out = app.check('4870');
+  assert.match(out, /417 表 1–6/);
+  assert.match(out, /462 表 1–6/);
+  assert.match(out, /2027-01-02/);
+  const regional = app.check('2311').split('462 ｜')[1];
+  assert.match(regional, /動植物栽培、營建.*Table 4/);
+  assert.doesNotMatch(regional, /Table 3/);
+  assert.match(app.check('0872'), /Table 3: Northern Australia/);
+  assert.match(app.check('2618'), /NSW.*Table 4/);
+  assert.match(app.check('2000'), /462 ｜六表均未命中/);
+  assert.equal(app.fetchCount, initialRequests);
+});
+
+test('462 extra tourism, remote, ALL and disaster tables', () => {
+  const { WHV_POSTCODES, compareWorkAreas } = liveTables();
+  const lookup = raw => compareWorkAreas(raw, WHV_POSTCODES).split('462 ｜')[1];
+  for (const raw of ['4406', '4416', '4498', '7215']) assert.match(lookup(raw), /Table 2:/);
+  assert.doesNotMatch(lookup('4405'), /Table 2:/);
+  assert.match(lookup('4417'), /Table 1:/);
+  assert.match(lookup('2899'), /NORFOLK.*Table 4/);
+  assert.match(lookup('2600'), /ACT.*Table 5/);
+  assert.match(lookup('7000'), /TAS.*Table 6/);
+  assert.equal(compareWorkAreas('000x', WHV_POSTCODES), '');
+});
+
+test('417 table labels are independent of the 462 tables', () => {
+  const { compareWorkAreas, WHV_POSTCODES } = liveTables();
+  WHV_POSTCODES.subclass462.tables = [];
+  assert.match(compareWorkAreas('2311', WHV_POSTCODES), /採礦、營建.*Table 4: Regional Australia/);
+});
+
+test('comparison escapes dataset values and keeps official link targets', () => {
+  const { compareWorkAreas, WHV_POSTCODES: data } = liveTables();
+  data.retrieved = '<img>';
+  data.subclass462.source = 'javascript:alert(1)';
+  data.subclass462.retrieved = '<script>';
+  data.subclass462.tables = [{
+    name: '<table>', industries: '"A&B"', postcodes: { '<state>': ['2311'] }
+  }];
+  const html = compareWorkAreas('2311', data);
+  assert.doesNotMatch(html, /javascript:|<img>|<script>|<state>|<table>/);
+  assert.match(html, /&lt;img&gt;.*&quot;A&amp;B&quot;（&lt;state&gt;） · &lt;table&gt;.*specified-work-462".*&lt;script&gt;/);
 });

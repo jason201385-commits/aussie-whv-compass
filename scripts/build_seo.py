@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parent.parent
 MODIFICATIONS = ROOT / "scripts" / "page-modifications.json"
 PAGE_METADATA = json.loads(MODIFICATIONS.read_text(encoding="utf-8"))
 ORIGIN = "https://www.aussiewhvcompass.com"
-ASSET_VERSION = "20261011-01"
+ASSET_VERSION = "20270102-01"
 LICENSE_URL = "https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hant"
 OG_IMAGE = f"{ORIGIN}/assets/og-cover.png"
 I18N_DATA = ROOT / "assets" / "i18n-locales.json"
@@ -30,6 +30,9 @@ PAGES = [
     "index.html",
     "why.html",
     "visa.html",
+    "visa-days.html",
+    "rules-2027.html",
+    "official-links.html",
     "prep.html",
     "simulator.html",
     "cost.html",
@@ -54,6 +57,9 @@ END = "<!-- SEO_DISCOVERY_END -->"
 
 RISK_LEVELS = {
     "visa.html": "high",
+    "visa-days.html": "high",
+    "rules-2027.html": "high",
+    "official-links.html": "high",
     "cost.html": "high",
     "housing.html": "high",
     "market.html": "high",
@@ -251,7 +257,7 @@ def build_sitemap() -> str:
 
 def build_llms(page_sources: dict[str, str]) -> str:
     groups = [
-        ("開始前", ["why.html", "visa.html", "prep.html", "simulator.html"]),
+        ("開始前", ["why.html", "visa.html", "visa-days.html", "rules-2027.html", "official-links.html", "prep.html", "simulator.html"]),
         ("在澳洲生活與工作", ["news.html", "cost.html", "housing.html", "market.html", "free.html", "work.html", "map.html", "jobs.html", "scam.html", "english.html", "health.html", "communities.html"]),
         ("離開或留下", ["leave.html", "pr.html"]),
         ("關於與合作", ["about.html"]),
