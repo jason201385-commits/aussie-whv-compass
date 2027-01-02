@@ -361,10 +361,12 @@
 | --- | --- | --- |
 | 簽證還沒下就辭職、訂機票 | 審理變慢時進退兩難 | 核准信到手才動（[簽證頁](https://www.aussiewhvcompass.com/visa.html)） |
 | 「有繳稅就有健保吧」 | 一次急診數百、住院一天數千 | 台灣不是互惠國，行前買保險（[健康安全](https://www.aussiewhvcompass.com/health.html)） |
-| 拖著不辦 TFN | 28 天寬限用完就被 45% 預扣，退稅要等報稅季 | 一有澳洲地址（hostel 也算）第一週就辦 |
+| 到職時漏填 TFN 申報表 | 雇主可能多預扣稅款 | 抵澳後先[確認申請資格與澳洲郵寄地址](https://www.aussiewhvcompass.com/prep.html#lanrenbao-tfn)。住旅舍先問能否代收、退房後怎麼領信。到職時如實填表 |
 | 雇主叫你「順便開個 super」 | 帳戶越開越多、管理費蠶食 | 自選一個帳戶用到底 |
 | 行李帶滿 30kg 衣服和成藥 | 用不到＋申報風險＋回程超重費 | 衣物在地買便宜，藥品少量附處方 |
 | 落地才開始找住宿 | 被急迫感逼著踩詐騙 | 先訂 1–2 週緩衝住宿（[住宿租屋](https://www.aussiewhvcompass.com/housing.html)） |
+
+在 TFN 申報表第 1 題註明已向 ATO 申請或查詢稅號，可在 28 天內向雇主提供 TFN。逾期未提供時，預扣率依稅務居民身分而異。[ATO 申報與預扣規則](https://www.ato.gov.au/tax-rates-and-codes/payg-withholding-schedule-1-statement-of-formulas-for-calculating-amounts-to-be-withheld/payee-declarations)・[ATO 申請資格與郵寄地址](https://www.ato.gov.au/individuals-and-families/tax-file-number/apply-for-a-tfn/foreign-passport-holders-permanent-migrants-and-temporary-visitors-tfn-application)｜2027-01-02 查核
 
 ## 七、互動檢查清單
 

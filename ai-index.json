@@ -948,7 +948,7 @@
       "riskLevel": "medium",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "3b16dcd337749f75c3301fa416263bfe152af92a1819fcfaf0cf8d45cf36c3a2",
+      "markdownSha256": "fb0d90ef0a68f970aab3d059181e80e4eec97080dc4fa7114c6bbbeb033ec8df",
       "sections": [
         {
           "title": "行前準備與落地 SOP",
@@ -1105,6 +1105,7 @@
         "https://www.acma.gov.au/id-checks-prepaid-mobiles",
         "https://www.adelaidemetro.com.au/plan-a-trip/plan-my-journey",
         "https://www.ato.gov.au/individuals-and-families/tax-file-number/apply-for-a-tfn/foreign-passport-holders-permanent-migrants-and-temporary-visitors-tfn-application",
+        "https://www.ato.gov.au/tax-rates-and-codes/payg-withholding-schedule-1-statement-of-formulas-for-calculating-amounts-to-be-withheld/payee-declarations",
         "https://www.aussiewhvcompass.com/cost.html#budget",
         "https://www.aussiewhvcompass.com/cost.html#exchange",
         "https://www.aussiewhvcompass.com/cost.html#math",
@@ -1198,12 +1199,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/cost.md",
       "title": "物價與薪水：帶多少錢、賺多少錢？",
       "language": "zh-Hant",
-      "sourceContentLastModified": "2026-10-09",
+      "sourceContentLastModified": "2027-01-02",
       "reviewedByDomainProfessional": false,
       "riskLevel": "high",
       "evidenceCardScope": "first-action-only",
       "evidenceCardCheckedAt": "2026-08-30",
-      "markdownSha256": "9f3ffb45d448d9487436ac3e305ad0588f712cbfd4a0cac8e8cfd889af110b16",
+      "markdownSha256": "3eb705e6fc2e1191aebfc6c75551dc827812a734a3a5469b1ba9e0130d957812",
       "sections": [
         {
           "title": "物價與薪水",
@@ -3839,12 +3840,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/scam.md",
       "title": "常見詐騙手法：認手法，不認名字",
       "language": "zh-Hant",
-      "sourceContentLastModified": "2026-09-03",
+      "sourceContentLastModified": "2027-01-02",
       "reviewedByDomainProfessional": false,
       "riskLevel": "high",
       "evidenceCardScope": "first-action-only",
       "evidenceCardCheckedAt": "2026-08-30",
-      "markdownSha256": "69c6e7586744f0b9e62a70c8d88140bc74dae23cfcbad23ca9ef21191cb0506b",
+      "markdownSha256": "a158b4acbb0705fc39f54b732f9e1ff5923ccd5dc372c44b82abff97f72da5d4",
       "sections": [
         {
           "title": "常見詐騙與剝削手法",
@@ -3965,12 +3966,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/english.md",
       "title": "英文不好怎麼辦？",
       "language": "zh-Hant",
-      "sourceContentLastModified": "2026-09-04",
+      "sourceContentLastModified": "2027-01-02",
       "reviewedByDomainProfessional": false,
       "riskLevel": "general",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "768a3bc328ba684bdbf772e20f43565c7786d08eb34de6685e0281df5c65afcc",
+      "markdownSha256": "d9618ca1e227a6b91299fdded70a893a625d3745ae9ba55e87e3075eb73288d4",
       "sections": [
         {
           "title": "英文不好，可以去嗎？",
@@ -4041,7 +4042,7 @@
         "https://www.bbc.co.uk/learningenglish",
         "https://www.brisbane.qld.gov.au/events-arts-and-culture/what-s-on-in-brisbane",
         "https://www.duolingo.com",
-        "https://www.library.act.gov.au/services/english-conversation-classes",
+        "https://www.library.act.gov.au/whats-on2/english-conversation-classes",
         "https://www.meetup.com",
         "https://www.sbs.com.au/language/english/en/article/free-english-language-classes-for-migrants/q2uzlkii5",
         "https://www.tafeinternational.wa.edu.au/sites/default/files/documents/visa-subclass-guide-vet.pdf"

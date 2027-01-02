@@ -1,7 +1,7 @@
 {
   "about.html": {
     "lastModified": "2027-01-02",
-    "sha256": "9b57e732aaf4e46e6aefd708c18c4540dd41a3f37069077e2186fdf0c1bbff58"
+    "sha256": "3615f93e0f87edad53b4b75e4eb06ac341ef239b82bf36319c0e322beb47ecd5"
   },
   "bunbury.html": {
     "lastModified": "2027-01-02",
@@ -12,12 +12,12 @@
     "sha256": "424b5373d4f1a7db44d08c70e93a0efd1d02892d523c3c9c7d199bb0d09b1903"
   },
   "cost.html": {
-    "lastModified": "2026-10-09",
-    "sha256": "5f9e6b34e05030489cb5889b9a3f6060f47aa5b660868fbb2a9abd21b7e5c46f"
+    "lastModified": "2027-01-02",
+    "sha256": "c5059063b301b0954292b1d82b30407c17476ab3652110acd61c7182844c6015"
   },
   "english.html": {
-    "lastModified": "2026-09-04",
-    "sha256": "786a9cf3f23e29c1584e7f17c3deef7317e9ce722dd5389716428c1c89a7b94e"
+    "lastModified": "2027-01-02",
+    "sha256": "3ec82d77681847fed025f4ac0250bb200ae8bcd47cfd653a652d8752bce2e72a"
   },
   "faq.html": {
     "lastModified": "2027-01-02",
@@ -293,7 +293,7 @@
   },
   "prep.html": {
     "lastModified": "2027-01-02",
-    "sha256": "cf7d535dd728539f484e1ed7245b8bdf6ffca92ca096cfa71a79326628ba4a9e"
+    "sha256": "754e04f972664eea5c76d2e3856b638b88f28620f4e797d05bbd72f4c2b795a2"
   },
   "processor-directory.html": {
     "lastModified": "2027-01-02",
@@ -308,8 +308,8 @@
     "sha256": "379b2bb3f26e5f8bd3e95af29e2fabc0344ab0b184dbf6227d6e277ff303e814"
   },
   "scam.html": {
-    "lastModified": "2026-09-03",
-    "sha256": "88ab18bf99a2e6eee8d071eb5f3874dc7f6ed0037db9f70e93939feb80a8bade"
+    "lastModified": "2027-01-02",
+    "sha256": "7b9feb189f6cf3fa56741f94c146960d025ee815b1d4ec8b1cd9703ee217eee9"
   },
   "simulator.html": {
     "lastModified": "2026-09-12",

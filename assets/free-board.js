@@ -105,7 +105,7 @@
     var shown = filterItems(items, {city: el('fb-city').value, category: el('fb-category').value, status: el('fb-status-filter').value, query: el('fb-query').value, sort: el('fb-sort').value});
     el('fb-count').textContent = '目前已載入 ' + items.filter(function (x) { return x.deadline >= today(); }).length + ' 件有效物品；篩選後 ' + shown.length + ' 件。' + (more ? ' 還有下一批，可按「載入更多」。' : '');
     if (!shown.length) {
-      grid.appendChild(node('p', items.length ? '目前的篩選沒有結果，試試其他城市或分類；也可清除篩選。' : '目前沒有可顯示的有效刊登。你可以送出第一件免費物品，審核後就會出現在這裡。', 'fb-empty'));
+      grid.appendChild(node('p', items.length ? '目前的篩選沒有結果，試試其他城市或分類；也可清除篩選。' : '目前沒有可顯示的有效刊登。你可以送出第一件免費物品，通過審核後才會刊登。', 'fb-empty'));
       return;
     }
     shown.forEach(function (x) {
