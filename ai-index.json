@@ -4647,7 +4647,7 @@
       "riskLevel": "general",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "efe9c6d43c7696fe001e5d7270371682c467c97e75a1304b1380e6f2916ff6c7",
+      "markdownSha256": "487ae6324771e06d4fbe97a8f002700fbfb8a8c718c8fae1550047b8c3408e19",
       "sections": [
         {
           "title": "澳打論壇",
@@ -4664,7 +4664,7 @@
       ],
       "sourceLinks": [
         "https://github.com/jason201385-commits/aussie-whv-compass/discussions",
-        "https://github.com/jason201385-commits/aussie-whv-compass/discussions/1",
+        "https://github.com/jason201385-commits/aussie-whv-compass/discussions/33",
         "https://github.com/jason201385-commits/aussie-whv-compass/discussions/categories/announcements",
         "https://github.com/jason201385-commits/aussie-whv-compass/discussions/categories/general",
         "https://github.com/jason201385-commits/aussie-whv-compass/discussions/categories/ideas",

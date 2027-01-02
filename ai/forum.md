@@ -20,7 +20,7 @@
 
 [前往 GitHub 討論區](https://github.com/jason201385-commits/aussie-whv-compass/discussions)
 
-第一次來？先讀[歡迎文與社群守則](https://github.com/jason201385-commits/aussie-whv-compass/discussions/1)，再選適合的分類。
+第一次來？先讀[歡迎文與社群守則](https://github.com/jason201385-commits/aussie-whv-compass/discussions/33)，再選適合的分類。
 
 ## 想聊什麼？
 

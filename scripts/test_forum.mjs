@@ -26,7 +26,7 @@ test("forum links and anchors resolve locally, with no embedded discussion scrip
 test("only the six available categories, Discussions home and welcome post", () => {
   const categories = ["announcements", "general", "ideas", "q-a", "polls", "show-and-tell"];
   assert.deepEqual(links.filter(href => new URL(href, base).hostname === "github.com").sort(),
-    [discussions, discussions + "/1", ...categories.map(slug => discussions + "/categories/" + slug)].sort());
+    [discussions, discussions + "/33", ...categories.map(slug => discussions + "/categories/" + slug)].sort());
 });
 
 test("public access, account requirements and community rules", () => {
