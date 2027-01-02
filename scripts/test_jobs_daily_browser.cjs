@@ -38,7 +38,8 @@ const sourceCount = require("../third-party-register.json").dailyJobs.filter(s =
           await section.screenshot({path: path.join(process.env.DAILY_SCREENSHOTS, "daily-" + width + ".png")});
         await page.goto("https://fixture.test/wa-live.html#eligible");
         assert(await page.locator('#eligible-list a[href="jobs.html#daily"]').isVisible());
-        assert.match(await page.innerText("#eligible-list"), /請至招募頁確認/);
+        assert.match(await page.innerText('#eligible-list a[href="jobs.html#daily"]'), /「可能」職缺（2 筆）/);
+        assert.doesNotMatch(await page.innerText("#eligible-list"), /尚無可列出的初篩職缺/);
         for (const [file, selector] of [["jobs.html", ".daily-jobs"], ["wa-live.html", "#eligible-list"]]) {
           await page.goto("https://fixture.test/" + file + "?scenario");
           const content = await page.innerText(selector);

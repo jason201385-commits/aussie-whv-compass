@@ -278,7 +278,12 @@ def render(state, compact):
     parts.append('</ul>')
     if compact:
         parts.extend(map(card, eligible))
-        if not eligible:
+        possible = len(jobs) - len(eligible)
+        if possible:
+            parts.append(f'<p><a href="jobs.html#daily">查看「可能」職缺（{possible} 筆）</a>，請核對工作地與職務。</p>')
+        else:
+            parts.append('<p><a href="jobs.html#daily">查看每日職缺清單</a></p>')
+        if not jobs:
             parts.append('<p>尚無可列出的初篩職缺，請至招募頁確認。</p>')
         parts.append('<hr><strong>Adzuna 職缺</strong>')
     else:
@@ -343,14 +348,29 @@ def restore(local, url):
         return local, False
     try:
         live = validate_saved(json.loads(read(url)))
-        # A recent cache may be ahead of Pages while deployment propagates.
-        if (any(s.get("lastAttempt") for s in local.get("sources", []))
-                and local["builtAt"] > live["builtAt"]):
-            return local, False
-        return live, False
     except Exception as error:
+        if isinstance(error, HTTPError) and error.code == 404:
+            return local, False  # First deployment has no published JSON yet.
         print("Live state unavailable", type(error).__name__)
         return local, True
+
+    # A failed attempt can be newer than the last complete list. Carry the
+    # attempt guard separately, and prefer Pages on equal observations.
+    snapshots = {}
+    for state in (live, local):
+        for source in state.get("sources", []):
+            snapshots.setdefault(source["url"], []).append((source, state))
+
+    merged = {"sources": [], "jobs": []}
+    for source_url, candidates in snapshots.items():
+        success, snapshot = max(candidates, key=lambda pair: pair[0].get("lastSuccess") or "")
+        attempt = max((s for s, _ in candidates), key=lambda s: s.get("lastAttempt") or "")
+        entry = attempt.copy()
+        if success.get("lastSuccess"):
+            entry["lastSuccess"] = success["lastSuccess"]
+        merged["sources"].append(entry)
+        merged["jobs"].extend(j for j in snapshot["jobs"] if j["source"] == source_url)
+    return merged, False
 
 
 def main():

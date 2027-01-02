@@ -117,15 +117,61 @@ class Daily(unittest.TestCase):
         self.assertEqual(daily.robots_delay(rules + "\nAllow: /jobs/open\nCrawl-delay: 5",
                                             SOURCE["url"] + "/open"), 5)
 
+    def test_wammco_section(self):
+        source = next(s for s in daily.SOURCES if s.get("parser") == "wammco")
+        page = (FIX / "wammco.html").read_text()
+        extra = '<div class="card">Unrelated card</div>'
+        self.assertEqual(len(daily.parse(extra + page + extra, source, NOW)), 5)
+        with self.assertRaises(ValueError):
+            daily.parse(page.replace("Working in Katanning", "Other"), source, NOW)
+
     def test_merge_offline(self):
         saved = daily.build({}, NOW, False)
         with patch.object(daily, "read", return_value="{}"):
             self.assertEqual(daily.restore(saved, daily.LIVE), (saved, True))
         with patch.object(daily, "read", return_value=json.dumps(saved)):
-            self.assertEqual(daily.restore({}, daily.LIVE), (saved, False))
+            merged, failed = daily.restore({}, daily.LIVE)
+            self.assertFalse(failed)
+            self.assertEqual(merged["sources"], saved["sources"])
             empty = daily.build({}, NOW + timedelta(days=1), False)
             empty["sources"][0]["lastAttempt"] = empty["builtAt"]
-            self.assertEqual(daily.restore(empty, daily.LIVE), (empty, False))
+            merged, failed = daily.restore(empty, daily.LIVE)
+            self.assertFalse(failed)
+            self.assertEqual(merged["sources"], empty["sources"])
+        for code, failed in [(404, False), (503, True)]:
+            with patch.object(daily, "read", side_effect=HTTPError(daily.LIVE, code, "", {}, None)):
+                self.assertEqual(daily.restore(saved, daily.LIVE), (saved, failed))
+
+    def test_restore_per_employer(self):
+        other = dict(SOURCE, url="https://fixture.test/other")
+        sources = [SOURCE, other]
+        first = daily.parse(fixture(POST), SOURCE, NOW)
+        second = daily.parse(fixture(dict(POST, url="https://fixture.test/2")), other, NOW)
+        tomorrow = NOW + timedelta(days=1)
+        with patch.object(daily, "fetch", side_effect=[first, {}, {}, {}, TimeoutError(), second]):
+            old = daily.build({}, NOW, True, sources)
+            live = daily.build(old, tomorrow, True, sources)
+            self.assertFalse(live["jobs"])
+            cache = daily.build(old, tomorrow + timedelta(hours=1), False, sources)
+            with patch.object(daily, "read", return_value=json.dumps(live)):
+                merged, failed = daily.restore(cache, daily.LIVE)
+                self.assertFalse(failed)
+                self.assertEqual(merged["jobs"], [])
+                self.assertEqual(merged["sources"], live["sources"])
+
+                # A later failed attempt must preserve the successful removal,
+                # while the second employer has a new vacancy only in cache.
+                later = tomorrow + timedelta(days=1)
+                cache = daily.build(cache, later, True, sources)
+                merged, failed = daily.restore(cache, daily.LIVE)
+                self.assertFalse(failed)
+        with patch.object(daily, "fetch") as fetch:
+            result = daily.build(merged, later, True, sources)
+            fetch.assert_not_called()
+        self.assertEqual(result["sources"][0]["lastSuccess"], live["builtAt"])
+        self.assertEqual(result["sources"][0]["failedAt"], cache["builtAt"])
+        self.assertEqual(result["sources"][1], cache["sources"][1])
+        self.assertEqual(result["jobs"], [cache["jobs"][1]])
 
     def test_invalid_saved_postcode(self):
         for code in ("62a3", "6250extra"):

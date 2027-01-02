@@ -70,9 +70,20 @@ def fletcher(root, url):
 
 
 def wammco(root, url):
-    headings = [text(h) for h in find(root, "h3")]
-    cards = find(root, "div", "card")
-    if "Current Vacancies" not in headings or "Working in Katanning" not in headings or not cards:
+    cards = []
+    in_vacancies = False
+    for node in walk(root):
+        if node.tag == "h3":
+            if in_vacancies:
+                if text(node) != "Working in Katanning":
+                    raise ValueError("Unknown vacancy section boundary")
+                break
+            in_vacancies = text(node) == "Current Vacancies"
+        elif in_vacancies and node.tag == "div" and "card" in node.attrs.get("class", "").split():
+            cards.append(node)
+    else:
+        raise ValueError("Missing Katanning section boundary")
+    if not cards:
         raise ValueError("Missing Katanning vacancy cards")
     for card in cards:
         if excluded(card):

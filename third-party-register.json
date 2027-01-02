@@ -295,7 +295,7 @@
       "termsUrl": null,
       "robots": "404 無規則",
       "checked": "2027-01-02",
-      "reason": "招募路徑開放，未找到禁止自動讀取的網站條款。每日只讀公開列表，僅存事實欄位。僅讀 Albany Plant, WA 表格，排除過期職缺。",
+      "reason": "招募路徑開放，未找到適用的網站條款。每日只讀公開列表，僅存事實欄位。僅讀 Albany Plant, WA 表格，排除過期職缺。",
       "parser": "fletcher"
     },
     {
@@ -308,7 +308,7 @@
       "termsUrl": null,
       "robots": "200 Disallow 空白",
       "checked": "2027-01-02",
-      "reason": "招募路徑開放，未找到禁止自動讀取的網站條款。每日只讀公開列表，僅存事實欄位。本次 HTTP 200，僅取 Current Vacancies，遇 429 當日不重試。",
+      "reason": "招募路徑開放，未找到適用的網站條款。每日只讀公開列表，僅存事實欄位。本次 HTTP 200，僅取 Current Vacancies，遇 429 當日不重試。",
       "parser": "wammco"
     },
     {
@@ -393,7 +393,7 @@
       "termsUrl": null,
       "robots": "200 禁止 /wp-admin/",
       "checked": "2027-01-02",
-      "reason": "招募路徑開放，未找到禁止自動讀取的網站條款。每日只讀公開列表，僅存事實欄位。目前明示無缺，若版型改變須重新確認。",
+      "reason": "招募路徑開放，未找到適用的網站條款。每日只讀公開列表，僅存事實欄位。目前明示無缺，若版型改變須重新確認。",
       "parser": "karragullen"
     },
     {
