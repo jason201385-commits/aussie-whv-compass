@@ -6,6 +6,7 @@ from html import escape
 import json
 from pathlib import Path
 import re
+import unicodedata
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -29,21 +30,39 @@ def protect_date(match):
     return "X" * len(match[0])
 
 
+# One-to-one substitutions keep match offsets valid in the original string.
+CONTACT_CHARS = {code: code - 0xFEE0 for code in range(0xFF01, 0xFF5F)}
+CONTACT_CHARS.update(str.maketrans("‐‑‒–—−", "------"))
+
+
+def phone_copy(text):
+    normalized = re.sub(r"\s", " ", text.translate(CONTACT_CHARS))
+    # A match can start before a date or inside it, especially across lines.
+    return re.sub(r"(?<!\d)\d{4}-\d\d-\d\d(?!\d)", protect_date, normalized)
+
+
+def mask_matches(text, normalized, pattern):
+    for match in reversed(list(re.finditer(pattern, normalized))):
+        text = text[:match.start()] + "［已遮蔽］" + text[match.end():]
+    return text
+
+
 def mask(text, private=()):
     for token in sorted(private, key=len, reverse=True):
         if token:
             text = re.sub(re.escape(token), "［已遮蔽］", text, flags=re.I)
-    text = re.sub(r"\[masked\]|[\w.+%-]+[@＠][\w.-]+\.\w+", "［已遮蔽］", text, flags=re.I | re.ASCII)
-    text = re.sub(r"[@＠][\w.-]+", "［已遮蔽］", text)
-    # Match on a same-length copy so whitespace outside phone spans stays verbatim.
-    for pattern in (r"(?<!\d)(?:\+?61[ .-]*(?:\(0\))?|0|\(0)[23478]\)?(?:[ .-]*\d){8}(?!\d)",
-                    r"(?<!\d)\+?\(?(?:\d[ ().-]*){7,14}\d(?!\d)"):
-        normalized = re.sub(r"\s", " ", text)
-        # A match can start before a date or inside it, especially across lines.
-        normalized = re.sub(r"(?<!\d)\d{4}-\d\d-\d\d(?!\d)", protect_date, normalized)
-        for match in reversed(list(re.finditer(pattern, normalized))):
-            text = text[:match.start()] + "［已遮蔽］" + text[match.end():]
-    return text
+    text = re.sub(r"\[masked\]", "［已遮蔽］", text, flags=re.I)
+    # Combining marks belong to the email local part but are outside regex \w.
+    normalized = "".join("_" if unicodedata.category(c).startswith("M") else c
+                         for c in text.translate(CONTACT_CHARS))
+    text = mask_matches(text, normalized, r"[\w.+%'-]+@(?:[\w-]+\.)+[a-zA-Z]+|@[\w.-]+")
+    australian = r"(?<!\d)(?:\+?61[ ./-]*(?:\(0\)[ ./-]*)?|0|\(0)[23478]\)?(?:[ ./-]*\d){8}(?!\d)"
+    text = mask_matches(text, phone_copy(text), australian)
+    # Keep the broad fallback from joining hourly rates to nearby numbers.
+    rates = (r"\$\s*\d{1,3}(?:\.\d{2})?(?:\s*-\s*\$?\d{1,3}(?:\.\d{2})?)?(?!\d)"
+             r"|(?<!\d)\d{2,3}\.\d{2}\s*-\s*\d{2,3}\.\d{2}(?!\d)")
+    normalized = re.sub(rates, lambda m: "X" * len(m[0]), phone_copy(text))
+    return mask_matches(text, normalized, r"(?<!\d)\+?\(?(?:\d[ ().-]*){7,14}\d(?!\d)")
 
 
 def read_review(path):
@@ -73,9 +92,7 @@ def read_muse(path, review):
         if number in leads:
             raise ValueError("Duplicate Muse lead")
         leads[number] = rest
-    rows = {row["id"]: row for row in review["posts"]}
-    if len(rows) != len(review["posts"]):
-        raise ValueError("Duplicate reviewed post")
+    rows = reviewed_posts(review)
     posts = []
     for key, decision in review["decisions"].items():
         if decision.get("decision") != "publish":
@@ -134,7 +151,16 @@ def active(post, today):
         date.fromisoformat(post["postedAt"]) + timedelta(days=60), date.fromisoformat(post["expiresAt"]))
 
 
+def reviewed_posts(review):
+    posts = review.get("posts", [])
+    rows = {row["id"]: row for row in posts}
+    if len(rows) != len(posts):
+        raise ValueError("Duplicate reviewed post")
+    return rows
+
+
 def ingest(muse, review, today):
+    reviewed = reviewed_posts(review)
     result = []
     seen = set()
     ids = set()
@@ -148,6 +174,11 @@ def ingest(muse, review, today):
             continue
         if not valid_link(row["platform"], row.get("postUrl", "")):
             continue
+        # Combined reviews already carry the approved originals in posts.
+        approved = reviewed.get(key, {})
+        for field in ("employer", "postUrl"):
+            if decision.get(field, approved.get(field)) != row[field]:
+                raise ValueError(f"Mismatched approval for {key}: {field}")
         captured = datetime.fromisoformat(row.get("capturedAt", muse["capturedAt"]))
         if captured.tzinfo is None:
             raise ValueError("Capture timestamp requires UTC offset")

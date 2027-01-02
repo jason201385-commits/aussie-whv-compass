@@ -294,7 +294,7 @@ def render(state, compact):
         parts.extend(card(j, True) for j in eligible)
         possible = [j for j in jobs if j["status"] == "possible"]
         if possible:
-            parts.append("<h3>雇主直徵 · 待確認</h3>")
+            parts.append('<h3 class="wa-verdict">雇主直徵 · 待確認</h3>')
             parts.extend(card(j, True) for j in possible)
             parts.append(f'<p><a href="jobs.html#daily">查看「可能」職缺（{len(possible)} 筆）</a>，請核對工作地與職務。</p>')
         else:

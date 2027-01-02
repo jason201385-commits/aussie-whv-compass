@@ -32,7 +32,7 @@ class SocialJobs(unittest.TestCase):
         row["text"] = "聯絡 王某 +61 412 345 678 (08) 9123 4567 x+y@example.org @demo ＠帳號 <tag>"
         self.review["decisions"]["1b"]["private"] = ["王某"]
         self.muse["posts"].append(dict(row, id="copy", postUrl=row["postUrl"]+"2"))
-        self.review["decisions"]["copy"] = self.review["decisions"]["1b"]
+        self.review["decisions"]["copy"] = dict(self.review["decisions"]["1b"], postUrl=row["postUrl"]+"2")
         posts = self.ingest()
         self.assertEqual(len(posts), 6)
         self.assertEqual(posts[0]["text"], "聯絡 " + "［已遮蔽］ " * 6 + "<tag>")
@@ -47,6 +47,30 @@ class SocialJobs(unittest.TestCase):
         for value in ("6251\n2027-01-04開工", "2027-01-04\n2027-01-25開工"):
             self.assertEqual(social.mask(value), value)
         self.assertEqual(social.mask("2027-01-04\n0412 345 678"), "2027-01-04\n［已遮蔽］")
+
+    def test_contact_spans(self):
+        for contact in ("0412‑345‑678", "0412–345–678", "０４１２－３４５－６７８", "0412/345/678",
+                        "+61‑412‑345‑678", "+61–412–345–678", "＋６１－４１２－３４５－６７８",
+                        "+61/412/345/678", "+61 (0) 412/345/678", "＋６１（０）４１２－３４５－６７８",
+                        "jo\u0301se@example.com", "jane.doe＠ｅｘａｍｐｌｅ．ｃｏｍ", "jane.doe＠example．com", "王小明@example.com"):
+            with self.subTest(contact=contact):
+                template = "Ａ班　２０２７－０１－０４\n聯絡：{}，A$32.18–38.50/hr  10/12/2026"
+                self.assertEqual(social.mask(template.format(contact)), template.format("［已遮蔽］"))
+
+        for rate in ("A$32.18", "$32.18–38.50", "32.18-38.50"):
+            self.assertEqual(social.mask(rate + " 9123 4567"), rate + " ［已遮蔽］")
+
+    def test_approval_identity(self):
+        row = self.muse["posts"][0]
+        decision = self.review["decisions"][row["id"]]
+        for field in ("employer", "postUrl"):
+            original = decision.pop(field)
+            with self.assertRaisesRegex(ValueError, field):
+                self.ingest()
+            decision[field] = original + "x"
+            with self.assertRaisesRegex(ValueError, field):
+                self.ingest()
+            decision[field] = original
 
     def test_originals(self):
         posts = self.ingest()
@@ -114,6 +138,7 @@ class SocialJobs(unittest.TestCase):
 
     def test_public_snapshot(self):
         posts = json.loads((social.ROOT / social.DATA).read_text())
+        self.assertEqual(self.ingest(), posts)
         with TemporaryDirectory() as tmp:
             root = Path(tmp)
             for name in ("jobs.html", "wa-live.html"):

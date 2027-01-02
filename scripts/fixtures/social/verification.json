@@ -3,31 +3,43 @@
   "decisions": {
     "1b": {
       "decision": "publish",
-      "verification": "Threads 貼文已核實，公司已由官網核實"
+      "verification": "Threads 貼文已核實，公司已由官網核實",
+      "employer": "Nestlabour WA",
+      "postUrl": "https://www.threads.com/@jobs.nestlabour/post/DgrNDzNGoBI"
     },
     "2": {
       "decision": "publish",
       "verification": "FB 公開貼文已核對開頭內容，公司已由官網核實",
       "category": "regional",
-      "award": "horticulture"
+      "award": "horticulture",
+      "employer": "Bluemoon Packingshed",
+      "postUrl": "https://facebook.com/groups/a2wp1/permalink/4748389668726417/"
     },
     "3": {
       "decision": "publish",
       "verification": "FB 公開貼文已核對開頭內容，公司已由官網核實",
-      "category": "regional"
+      "category": "regional",
+      "employer": "HUMANBIZ Group",
+      "postUrl": "https://www.facebook.com/groups/cn.perth/permalink/1261648403007374/"
     },
     "4": {
       "decision": "publish",
       "verification": "Instagram 貼文已核實，公司已由官網核實",
-      "category": "regional"
+      "category": "regional",
+      "employer": "World Workers Group",
+      "postUrl": "https://www.instagram.com/p/DgJJLxJvP6s/"
     },
     "6": {
       "decision": "publish",
-      "verification": "FB 公開貼文已核對開頭內容，公司已由官網核實。依 Muse，2026-11-28 首刊，2026-12-20 重貼"
+      "verification": "FB 公開貼文已核對開頭內容，公司已由官網核實。依 Muse，2026-11-28 首刊，2026-12-20 重貼",
+      "employer": "LS Merchants",
+      "postUrl": "https://www.facebook.com/groups/2883325456/permalink/10177151221070457/"
     },
     "7": {
       "decision": "publish",
-      "verification": "FB 公開貼文已核對開頭內容，公司已由官網及 ABN 登記核實"
+      "verification": "FB 公開貼文已核對開頭內容，公司已由官網及 ABN 登記核實",
+      "employer": "Yelverton Beverages",
+      "postUrl": "https://www.facebook.com/groups/2883325456/permalink/10176661904540457/"
     },
     "5": {
       "decision": "exclude"
