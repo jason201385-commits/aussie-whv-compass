@@ -291,9 +291,11 @@ def render(state, compact):
     parts.append('</ul>')
     if compact:
         parts.extend(map(card, eligible))
-        possible = sum(j["status"] == "possible" for j in jobs)
+        possible = [j for j in jobs if j["status"] == "possible"]
         if possible:
-            parts.append(f'<p><a href="jobs.html#daily">查看「可能」職缺（{possible} 筆）</a>，請核對工作地與職務。</p>')
+            parts.append("<h3>雇主直徵 · 待確認</h3>")
+            parts.extend(map(card, possible))
+            parts.append(f'<p><a href="jobs.html#daily">查看「可能」職缺（{len(possible)} 筆）</a>，請核對工作地與職務。</p>')
         else:
             parts.append('<p><a href="jobs.html#daily">查看每日職缺清單</a></p>')
         if not eligible and not possible:

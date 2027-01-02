@@ -25,7 +25,7 @@ def mask(text, private=()):
     for token in sorted(private, key=len, reverse=True):
         if token:
             text = re.sub(re.escape(token), "［已遮蔽］", text, flags=re.I)
-    text = re.sub(r"\[masked\]|[\w.+%-]+@[\w.-]+\.\w+|[@＠][\w.-]+", "［已遮蔽］", text, flags=re.I|re.ASCII)
+    text = re.sub(r"\[masked\]|[\w.+%-]+[@＠][\w.-]+\.\w+|[@＠][\w.-]+", "［已遮蔽］", text, flags=re.I | re.ASCII)
     text = re.sub(r"[@＠][\w.-]+", "［已遮蔽］", text)
     text = re.sub(r"(?<!\d)(?:\+?61[ .-]?(?:\(0\))?|0|\(0)(?:[23478]\)?)(?:[ .-]?\d){8}(?!\d)",
                   "［已遮蔽］", text)
@@ -71,12 +71,6 @@ def active(post, today):
 
 
 def ingest(muse, review, today):
-    captured = datetime.fromisoformat(muse["capturedAt"])
-    if captured.tzinfo is None:
-        raise ValueError("Capture timestamp requires UTC offset")
-    verified = date.fromisoformat(review["verifiedAt"])
-    if not captured.astimezone(AWST).date() <= verified <= today:
-        raise ValueError("Invalid verification date")
     result = []
     seen = set()
     ids = set()
@@ -90,6 +84,12 @@ def ingest(muse, review, today):
             continue
         if not valid_link(row["platform"], row.get("postUrl", "")):
             continue
+        captured = datetime.fromisoformat(row.get("capturedAt", muse["capturedAt"]))
+        if captured.tzinfo is None:
+            raise ValueError("Capture timestamp requires UTC offset")
+        verified = date.fromisoformat(decision.get("verifiedAt", review["verifiedAt"]))
+        if not captured.astimezone(AWST).date() <= verified <= today:
+            raise ValueError("Invalid verification date")
         posted = date.fromisoformat(row["postedAt"])
         if posted > captured.astimezone(AWST).date() or not re.fullmatch(r"(?:6[0-9]{3})?", row["postcode"]):
             raise ValueError("Invalid post date or WA postcode")

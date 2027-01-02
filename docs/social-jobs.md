@@ -4,7 +4,7 @@
 
 ## 兩份 UTF-8 JSON
 
-每次匯入會取代整份清單。請帶入仍有效且核准的舊職缺。兩份檔案須來自同一批次，使用相同且唯一的 id，切勿跨批次套用其他職缺的決策。原始資料與含個資的查核檔放在網站目錄外。
+每次匯入會取代整份清單。請帶入仍有效且核准的舊職缺。沿用舊資料時，請在個別 posts 項目填原始 capturedAt，在對應決策填原始 verifiedAt，未填時才會使用批次日期。兩份檔案須來自同一批次，使用相同且唯一的 id，切勿跨批次套用其他職缺的決策。原始資料與含個資的查核檔放在網站目錄外。
 
 - [Muse 範例](../scripts/fixtures/social/muse.json) 的 capturedAt 是含時區的擷取時間。posts 每筆含 id（英數、底線、連字號）、employer、town、postcode（西澳四碼，未知的城鎮或郵遞區號填空字串）、industry、platform（Facebook、Instagram、Threads）、postUrl（原文 HTTPS 永久連結，移除追蹤參數）、postedAt（西澳日期 YYYY-MM-DD）、text。逐字節錄才加 excerpt=true，只有摘要時請勿冒充全文。可加 expiresAt（最後有效日）、hourly（澳幣時薪數字，不含退休金）。同雇主同文只留第一筆，優先排入主管指定的連結。
 - [主管範例](../scripts/fixtures/social/verification.json) 的 verifiedAt 為西澳查核日期。decisions 以 id 為鍵，每筆 decision 填 publish 或 exclude，只有 publish 且附 verification 查核說明才刊登。先人工遮蔽人名、私人帳號及聯絡方式，private 可列出需再遮蔽的字串陣列。程式另掃描電話、電子郵件與 @帳號。發布前檢查公開 JSON 及兩頁，確認無殘留個資。

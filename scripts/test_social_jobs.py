@@ -38,6 +38,15 @@ class SocialJobs(unittest.TestCase):
         self.assertEqual(posts[0]["text"], "聯絡 " + "［已遮蔽］ " * 6 + "<tag>")
         self.assertIn("&lt;tag&gt;", social.card(posts[0], False))
 
+    def test_mixed_dates(self):
+        self.assertEqual(social.mask("聯絡 test＠example.com"), "聯絡 ［已遮蔽］")
+        self.muse["posts"][0]["capturedAt"] = "2026-12-09T10:30:00+08:00"
+        self.review["decisions"]["1b"]["verifiedAt"] = "2026-12-10"
+        old, new = self.ingest()[:2]
+        self.assertEqual(old["capturedAt"], "2026-12-09T10:30:00+08:00")
+        self.assertEqual(old["verifiedAt"], "2026-12-10")
+        self.assertEqual(new["verifiedAt"], DAY.isoformat())
+
     def test_expiry(self):
         self.muse["posts"][0]["expiresAt"] = DAY.isoformat()
         self.assertEqual(len(self.ingest()), 6)
