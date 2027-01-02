@@ -56,6 +56,8 @@ const server=http.createServer((req,res)=>{
         await p.click('.fb-mobile-actions a[href="#free-board"]');await p.waitForFunction(()=>document.activeElement.id==='free-board');
         const bounds=await bar.boundingBox();assert.ok(bounds.y+bounds.height<=846);assert.ok(bounds.height<125);
         await p.click('.fb-mobile-actions a[href="#publish"]');await p.waitForFunction(()=>document.activeElement.id==='publish');
+        // Let the anchor navigation finish its scheduled focus before simulating typing.
+        await p.evaluate(() => new Promise(resolve => requestAnimationFrame(resolve)));
         await p.focus('#fb-post-item');assert.equal(await bar.isVisible(),false);
         await p.locator('#publish').focus();await p.waitForFunction(()=>!document.body.classList.contains('fb-editing'));
         assert.equal(await bar.isVisible(),true);pass(width+': mobile bar, anchor focus, keyboard protection');

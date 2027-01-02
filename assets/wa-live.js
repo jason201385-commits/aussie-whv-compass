@@ -335,7 +335,7 @@
     workApproved = approved;
     columns.forEach((panel, i) => {
       const label = approved
-        ? ["初步符合", "地區初篩不符"][i]
+        ? ["初步符合與待確認", "初篩不符"][i]
         : ["待複核 A", "待複核 B"][i];
       panel.querySelector("h2").textContent = "417 職缺｜" + label;
       panel.querySelector(".wa-dynamic > p").hidden = !approved;
@@ -363,7 +363,7 @@
     add(
       a,
       "p",
-      (j.eligibility === "eligible" ? "初步符合" : "地區初篩不符") +
+      (j.eligibility === "eligible" ? "初步符合" : "初篩不符") +
         "｜" +
         (j.reason || missing),
       "wa-verdict",

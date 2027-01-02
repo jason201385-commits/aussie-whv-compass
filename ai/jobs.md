@@ -26,15 +26,23 @@
 
 [肉廠／加工廠名錄](https://www.aussiewhvcompass.com/processor-directory.html) · [常見工作圖鑑](https://www.aussiewhvcompass.com/job-guides.html) · 比較工作條件與 417／462 集簽資格
 
-求職工具 [英文履歷與求職信](https://www.aussiewhvcompass.com/resume-builder.html) · [採收月曆](https://www.aussiewhvcompass.com/harvest-calendar.html) · [新手常見問題](https://www.aussiewhvcompass.com/faq.html)
+[社群職缺](https://www.aussiewhvcompass.com/jobs.html#social) · [英文履歷與求職信](https://www.aussiewhvcompass.com/resume-builder.html) · [採收月曆](https://www.aussiewhvcompass.com/harvest-calendar.html) · [新手常見問題](https://www.aussiewhvcompass.com/faq.html)
 
-## 每日可集簽職缺
+## 每日雇主職缺
 
 [Section permalink](https://www.aussiewhvcompass.com/jobs.html#daily)
 
 西澳雇主直徵 · 每天 09:17（西澳時間）排程更新。依[內政部 417 規則](https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417)核對固定工作地郵遞區號與蔬果採收、包裝或肉品初級加工職務。462 未評估。
 
 自動查核 4 家雇主，另有 2 家僅提供連結。請參閱[每日職缺資料與各來源查核時間（JSON）](https://www.aussiewhvcompass.com/data/jobs-eligible/latest.json)。
+
+## 社群職缺（每日更新）
+
+[Section permalink](https://www.aussiewhvcompass.com/jobs.html#social)
+
+轉貼自公開社群貼文，聯絡方式請點原文；請自行確認雇主與薪資，[遇到收費介紹、扣證件就是詐騙](https://www.aussiewhvcompass.com/scam.html)
+
+依 417 工作地與行業初篩，貼文宣稱可集簽仍須查證。查核不代表仍有缺額。[社群職缺資料（JSON）](https://www.aussiewhvcompass.com/data/social-jobs/posts.json)
 
 ## 全澳職缺查詢 · Adzuna
 

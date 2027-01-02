@@ -7,6 +7,7 @@
 
 | 檔案 | 管什麼 | 什麼時候改 |
 |---|---|---|
+| [`social-jobs.md`](social-jobs.md) | 西澳社群職缺每日查核、遮蔽及匯入格式 | 來源或匯入流程變動 |
 | [`TASK_FIRST_ROLLOUT.md`](TASK_FIRST_ROLLOUT.md) | 新手任務答案的來源維護、真人測試與待發推廣素材 | 任務答案或測試流程變動 |
 | [`AI_DISCOVERY.md`](AI_DISCOVERY.md) | AI／Claude 探索格式、Cloudflare 只讀排查與驗收邊界 | 爬取或機器閱讀格式變動 |
 | [`SDD.md`](SDD.md) | 憲法與架構：不可協商原則、系統邊界、後端資料契約、第三方治理、設計 token、無障礙基線、資料檔規則、教訓 | 原則、架構或設計系統變動 |

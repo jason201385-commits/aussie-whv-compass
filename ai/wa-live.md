@@ -18,13 +18,13 @@
 
 請向雇主確認實際工作地、職務與期間，清潔工作須核對是否屬旅宿業。能否計入由 Department of Home Affairs 認定。462 未評估。
 
-## 417 職缺｜初步符合
+## 417 職缺｜初步符合與待確認
 
 [Section permalink](https://www.aussiewhvcompass.com/wa-live.html#eligible)
 
-西澳直徵清單自動查核 4 家雇主。請參閱[每日職缺資料與各來源查核時間（JSON）](https://www.aussiewhvcompass.com/data/jobs-eligible/latest.json)。
+[社群職缺](https://www.aussiewhvcompass.com/jobs.html#social)另附[查核資料（JSON）](https://www.aussiewhvcompass.com/data/social-jobs/posts.json)。西澳直徵清單自動查核 4 家雇主。請參閱[每日職缺資料與各來源查核時間（JSON）](https://www.aussiewhvcompass.com/data/jobs-eligible/latest.json)。
 
-## 417 職缺｜地區初篩不符
+## 417 職缺｜初篩不符
 
 [Section permalink](https://www.aussiewhvcompass.com/wa-live.html#outside)
 
