@@ -15,7 +15,7 @@
       "riskLevel": "general",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "8a7a432b20eac236c793208878e0b8bf746842e43a5ed77eb96b59200eb9a920",
+      "markdownSha256": "3afa38c7b5ce5d87e8bce81e13a398eb763da9af94503013162c4e7d14388707",
       "sections": [
         {
           "title": "澳洲打工度假，你現在在哪一步？",
@@ -228,6 +228,7 @@
         "https://www.aussiewhvcompass.com/english.html#reality",
         "https://www.aussiewhvcompass.com/english.html#work-english",
         "https://www.aussiewhvcompass.com/faq.html",
+        "https://www.aussiewhvcompass.com/forum.html",
         "https://www.aussiewhvcompass.com/free.html",
         "https://www.aussiewhvcompass.com/free.html#free-board",
         "https://www.aussiewhvcompass.com/free.html#publish",
@@ -4494,7 +4495,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "1e973ba3e9e11f98bb5e166b7ff59a80d2d8c39ba9bd036eb0f60e24a08d39dc",
+      "markdownSha256": "d44e88c52a239f35353067c3ebb11ad4f7afe5bc127effc1314db416d5b8f707",
       "sections": [
         {
           "title": "新手路線",
@@ -4599,6 +4600,7 @@
         "https://www.aussiewhvcompass.com/cost.html",
         "https://www.aussiewhvcompass.com/english.html",
         "https://www.aussiewhvcompass.com/faq.html",
+        "https://www.aussiewhvcompass.com/forum.html",
         "https://www.aussiewhvcompass.com/free.html",
         "https://www.aussiewhvcompass.com/harvest-calendar.html",
         "https://www.aussiewhvcompass.com/health.html",
@@ -4633,6 +4635,47 @@
         "https://www.aussiewhvcompass.com/work.html#lanrenbao-jobs",
         "https://www.consumerprotection.wa.gov.au/rental-bonds",
         "https://www.servicesaustralia.gov.au/when-reciprocal-health-care-agreements-apply-and-you-visit-australia?context=22481"
+      ]
+    },
+    {
+      "canonicalUrl": "https://www.aussiewhvcompass.com/forum.html",
+      "markdownUrl": "https://www.aussiewhvcompass.com/ai/forum.md",
+      "title": "澳打論壇｜澳洲打工度假問答與經驗分享",
+      "language": "zh-Hant",
+      "sourceContentLastModified": "2027-01-02",
+      "reviewedByDomainProfessional": false,
+      "riskLevel": "general",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "markdownSha256": "efe9c6d43c7696fe001e5d7270371682c467c97e75a1304b1380e6f2916ff6c7",
+      "sections": [
+        {
+          "title": "澳打論壇",
+          "url": "https://www.aussiewhvcompass.com/forum.html#main-content"
+        },
+        {
+          "title": "想聊什麼？",
+          "url": "https://www.aussiewhvcompass.com/forum.html#categories"
+        },
+        {
+          "title": "社群守則",
+          "url": "https://www.aussiewhvcompass.com/forum.html#rules"
+        }
+      ],
+      "sourceLinks": [
+        "https://github.com/jason201385-commits/aussie-whv-compass/discussions",
+        "https://github.com/jason201385-commits/aussie-whv-compass/discussions/1",
+        "https://github.com/jason201385-commits/aussie-whv-compass/discussions/categories/announcements",
+        "https://github.com/jason201385-commits/aussie-whv-compass/discussions/categories/general",
+        "https://github.com/jason201385-commits/aussie-whv-compass/discussions/categories/ideas",
+        "https://github.com/jason201385-commits/aussie-whv-compass/discussions/categories/polls",
+        "https://github.com/jason201385-commits/aussie-whv-compass/discussions/categories/q-a",
+        "https://github.com/jason201385-commits/aussie-whv-compass/discussions/categories/show-and-tell",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions",
+        "https://www.aussiewhvcompass.com/about.html#maintain",
+        "https://www.aussiewhvcompass.com/rules-2027.html",
+        "https://www.aussiewhvcompass.com/scam.html",
+        "https://www.aussiewhvcompass.com/visa.html"
       ]
     },
     {

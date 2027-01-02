@@ -28,6 +28,7 @@
 | 檔案 | 旅程階段 | 內容 | 問題入口 | 證據卡 |
 |---|---|---|---|---|
 | `index.html` | 入口 | 安全列（5 個直達連結）、緊湊 hero（問句 h1）、釐清器（4 階段 × 護照 radiogroup × 需求 → 21 個出口；462 摘要卡）、6 題找職類、搜尋（8 個錨點 chip、查詢改寫）、站內查找與選用 Cloudflare AI、六張入口卡（新手路線、新聞、西澳即時報、社團目錄、工具箱、續讀／收藏）、社團目錄、遊戲區、頁尾承諾一行 | — | — |
+| `forum.html` | 全階段 | 澳打論壇，連至 GitHub Discussions 現有分類與歡迎文，列出社群守則 | — | — |
 | `starter-route.html` | 全階段 | 新手路線，分四階段勾選並保留本機進度，停用 JavaScript 仍可閱讀 | — | — |
 | `why.html` | 還在考慮 | 自我釐清快思測驗＋慢想工作表 | 有 | — |
 | `visa.html` | 還在考慮 | 簽證與集簽＋郵遞區號初篩 | 有 | 有 |
@@ -82,7 +83,7 @@
   housing → work → scam → pr（已在澳洲）→ leave → about（回程與延續）；`index`、`simulator`、`market` 不在線性順序內。
   上表「旅程階段」欄以此為準。
 - 每頁：toc（長頁為「完整內容與參考資料」）、來源標註、頁尾免責、回饋列。
-- 導覽：根層內容頁 `.nav-links` 統一 13 連結（why→free→visa→about）。`simulator.html`、`market.html`、`communities.html`、`map.html`、`jobs.html`、`starter-route.html`、`wa-live.html`、`visa-days.html`、`rules-2027.html`、`official-links.html` 與 `news.html` 是工具／動態資訊頁，不進全站 nav、頁內不標 `aria-current`（`news.html` 從首頁入口卡與搜尋進入，`check.ps1` 強制）。
+- 導覽：根層內容頁 `.nav-links` 統一 13 連結（why→free→visa→about）。`simulator.html`、`market.html`、`communities.html`、`map.html`、`jobs.html`、`starter-route.html`、`forum.html`、`wa-live.html`、`visa-days.html`、`rules-2027.html`、`official-links.html` 與 `news.html` 是工具／動態資訊頁，不進全站 nav、頁內不標 `aria-current`（`news.html` 從首頁入口卡與搜尋進入，`check.ps1` 強制）。
 - 內容基準日 2026-08-28／29；換匯段落 2026-09-01 查核。
 
 手機導覽加固（P1-30）：站名與 AI 入口在第一列，語言與搜尋在第二列；主題仍維持單列橫向捲動。JavaScript 增強提供 44px 左右按鈕、首尾停用與依剩餘內容切換的邊緣遮罩，當前頁置中；桌機隱藏按鈕，無 JavaScript 保留原始主題連結。瀏覽器回放檢查站名完整、無全頁水平溢位、按鈕與 Tab 可到最後一個主題。

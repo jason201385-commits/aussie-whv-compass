@@ -189,3 +189,5 @@
 - [ATO 臨時居民退休金與 DASP](https://www.ato.gov.au/myGov_DASP)
 
 - [Moneysmart 銀行帳戶](https://moneysmart.gov.au/banking/transaction-accounts-and-debit-cards)
+
+清單上還有不清楚的地方？到[澳打論壇](https://www.aussiewhvcompass.com/forum.html)問問其他背包客。
