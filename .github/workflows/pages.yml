@@ -3,6 +3,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: "17 1 * * *"
 concurrency:
   group: "pages"
   cancel-in-progress: false
@@ -10,6 +12,10 @@ permissions:
   contents: read
 jobs:
   build:
+    if: github.ref == 'refs/heads/main'
+    outputs:
+      changed: ${{ steps.wa.outputs.changed }}
+      changes: ${{ steps.wa.outputs.changes }}
     permissions:
       contents: read
     runs-on: ubuntu-latest
@@ -36,21 +42,60 @@ jobs:
         run: |
           python3 scripts/test_pages_bundle.py
           python3 scripts/build_pages_site.py --out _site
+      - name: Check WA sources and carry forward the deployed state
+        id: wa
+        run: |
+          python3 scripts/test_wa_live_check.py
+          node --test scripts/test_wa_live.mjs
+          flags=()
+          if [[ "$GITHUB_EVENT_NAME" != push ]]; then flags+=(--check); fi
+          python3 scripts/wa_live_check.py "${flags[@]}" \
+            --merge-live-url https://www.aussiewhvcompass.com/data/wa/latest.json \
+            --out _site/data/wa/latest.json --changes "$RUNNER_TEMP/changes.json"
+          echo "changed=$(jq 'length > 0' "$RUNNER_TEMP/changes.json")" >> "$GITHUB_OUTPUT"
+          echo "changes=$(jq -c . "$RUNNER_TEMP/changes.json")" >> "$GITHUB_OUTPUT"
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+
+  notify:
+    needs: build
+    if: needs.build.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    steps:
+      - name: Open one review issue per source and new hash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CHANGES: ${{ needs.build.outputs.changes }}
+        run: |
+          gh api --paginate "repos/$GITHUB_REPOSITORY/issues?state=open&per_page=100" \
+            --jq '.[] | select(.pull_request == null) | .title' > "$RUNNER_TEMP/open"
+          while read -r item; do
+            title="WA review $(jq -r .issueKey <<< "$item")"
+            if ! grep -Fxq "$title" "$RUNNER_TEMP/open"; then
+              gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" \
+                --body "$(jq -r '.url, .diffType' <<< "$item")"
+            fi
+          done < <(jq -c '.[]' <<< "$CHANGES")
 
   deploy:
     needs: build
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
+      contents: read
       pages: write
       id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - name: Reject stale main reruns
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$GITHUB_SHA"
       - id: deployment
         uses: actions/deploy-pages@v4

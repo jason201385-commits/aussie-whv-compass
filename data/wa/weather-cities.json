@@ -1,0 +1,83 @@
+[
+  {
+    "name": "Perth",
+    "sourceName": "Perth",
+    "latitude": -31.95224,
+    "longitude": 115.8614,
+    "source": "Open-Meteo Geocoding / GeoNames",
+    "url": "https://www.geonames.org/2063523/",
+    "checkedAt": "2027-01-02"
+  },
+  {
+    "name": "Bunbury",
+    "sourceName": "Bunbury",
+    "latitude": -33.32711,
+    "longitude": 115.64137,
+    "source": "Open-Meteo Geocoding / GeoNames",
+    "url": "https://www.geonames.org/2075432/",
+    "checkedAt": "2027-01-02"
+  },
+  {
+    "name": "Margaret River",
+    "sourceName": "Margaret River",
+    "latitude": -33.95504,
+    "longitude": 115.07599,
+    "source": "Open-Meteo Geocoding / GeoNames",
+    "url": "https://www.geonames.org/2066981/",
+    "checkedAt": "2027-01-02"
+  },
+  {
+    "name": "Albany",
+    "sourceName": "Albany",
+    "latitude": -35.02692,
+    "longitude": 117.88369,
+    "source": "Open-Meteo Geocoding / GeoNames",
+    "url": "https://www.geonames.org/2077963/",
+    "checkedAt": "2027-01-02"
+  },
+  {
+    "name": "Geraldton",
+    "sourceName": "Geraldton",
+    "latitude": -28.77897,
+    "longitude": 114.61459,
+    "source": "Open-Meteo Geocoding / GeoNames",
+    "url": "https://www.geonames.org/2070998/",
+    "checkedAt": "2027-01-02"
+  },
+  {
+    "name": "Broome",
+    "sourceName": "Broome",
+    "latitude": -17.95538,
+    "longitude": 122.23922,
+    "source": "Open-Meteo Geocoding / GeoNames",
+    "url": "https://www.geonames.org/2075720/",
+    "checkedAt": "2027-01-02"
+  },
+  {
+    "name": "Kalgoorlie",
+    "sourceName": "Kalgoorlie-Boulder",
+    "latitude": -30.74614,
+    "longitude": 121.4742,
+    "source": "Open-Meteo Geocoding / GeoNames",
+    "url": "https://www.geonames.org/2068823/",
+    "checkedAt": "2027-01-02"
+  },
+  {
+    "name": "Carnarvon",
+    "sourceName": "Carnarvon",
+    "latitude": -24.88258,
+    "longitude": 113.65713,
+    "source": "Open-Meteo Geocoding / GeoNames",
+    "url": "https://www.geonames.org/2074865/",
+    "checkedAt": "2027-01-02"
+  },
+  {
+    "name": "Esperance",
+    "sourceName": "Esperance",
+    "latitude": -33.85919,
+    "longitude": 121.89164,
+    "source": "Open-Meteo Geocoding / GeoNames",
+    "url": "https://www.geonames.org/2071860/",
+    "checkedAt": "2027-01-02"
+  }
+]

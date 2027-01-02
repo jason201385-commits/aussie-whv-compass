@@ -18,6 +18,8 @@
 
 [Section permalink](https://www.aussiewhvcompass.com/work.html#main-content)
 
+[西澳即時報｜417 職缺、學生簽證、天氣與活動](https://www.aussiewhvcompass.com/wa-live.html#eligible)
+
 找工作的管道很多，但「查證雇主合法」永遠是第一步——這頁把兩件事一起講。2026-08 查核
 
 集簽工具箱 [常見工作圖鑑](https://www.aussiewhvcompass.com/job-guides.html) · [集簽天數計算器](https://www.aussiewhvcompass.com/visa-days.html) · [2027 集簽新制時間軸](https://www.aussiewhvcompass.com/rules-2027.html) · [澳洲官方連結與急難求助](https://www.aussiewhvcompass.com/official-links.html)

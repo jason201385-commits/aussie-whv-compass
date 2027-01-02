@@ -14,6 +14,8 @@
 
 [Section permalink](https://www.aussiewhvcompass.com/map.html#main-content)
 
+[西澳即時報｜417 職缺、學生簽證、天氣與活動](https://www.aussiewhvcompass.com/wa-live.html#places)
+
 依內政部指定工作清單標示涉及的州／領地；點州／領地或橘色樞紐，會列出該地**公開求職管道**（政府職缺板、州官方說明、Seek／Indeed／Jora 搜尋深連結），再疊上採收月份。永久免費、不上傳你的查詢、不爬雇主名單。2026-09-05 上線
 
 集簽工具箱 [集簽天數計算器](https://www.aussiewhvcompass.com/visa-days.html) · [2027 集簽新制時間軸](https://www.aussiewhvcompass.com/rules-2027.html) · [澳洲官方連結與急難求助](https://www.aussiewhvcompass.com/official-links.html)

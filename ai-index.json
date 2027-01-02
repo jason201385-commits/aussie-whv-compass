@@ -386,7 +386,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "first-action-only",
       "evidenceCardCheckedAt": "2026-08-30",
-      "markdownSha256": "a1ef6b0e8118acf0a37173de107291efb5505471a2195c3050d94212248965c1",
+      "markdownSha256": "d5a1c296dd0eba195a61c244140d401f1581125deb6eb4199acd326cefb1c82c",
       "sections": [
         {
           "title": "簽證與集簽",
@@ -499,6 +499,7 @@
         "https://www.aussiewhvcompass.com/visa.html#visa-first-action",
         "https://www.aussiewhvcompass.com/visa.html#where",
         "https://www.aussiewhvcompass.com/visa.html#whm-transition",
+        "https://www.aussiewhvcompass.com/wa-live.html#student",
         "https://www.fairwork.gov.au/find-help-for/visa-holders-migrants",
         "https://www.mara.gov.au/"
       ]
@@ -1534,7 +1535,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "first-action-only",
       "evidenceCardCheckedAt": "2026-08-30",
-      "markdownSha256": "3f2e355219e583b81f9a0b09491d416326d4047e7ac91512b2a399675fe4aa73",
+      "markdownSha256": "07c8cff8eb0f9ec214260a6e4b4df88b70aba0685ee3119604c847da956acd7a",
       "sections": [
         {
           "title": "工作機會在哪裡？",
@@ -1665,6 +1666,7 @@
         "https://www.aussiewhvcompass.com/visa-days.html",
         "https://www.aussiewhvcompass.com/visa.html#evidence",
         "https://www.aussiewhvcompass.com/visa.html#sixmonth",
+        "https://www.aussiewhvcompass.com/wa-live.html#eligible",
         "https://www.aussiewhvcompass.com/work.html#certs",
         "https://www.aussiewhvcompass.com/work.html#channels",
         "https://www.aussiewhvcompass.com/work.html#checklist",
@@ -1714,7 +1716,7 @@
       "riskLevel": "general",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "a3b82a92241c555807bbcdd5b22888f61f3714101deb929afa989fc83ced17ea",
+      "markdownSha256": "0059dcfa6e388f07cccdaef2d5901dc53271f7329be7789a478d44505931386e",
       "sections": [
         {
           "title": "集簽透明地圖",
@@ -1777,6 +1779,7 @@
         "https://www.aussiewhvcompass.com/visa-days.html",
         "https://www.aussiewhvcompass.com/visa.html#evidence",
         "https://www.aussiewhvcompass.com/visa.html#postcode-tool",
+        "https://www.aussiewhvcompass.com/wa-live.html#places",
         "https://www.aussiewhvcompass.com/work.html",
         "https://www.aussiewhvcompass.com/work.html#channels",
         "https://www.dewr.gov.au/harvest-trail",
@@ -1794,7 +1797,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "7bb3cb70b6934e80af80e62b444a8af119bf12ccb7cbfccfb6662f2ecdeec17c",
+      "markdownSha256": "eafc33f87c755f8fc2b26558d8c3d96e1a3128b789c627352dab15876d3bbd87",
       "sections": [
         {
           "title": "澳洲打工度假職缺",
@@ -1810,6 +1813,7 @@
         "https://www.aussiewhvcompass.com/map.html",
         "https://www.aussiewhvcompass.com/processor-directory.html",
         "https://www.aussiewhvcompass.com/resume-builder.html",
+        "https://www.aussiewhvcompass.com/wa-live.html#eligible",
         "https://www.aussiewhvcompass.com/work.html#channels",
         "https://www.aussiewhvcompass.com/work.html#verify"
       ]
@@ -4238,16 +4242,63 @@
       ]
     },
     {
+      "canonicalUrl": "https://www.aussiewhvcompass.com/wa-live.html",
+      "markdownUrl": "https://www.aussiewhvcompass.com/ai/wa-live.md",
+      "title": "西澳即時報｜417 職缺、學生簽、天氣與活動",
+      "language": "zh-Hant",
+      "sourceContentLastModified": "2027-01-02",
+      "reviewedByDomainProfessional": false,
+      "riskLevel": "high",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "markdownSha256": "c858095bf75109c98e2b780cac71692670855c7e19afe347d015cf32a001c12e",
+      "sections": [
+        {
+          "title": "西澳即時報",
+          "url": "https://www.aussiewhvcompass.com/wa-live.html#main-content"
+        },
+        {
+          "title": "417 職缺｜初步符合",
+          "url": "https://www.aussiewhvcompass.com/wa-live.html#eligible"
+        },
+        {
+          "title": "417 職缺｜地區初篩不符",
+          "url": "https://www.aussiewhvcompass.com/wa-live.html#outside"
+        },
+        {
+          "title": "學生簽證（subclass 500）",
+          "url": "https://www.aussiewhvcompass.com/wa-live.html#student"
+        },
+        {
+          "title": "政策與民意",
+          "url": "https://www.aussiewhvcompass.com/wa-live.html#policy"
+        },
+        {
+          "title": "九城天氣",
+          "url": "https://www.aussiewhvcompass.com/wa-live.html#weather"
+        },
+        {
+          "title": "西澳活動",
+          "url": "https://www.aussiewhvcompass.com/wa-live.html#events"
+        },
+        {
+          "title": "景點與分日行程",
+          "url": "https://www.aussiewhvcompass.com/wa-live.html#places"
+        }
+      ],
+      "sourceLinks": []
+    },
+    {
       "canonicalUrl": "https://www.aussiewhvcompass.com/news.html",
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/news.md",
       "title": "澳洲打工度假新聞與重要提醒",
       "language": "zh-Hant",
-      "sourceContentLastModified": "2026-12-01",
+      "sourceContentLastModified": "2027-01-02",
       "reviewedByDomainProfessional": false,
       "riskLevel": "medium",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "4cfbeca07236c14c43b49a589ac53be7bcd62bebb8af2188d5669a874ff3d03f",
+      "markdownSha256": "59ab9f03e2debdb583ef04824366afe547a9abddbfc51cbd954d2860aeb6b80f",
       "sections": [
         {
           "title": "近期新聞與重要提醒",
@@ -4311,6 +4362,7 @@
         "https://www.aussiewhvcompass.com/scam.html#scam-first-action",
         "https://www.aussiewhvcompass.com/visa.html#second",
         "https://www.aussiewhvcompass.com/visa.html#whm-transition",
+        "https://www.aussiewhvcompass.com/wa-live.html#policy",
         "https://www.bom.gov.au/weather-and-climate/warnings-and-alerts",
         "https://www.consumer.vic.gov.au/housing/renting/new-changes-to-the-rental-laws",
         "https://www.consumer.vic.gov.au/latest-news",

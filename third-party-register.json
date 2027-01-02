@@ -21,6 +21,27 @@
       "license": "CC BY 4.0",
       "licenseNotice": "https://download.geonames.org/export/zip/readme.txt",
       "placement": "https://www.aussiewhvcompass.com/jobs.html"
+    },
+    {
+      "name": "GeoNames AU postal codes",
+      "attribution": "GeoNames (https://www.geonames.org/), adapted locality and coordinate index",
+      "source": "https://download.geonames.org/export/zip/AU.zip",
+      "downloadedAt": "2027-01-02",
+      "license": "CC BY 4.0",
+      "licenseNotice": "https://download.geonames.org/export/zip/readme.txt",
+      "placement": "https://www.aussiewhvcompass.com/wa-live.html"
+    },
+    {
+      "name": "Open-Meteo Forecast & Geocoding",
+      "source": "https://open-meteo.com/en/docs",
+      "licenseNotice": "https://open-meteo.com/en/terms",
+      "nonCommercialConfirmedAt": "2027-01-02",
+      "nonCommercialConfirmedBy": "Jason",
+      "nonCommercialScope": "全站非商用，符合 Open-Meteo 免費非商用條款",
+      "placement": "https://www.aussiewhvcompass.com/wa-live.html",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Open-Meteo · GeoNames（非商用，本站整理）"
     }
   ],
   "currentState": {

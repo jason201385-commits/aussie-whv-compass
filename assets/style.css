@@ -618,7 +618,7 @@ body:not(.home-page) main > p { max-width: 76ch; }
 /* ---------- 首頁入口卡（P0-8）：社團目錄、工具箱、續讀／收藏 ---------- */
 .home-entry-cards {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
   gap: 12px;
   margin: 18px 0 0;
 }

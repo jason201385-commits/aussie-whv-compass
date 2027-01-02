@@ -41,7 +41,7 @@
   },
   "index.html": {
     "lastModified": "2027-01-02",
-    "sha256": "531bb3453801dab8f632247e0bbe6cbd40920bf64568eb8fa1d462421d0b2292"
+    "sha256": "7174c758474f5d93cf785791fb1410a8f187ac02f47afc188e05920806b8b4f6"
   },
   "job-guide-au-pair.html": {
     "lastModified": "2027-01-02",
@@ -121,7 +121,7 @@
   },
   "jobs.html": {
     "lastModified": "2027-01-02",
-    "sha256": "f8a55d8844f48d96ac98b39ee2c8e8fedc8e9b69fac2cf567e26b8fc636a2bc8"
+    "sha256": "2405b324e0bc1de55561e866c418d598b07b41f3402b1f90a31a938e432dd42b"
   },
   "lang/ar/index.html": {
     "lastModified": "2026-08-30",
@@ -273,15 +273,15 @@
   },
   "map.html": {
     "lastModified": "2027-01-02",
-    "sha256": "f3f20b19a3095f3ae28281aecde5c40f64287a26002bd4fa465d480217393abe"
+    "sha256": "fe30a819c447212083e5169898b13c35a9e86b0ca351b97f7d1a8f983ac47d32"
   },
   "market.html": {
     "lastModified": "2027-01-02",
     "sha256": "88c63f9aa4370ea464b9d5cc2230e246668b18cfbf8ada2266b1ef15b35d27ef"
   },
   "news.html": {
-    "lastModified": "2026-12-01",
-    "sha256": "2e27ca2a2518da48a669d8299080de2c51d5d755bc7c065691b959680ed05487"
+    "lastModified": "2027-01-02",
+    "sha256": "de9bb0eec05f24cb429eb77fa2ebe62d8b2947bcf55bcc02d239e412fcb266b0"
   },
   "official-links.html": {
     "lastModified": "2027-01-02",
@@ -321,7 +321,11 @@
   },
   "visa.html": {
     "lastModified": "2027-01-02",
-    "sha256": "86aa8a6cd9aa5a5e16f57f443ccfab814b514f9bb76ffe75b87b9a129f60cb46"
+    "sha256": "6391c9cc62a80d2924b53b89bff5a9838e13332868067ab962430069bcc9a9e7"
+  },
+  "wa-live.html": {
+    "lastModified": "2027-01-02",
+    "sha256": "c9824d357a1f6c2e54b7a9f5a270a57e91a8221cdd42c66a160fb0fb0021cc9a"
   },
   "why.html": {
     "lastModified": "2027-01-02",
@@ -329,6 +333,6 @@
   },
   "work.html": {
     "lastModified": "2027-01-02",
-    "sha256": "647cfa0ec4c84b3d984afa88a491faf84a3325388331c4b3401b9f703783acb8"
+    "sha256": "168882b6343a54c5d144f647914e1df46ec9b7b258665ccca19fdd681715cb0e"
   }
 }

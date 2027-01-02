@@ -1,0 +1,100 @@
+{
+  "events": [
+    {
+      "id": "cup",
+      "name": "United Cup",
+      "region": "Perth",
+      "venue": "RAC Arena",
+      "start": "2027-01-01",
+      "end": "2027-01-06",
+      "timezone": "Australia/Perth",
+      "status": "scheduled",
+      "tickets": "主辦方已公告售票，餘票請查各場次",
+      "url": "https://www.unitedcup.com/en/media/news/united-cup-2027-field-announced",
+      "reason": "只列 Perth 賽程，跨城觀賽請分開安排。",
+      "checkedAt": "2027-01-02T15:18:39+08:00"
+    },
+    {
+      "id": "art",
+      "name": "BRAG Meets Albany",
+      "region": "Albany",
+      "venue": "217 York Street",
+      "start": "2027-01-02T10:00:00+08:00",
+      "end": "2027-01-02T17:00:00+08:00",
+      "timezone": "Australia/Perth",
+      "status": "scheduled",
+      "tickets": "票務未確認，請查市政府公告",
+      "url": "https://www.albany.wa.gov.au/events/",
+      "reason": "南岸藝術交流展，只列本場。",
+      "checkedAt": "2027-01-02T15:18:39+08:00"
+    },
+    {
+      "id": "fringe",
+      "name": "Bunbury Fringe",
+      "region": "Bunbury",
+      "venue": "Fringe Gardens 等場地",
+      "start": "2027-01-22",
+      "end": "2027-01-30",
+      "timezone": "Australia/Perth",
+      "status": "scheduled",
+      "tickets": "依節目查票",
+      "url": "https://www.bunburyfringe.com/",
+      "reason": "西南部藝術節，適合依場次安排市區行程。",
+      "checkedAt": "2027-01-02T15:18:39+08:00"
+    },
+    {
+      "id": "swim",
+      "name": "Rottnest Channel Swim",
+      "region": "Perth",
+      "venue": "Cottesloe Beach → Rottnest Island",
+      "start": "2027-02-20",
+      "end": "2027-02-20",
+      "timezone": "Australia/Perth",
+      "status": "scheduled",
+      "tickets": "依參賽組別查詢報名狀態",
+      "url": "https://rottnestchannelswim.com.au/",
+      "reason": "跨海泳賽，搭船前留意當天交通公告。",
+      "checkedAt": "2027-01-02T15:18:39+08:00"
+    },
+    {
+      "id": "rugby",
+      "name": "Rugby World Cup · Australia v Hong Kong China",
+      "region": "Perth",
+      "venue": "Perth Stadium",
+      "start": "2027-10-01",
+      "end": "2027-10-01",
+      "timezone": "Australia/Perth",
+      "status": "scheduled",
+      "tickets": "餘票未確認，請查主辦方",
+      "url": "https://www.rugbyworldcup.com/2027/en/match/australia-v-hong-kong-china-pool-a",
+      "reason": "國際賽事，建議先查散場交通。",
+      "checkedAt": "2027-01-02T15:18:39+08:00"
+    }
+  ],
+  "calendars": [
+    {
+      "name": "Tourism WA",
+      "url": "https://www.tourism.wa.gov.au/en/resources-and-support/event-resources/sponsored-events"
+    },
+    {
+      "name": "Visit Perth",
+      "url": "https://www.visitperth.com/events"
+    },
+    {
+      "name": "City of Bunbury",
+      "url": "https://www.bunbury.wa.gov.au/play/events"
+    },
+    {
+      "name": "City of Albany",
+      "url": "https://www.albany.wa.gov.au/events/"
+    },
+    {
+      "name": "Broome Visitor Centre",
+      "url": "https://www.visitbroome.com.au/events"
+    },
+    {
+      "name": "Shire of Augusta Margaret River",
+      "url": "https://www.amrshire.wa.gov.au/recreation-leisure/events-and-workshops"
+    }
+  ]
+}

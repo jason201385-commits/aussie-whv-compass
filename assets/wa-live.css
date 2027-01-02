@@ -1,0 +1,94 @@
+.wa {
+  --sea: #155346;
+  --sand: #fff6df;
+  overflow-wrap: anywhere;
+}
+.wa [hidden] {
+  display: none !important;
+}
+.wa h2 {
+  scroll-margin-top: 6rem;
+  margin: 0 0 0.7rem;
+  font-size: 1.35rem;
+}
+.wa section {
+  min-width: 0;
+  margin: 1rem 0;
+  border: 1px solid #c2d9d2;
+  border-top: 5px solid var(--sea);
+  border-radius: 16px;
+  background: #fff;
+  padding: clamp(0.9rem, 3vw, 1.7rem);
+}
+.wa article {
+  border-top: 1px solid #dae2df;
+  padding: 0.85rem 0;
+}
+.wa article h3,
+.wa p {
+  margin: 0.45rem 0;
+}
+.wa small {
+  display: block;
+  color: #455d59;
+  font-size: 0.88rem;
+}
+.wa img {
+  vertical-align: middle;
+  width: 132px;
+  height: 30px;
+}
+.wa button,
+.wa select,
+.wa-links a {
+  font: inherit;
+  font-weight: 600;
+  border: 1px solid #89afa5;
+  padding: 0.48rem 0.8rem;
+  color: var(--sea);
+  margin: 0.2rem 0.35rem 0.2rem 0;
+  background: #f1faf7;
+  border-radius: 12px;
+  min-height: 44px;
+  max-width: 100%;
+  cursor: pointer;
+}
+.wa button[aria-pressed="true"],
+.wa-links a:hover {
+  background: var(--sea);
+  color: #fff;
+}
+.wa-links {
+  display: flex;
+  flex-wrap: wrap;
+}
+.wa a:focus-visible,
+.wa :is(button, select, summary):focus-visible {
+  outline: 3px solid #b44512;
+  outline-offset: 2px;
+}
+.wa .warning {
+  background: var(--sand);
+  color: #873509;
+  padding: 0.6rem;
+}
+.wa .temp {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: var(--sea);
+}
+.wa summary {
+  cursor: pointer;
+  padding: 0.6rem 0;
+}
+.wa label {
+  display: inline-block;
+  max-width: 100%;
+}
+@media (min-width: 761px) {
+  .wa-columns {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+}

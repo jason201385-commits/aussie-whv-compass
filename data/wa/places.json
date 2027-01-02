@@ -1,0 +1,262 @@
+[
+  {
+    "name": "Rottnest Island",
+    "town": "Fremantle（本土出發）",
+    "region": "Perth",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "why": "春季沿步道賞花",
+    "transport": "渡輪",
+    "booking": "預訂來回船班，核對 Fremantle 碼頭",
+    "days": 1,
+    "route": [
+      "抵島後先確認回程，再選短程步道"
+    ],
+    "alternative": "留在 Fremantle 散步",
+    "limits": "風浪可能影響船班",
+    "checkedAt": "2027-01-02",
+    "sources": [
+      "https://www.rottnestisland.com/visit/weather/spring",
+      "https://www.rottnestisland.com/visit/getting-here/by-ferry"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=Rottnest%20Island%20Western%20Australia"
+  },
+  {
+    "name": "Pinnacles Desert",
+    "town": "Cervantes",
+    "region": "Coral Coast",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "why": "春花與石柱地景可一起看",
+    "transport": "自駕",
+    "booking": "從 Cervantes 核對入園路線，導覽先詢位",
+    "days": 1,
+    "route": [
+      "進 Nambung National Park，再到石柱觀景區"
+    ],
+    "alternative": "改逛 Cervantes",
+    "limits": "園內不可露營",
+    "checkedAt": "2027-01-02",
+    "sources": [
+      "https://exploreparks.dbca.wa.gov.au/park/nambung-national-park",
+      "https://exploreparks.dbca.wa.gov.au/sites/default/files/2023-07/nambung-national-park-visitor-guide.pdf"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=Pinnacles%20Desert%20Western%20Australia"
+  },
+  {
+    "name": "Kalbarri National Park",
+    "town": "Kalbarri",
+    "region": "Coral Coast",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "why": "野花季可搭配峽谷觀景",
+    "transport": "自駕",
+    "booking": "先查停車與導覽預約",
+    "days": 2,
+    "route": [
+      "從鎮上出發看海岸",
+      "上午再往峽谷觀景區"
+    ],
+    "alternative": "留在河口",
+    "limits": "高溫時取消健行",
+    "checkedAt": "2027-01-02",
+    "sources": [
+      "https://exploreparks.dbca.wa.gov.au/park/kalbarri-national-park"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=Kalbarri%20National%20Park%20Western%20Australia"
+  },
+  {
+    "name": "Ningaloo Marine Park",
+    "town": "Exmouth",
+    "region": "Coral Coast",
+    "months": [
+      4,
+      5,
+      6
+    ],
+    "why": "落在鯨鯊常見季節",
+    "transport": "船團",
+    "booking": "向業者預約並確認集合點",
+    "days": 2,
+    "route": [
+      "在 Exmouth 確認海況",
+      "依船團安排出海"
+    ],
+    "alternative": "改留市區",
+    "limits": "無法預期野生動物現蹤",
+    "checkedAt": "2027-01-02",
+    "sources": [
+      "https://exploreparks.dbca.wa.gov.au/park/ningaloo-marine-park",
+      "https://exploreparks.dbca.wa.gov.au/tourism-region/exmouth",
+      "https://exploreparks.dbca.wa.gov.au/sites/default/files/2023-06/marine-wildlife-guide-southern-wa.pdf"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=Ningaloo%20Marine%20Park%20Western%20Australia"
+  },
+  {
+    "name": "Karijini National Park",
+    "town": "Tom Price",
+    "region": "Pilbara",
+    "months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "why": "避開盛夏酷熱",
+    "transport": "自駕",
+    "booking": "出發前確認道路並預訂住宿",
+    "days": 2,
+    "route": [
+      "先到 Karijini Visitor Centre",
+      "依公告選開放的峽谷觀景點"
+    ],
+    "alternative": "返回 Tom Price",
+    "limits": "水溫低，避免跳水",
+    "checkedAt": "2027-01-02",
+    "sources": [
+      "https://exploreparks.dbca.wa.gov.au/park/karijini-national-park",
+      "https://exploreparks.dbca.wa.gov.au/site/karijini-visitor-centre"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=Karijini%20National%20Park%20Western%20Australia"
+  },
+  {
+    "name": "Cable Beach",
+    "town": "Broome",
+    "region": "Kimberley",
+    "months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "why": "乾季適合沿岸散步",
+    "transport": "公車",
+    "booking": "先查末班車，另訂行程要確認接送",
+    "days": 1,
+    "route": [
+      "從 Chinatown 搭車到海灘，再按班次回程"
+    ],
+    "alternative": "改逛 Chinatown",
+    "limits": "依海灘警示決定是否靠近水邊",
+    "checkedAt": "2027-01-02",
+    "sources": [
+      "https://www.visitbroome.com.au/info/climate",
+      "https://www.visitbroome.com.au/info/getting-around"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=Cable%20Beach%20Western%20Australia"
+  },
+  {
+    "name": "Lucky Bay",
+    "town": "Esperance",
+    "region": "Goldfields–Esperance",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "why": "Cape Le Grand 春季有野花",
+    "transport": "自駕",
+    "booking": "走公路入園，過夜先確認營位",
+    "days": 1,
+    "route": [
+      "先查入園公告，再到海灣賞景"
+    ],
+    "alternative": "改回 Esperance",
+    "limits": "避免駛入沙灘",
+    "checkedAt": "2027-01-02",
+    "sources": [
+      "https://exploreparks.dbca.wa.gov.au/park/cape-le-grand-national-park",
+      "https://www.visitesperance.com/itinerary/esperance-wildflower-trail/"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=Lucky%20Bay%20Western%20Australia"
+  },
+  {
+    "name": "The Gap, Torndirrup National Park",
+    "town": "Albany",
+    "region": "Great Southern",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "why": "冬季有機會從岸上賞鯨",
+    "transport": "自駕",
+    "booking": "先查道路施工，團體行程另約",
+    "days": 1,
+    "route": [
+      "從 Albany 到 The Gap 觀景台"
+    ],
+    "alternative": "改逛 Albany 市區",
+    "limits": "強浪時遠離岩岸",
+    "checkedAt": "2027-01-02",
+    "sources": [
+      "https://exploreparks.dbca.wa.gov.au/park/torndirrup-national-park"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=The%20Gap%2C%20Torndirrup%20National%20Park%20Western%20Australia"
+  },
+  {
+    "name": "Valley of the Giants Tree Top Walk",
+    "town": "Walpole",
+    "region": "South West",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "why": "森林步道搭配園區春花",
+    "transport": "自駕",
+    "booking": "從 Walpole 出發，先查入場與預約方式",
+    "days": 1,
+    "route": [
+      "先走樹冠步道，再看地面森林"
+    ],
+    "alternative": "改到 Walpole 鎮上",
+    "limits": "遇強風先查封閉公告",
+    "checkedAt": "2027-01-02",
+    "sources": [
+      "https://exploreparks.dbca.wa.gov.au/site/tree-top-walk",
+      "https://exploreparks.dbca.wa.gov.au/get-inspired/park-feature-walpole-nornalup-national-park"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=Valley%20of%20the%20Giants%20Tree%20Top%20Walk%20Western%20Australia"
+  },
+  {
+    "name": "John Forrest National Park",
+    "town": "Swan View",
+    "region": "Perth",
+    "months": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "why": "冬春有機會看到瀑布水流",
+    "transport": "自駕",
+    "booking": "先查停車位置與團體預約規定",
+    "days": 1,
+    "route": [
+      "從野餐區出發，依路況走向 Hovea Falls"
+    ],
+    "alternative": "只在開放的野餐區休息",
+    "limits": "水量隨降雨變化",
+    "checkedAt": "2027-01-02",
+    "sources": [
+      "https://exploreparks.dbca.wa.gov.au/park/john-forrest-national-park"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=John%20Forrest%20National%20Park%20Western%20Australia"
+  }
+]
