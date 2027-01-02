@@ -166,6 +166,12 @@
 
 - [ ] 確認薪資、退費和後續收款安排，下載對帳單、取消自動扣款，再向銀行確認關戶程序。
 
+### 離澳懶人包
+
+[Section permalink](https://www.aussiewhvcompass.com/starter-route.html#main-content)
+
+[退租、物品出清與帳戶整理](https://www.aussiewhvcompass.com/leave.html#lanrenbao-move) [打工度假者稅率與報稅](https://www.aussiewhvcompass.com/leave.html#lanrenbao-tax) [離澳後的 DASP 申請](https://www.aussiewhvcompass.com/leave.html#lanrenbao-dasp)
+
 ### 站內工具與攻略
 
 [Section permalink](https://www.aussiewhvcompass.com/starter-route.html#departure-tools)

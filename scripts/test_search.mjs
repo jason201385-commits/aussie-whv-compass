@@ -135,6 +135,10 @@ ok(owedHrefs.includes("visa.html#protect"), "「欠薪」前 3 名應含 visa.ht
 ok(!owedHrefs.some((href) => /-first-action$/.test(href)), "「欠薪」前 3 名不得是 evidence-card 入口段，實際 " + owedHrefs.join(", "));
 
 /* 6. 索引契約：462 英文頁與 21 個首頁出口都在索引裡 */
+for (const topic of ["move", "tax", "dasp"]) {
+  const href = "leave.html#lanrenbao-" + topic;
+  ok(entries.some((entry) => entry.href === href), "搜尋索引缺離澳懶人包：" + href);
+}
 const communityText = entries.find((entry) => entry.href === "communities.html#community-results-title")?.text || "";
 for (const notice of ["本站只建立搜尋連結，搜尋結果不是本站挑選或背書的。", "本站不在群裡，也不代你聯繫或處理糾紛。"]) {
   ok(communityText.split(notice).length === 2, "社群聲明應只收錄一次：" + notice);

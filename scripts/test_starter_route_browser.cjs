@@ -30,6 +30,9 @@ function serveLocal(route) {
       "work.html#lanrenbao-jobs",
       "visa.html#lanrenbao-evidence",
       "rules-2027.html#lanrenbao-transition",
+      "leave.html#lanrenbao-move",
+      "leave.html#lanrenbao-tax",
+      "leave.html#lanrenbao-dasp",
     ];
 
     let rerun;
