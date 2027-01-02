@@ -29,7 +29,8 @@ export function responseShape(body: unknown) {
     fields: shape(body),
     redirect: url && {
       host: officialHost(url.hostname) ? url.hostname : "other",
-      path: /^\/land\/ad\/\d+\/?$/.test(url.pathname) ? "/land/ad/:digits" : "other",
+      path: /^\/land\/ad\/\d+\/?$/.test(url.pathname) ? "/land/ad/:digits"
+        : /^\/details\/\d+\/?$/.test(url.pathname) ? "/details/:digits" : "other",
       query: [...new Set(Array.from(url.searchParams.keys(), (key) =>
         trackingKeys.has(key) || key === "ts" || key === "timestamp" ? key : "other",
       ))],

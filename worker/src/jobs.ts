@@ -2,7 +2,7 @@ import { timingSafeEqual } from "node:crypto";
 import { HttpError, jsonResponse } from "./http";
 import { readBoundedResponse } from "./news";
 import { responseShape } from "./job-debug";
-import { keywords, parseAd } from "./job-parser";
+import { parseAd, publicRedirect } from "./job-parser";
 
 export const MAX_JOB_CALLS = 4;
 export interface JobBindings {
@@ -21,12 +21,42 @@ const day = 86400000;
 
 const conflictReason = "同一職缺的集簽初篩結果不一致，請確認工作地與職務。";
 
-function upsert(db: D1Database, ad: NonNullable<ReturnType<typeof parseAd>>, now: string, cutoff: string) {
-  // Only parser-defined keys enter SQL. D1 executes the batch in order, so
-  // duplicates in this same page see earlier writes, including old IDs.
-  const fields = Object.keys(ad);
-  // Aliases are only resolved inside the batch. Eligible rows are written
-  // first, so a later negative in this run can contradict an earlier one.
+const pageSize = 50;
+const nationalSearches = [
+  "farm farmhand harvest picker orchard",
+  "meat abattoir factory manufacturing",
+  "hospitality housekeeper chef barista",
+];
+
+type Listing = NonNullable<ReturnType<typeof parseAd>>;
+
+function upsert(db: D1Database, ads: Listing[], now: string, cutoff: string) {
+  if (!ads.length) return [];
+  const payload = JSON.stringify(ads);
+  const identities = JSON.stringify(ads.map(({ source, source_id, fingerprint }) => ({
+    source, source_id, fingerprint,
+  })));
+  // Column names come exclusively from the parser. Resolve historical IDs
+  // first, then recent reposts. Seed only one row per new fingerprint.
+  const fields = Object.keys(ads[0]!);
+  const values = fields.map((key) => `json_extract(value,'$.${key}')`).join(",");
+  const resolved = `WITH incoming AS MATERIALIZED (
+    SELECT key AS ordinal,value,json_extract(value,'$.fingerprint') AS fp,
+      json_extract(value,'$.source') AS provider,json_extract(value,'$.source_id') AS sid
+    FROM json_each(?)
+  ), matches AS (
+    SELECT incoming.*,a.job_id AS known,
+      max(a.job_id) OVER (PARTITION BY fp) AS sibling,
+      row_number() OVER (PARTITION BY fp ORDER BY ordinal) AS position
+    FROM incoming LEFT JOIN job_source_ids a ON a.source=provider AND a.source_id=sid
+  ), targets AS MATERIALIZED (
+    SELECT *,coalesce(known,sibling,(
+      SELECT id FROM jobs WHERE fingerprint=fp AND last_seen>=?
+      ORDER BY last_seen DESC,id DESC LIMIT 1
+    )) AS target FROM matches
+  )`;
+  // Once every ID has an alias, replay in caution order, including conflicts
+  // between different IDs for the same job. All three statements are atomic.
   const conflict =
     "jobs.last_seen=excluded.last_seen AND jobs.eligibility IN ('eligible','maybe') AND excluded.eligibility='not'";
   const updates = fields.map((key) => {
@@ -36,22 +66,20 @@ function upsert(db: D1Database, ad: NonNullable<ReturnType<typeof parseAd>>, now
     return key + "=excluded." + key;
   });
   return [
-    db
-      .prepare(
-        `INSERT INTO jobs(id,first_seen,last_seen,status,${fields.join(",")})
-      VALUES(COALESCE(
-        (SELECT job_id FROM job_source_ids WHERE source=? AND source_id=?),
-        (SELECT id FROM jobs WHERE fingerprint=? AND last_seen>=? ORDER BY last_seen DESC LIMIT 1)
-      ),?,?,'active',${fields.map(() => "?").join(",")})
+    db.prepare(`${resolved}
+      INSERT INTO jobs(first_seen,last_seen,status,${fields.join(",")})
+      SELECT ?,?,'active',${values} FROM targets
+      WHERE target IS NULL AND position=1 ORDER BY ordinal`).bind(payload, cutoff, now, now),
+    db.prepare(`${resolved}
+      INSERT INTO job_source_ids(source,source_id,job_id)
+      SELECT provider,sid,target FROM targets WHERE known IS NULL`).bind(identities, cutoff),
+    db.prepare(`INSERT INTO jobs(id,first_seen,last_seen,status,${fields.join(",")})
+      SELECT a.job_id,?,?,'active',${values} FROM json_each(?) j
+      JOIN job_source_ids a ON a.source=json_extract(value,'$.source')
+        AND a.source_id=json_extract(value,'$.source_id')
+      ORDER BY j.key
       ON CONFLICT(id) DO UPDATE SET last_seen=excluded.last_seen,status='active',
-      ${updates.join(",")}`,
-      )
-      .bind(ad.source, ad.source_id, ad.fingerprint, cutoff, now, now, ...Object.values(ad), conflictReason),
-    db
-      .prepare(
-        "INSERT OR IGNORE INTO job_source_ids SELECT source,source_id,id FROM jobs WHERE source=? AND source_id=?",
-      )
-      .bind(ad.source, ad.source_id),
+      ${updates.join(",")}`).bind(now, now, payload, conflictReason),
   ];
 }
 
@@ -127,17 +155,19 @@ export async function syncJobs(env: JobBindings, trigger: "manual" | "cron", dep
   // Only controlled codes reach D1 or the caller. Exceptions can include the full URL.
   let reason = "request_construction_failed";
   try {
-    const ads = new Map<string, NonNullable<ReturnType<typeof parseAd>>>();
+    const ads = new Map<string, Listing>();
     const verdicts = new Map<string, Set<string>>();
     const caution = { eligible: 0, not: 1, maybe: 2, unknown: 3 };
     for (let i = 0; i < run.reserved; i++) {
       reason = "request_construction_failed";
-      const category = keywords[(Math.floor(+time / day) + i) % keywords.length]!;
+      const terms = i === 0
+        ? "farm farmhand harvest picker meat abattoir factory hospitality"
+        : nationalSearches[(Math.floor(+time / day) + i - 1) % nationalSearches.length]!;
       const query = new URLSearchParams({
         app_id: id,
         app_key: key,
-        what: category,
-        results_per_page: "4",
+        what_or: terms,
+        results_per_page: String(pageSize),
         sort_by: "date",
       });
       if (i === 0) query.set("where", "Western Australia");
@@ -158,7 +188,7 @@ export async function syncJobs(env: JobBindings, trigger: "manual" | "cron", dep
       if (!response.ok && !capture) throw Error();
       let body: { results: Parameters<typeof parseAd>[0][] } | undefined;
       try {
-        body = JSON.parse(await readBoundedResponse(response, 65536, signal));
+        body = JSON.parse(await readBoundedResponse(response, 512 * 1024, signal));
       } finally {
         // Commit independently before validation or the listing transaction can fail.
         if (capture) {
@@ -169,7 +199,7 @@ export async function syncJobs(env: JobBindings, trigger: "manual" | "cron", dep
       }
       if (!response.ok || !body || !Array.isArray(body.results)) throw Error();
       let usable = 0;
-      for (const item of body.results.slice(0, 4)) {
+      for (const item of body.results.slice(0, pageSize)) {
         const ad = parseAd(item, rejected);
         if (!ad) continue;
         usable++;
@@ -208,7 +238,7 @@ export async function syncJobs(env: JobBindings, trigger: "manual" | "cron", dep
     reason = "d1_write_failed";
     // Only a fully validated run can refresh listings or last success.
     await db.batch([
-      ...ordered.flatMap((ad) => upsert(db, ad, now, before(14))),
+      ...upsert(db, ordered, now, before(14)),
       db
         .prepare("UPDATE job_sync_runs SET status='success',finished_at=?,rejection_counts=? WHERE id=?")
         .bind((deps.now?.() ?? new Date()).toISOString(), JSON.stringify(counts), run.id),
@@ -277,7 +307,9 @@ export async function getJobs(url: URL, db: D1Database) {
     db.prepare("SELECT max(finished_at) updated FROM job_sync_runs WHERE status='success'"),
   ]);
   return jsonResponse({
-    jobs: jobs!.results.slice(0, size),
+    jobs: jobs!.results.slice(0, size).map((job) => ({
+      ...job, redirect_url: publicRedirect(String(job.redirect_url)),
+    })),
     page,
     hasMore: jobs!.results.length > size,
     lastSuccess: sync!.results[0]?.updated,

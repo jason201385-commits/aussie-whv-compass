@@ -1,0 +1,25 @@
+{
+  "__CLASS__": "Adzuna::API::Response::JobSearchResults",
+  "count": 1,
+  "mean": 51000,
+  "results": [{
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "id": "0412000000",
+    "title": "Farm Hand at Imaginary Pear Gardens",
+    "company": { "__CLASS__": "Adzuna::API::Response::Company", "display_name": "Imaginary Pear Gardens" },
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "Pearlet, Fiction Range Area",
+      "area": ["Australia", "Western Australia", "Fiction Range Area", "Pearlet"]
+    },
+    "latitude": -32.123,
+    "longitude": 116.456,
+    "created": "2026-10-01T01:23:00Z",
+    "category": { "tag": "farming-jobs", "label": "Farming Jobs" },
+    "description": "Help tend an imaginary pear garden during the fictional blue pear season.",
+    "salary_min": 50000,
+    "salary_max": 52000,
+    "salary_is_predicted": "1",
+    "redirect_url": "https://www.adzuna.com.au/details/0412000000?utm_medium=api&utm_source=fictional"
+  }]
+}

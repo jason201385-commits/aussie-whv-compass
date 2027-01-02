@@ -1,3 +1,4 @@
+import fixture from "./fixtures/adzuna-au.json";
 import { env } from "cloudflare:workers";
 import { createExecutionContext } from "cloudflare:test";
 import { beforeEach, expect, it, vi } from "vitest";
@@ -141,7 +142,7 @@ it("limits a four-query cron to the trial balance and rejects oversized data", a
   expect(await syncJobs(limited, "cron", deps)).toMatchObject({ reserved: 3, status: "success" });
   expect(deps.jobsFetch).toHaveBeenCalledTimes(3);
   expect(await syncJobs(limited, "cron", mock(1))).toMatchObject({ status: "skipped" });
-  const oversized = mock(2, [{ ...sample, description: "x".repeat(66000) }]);
+  const oversized = mock(2, [{ ...sample, description: "x".repeat(524289) }]);
   expect(await syncJobs(bindings, "cron", oversized)).toMatchObject({ status: "failed" });
 });
 it("expires at exactly fourteen days and validates public filters", async () => {
@@ -228,7 +229,7 @@ it("ignores rotating search categories and resolves conflicting duplicates in ei
     const deps = mock(day);
     await syncJobs(bindings, "cron", deps);
     const queries = deps.jobsFetch.mock.calls.map(([input]) =>
-      new URL(new Request(input).url).searchParams.get("what"),
+      new URL(new Request(input).url).searchParams.get("what_or"),
     );
     expect(new Set(queries).size).toBe(2);
     expect((await db.prepare("SELECT category,eligibility FROM jobs").all()).results).toEqual([
@@ -358,13 +359,16 @@ it("keeps numeric redirect IDs and tracking data through sync and the public API
     { ...sample, id: "unsafe", redirect_url: sample.redirect_url + "#person%2540example.invalid" },
   ]);
   expect(await syncJobs(bindings, "cron", deps)).toMatchObject({ status: "success" });
-  expect((await db.prepare("SELECT redirect_url FROM jobs").all()).results).toEqual([{ redirect_url }]);
+  expect((await db.prepare("SELECT redirect_url FROM jobs").all()).results).toEqual([
+    { redirect_url: redirect_url.replace("utm_source=partner&", "") },
+  ]);
+  await db.prepare("UPDATE jobs SET redirect_url=?").bind(redirect_url).run();
   const response = await createApp(deps).fetch(
     new Request("https://test.invalid/api/jobs"),
     bindings,
     createExecutionContext(),
   );
-  expect(await response.json()).toMatchObject({ jobs: [{ redirect_url }] });
+  expect(await response.json()).toMatchObject({ jobs: [{ redirect_url: redirect_url.replace("utm_source=partner&", "") }] });
 });
 
 it("avoids definitive assessments and fingerprint merges for approximate locations", () => {
@@ -507,13 +511,13 @@ const syntheticAd = {
 
 it("preserves official tracking tokens and upgrades only trusted HTTP links", () => {
   expect(parseAd(syntheticAd)).toMatchObject({
-    source_id: syntheticAd.id, redirect_url: syntheticAd.redirect_url, state: "WA",
+    source_id: syntheticAd.id, redirect_url: syntheticAd.redirect_url.replace("&utm_source=12345678", ""), state: "WA",
     salary: "AU$50000 – 62000", lat: -33, lng: 116,
   });
   for (const host of ["www.adzuna.co.uk", "adzuna.ca", "www.adzuna.com.au"]) {
     const redirect_url = syntheticAd.redirect_url.replace("www.adzuna.com.au", host);
     expect(parseAd({ ...syntheticAd, redirect_url: redirect_url.replace("https:", "http:") })?.redirect_url)
-      .toBe(redirect_url);
+      .toBe(redirect_url.replace("&utm_source=12345678", ""));
   }
   for (const host of ["adzuna.com.au.evil.example", "fakeadzuna.com", "user@adzuna.com.au", "adzuna.com:8080"]) {
     expect(parseAd({ ...syntheticAd, redirect_url: "http://" + host + "/land/ad/123" })).toBeNull();
@@ -556,7 +560,7 @@ it("records rejection totals and a single masked first response even on total re
   ]);
   const response = await createApp().fetch(new Request("https://api.example/api/jobs"), bindings, createExecutionContext());
   const page = await response.text();
-  expect(page).toContain(syntheticAd.redirect_url);
+  expect(page).toContain(syntheticAd.redirect_url.replace("&utm_source=12345678", ""));
   expect(page).not.toContain(syntheticAd.description);
   expect(page).not.toMatch(/response_shape|:digits|rejection_counts|title_contact/);
 });
@@ -567,4 +571,47 @@ it("captures only structure when the first response is an HTTP error", async () 
   expect(await syncJobs(bindings, "manual", deps)).toMatchObject({ reason: "http_403" });
   const raw = await db.prepare("SELECT response_shape FROM job_sync_debug").first<string>("response_shape");
   expect(JSON.parse(raw!)).toEqual({ fields: { other: true, count: "number" }, redirect: null });
+});
+
+const details = fixture.results[0]!;
+it("uses area evidence without guessing a postcode from a suburb or coordinates", () => {
+  expect(parseAd(details)).toMatchObject({
+    state: "WA", postcode: "", lat: -32.123, lng: 116.456,
+    eligibility: "maybe", reason: expect.stringContaining("地名與座標"),
+    redirect_url: "https://www.adzuna.com.au/details/0412000000?utm_medium=api",
+  });
+  const area = ["Australia", "WA", "Fiction Range Area", "Pearlet"];
+  expect(parseAd({ ...details, latitude: NaN, location: { area } })).toMatchObject({
+    state: "WA", location: "Pearlet", reason: expect.stringContaining("有效座標"),
+  });
+  expect(parseAd({ ...details, location: { ...details.location, area: [...area, "6250"] } }))
+    .toMatchObject({ state: "WA", postcode: "6250", eligibility: "eligible" });
+  expect(parseAd({ ...details, title: "Call " + details.id })).toBeNull();
+  expect(parseAd({ ...details, redirect_url: details.redirect_url.replace("details", "phone") })).toBeNull();
+  expect(parseAd({ ...details, redirect_url: details.redirect_url + "&%75TM_source=again&se=a%20b~#apply" })
+    ?.redirect_url).toBe("https://www.adzuna.com.au/details/0412000000?utm_medium=api&se=a%20b~#apply");
+});
+
+it("ingests four full pages in one run and retains only excerpts and sanitized links", async () => {
+  const deps = mock(0);
+  for (let page = 0; page < 4; page++) {
+    const results = Array.from({ length: 50 }, (_, index) => {
+      const id = String(8000000000 + page * 50 + index);
+      return { ...details, id, redirect_url: details.redirect_url.replace(details.id, id),
+        description: "Imaginary pears. ".repeat(100) };
+    });
+    deps.jobsFetch.mockResolvedValueOnce(Response.json({ ...fixture, count: 50, results }));
+  }
+  expect(await syncJobs({ ...bindings, JOBS_DAILY_CALLS: "4" }, "cron", deps))
+    .toEqual({ status: "success", reserved: 4 });
+  const searches = deps.jobsFetch.mock.calls.map(([request]) => new URL(new Request(request).url).searchParams);
+  expect(searches.map(q => q.get("where"))).toEqual(["Western Australia", null, null, null]);
+  expect(new Set(searches.map(q => q.get("what_or"))).size).toBe(4);
+  for (const query of searches) {
+    expect(query.get("results_per_page")).toBe("50");
+    expect(query.get("sort_by")).toBe("date");
+  }
+  expect(await db.prepare(`SELECT count(*) AS n,max(length(snippet)) AS len,
+    max(instr(redirect_url,'utm_source')) AS leak FROM jobs JOIN job_source_ids ON job_id=jobs.id`).first())
+    .toEqual({ n: 200, len: 180, leak: 0 });
 });
