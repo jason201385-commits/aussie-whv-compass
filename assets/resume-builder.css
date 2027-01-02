@@ -1,0 +1,60 @@
+.application-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 1rem;
+}
+#application-fields label {
+  font-weight: 600;
+}
+#application-fields :is(input:not([type="checkbox"]), textarea, select) {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  font: inherit;
+  padding: 0.55rem;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: 10px;
+}
+#application-fields input[type="checkbox"] {
+  accent-color: var(--green);
+  width: 1.1rem;
+  height: 1.1rem;
+}
+#shifts label {
+  display: inline-block;
+  padding: 0.5rem;
+}
+.application-output {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  padding: 1.5rem;
+  border: 1px solid var(--line-soft);
+  background: var(--surface);
+  border-radius: 12px;
+}
+.application-output::first-line {
+  font-size: 1.2em;
+  font-weight: 700;
+}
+@media print {
+  body > :not(main),
+  main > :not(.application-output),
+  body[data-print="resume"] #email-text,
+  body[data-print="email"] #resume-text {
+    display: none !important;
+  }
+  .application-output {
+    color: black;
+    background: white;
+    padding: 0;
+    border: 0;
+    font:
+      11pt/1.45 Arial,
+      sans-serif;
+  }
+  body:not([data-print]) #email-text {
+    break-before: page;
+  }
+}

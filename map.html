@@ -26,7 +26,7 @@
 <meta name="twitter:image:alt" content="澳打指南針：澳洲打工度假開源攻略">
 <link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hant">
 <link rel="alternate" type="text/markdown" href="https://www.aussiewhvcompass.com/llms.txt" title="澳打指南針 AI 導覽">
-<link rel="alternate" type="application/json" href="https://www.aussiewhvcompass.com/content-status.json?v=20270102-02" title="澳打指南針內容狀態">
+<link rel="alternate" type="application/json" href="https://www.aussiewhvcompass.com/content-status.json?v=20270102-03" title="澳打指南針內容狀態">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -86,7 +86,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&display=optional">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
-<link rel="stylesheet" href="assets/style.css?v=20270102-02">
+<link rel="stylesheet" href="assets/style.css?v=20270102-03">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23c05621' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='12' r='10'/><polygon points='16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76'/></svg>">
 <!-- AI_READING_BEGIN -->
 <link rel="alternate" type="text/markdown" href="https://www.aussiewhvcompass.com/ai/map.md" title="本頁純文字（Markdown）">
@@ -119,7 +119,7 @@
 
 <main id="main-content" tabindex="-1">
   <h1 class="page-title">集簽透明地圖</h1>
-  <p class="page-sub">把內政部公開的指定工作郵遞區號，畫在可縮放的澳洲地圖上；點州／領地或橘色樞紐，會列出該地<strong>公開求職管道</strong>（政府職缺板、州官方說明、Seek／Indeed／Jora 搜尋深連結），再疊上採收月份。永久免費、不上傳你的查詢、不爬雇主名單。<span class="updated-tag">2026-09-05 上線</span></p>
+  <p class="page-sub">依內政部指定工作清單標示涉及的州／領地；點州／領地或橘色樞紐，會列出該地<strong>公開求職管道</strong>（政府職缺板、州官方說明、Seek／Indeed／Jora 搜尋深連結），再疊上採收月份。永久免費、不上傳你的查詢、不爬雇主名單。<span class="updated-tag">2026-09-05 上線</span></p>
   <p class="note">集簽工具箱　<a href="visa-days.html">集簽天數計算器</a> · <a href="rules-2027.html">2027 集簽新制時間軸</a> · <a href="official-links.html">澳洲官方連結與急難求助</a></p>
 
   <div class="note">本頁<strong>不提供雇主名單、職缺配對或付費點數</strong>。地區符合 ≠ 工作符合 ≠ 簽證核准。申請前請打開<a href="https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/specified-work" rel="noopener">內政部 specified-work 官方頁</a>核對現行清單。</div>
@@ -172,8 +172,15 @@
       <div class="community-platform-search" id="tm-detail" aria-live="polite"></div>
     </div>
 
+    <p class="note">ABS 圖層只有州／領地界線。本站尚無經核對、可用於指定工作的郵遞區號多邊形，因此不繪製郵區陰影。請用<a href="#tm-postcode-panel">實際上工郵遞區號初篩</a>。</p>
     <h3>該州採收月份參考</h3>
     <div id="tm-seasons" class="tm-seasons"></div>
+    <details data-search-ui>
+      <summary>依月份比較各州採收地區</summary>
+      <label>月份 <select id="harvest-month"></select></label>
+      <div id="harvest-results" aria-live="polite"></div>
+    </details>
+    <p><a href="harvest-calendar.html">採收月曆與資料來源</a> · <a href="job-guide-picking.html">採果</a> · <a href="job-guide-packing-shed.html">包裝</a> · <a href="jobs.html?category=farm">農場職缺</a> · <a href="jobs.html?category=hospitality">餐旅職缺</a></p>
   </section>
 
   <section id="tm-postcode-panel" aria-labelledby="tm-pc-heading">
@@ -269,16 +276,17 @@
 <!-- AI_READING_FOOTER_END -->
 </footer>
 
-<script src="assets/analytics-config.js?v=20270102-02" defer></script>
-<script src="assets/analytics.js?v=20270102-02" defer></script>
-<script src="assets/i18n.js?v=20270102-02" defer></script>
-<script src="assets/api-config.js?v=20270102-02" defer></script>
+<script src="assets/analytics-config.js?v=20270102-03" defer></script>
+<script src="assets/analytics.js?v=20270102-03" defer></script>
+<script src="assets/i18n.js?v=20270102-03" defer></script>
+<script src="assets/api-config.js?v=20270102-03" defer></script>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
-<script src="assets/main.js?v=20270102-02" defer></script>
-<script src="assets/postcodes.js?v=20270102-02" defer></script>
-<script src="assets/postcode-comparison.js?v=20270102-02" defer></script>
-<script src="assets/seasons.js?v=20270102-02" defer></script>
-<script src="assets/map-transparency.js?v=20270102-02" defer></script>
-<script src="assets/job-router.js?v=20270102-02" defer></script>
+<script src="assets/main.js?v=20270102-03" defer></script>
+<script src="assets/postcodes.js?v=20270102-03" defer></script>
+<script src="assets/postcode-comparison.js?v=20270102-03" defer></script>
+<script src="assets/seasons.js?v=20270102-03" defer></script>
+<script src="assets/harvest.js?v=20270102-03" defer></script>
+<script src="assets/map-transparency.js?v=20270102-03" defer></script>
+<script src="assets/job-router.js?v=20270102-03" defer></script>
 </body>
 </html>

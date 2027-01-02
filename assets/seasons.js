@@ -11,6 +11,13 @@
   window.WHV_SEASONS = {
     retrieved: "2026-08-30",
     sources: {
+      WA: {
+        name: "WA DPIRD — Western Australian Exporter Directory (PDF pp. 102, 186)",
+        url: "https://www.dpird.wa.gov.au/siteassets/documents/businesses/waed/wa-exporter-directory-2026.pdf",
+        pageDate: "2026",
+        checked: "2027-01-02",
+        evidenceType: "producer-profiles"
+      },
       VIC: {
         name: "Agriculture Victoria — How to get a harvest job",
         url: "https://agriculture.vic.gov.au/crops-and-horticulture/Workforce-and-Harvest/how-to-get-a-harvest-job",
@@ -51,7 +58,10 @@
       },
       { code: "QLD", name: "昆士蘭州", entries: [] },
       { code: "SA", name: "南澳州", entries: [] },
-      { code: "WA", name: "西澳州", entries: [] },
+      { code: "WA", name: "西澳州", entries: [
+        { crop: "酪梨採收", region: "Eastbrook (Bendotti Avocado)", months: [10, 11, 12, 1, 2, 3], source: "WA" },
+        { crop: "黑松露供應", region: "Manjimup (Manjimup Truffles)", months: [6, 7, 8], source: "WA" }
+      ] },
       {
         code: "TAS",
         name: "塔斯馬尼亞州",

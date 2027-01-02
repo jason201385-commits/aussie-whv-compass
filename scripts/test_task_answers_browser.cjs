@@ -19,7 +19,7 @@ const server=http.createServer((req,res)=>{
 (async()=>{
   await new Promise(r=>server.listen(0,'127.0.0.1',r));
   const origin='http://127.0.0.1:'+server.address().port;
-  const browser=await chromium.launch({headless:true});const checks=[];
+  const browser=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_PATH});const checks=[];
   const pass=name=>{checks.push(name);fs.writeFileSync(path.join(QA,'task-browser-results.json'),JSON.stringify({passed:checks.length,checks,limitations:'Local HTTP browser checks with third parties blocked, not human usability research or real-device results.'},null,2));};
   async function context(options={}){
     const c=await browser.newContext({viewport:{width:390,height:844},reducedMotion:'reduce',...options});
@@ -38,6 +38,8 @@ const server=http.createServer((req,res)=>{
   try{
     for(const width of [320,390,1280]){
       const {c,p,external,nonGet,errors}=await context({viewport:{width,height:844}});
+      // Pin the in-review branch just as the expired branch below is pinned.
+      await c.addInitScript(()=>{Date.now=()=>Date.parse('2026-09-20T00:00:00Z');});
       await p.goto(origin+'/index.html');await p.waitForSelector('.site-search-open');
       assert.equal(await p.locator('.home-task-links a').count(),10);assert.equal(await p.locator('#journey-map a').count(),4);
       assert.equal(await p.locator('.home-task-links .chip-row a').count(),3);await overflow(p);pass(width+': native task choices coexist with four stages');

@@ -77,6 +77,9 @@ expectHref("退稅", ["leave.html#tax"]);
 ok(topHref("462").startsWith("lang/en/visa/"), "「462」第 1 名應為 lang/en/visa/…，實際 " + describe(search("462")));
 expectPage("沒錢了", "cost.html");
 expectPage("英文很爛", "english.html");
+expectPage("英文履歷", "resume-builder.html");
+expectPage("採收月曆", "harvest-calendar.html");
+expectPage("FAQ", "faq.html");
 expectPage("買車要注意什麼", "cost.html");
 
 /* 熱門 chip 對應的口語也要落在 chip 目的頁（P0-9 實作 6 的 8 詞） */

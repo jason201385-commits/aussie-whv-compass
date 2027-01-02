@@ -147,6 +147,7 @@
       WA: "Western Australia", TAS: "Tasmania", NT: "Northern Territory", ACT: "Australian Capital Territory"
     };
     var seasonCropEn = {
+      "酪梨採收": "Avocado harvest", "黑松露供應": "Black truffle availability",
       "木瓜": "Papaya", "加工馬鈴薯": "Processing potatoes", "瓜類": "Melons", "白花椰菜": "Cauliflower",
       "百香果": "Passionfruit", "西瓜": "Watermelon", "杏桃": "Apricots", "芒果": "Mangoes",
       "岩瓜": "Rockmelons", "青花菜": "Broccoli", "青貯與乾草": "Silage and hay", "南瓜": "Pumpkins",
@@ -206,6 +207,8 @@
     var seasonSourceLink = function (source) {
       var label = source.evidenceType === "produce-availability"
         ? (seasonEnglish ? "Government produce-availability table" : "政府果品供應表")
+        : source.evidenceType === "producer-profiles"
+        ? (seasonEnglish ? "WA DPIRD producer profiles" : "西澳 DPIRD 業者名錄")
         : (seasonEnglish ? "Government harvest-jobs table" : "政府採收工作表");
       return '<a href="' + source.url + '" rel="noopener">' + label + '</a>';
     };
@@ -242,6 +245,7 @@
               return '<li><strong>' + (seasonEnglish ? (seasonCropEn[entry.crop] || entry.crop) : entry.crop) + '</strong><span>'
                 + (seasonEnglish ? (seasonRegionEn[entry.region] || entry.region) : entry.region) + '</span></li>';
             }).join("") + '</ul>'
+          : state.code === "WA" ? (seasonEnglish ? "<p>Pending verification</p>" : "<p>待確認</p>")
           : '<p>' + (seasonEnglish ? 'The official table lists no item for this month.' : '官方表在這個月沒有列出項目。') + '</p>';
 
         return '<article class="season-state' + (matches.length ? ' is-active' : '') + '">'
@@ -266,10 +270,10 @@
       seasonDetails.innerHTML = seasonEnglish
         ? '<div class="season-grid">' + cards + '</div>'
           + challengeCard
-          + '<p class="season-caveat">Victoria and Tasmania publish harvest-work planning tables. The Northern Territory source is a produce-availability table only. None of them promises a vacancy. Confirm a live role, start date, hours, transport and accommodation before travelling.</p>'
+          + '<p class="season-caveat">Victoria and Tasmania publish harvest-work planning tables. The Northern Territory source is a produce-availability table only. WA profiles cover individual producers only (checked 2027-01-02). None of them promises a vacancy. Confirm a live role, start date, hours, transport and accommodation before travelling.</p>'
         : '<div class="season-grid">' + cards + '</div>'
           + challengeCard
-          + '<p class="season-caveat">VIC、TAS 是採收工作規劃表；NT 來源只是果品供應月份。三者都不是職缺保證。移動前請先確認仍在招募、開工日、工時、交通與住宿。</p>';
+          + '<p class="season-caveat">VIC、TAS 是採收工作規劃表；NT 來源只是果品供應月份。WA 為州政府名錄中的個別業者資料（2027-01-02 查核）。月份不保證有職缺。移動前請先確認仍在招募、開工日、工時、交通與住宿。</p>';
     };
 
     seasonTool.querySelectorAll("[data-season-month]").forEach(function (button) {

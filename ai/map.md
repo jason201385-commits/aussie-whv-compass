@@ -14,7 +14,7 @@
 
 [Section permalink](https://www.aussiewhvcompass.com/map.html#main-content)
 
-把內政部公開的指定工作郵遞區號，畫在可縮放的澳洲地圖上；點州／領地或橘色樞紐，會列出該地**公開求職管道**（政府職缺板、州官方說明、Seek／Indeed／Jora 搜尋深連結），再疊上採收月份。永久免費、不上傳你的查詢、不爬雇主名單。2026-09-05 上線
+依內政部指定工作清單標示涉及的州／領地；點州／領地或橘色樞紐，會列出該地**公開求職管道**（政府職缺板、州官方說明、Seek／Indeed／Jora 搜尋深連結），再疊上採收月份。永久免費、不上傳你的查詢、不爬雇主名單。2026-09-05 上線
 
 集簽工具箱 [集簽天數計算器](https://www.aussiewhvcompass.com/visa-days.html) · [2027 集簽新制時間軸](https://www.aussiewhvcompass.com/rules-2027.html) · [澳洲官方連結與急難求助](https://www.aussiewhvcompass.com/official-links.html)
 
@@ -48,9 +48,17 @@
 
   或用選單選州／領地
 
+ABS 圖層只有州／領地界線。本站尚無經核對、可用於指定工作的郵遞區號多邊形，因此不繪製郵區陰影。請用[實際上工郵遞區號初篩](https://www.aussiewhvcompass.com/map.html#tm-postcode-panel)。
+
 ### 該州採收月份參考
 
 [Section permalink](https://www.aussiewhvcompass.com/map.html#transparency-map)
+
+依月份比較各州採收地區
+
+ 月份
+
+[採收月曆與資料來源](https://www.aussiewhvcompass.com/harvest-calendar.html) · [採果](https://www.aussiewhvcompass.com/job-guide-picking.html) · [包裝](https://www.aussiewhvcompass.com/job-guide-packing-shed.html) · [農場職缺](https://www.aussiewhvcompass.com/jobs.html?category=farm) · [餐旅職缺](https://www.aussiewhvcompass.com/jobs.html?category=hospitality)
 
 ## 郵遞區號初篩
 

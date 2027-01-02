@@ -70,13 +70,20 @@ const { chromium } = require("playwright"),
     await page.reload();
     assert(!(await box.isChecked()));
     console.log("PASS checklist reload, count and reset");
-    await page.goto(base + "jobs.html?category=farm");
+    async function openJobs(query) {
+      // Navigation can complete before the mocked fetch reaches the route handler.
+      await Promise.all([
+        page.waitForResponse(response => new URL(response.url()).pathname === "/api/jobs"),
+        page.goto(base + "jobs.html?" + query),
+      ]);
+    }
+    await openJobs("category=farm");
     assert.equal(
       await page.innerText("#job-filter [name=category] option:checked"),
       "農場與採收",
     );
     assert.equal(requests[0].get("category"), "farm");
-    await page.goto(base + "jobs.html?category=invalid&state=WA");
+    await openJobs("category=invalid&state=WA");
     assert.equal(requests[1].get("state"), "WA");
     assert.equal(requests[1].get("category"), "");
     console.log("PASS jobs preselection and first mocked API request");

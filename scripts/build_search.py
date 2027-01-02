@@ -53,6 +53,9 @@ INACTIVE_UI_SENTINELS = {
 PAGES = [
     "why.html",
     "visa.html",
+    "resume-builder.html",
+    "harvest-calendar.html",
+    "faq.html",
     "visa-days.html",
     "rules-2027.html",
     "official-links.html",
@@ -85,6 +88,9 @@ ALIASES = {
     "free.html": "離澳免費二手版 免費二手板 免費贈送 送物 搬家 出清 同城 面交 二手 生活補給 giveaway free stuff",
     "index.html": "澳洲打工度假 WHV 攻略 導覽 工具 搜尋",
     "why.html": "適不適合 自我探索 價值觀 心理 快思 慢想 決定 出發",
+    "resume-builder.html": "英文履歷 求職信 應徵信 resume CV cover letter email PDF",
+    "harvest-calendar.html": "本月該去哪 採收季節 月曆 西澳 WA Eastbrook Manjimup 農場",
+    "faq.html": "新手常見問題 FAQ 台灣 打工度假",
     "visa-days.html": "集簽計算機 88天 120天 179天 出勤 薪資單",
     "rules-2027.html": "二簽三簽 登記 抽選 邀請 過渡期 2027 新制",
     "official-links.html": "官方網站 申訴 急難救助 Bond DASP VEVO",
@@ -357,13 +363,13 @@ def entries_for(page: str) -> list[dict[str, object]]:
     extra = EXTRA_PAGES.get(page)
     base_href = extra["href"] if extra else page
     page_title = extra["pageTitle"] if extra else (parser.h1 or re.sub(r"[｜|].*$", "", title_tag).strip())
-    # Keep tool overviews concise, skipping repeated instructions and filter labels.
+    # Use descriptions alone where prefaces repeat navigation, instructions or filter labels.
     if page in JOB_GUIDES:
         overview = compact(" ".join(parser.preface))
-    elif page in {"jobs.html", "simulator.html", "communities.html", "news.html", "market.html", "free.html"}:
-        overview = description
-    else:
+    elif page in {"visa-days.html", "rules-2027.html", "index.html", "faq.html"}:
         overview = compact(description + " " + " ".join(parser.preface))
+    else:
+        overview = description
     output = [
         make_entry(page, page_title, "本頁總覽", base_href, overview, ALIASES[page]),
     ]

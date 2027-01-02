@@ -18,6 +18,8 @@
 
 [2027 集簽新制時間軸](https://www.aussiewhvcompass.com/rules-2027.html) · [瀏覽職缺](https://www.aussiewhvcompass.com/jobs.html) · [集簽天數計算器](https://www.aussiewhvcompass.com/visa-days.html) · [查上工郵遞區號](https://www.aussiewhvcompass.com/map.html)
 
+求職工具 [英文履歷與求職信](https://www.aussiewhvcompass.com/resume-builder.html) · [採收月曆](https://www.aussiewhvcompass.com/harvest-calendar.html) · [新手常見問題](https://www.aussiewhvcompass.com/faq.html)
+
 **打算申請二簽或三簽？** 先看[集簽怎麼看](https://www.aussiewhvcompass.com/job-guides.html#%E9%9B%86%E7%B0%BD%E6%80%8E%E9%BA%BC%E7%9C%8B)。2027-03-01 起一般申請人須先登記、獲邀，二簽提高到 120 天。見 [Home Affairs 新制公告](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462)（查核 2027-01-02）。
 
 ## 工作索引與比較

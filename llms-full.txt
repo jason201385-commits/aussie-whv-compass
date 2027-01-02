@@ -20,13 +20,9 @@
 
 先講你現在卡哪一步，再給你對得上的資料。
 
-集簽工具箱 [常見工作圖鑑](https://www.aussiewhvcompass.com/job-guides.html) · [集簽天數計算器](https://www.aussiewhvcompass.com/visa-days.html) · [2027 集簽新制時間軸](https://www.aussiewhvcompass.com/rules-2027.html) · [澳洲官方連結與急難求助](https://www.aussiewhvcompass.com/official-links.html)
-
 ## 先選你的階段
 
 [Section permalink](https://www.aussiewhvcompass.com/#clarifier-title)
-
-**新工具：**[集簽透明地圖](https://www.aussiewhvcompass.com/map.html) — 官方郵遞區號圖層＋採收月份，讓地區條件看得見。
 
 ## 免費二手｜好物交給下一位
 
@@ -37,6 +33,10 @@
 [找免費物品](https://www.aussiewhvcompass.com/free.html#free-board)[我要免費送](https://www.aussiewhvcompass.com/free.html#publish)
 
  物品免費・同城面交・瀏覽免登入；刊登需 GitHub 帳號與審核。
+
+集簽工具箱 [集簽透明地圖](https://www.aussiewhvcompass.com/map.html) · [常見工作圖鑑](https://www.aussiewhvcompass.com/job-guides.html) · [集簽天數計算器](https://www.aussiewhvcompass.com/visa-days.html) · [2027 集簽新制時間軸](https://www.aussiewhvcompass.com/rules-2027.html) · [澳洲官方連結與急難求助](https://www.aussiewhvcompass.com/official-links.html)
+
+求職工具 [英文履歷與求職信](https://www.aussiewhvcompass.com/resume-builder.html) · [採收月曆](https://www.aussiewhvcompass.com/harvest-calendar.html) · [新手常見問題](https://www.aussiewhvcompass.com/faq.html)
 
 公開內容免費，不代辦。本站沒有會員、配對或私訊功能，也不會由本站主動私訊。選項只在這一頁，不會送出。
 
@@ -370,7 +370,7 @@ LINE・PERTH・版主同意分享
 
 [Reddit・WA**r/perth**Perth／WA 公開在地討論・非 WHV 專屬・無合作關係](https://www.reddit.com/r/perth/) [Reddit・NSW**r/sydney**Sydney 公開在地討論・非 WHV 專屬・無合作關係](https://www.reddit.com/r/sydney/) [Reddit・VIC**r/melbourne**Melbourne 公開在地討論・非 WHV 專屬・無合作關係](https://www.reddit.com/r/melbourne/) [Reddit・QLD**r/brisbane**Brisbane 公開在地討論・非 WHV 專屬・無合作關係](https://www.reddit.com/r/brisbane/) [Reddit・SA**r/Adelaide**Adelaide 公開在地討論・非 WHV 專屬・無合作關係](https://www.reddit.com/r/Adelaide/) [Reddit・ACT**r/canberra**Canberra 公開在地討論・非 WHV 專屬・無合作關係](https://www.reddit.com/r/canberra/) [Reddit・NT**r/darwin**Darwin 公開在地討論・非 WHV 專屬・無合作關係](https://www.reddit.com/r/darwin/) [Reddit・TAS**r/tasmania**Tasmania 公開在地討論・非 WHV 專屬・無合作關係](https://www.reddit.com/r/tasmania/)
 
-名單僅代表入口曾可公開開啟，不代表內容背書；加入前仍要閱讀群規並自行查證｜2026-08-31 查核・[公開第三方關係登錄表](https://www.aussiewhvcompass.com/third-party-register.json?v=20270102-02)
+名單僅代表入口曾可公開開啟，不代表內容背書；加入前仍要閱讀群規並自行查證｜2026-08-31 查核・[公開第三方關係登錄表](https://www.aussiewhvcompass.com/third-party-register.json?v=20270102-03)
 
 PLAY BEFORE REAL LIFE
 
@@ -788,6 +788,325 @@ Schwartz 的基本價值理論強調價值之間既有相容也有衝突。本�
 - **2026-11 新制：**二、三簽改採先登記、獲邀後申請的流程；[查看過渡期與指定工作天數](https://www.aussiewhvcompass.com/visa.html#whm-transition)。
 
 本頁未涵蓋／官方未明載的細節（如下簽後首次入境期限），請以你收到的**核准信（grant letter）**上的日期與條件為準；有個案疑問請諮詢 [OMARA 註冊移民代理](https://www.mara.gov.au/)。
+
+
+---
+
+# 英文履歷與求職信產生器
+
+- 原始網頁: https://www.aussiewhvcompass.com/resume-builder.html
+- 語言: zh-Hant
+- 來源內容修改日期（不是本次事實查核）: 2027-01-02
+- 編輯狀態: human-edited-unreviewed-by-domain-professional
+- 證據卡範圍: no-evidence-card
+- 證據卡查核日期: 未記錄
+- License: CC BY-SA 4.0; original-page attribution required.
+
+> 本站為獨立編輯指南，不是政府或專業判定。請核對原頁相鄰官方來源；純文字匯出不代表重新查核。此版本不含表單、動態使用者刊登或試算結果，不能據此判斷物品庫存或個人資格。
+
+# 英文履歷與求職信產生器
+
+[Section permalink](https://www.aussiewhvcompass.com/resume-builder.html#main-content)
+
+選擇職務與可上班時段，用英文補上個人資料，即時預覽履歷與應徵信。 2027-01-02 查核
+
+你輸入的內容只留在你的瀏覽器，本工具不會傳送這些內容。本站使用 [Cloudflare Web Analytics](https://www.aussiewhvcompass.com/about.html#analytics) 統計造訪次數。按「儲存草稿」才會保留到下次使用。共用裝置請記得清除，勿填護照或稅號。
+
+1 選擇想應徵的工作 職務範本
+
+[查看這份工作的內容與要求](https://www.aussiewhvcompass.com/job-guides.html)
+
+只勾選親自做過的項目。切換職務會取消這項勾選。
+
+英文姓名 電子郵件 電話 所在城市 應徵公司（用於信件） 最快到職日
+
+可上班時段
+
+ 2 補充真實經歷
+
+文字會原樣放入英文文件，沒有的項目可留白。換職務後也請檢查以下欄位。
+
+工作經歷（公司、日期、職責） 其他技能與語言 學歷與持有的證照 給雇主的一段話（用於信件）
+
+## 履歷預覽
+
+[Section permalink](https://www.aussiewhvcompass.com/resume-builder.html#preview)
+
+投遞前請確認姓名、聯絡方式和經歷。列印時可選「另存為 PDF」，並關閉瀏覽器頁首頁尾。
+
+## 應徵信預覽
+
+[Section permalink](https://www.aussiewhvcompass.com/resume-builder.html#letter)
+
+[履歷與推薦人指南](https://www.aussiewhvcompass.com/work.html#resume) · [瀏覽職缺](https://www.aussiewhvcompass.com/jobs.html) · [新手常見問題](https://www.aussiewhvcompass.com/faq.html)
+
+
+---
+
+# 澳洲採收月曆
+
+- 原始網頁: https://www.aussiewhvcompass.com/harvest-calendar.html
+- 語言: zh-Hant
+- 來源內容修改日期（不是本次事實查核）: 2027-01-02
+- 編輯狀態: human-edited-unreviewed-by-domain-professional
+- 證據卡範圍: no-evidence-card
+- 證據卡查核日期: 未記錄
+- License: CC BY-SA 4.0; original-page attribution required.
+
+> 本站為獨立編輯指南，不是政府或專業判定。請核對原頁相鄰官方來源；純文字匯出不代表重新查核。此版本不含表單、動態使用者刊登或試算結果，不能據此判斷物品庫存或個人資格。
+
+# 澳洲採收月曆
+
+[Section permalink](https://www.aussiewhvcompass.com/harvest-calendar.html#main-content)
+
+先選月份找產區，再問雇主開工日、工時、交通和住宿。採收或供應月份不保證有職缺。 2027-01-02 查核
+
+## 本月該去哪？
+
+[Section permalink](https://www.aussiewhvcompass.com/harvest-calendar.html#month)
+
+ 計畫出發月份
+
+預設為裝置所在月份。維州與塔州列出季節工作，北領地只有果品供應期。西澳僅列個別業者資料，其他州與領地待確認。
+
+[採果](https://www.aussiewhvcompass.com/job-guide-picking.html) · [包裝](https://www.aussiewhvcompass.com/job-guide-packing-shed.html) · [葡萄園](https://www.aussiewhvcompass.com/job-guide-vineyard.html) · [工作圖鑑](https://www.aussiewhvcompass.com/job-guides.html) · [瀏覽職缺](https://www.aussiewhvcompass.com/jobs.html) · [地圖查郵區](https://www.aussiewhvcompass.com/map.html)
+
+## 月份依據
+
+[Section permalink](https://www.aussiewhvcompass.com/harvest-calendar.html#sources)
+
+西澳州政府 DPIRD《Western Australian Exporter Directory 2026》收錄的業者自述（2027-01-02 查核）僅適用於這兩個例子，不能推論全區都在招工。
+
+- [Eastbrook · Bendotti Avocado（PDF 第 102 頁）](https://www.dpird.wa.gov.au/siteassets/documents/businesses/waed/wa-exporter-directory-2026.pdf#page=102)列出 10 月至隔年 3 月為酪梨採收期。
+
+- [Manjimup Truffles（PDF 第 186 頁）](https://www.dpird.wa.gov.au/siteassets/documents/businesses/waed/wa-exporter-directory-2026.pdf#page=186)列出 6 月至 8 月下旬為黑松露供應季，採收職缺待確認。
+
+其他月份沿用本站 2026-08-30 查核的[維州採收指南](https://agriculture.vic.gov.au/crops-and-horticulture/Workforce-and-Harvest/how-to-get-a-harvest-job)、[塔州工作表](https://nre.tas.gov.au/agriculture/multifaceted-agriculture/harvest-jobs)與[北領地果品表](https://nt.gov.au/industry/agriculture/food-crops-plants-and-quarantine/fruit-crops/fruit-availability-and-storage)。品種與天氣會影響實際日期。
+
+
+---
+
+# 台灣人澳洲打工度假新手常見問題 FAQ
+
+- 原始網頁: https://www.aussiewhvcompass.com/faq.html
+- 語言: zh-Hant
+- 來源內容修改日期（不是本次事實查核）: 2027-01-02
+- 編輯狀態: human-edited-unreviewed-by-domain-professional
+- 證據卡範圍: no-evidence-card
+- 證據卡查核日期: 未記錄
+- License: CC BY-SA 4.0; original-page attribution required.
+
+> 本站為獨立編輯指南，不是政府或專業判定。請核對原頁相鄰官方來源；純文字匯出不代表重新查核。此版本不含表單、動態使用者刊登或試算結果，不能據此判斷物品庫存或個人資格。
+
+# 台灣人澳洲打工度假新手常見問題 FAQ
+
+[Section permalink](https://www.aussiewhvcompass.com/faq.html#main-content)
+
+從申請簽證、落地找房到第一份工作與離澳，按階段找答案。 2027-01-02 查核
+
+[簽證與集簽](https://www.aussiewhvcompass.com/faq.html#visa) · [出發與落地](https://www.aussiewhvcompass.com/faq.html#arrival) · [住宿與交通](https://www.aussiewhvcompass.com/faq.html#housing) · [履歷與找工](https://www.aussiewhvcompass.com/faq.html#work) · [產季與工作現場](https://www.aussiewhvcompass.com/faq.html#season) · [回台與離澳](https://www.aussiewhvcompass.com/faq.html#leave)
+
+以下以台灣護照為主。每題末附本站資料來源與操作入口，整理查核日為 2027-01-02。原始資料日期見各指南。簽證請核對[澳洲內政部新制總覽](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462)及[登記與邀請說明](https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms)。
+
+## 簽證與集簽
+
+[Section permalink](https://www.aussiewhvcompass.com/faq.html#visa)
+
+拿台灣護照要看 417 還是 462？
+
+台灣護照請看 Working Holiday visa（417）。申請前再核對護照、年齡與首簽資格。 [首簽資格](https://www.aussiewhvcompass.com/visa.html#first)
+
+第一次申請從哪裡開始？
+
+從內政部官網進入 ImmiAccount，先備妥護照與所需文件，再依帳戶提示送件。 [申請流程](https://www.aussiewhvcompass.com/visa.html#apply)
+
+2027 年二簽怎麼從 88 天變成 120 天？
+
+2027 年 3 月 1 日起，二簽指定工作從 88 天增加為 120 天。只有符合過渡條件才適用原門檻。 [新制時間軸](https://www.aussiewhvcompass.com/rules-2027.html)
+
+三簽天數也增加了嗎？
+
+三簽指定工作仍為 179 天。台灣護照持有人自 2027 年 3 月 1 日起申請二簽或三簽都須先登記並獲邀。 [二、三簽規則](https://www.aussiewhvcompass.com/rules-2027.html)
+
+趕上過渡期只要做完工作嗎？
+
+還要符合其他資格，並先完成所需指定工作，最遲於 2027 年 2 月 28 日澳東夏令時間 23:59 有效送件。只存申請草稿不夠。 [過渡期限](https://www.aussiewhvcompass.com/rules-2027.html)
+
+完成 88 天但三月才送件怎麼辦？
+
+2027 年 3 月起台灣申請人須登記並獲邀，二簽須滿 120 天。之前已完成的合格天數可計入。 [天數計算器](https://www.aussiewhvcompass.com/visa-days.html)
+
+做滿 120 個班次就算達標嗎？
+
+請按合格日曆日核對。把每段工作日期、工時和班表分開記錄，避免直接把班次相加。 [計算方式](https://www.aussiewhvcompass.com/visa.html#counting)
+
+地圖上的金色代表整州都能集簽嗎？
+
+金色只表示該州有列出的範圍。用實際上工地的郵遞區號查，再確認工作內容和簽證類別。 [郵區初篩](https://www.aussiewhvcompass.com/map.html#tm-postcode-panel)
+
+集簽證據何時開始存？
+
+從第一天起保留合約、班表、薪資單和入帳紀錄，把工作地址與職責一起記下來。 [證據清單](https://www.aussiewhvcompass.com/visa.html#evidence)
+
+## 出發與落地
+
+[Section permalink](https://www.aussiewhvcompass.com/faq.html#arrival)
+
+第一站一定要去大城市嗎？
+
+先比較週租、通勤和能應徵的職種。把預計上班時間放進交通查詢，再選落腳處。 [第一站比較](https://www.aussiewhvcompass.com/prep.html#first-city)
+
+還沒出發怎麼排待辦順序？
+
+先列出有期限的文件與簽證事項，再安排保險、短住及機場到住宿處的交通。 [行前時間軸](https://www.aussiewhvcompass.com/prep.html#timeline)
+
+怕漏帶東西，怎麼整理行李？
+
+把證件、常用物品和需查入境規定的物品分開列，先確認能帶再打包。 [行李指南](https://www.aussiewhvcompass.com/prep.html#luggage)
+
+剛下飛機先做什麼？
+
+先確認手機能連線、如何抵達住處和入住時間。安頓後再處理銀行與求職事項。 [落地 72 小時](https://www.aussiewhvcompass.com/prep.html#72h)
+
+TFN 和銀行帳戶可以擇一嗎？
+
+兩者用途不同。TFN 用於稅務，銀行帳戶用於收薪和付款，第一週分開安排。 [第一週清單](https://www.aussiewhvcompass.com/prep.html#first-week)
+
+還沒上班，怎麼知道錢夠用多久？
+
+先扣掉押金和必要的一次性開銷，再用剩餘現金除以每週支出，預留找工延遲的空間。 [現金試算](https://www.aussiewhvcompass.com/cost.html#runway)
+
+超市大包裝一定比較省嗎？
+
+先比較每公斤或每公升價格，再看冰箱空間和自己吃得完的份量。 [採買指南](https://www.aussiewhvcompass.com/cost.html#food)
+
+## 住宿與交通
+
+[Section permalink](https://www.aussiewhvcompass.com/faq.html#housing)
+
+人在台灣就要簽長租嗎？
+
+可先訂能取消的短住，到當地實地看房後再決定長租。 [短住搜尋](https://www.aussiewhvcompass.com/housing.html#book)
+
+看房前要問哪些費用？
+
+確認週租是否含水電網路、押金、預付租金和搬出清潔費，保留書面報價。 [合約檢查](https://www.aussiewhvcompass.com/housing.html#contract)
+
+房東說先匯款才給地址怎麼辦？
+
+先暫停付款。安排看房並核實出租權限，別因為對方催促就跳過查證。 [租屋防詐](https://www.aussiewhvcompass.com/scam.html#rent)
+
+付押金要留什麼？
+
+要求收據並保存轉帳紀錄，依所在州和租住形式核對押金保管方式。 [押金指南](https://www.aussiewhvcompass.com/housing.html#bond)
+
+合租前有哪些生活細節要談？
+
+問清楚輪值清潔、訪客、安靜時間和共用物品如何分攤，最好寫下約定。 [合租指南](https://www.aussiewhvcompass.com/housing.html#culture)
+
+農場包住宿還要問什麼？
+
+先問每房人數、租金與接送扣款、逃生出口，以及沒排班時能否繼續住。 [農區住宿](https://www.aussiewhvcompass.com/housing.html#rural)
+
+想買二手車要先查什麼？
+
+先取得 VIN，核對車身和文件上的號碼，再查車輛紀錄並安排驗車。 [買車步驟](https://www.aussiewhvcompass.com/cost.html#car)
+
+## 履歷與找工
+
+[Section permalink](https://www.aussiewhvcompass.com/faq.html#work)
+
+英文履歷需要照片和生日嗎？
+
+可以省略。把篇幅留給聯絡方式、可上班時間和與職缺相關的經歷。 [履歷指南](https://www.aussiewhvcompass.com/work.html#resume)
+
+沒做過採果也能產生履歷嗎？
+
+可以。選採果範本，略過經驗勾選，填入真實做過的工作與可配合的時段。 [履歷產生器](https://www.aussiewhvcompass.com/resume-builder.html)
+
+第一封英文應徵信要寫什麼？
+
+寫明應徵職稱、相關經驗和最快到職日，結尾可詢問預計開工時間與每週工時。 [應徵信預覽](https://www.aussiewhvcompass.com/resume-builder.html#letter)
+
+要直接放推薦人的電話嗎？
+
+先徵得本人同意。也可先告知雇主能依要求提供，再於需要時交付聯絡資料。 [推薦人指南](https://www.aussiewhvcompass.com/work.html#resume)
+
+履歷草稿存在哪裡？
+
+按儲存後只留在目前瀏覽器。使用共用電腦時，列印後請清除草稿和下載檔。 [草稿工具](https://www.aussiewhvcompass.com/resume-builder.html)
+
+不知道適合哪種工作怎麼選？
+
+先按體力、英文互動和交通條件篩選，再比較實際班次與扣除住宿後的收入。 [工作圖鑑](https://www.aussiewhvcompass.com/job-guides.html)
+
+只想看西澳農場職缺怎麼找？
+
+州別選 WA，職類選農場與採收，再到原始刊登頁確認地點和是否仍招募。 [職缺篩選](https://www.aussiewhvcompass.com/jobs.html)
+
+看到 ABN 就能放心嗎？
+
+查到登記資料後，還要核對簽約方、工作地址、薪資和實際付款人。 [雇主查核](https://www.aussiewhvcompass.com/work.html#verify)
+
+有人要我先付費保留工作怎麼辦？
+
+先停下付款，保存對話與收款資料，透過自行查到的公司管道核實職缺。 [求職防詐](https://www.aussiewhvcompass.com/scam.html#job)
+
+該先考完所有證照再找工嗎？
+
+先看職缺職責與工作州別，再查當地要求和認可課程，避免花錢考到用不到的證照。 [證照指南](https://www.aussiewhvcompass.com/work.html#certs)
+
+怎麼知道開出的時薪合不合理？
+
+查明雇用型態、職務級別與適用的 award，再用 Fair Work 計算器核對班別和費率。 [薪資查核](https://www.aussiewhvcompass.com/cost.html#wage)
+
+## 產季與工作現場
+
+[Section permalink](https://www.aussiewhvcompass.com/faq.html#season)
+
+本月有採收就值得直接搬過去嗎？
+
+先取得招募確認、開工日、預計工時和交通住宿資訊。天氣和果量都會影響班次。 [採收月曆](https://www.aussiewhvcompass.com/harvest-calendar.html)
+
+西澳冬天可以查哪個產區？
+
+Manjimup 有業者列出 6 月到 8 月下旬為黑松露供應季。是否有採收工作仍要另問。 [西澳資料來源](https://www.aussiewhvcompass.com/harvest-calendar.html#sources)
+
+北領地水果供應月份能當作招工表嗎？
+
+只能當作查詢線索。供應期沒有列出雇主何時缺人或需要幾個人。 [月份查詢](https://www.aussiewhvcompass.com/harvest-calendar.html)
+
+採果第一天怎麼避免摘錯？
+
+請領班拿樣品示範成熟度、大小和可接受的外觀，再確認落果要分開放在哪裡。 [採果指南](https://www.aussiewhvcompass.com/job-guide-picking.html)
+
+包裝場在室內就一定有穩定班嗎？
+
+仍要看進貨量。先問最近一週實際工時，以及原料不足時如何通知停班。 [包裝場指南](https://www.aussiewhvcompass.com/job-guide-packing-shed.html)
+
+葡萄園和酒窖工作可以一起判斷集簽嗎？
+
+分開核對田間採收與酒窖加工的實際職責。請雇主提供工作內容和每個上工地址。 [葡萄園指南](https://www.aussiewhvcompass.com/job-guide-vineyard.html)
+
+## 回台與離澳
+
+[Section permalink](https://www.aussiewhvcompass.com/faq.html#leave)
+
+準備離澳要先整理哪些報稅資料？
+
+先彙整各雇主的收入紀錄、薪資單和相關支出憑證，再到 ATO 查申報義務。 [報稅指南](https://www.aussiewhvcompass.com/leave.html#tax)
+
+換工作後怎麼追蹤退休金？
+
+保留基金名稱與會員編號，逐一核對各雇主的繳款紀錄和帳戶明細。 [退休金管理](https://www.aussiewhvcompass.com/leave.html#super)
+
+買好回程票就可以領 DASP 嗎？
+
+先核對離境、簽證狀態和 ATO 申請資格，別把預估金額當成已到帳的旅費。 [DASP 指南](https://www.aussiewhvcompass.com/leave.html#dasp)
+
+回台履歷如何描述打工度假？
+
+用一個具體例子說明任務、自己採取的行動和結果，保留可核對的工作日期與推薦人資訊。 [職涯銜接](https://www.aussiewhvcompass.com/leave.html#career)
 
 
 ---
@@ -2185,7 +2504,7 @@ Scamwatch 建議高價商品付款前看實物、使用平台建議的安全付�
 
 [**Facebook Marketplace**搜尋本地二手品；進站後重新確認地點與平台規則](https://www.facebook.com/marketplace/search/?query=working%20holiday) [**eBay Australia**搜尋可寄送或自取商品；付款與保障依平台條款](https://www.ebay.com.au/sch/i.html?_nkw=working+holiday) [**Gumtree Australia**開啟官方首頁後自行搜尋城市與品項](https://www.gumtree.com.au/) [**Facebook 購物安全中心**交易前先看平台安全、禁售品與檢舉說明](https://www.facebook.com/help/123884166448529/)
 
-關係狀態：全部為外部原始入口；無付費、無佣金、無資料交換｜2026-09-01 查核・[公開第三方關係登錄表](https://www.aussiewhvcompass.com/third-party-register.json?v=20270102-02)
+關係狀態：全部為外部原始入口；無付費、無佣金、無資料交換｜2026-09-01 查核・[公開第三方關係登錄表](https://www.aussiewhvcompass.com/third-party-register.json?v=20270102-03)
 
 ## 面交或付款前，五件事都要完成
 
@@ -2373,7 +2692,7 @@ ACCC 說明：若是兩名私人個人之間的一次性交易，且賣方不是
 
 > 本站為獨立編輯指南，不是政府或專業判定。請核對原頁相鄰官方來源；純文字匯出不代表重新查核。此版本不含表單、動態使用者刊登或試算結果，不能據此判斷物品庫存或個人資格。
 
-[免費瀏覽澳洲職缺](https://www.aussiewhvcompass.com/jobs.html) · [先看集簽透明地圖](https://www.aussiewhvcompass.com/map.html)：官方郵遞區號圖層＋採收月份參考。
+[免費瀏覽澳洲職缺](https://www.aussiewhvcompass.com/jobs.html) · [先看集簽透明地圖](https://www.aussiewhvcompass.com/map.html)：州別圖層、郵遞區號初篩與採收月份參考。
 
 # 工作機會在哪裡？
 
@@ -2382,6 +2701,8 @@ ACCC 說明：若是兩名私人個人之間的一次性交易，且賣方不是
 找工作的管道很多，但「查證雇主合法」永遠是第一步——這頁把兩件事一起講。2026-08 查核
 
 集簽工具箱 [常見工作圖鑑](https://www.aussiewhvcompass.com/job-guides.html) · [集簽天數計算器](https://www.aussiewhvcompass.com/visa-days.html) · [2027 集簽新制時間軸](https://www.aussiewhvcompass.com/rules-2027.html) · [澳洲官方連結與急難求助](https://www.aussiewhvcompass.com/official-links.html)
+
+求職工具 [英文履歷與求職信](https://www.aussiewhvcompass.com/resume-builder.html) · [採收月曆](https://www.aussiewhvcompass.com/harvest-calendar.html) · [新手常見問題](https://www.aussiewhvcompass.com/faq.html)
 
 找工作417／462 適用2026-08 查核
 
@@ -2580,7 +2901,7 @@ Perth 都會區可查 [Transperth JourneyPlanner](https://www.transperth.wa.gov.
 
 [Section permalink](https://www.aussiewhvcompass.com/work.html#season-title)
 
-選一個月份，看 VIC、TAS、NT 官方表列出的採收項目。其他州／領地若找不到同等級官方月表，會直接標示，不用民間資料補空白。
+選一個月份，看 VIC、TAS、NT 官方表及 WA 州政府業者名錄列出的採收項目。其他州／領地若找不到同等級官方月表，會直接標示，不用民間資料補空白。
 
 來源：[Agriculture Victoria](https://agriculture.vic.gov.au/crops-and-horticulture/Workforce-and-Harvest/how-to-get-a-harvest-job)・[NRE Tasmania](https://nre.tas.gov.au/agriculture/multifaceted-agriculture/harvest-jobs)・[NT Government](https://nt.gov.au/industry/agriculture/food-crops-plants-and-quarantine/fruit-crops/fruit-availability-and-storage)｜2026-08-30 查核
 
@@ -2711,7 +3032,7 @@ Perth 都會區可查 [Transperth JourneyPlanner](https://www.transperth.wa.gov.
 
 [Section permalink](https://www.aussiewhvcompass.com/map.html#main-content)
 
-把內政部公開的指定工作郵遞區號，畫在可縮放的澳洲地圖上；點州／領地或橘色樞紐，會列出該地**公開求職管道**（政府職缺板、州官方說明、Seek／Indeed／Jora 搜尋深連結），再疊上採收月份。永久免費、不上傳你的查詢、不爬雇主名單。2026-09-05 上線
+依內政部指定工作清單標示涉及的州／領地；點州／領地或橘色樞紐，會列出該地**公開求職管道**（政府職缺板、州官方說明、Seek／Indeed／Jora 搜尋深連結），再疊上採收月份。永久免費、不上傳你的查詢、不爬雇主名單。2026-09-05 上線
 
 集簽工具箱 [集簽天數計算器](https://www.aussiewhvcompass.com/visa-days.html) · [2027 集簽新制時間軸](https://www.aussiewhvcompass.com/rules-2027.html) · [澳洲官方連結與急難求助](https://www.aussiewhvcompass.com/official-links.html)
 
@@ -2745,9 +3066,17 @@ Perth 都會區可查 [Transperth JourneyPlanner](https://www.transperth.wa.gov.
 
   或用選單選州／領地
 
+ABS 圖層只有州／領地界線。本站尚無經核對、可用於指定工作的郵遞區號多邊形，因此不繪製郵區陰影。請用[實際上工郵遞區號初篩](https://www.aussiewhvcompass.com/map.html#tm-postcode-panel)。
+
 ### 該州採收月份參考
 
 [Section permalink](https://www.aussiewhvcompass.com/map.html#transparency-map)
+
+依月份比較各州採收地區
+
+ 月份
+
+[採收月曆與資料來源](https://www.aussiewhvcompass.com/harvest-calendar.html) · [採果](https://www.aussiewhvcompass.com/job-guide-picking.html) · [包裝](https://www.aussiewhvcompass.com/job-guide-packing-shed.html) · [農場職缺](https://www.aussiewhvcompass.com/jobs.html?category=farm) · [餐旅職缺](https://www.aussiewhvcompass.com/jobs.html?category=hospitality)
 
 ## 郵遞區號初篩
 
@@ -2824,6 +3153,8 @@ Perth 都會區可查 [Transperth JourneyPlanner](https://www.transperth.wa.gov.
 
 [常見工作圖鑑](https://www.aussiewhvcompass.com/job-guides.html) · 比較工作條件與 417／462 集簽資格
 
+求職工具 [英文履歷與求職信](https://www.aussiewhvcompass.com/resume-builder.html) · [採收月曆](https://www.aussiewhvcompass.com/harvest-calendar.html) · [新手常見問題](https://www.aussiewhvcompass.com/faq.html)
+
 417 依職稱、職類與工作地初篩。部分郵遞區號由地名或座標推估，清潔職務需另確認是否屬旅宿業，462 未評估。請向雇主確認實際工作地與職務，並核對[內政部指定工作清單](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/specified-work)。地區符合不代表簽證會核准。
 
 
@@ -2848,6 +3179,8 @@ Perth 都會區可查 [Transperth JourneyPlanner](https://www.transperth.wa.gov.
 想存錢、練英文，還是趕著集簽？先把上工地址、最近一週實際排班、計薪方式問清楚。點工作名稱，看你能不能接受這份工作的日常。以下是給台灣讀者的研究草稿，查核日 2027-01-02。
 
 [2027 集簽新制時間軸](https://www.aussiewhvcompass.com/rules-2027.html) · [瀏覽職缺](https://www.aussiewhvcompass.com/jobs.html) · [集簽天數計算器](https://www.aussiewhvcompass.com/visa-days.html) · [查上工郵遞區號](https://www.aussiewhvcompass.com/map.html)
+
+求職工具 [英文履歷與求職信](https://www.aussiewhvcompass.com/resume-builder.html) · [採收月曆](https://www.aussiewhvcompass.com/harvest-calendar.html) · [新手常見問題](https://www.aussiewhvcompass.com/faq.html)
 
 **打算申請二簽或三簽？** 先看[集簽怎麼看](https://www.aussiewhvcompass.com/job-guides.html#%E9%9B%86%E7%B0%BD%E6%80%8E%E9%BA%BC%E7%9C%8B)。2027-03-01 起一般申請人須先登記、獲邀，二簽提高到 120 天。見 [Home Affairs 新制公告](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462)（查核 2027-01-02）。
 
@@ -7763,7 +8096,7 @@ Reddit平台搜尋轉接一般
 
 [回報或推薦公開入口（公開於 GitHub）](https://github.com/jason201385-commits/aussie-whv-compass/issues/new?template=community.yml)
 
-機器可讀版本：[community-directory.json](https://www.aussiewhvcompass.com/community-directory.json?v=20270102-02)。每筆都有查核日與到期日；直連入口 90 天、平台搜尋 180 天、說明 365 天到期，逾期會降級為搜尋轉接。
+機器可讀版本：[community-directory.json](https://www.aussiewhvcompass.com/community-directory.json?v=20270102-03)。每筆都有查核日與到期日；直連入口 90 天、平台搜尋 180 天、說明 365 天到期，逾期會降級為搜尋轉接。
 
 **不管在哪個群，這幾件事一樣成立。**沒有任何合法工作需要你先付錢才能上工；沒看過房、沒見過人之前不要付訂金；簽證與集簽規定以[官方頁](https://www.aussiewhvcompass.com/visa.html)為準，不看群裡轉述；被威脅、被扣證件或已經匯款，先走[中招救濟包](https://www.aussiewhvcompass.com/scam.html#help)。
 
@@ -8113,7 +8446,7 @@ LEVEL 3
 
 - 恢復、修正或永久移除都在公開登錄表留下日期、理由與狀態；付款方不能要求刪除必要的負面資訊。
 
-[查看第三方關係登錄表（JSON）](https://www.aussiewhvcompass.com/third-party-register.json?v=20270102-02) [公開回報錯誤或疑慮](https://github.com/jason201385-commits/aussie-whv-compass/issues/new?template=report.yml) [含敏感資料時改用私人聯絡](https://www.aussiewhvcompass.com/about.html#private-contact)
+[查看第三方關係登錄表（JSON）](https://www.aussiewhvcompass.com/third-party-register.json?v=20270102-03) [公開回報錯誤或疑慮](https://github.com/jason201385-commits/aussie-whv-compass/issues/new?template=report.yml) [含敏感資料時改用私人聯絡](https://www.aussiewhvcompass.com/about.html#private-contact)
 
 ## 留下感謝與肯定
 
@@ -9118,7 +9451,7 @@ If an official tenancy route changed, a commercial link broke or the English is 
 
 - Canonical source: https://www.aussiewhvcompass.com/lang/en/work/
 - Language: en
-- Source content modification date (not a new fact check): 2026-08-30
+- Source content modification date (not a new fact check): 2027-01-02
 - Editorial status: editorial-draft-unreviewed-by-native-domain-professional
 - Evidence scope: no-evidence-card
 - Evidence checked: Not recorded
@@ -9273,7 +9606,7 @@ NO-TYPING CHECK
 
 [Section permalink](https://www.aussiewhvcompass.com/lang/en/work/#season-title)
 
-Choose a month to see items listed in the available Victoria, Tasmania and Northern Territory government tables. Where this review found no comparable state or territory month table, the result says so instead of filling the gap with private data.
+Choose a month to see items listed in the Western Australian producer profiles and the Victoria, Tasmania and Northern Territory government tables. Where this review found no comparable state or territory month table, the result says so instead of filling the gap with private data.
 
 Sources: [Agriculture Victoria](https://agriculture.vic.gov.au/crops-and-horticulture/Workforce-and-Harvest/how-to-get-a-harvest-job) · [NRE Tasmania](https://nre.tas.gov.au/agriculture/multifaceted-agriculture/harvest-jobs) · [NT Government](https://nt.gov.au/industry/agriculture/food-crops-plants-and-quarantine/fruit-crops/fruit-availability-and-storage) | data retrieved 2026-08-30
 

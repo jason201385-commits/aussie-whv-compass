@@ -21,7 +21,7 @@ ROOT = Path(__file__).resolve().parent.parent
 MODIFICATIONS = ROOT / "scripts" / "page-modifications.json"
 PAGE_METADATA = json.loads(MODIFICATIONS.read_text(encoding="utf-8"))
 ORIGIN = "https://www.aussiewhvcompass.com"
-ASSET_VERSION = "20270102-02"
+ASSET_VERSION = "20270102-03"
 LICENSE_URL = "https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hant"
 OG_IMAGE = f"{ORIGIN}/assets/og-cover.png"
 I18N_DATA = ROOT / "assets" / "i18n-locales.json"
@@ -31,6 +31,9 @@ PAGES = [
     "index.html",
     "why.html",
     "visa.html",
+    "resume-builder.html",
+    "harvest-calendar.html",
+    "faq.html",
     "visa-days.html",
     "rules-2027.html",
     "official-links.html",
@@ -58,6 +61,9 @@ BEGIN = "<!-- SEO_DISCOVERY_BEGIN -->"
 END = "<!-- SEO_DISCOVERY_END -->"
 
 RISK_LEVELS = {
+    "faq.html": "high",
+    "harvest-calendar.html": "medium",
+    "resume-builder.html": "medium",
     **dict.fromkeys(JOB_GUIDES, "high"),
     "visa.html": "high",
     "visa-days.html": "high",
@@ -146,6 +152,17 @@ def seo_block(page: str, source: str) -> str:
         "image": OG_IMAGE,
         "dateModified": page_modified(page),
     }
+    if page == "faq.html":
+        # Derive structured answers from the visible text, excluding the guide links.
+        pairs = re.findall(r"<summary>([^<]+)</summary>\s*<p>([^<]+) <a href=", source)
+        if not pairs or len(pairs) != source.count("<details>"):
+            raise ValueError("Every FAQ needs a question, plain answer and guide link")
+        webpage["@type"] = "FAQPage"
+        webpage["mainEntity"] = [
+            {"@type": "Question", "name": html.unescape(question),
+             "acceptedAnswer": {"@type": "Answer", "text": html.unescape(answer)}}
+            for question, answer in pairs
+        ]
     graph = [
         {
             "@type": "WebSite",
@@ -260,8 +277,8 @@ def build_sitemap() -> str:
 
 def build_llms(page_sources: dict[str, str]) -> str:
     groups = [
-        ("開始前", ["why.html", "visa.html", "visa-days.html", "rules-2027.html", "official-links.html", "prep.html", "simulator.html"]),
-        ("在澳洲生活與工作", ["news.html", "cost.html", "housing.html", "market.html", "free.html", "work.html", "map.html", "jobs.html", "scam.html", "english.html", "health.html", "communities.html"]),
+        ("開始前", ["faq.html", "why.html", "visa.html", "visa-days.html", "rules-2027.html", "official-links.html", "prep.html", "simulator.html"]),
+        ("在澳洲生活與工作", ["news.html", "cost.html", "housing.html", "market.html", "free.html", "work.html", "resume-builder.html", "harvest-calendar.html", "map.html", "jobs.html", "scam.html", "english.html", "health.html", "communities.html"]),
         ("常見工作圖鑑", JOB_GUIDES),
         ("離開或留下", ["leave.html", "pr.html"]),
         ("關於與合作", ["about.html"]),
