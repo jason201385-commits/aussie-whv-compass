@@ -40,10 +40,13 @@ class SocialJobs(unittest.TestCase):
 
     def test_unicode_contacts_and_dates(self):
         for number in ("0412\u00a0345\u00a0678", "+61\u202f412\u2009345\u3000678",
-                       "9123\t4567", "@abc陳", "＠陳abc", "test@example.org"):
+                       "9123\t4567", "9123-45-67", "@abc陳", "＠陳abc", "test@example.org"):
             self.assertEqual(social.mask("電話\n" + number + "\n\n開工"), "電話\n［已遮蔽］\n\n開工")
         text = "2027-01-04開工\n\n2027-01-25  另徵一人"
         self.assertEqual(social.mask(text), text)
+        for value in ("6251\n2027-01-04開工", "2027-01-04\n2027-01-25開工"):
+            self.assertEqual(social.mask(value), value)
+        self.assertEqual(social.mask("2027-01-04\n0412 345 678"), "2027-01-04\n［已遮蔽］")
 
     def test_originals(self):
         posts = self.ingest()

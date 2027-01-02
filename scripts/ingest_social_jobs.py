@@ -21,6 +21,14 @@ LINKS = {
 }
 
 
+def protect_date(match):
+    try:
+        date.fromisoformat(match[0])
+    except ValueError:
+        return match[0]
+    return "X" * len(match[0])
+
+
 def mask(text, private=()):
     for token in sorted(private, key=len, reverse=True):
         if token:
@@ -29,8 +37,10 @@ def mask(text, private=()):
     text = re.sub(r"[@＠][\w.-]+", "［已遮蔽］", text)
     # Match on a same-length copy so whitespace outside phone spans stays verbatim.
     for pattern in (r"(?<!\d)(?:\+?61[ .-]*(?:\(0\))?|0|\(0)[23478]\)?(?:[ .-]*\d){8}(?!\d)",
-                    r"(?<!\d)(?!\d{4}-\d\d-\d\d(?!\d))\+?\(?(?:\d[ ().-]*){7,14}\d(?!\d)"):
+                    r"(?<!\d)\+?\(?(?:\d[ ().-]*){7,14}\d(?!\d)"):
         normalized = re.sub(r"\s", " ", text)
+        # A match can start before a date or inside it, especially across lines.
+        normalized = re.sub(r"(?<!\d)\d{4}-\d\d-\d\d(?!\d)", protect_date, normalized)
         for match in reversed(list(re.finditer(pattern, normalized))):
             text = text[:match.start()] + "［已遮蔽］" + text[match.end():]
     return text
