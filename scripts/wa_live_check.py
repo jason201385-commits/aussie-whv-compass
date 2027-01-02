@@ -166,7 +166,8 @@ def merge(base, live):
     missing = base['sources'].keys() - sources.keys()
     if missing:
         raise UnsafeLiveState(f'missing live sources: {sorted(missing)}')
-    updates = {}
+    # Check every approval before a retryable validator error can mask a rollback.
+    matching = []
     for key, row in base['sources'].items():
         prev = sources[key]
         try:
@@ -184,6 +185,11 @@ def merge(base, live):
             if live_review > repo_review:
                 raise BaselineRollback(f'{key} baseline rollback blocked')
             continue
+        matching.append(key)
+
+    updates = {}
+    for key in matching:
+        row, prev = base['sources'][key], sources[key]
         if prev['reviewState'] not in ('approved', 'pending_review', 'link_only'):
             raise ValueError('state')
         newer = stamp(prev['checkedAt']) >= stamp(row['checkedAt'])

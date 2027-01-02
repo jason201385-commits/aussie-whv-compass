@@ -139,6 +139,13 @@ class Check(unittest.TestCase):
         del row['baselineHash']
         self.assert_invalid_live(live)
 
+    def test_earlier_invalid_validator_cannot_mask_rollback(self):
+        live = self.previous_revision()
+        live['sources']['J']['etag'] = ''
+        live['sources']['N'].update(reviewedAt=NOW, baselineHash='a' * 64)
+        del live['sources']['N']['contentHash']
+        self.assert_invalid_live(live)
+
     def test_newer_live_review_with_same_hash(self):
         live = self.previous_revision()
         protection = dict(reviewedAt=NOW, status='403', halted=True,
