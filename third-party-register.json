@@ -259,5 +259,175 @@
       "rateLimit": "Common APIs use key-based monitoring and rate limiting. HTTP 429 for excessive requests. No universal numeric quota verified.",
       "scope": "Reviewed only, unused. Follow provider licences and required attribution, respect sensitive data restrictions."
     }
+  ],
+  "dailyJobs": [
+    {
+      "name": "Harvey Beef",
+      "location": "Harvey",
+      "url": "https://www.harvestroad.com/work-with-us/career-opportunities",
+      "scope": "WA",
+      "allowFetch": false,
+      "allowStore": false,
+      "termsUrl": "https://www.harvestroad.com/legal/terms-of-use",
+      "robots": "200 僅 Sitemap",
+      "checked": "2027-01-02",
+      "reason": "超出條款列明用途須洽書面授權，未取得轉載許可"
+    },
+    {
+      "name": "V&V Walsh",
+      "location": "Bunbury",
+      "url": "https://vvwalsh.com.au/employment/",
+      "scope": "WA",
+      "allowFetch": false,
+      "allowStore": false,
+      "termsUrl": null,
+      "robots": "200 禁止 /wp-admin/",
+      "checked": "2027-01-02",
+      "reason": "僅查到採購條款，未查到網站自動讀取與保存授權"
+    },
+    {
+      "name": "Fletcher International Exports",
+      "location": "Narrikup",
+      "url": "https://fletchint.com.au/working-holiday-jobs/",
+      "scope": "WA",
+      "allowFetch": false,
+      "allowStore": false,
+      "termsUrl": null,
+      "robots": "404 無規則",
+      "checked": "2027-01-02",
+      "reason": "僅查到倉儲合約，未查到網站自動讀取與保存授權"
+    },
+    {
+      "name": "WAMMCO",
+      "location": "Katanning",
+      "url": "https://wammco.com.au/jobs/",
+      "scope": "WA",
+      "allowFetch": false,
+      "allowStore": false,
+      "termsUrl": null,
+      "robots": "200 Disallow 空白",
+      "checked": "2027-01-02",
+      "reason": "未查到網站自動讀取與保存授權"
+    },
+    {
+      "name": "JBS",
+      "location": "Dinmore QLD",
+      "url": "https://careers.jbssa.com.au/go/Processing/4698610/",
+      "scope": "outside",
+      "allowFetch": false,
+      "allowStore": false,
+      "termsUrl": null,
+      "robots": "200 禁止 /applybutton/ 等申請路徑",
+      "checked": "2027-01-02",
+      "reason": "未查到網站自動讀取與保存授權"
+    },
+    {
+      "name": "Teys",
+      "location": "QLD、NSW、SA",
+      "url": "https://au.teysgroup.com/people/careers/",
+      "scope": "outside",
+      "allowFetch": false,
+      "allowStore": false,
+      "termsUrl": null,
+      "robots": "200 禁止 /cattle-connect-registration/",
+      "checked": "2027-01-02",
+      "reason": "客戶交易條款未授權擷取"
+    },
+    {
+      "name": "NH Foods",
+      "location": "Oakey QLD",
+      "url": "https://www.nh-foods.com.au/people/opportunities/?loc=oakey-beef-exports",
+      "scope": "outside",
+      "allowFetch": false,
+      "allowStore": false,
+      "termsUrl": "https://www.nh-foods.com.au/terms-of-use/",
+      "robots": "200 禁止 /wp-admin/",
+      "checked": "2027-01-02",
+      "reason": "未查到網站自動讀取與保存授權"
+    },
+    {
+      "name": "Thomas Foods",
+      "location": "Murray Bridge SA",
+      "url": "https://thomasfoods.com/careers-at-tfi-murray-bridge-sa/",
+      "scope": "outside",
+      "allowFetch": false,
+      "allowStore": false,
+      "termsUrl": "https://thomasfoods.com/terms-and-conditions/",
+      "robots": "200 僅 Sitemap",
+      "checked": "2027-01-02",
+      "reason": "禁止複製及轉載"
+    },
+    {
+      "name": "Fletcher International Exports",
+      "location": "Dubbo NSW",
+      "url": "https://fletchint.com.au/working-holiday-jobs/",
+      "scope": "outside",
+      "allowFetch": false,
+      "allowStore": false,
+      "termsUrl": null,
+      "robots": "404 無規則",
+      "checked": "2027-01-02",
+      "reason": "僅查到倉儲合約，未查到網站自動讀取與保存授權"
+    },
+    {
+      "name": "Kilcoy Global Foods",
+      "location": "Kilcoy QLD",
+      "url": "https://www.kilcoyglobalfoods.com/careers",
+      "scope": "outside",
+      "allowFetch": false,
+      "allowStore": false,
+      "termsUrl": "https://www.kilcoyglobalfoods.com/terms-conditions",
+      "robots": "200 禁止預覽等路徑",
+      "checked": "2027-01-02",
+      "reason": "未獲儲存及重製許可"
+    },
+    {
+      "name": "Karragullen Cool Storage",
+      "location": "Kirup、Karragullen",
+      "url": "https://karragullencoolstorage.com.au/employment/",
+      "scope": "WA",
+      "allowFetch": false,
+      "allowStore": false,
+      "termsUrl": null,
+      "robots": "200 禁止 /wp-admin/",
+      "checked": "2027-01-02",
+      "reason": "未查到網站自動讀取與保存授權"
+    },
+    {
+      "name": "Ceres Farm",
+      "location": "Kununurra",
+      "url": "https://ceresfarm.com.au/employment/",
+      "scope": "WA",
+      "allowFetch": false,
+      "allowStore": false,
+      "termsUrl": null,
+      "robots": "200 Allow /",
+      "checked": "2027-01-02",
+      "reason": "未查到網站自動讀取與保存授權"
+    },
+    {
+      "name": "Workforce Australia",
+      "location": "",
+      "url": "https://www.workforceaustralia.gov.au/individuals/jobs/",
+      "scope": "portal",
+      "allowFetch": false,
+      "allowStore": false,
+      "termsUrl": "https://www.workforceaustralia.gov.au/businesses/about/how-to/terms",
+      "robots": "200 通用代理禁止 /",
+      "checked": "2027-01-02",
+      "reason": "robots 禁止，未確認自動使用權"
+    },
+    {
+      "name": "Harvest Trail",
+      "location": "",
+      "url": "https://www.harvesttrail.gov.au/",
+      "scope": "portal",
+      "allowFetch": false,
+      "allowStore": false,
+      "termsUrl": null,
+      "robots": "TLS 連線失敗",
+      "checked": "2027-01-02",
+      "reason": "舊服務已結束，無法核實條款，改連 Workforce Australia"
+    }
   ]
 }

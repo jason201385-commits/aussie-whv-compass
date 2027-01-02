@@ -388,7 +388,7 @@
     );
   }
   function jobColumn(id, type) {
-    const list = $(id + "-list"),
+    const list = $(id === "eligible" ? "eligible-api" : id + "-list"),
       seen = new Set();
     let count = 0;
     async function page(n) {

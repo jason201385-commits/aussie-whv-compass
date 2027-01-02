@@ -2072,15 +2072,24 @@
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "ce3209a990e782401d04f234cb2d9b3cc060cb8ef784d6e2ca0a96e23b62ab88",
+      "markdownSha256": "275448a6aee4c7f2eefd0bf014aca9f2ebf2f183f5821272f1eecfc1eab1eade",
       "sections": [
         {
           "title": "澳洲打工度假職缺",
           "url": "https://www.aussiewhvcompass.com/jobs.html#main-content"
+        },
+        {
+          "title": "每日可集簽職缺",
+          "url": "https://www.aussiewhvcompass.com/jobs.html#daily"
+        },
+        {
+          "title": "全澳職缺查詢 · Adzuna",
+          "url": "https://www.aussiewhvcompass.com/jobs.html#all-jobs"
         }
       ],
       "sourceLinks": [
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/specified-work",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417",
         "https://www.aussiewhvcompass.com/bunbury.html",
         "https://www.aussiewhvcompass.com/faq.html",
         "https://www.aussiewhvcompass.com/harvest-calendar.html",

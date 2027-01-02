@@ -372,6 +372,7 @@ def build_content_status(page_sources: dict[str, str]) -> str:
         primary_pages.append(
             {
                 "url": page_url(page),
+                **({"dailyJobs": ORIGIN + "/data/jobs-eligible/latest.json"} if page in {"jobs.html", "wa-live.html"} else {}),
                 "language": "zh-Hant",
                 "title": short_title(extract(r"<title>(.*?)</title>", source, page)),
                 "riskLevel": risk_level,

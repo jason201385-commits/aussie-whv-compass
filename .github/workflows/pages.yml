@@ -42,6 +42,23 @@ jobs:
         run: |
           python3 scripts/test_pages_bundle.py
           python3 scripts/build_pages_site.py --out _site
+      - name: Check if any WA sources permit storage
+        id: daily
+        run: echo "enabled=$(jq 'any(.dailyJobs[]; .scope == "WA" and .allowStore and .allowFetch)' third-party-register.json)" >> "$GITHUB_OUTPUT"
+      - name: Keep a fallback for unavailable Pages state
+        if: steps.daily.outputs.enabled == 'true'
+        uses: actions/cache@v4
+        with:
+          path: _site/data/jobs-eligible/latest.json
+          key: jobs-daily-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: jobs-daily-
+      - name: Publish WA employer listings
+        run: |
+          python3 scripts/test_jobs_daily.py
+          flags=()
+          if [[ "$GITHUB_EVENT_NAME" == schedule ]]; then flags+=(--check); fi
+          python3 scripts/jobs_daily.py --site _site "${flags[@]}" \
+            --merge-live-url https://www.aussiewhvcompass.com/data/jobs-eligible/latest.json
       - name: Check WA sources and carry forward the deployed state
         id: wa
         run: |

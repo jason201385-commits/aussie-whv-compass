@@ -1,0 +1,47 @@
+{
+  "updated": "2027-01-02T19:31:19+08:00",
+  "sources": [
+    {
+      "name": "Harvey Beef",
+      "location": "Harvey",
+      "url": "https://www.harvestroad.com/work-with-us/career-opportunities",
+      "linkOnly": true
+    },
+    {
+      "name": "V&V Walsh",
+      "location": "Bunbury",
+      "url": "https://vvwalsh.com.au/employment/",
+      "linkOnly": true
+    },
+    {
+      "name": "Fletcher International Exports",
+      "location": "Narrikup",
+      "url": "https://fletchint.com.au/working-holiday-jobs/",
+      "linkOnly": true
+    },
+    {
+      "name": "WAMMCO",
+      "location": "Katanning",
+      "url": "https://wammco.com.au/jobs/",
+      "linkOnly": true
+    },
+    {
+      "name": "Karragullen Cool Storage",
+      "location": "Kirup、Karragullen",
+      "url": "https://karragullencoolstorage.com.au/employment/",
+      "linkOnly": true
+    },
+    {
+      "name": "Ceres Farm",
+      "location": "Kununurra",
+      "url": "https://ceresfarm.com.au/employment/",
+      "linkOnly": true
+    }
+  ],
+  "jobs": [],
+  "counts": {
+    "eligible": 0,
+    "possible": 0,
+    "not": 0
+  }
+}
