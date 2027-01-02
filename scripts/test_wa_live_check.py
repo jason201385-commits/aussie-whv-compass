@@ -77,11 +77,36 @@ class Check(unittest.TestCase):
     def test_cross_revision_newer_check(self):
         live = self.previous_revision()
         live['sources']['N'].update(etag='new', lastModified='updated', checkedAt=NOW)
-        del live['sources']['J']
         wa.merge(self.base, live)
         self.assertEqual(self.row['checkedAt'], NOW)
         self.assertEqual(self.row['etag'], 'new')
         self.assertEqual(self.row['lastModified'], 'updated')
+
+    def assert_invalid_live(self, live):
+        expected = copy.deepcopy(self.base)
+        get = Mock(side_effect=[(200, {}, json.dumps(live)), (200, {}, json.dumps(expected))])
+        with self.assertRaises(SystemExit):
+            wa.restore(self.base, wa.LIVE, get)
+        get.assert_called_once()
+        self.assertEqual(self.base, expected)
+
+    def test_invalid_live_sources(self):
+        live = self.previous_revision()
+        for revision in ('older', self.base['revision']):
+            for sources in ({}, [], None):
+                with self.subTest(revision=revision, sources=sources):
+                    self.assert_invalid_live(dict(live, revision=revision, sources=sources))
+
+    def test_missing_source_requires_same_revision(self):
+        live = self.previous_revision()
+        del live['sources']['J']
+        live['sources']['N'].update(status='403', halted=True)
+        self.assert_invalid_live(live)
+        live['revision'] = self.base['revision']
+        expected = self.base['sources']['J'].copy()
+        wa.merge(self.base, live)
+        self.assertEqual(self.base['sources']['J'], expected)
+        self.assertTrue(self.row['halted'])
 
     def test_cross_revision_halt(self):
         for halt in ({'status': '403'}, {'halted': True}):
@@ -108,9 +133,17 @@ class Check(unittest.TestCase):
         get.assert_called_once()
         self.assertEqual(self.base, expected)
 
+    def test_newer_live_review_with_same_hash(self):
+        live = self.previous_revision()
+        live['sources']['N'].update(reviewedAt=NOW, status='403', halted=True)
+        self.assert_invalid_live(live)
+        live['sources']['N']['url'] += '/previous'
+        self.assert_invalid_live(live)
+
     def test_cross_revision_reapproval(self):
         changed = {'baselineHash': 'a' * 64, 'contentHash': 'a' * 64}
-        for approval in (changed, {**changed, 'reviewedAt': NOW}, {'reviewedAt': NOW}):
+        for approval in (changed, {**changed, 'reviewedAt': NOW}, {'reviewedAt': NOW},
+                         {'url': self.row['url'] + '/new', 'reviewedAt': NOW}):
             with self.subTest(approval=approval):
                 base = copy.deepcopy(self.base)
                 live = self.previous_revision()
@@ -126,8 +159,7 @@ class Check(unittest.TestCase):
         live = self.previous_revision()
         del live['sources']['N']['reviewedAt']
         live['sources']['N'].update(baselineHash='a' * 64, reviewState='pending_review')
-        wa.merge(self.base, live)
-        self.assertEqual(self.row['reviewState'], 'approved')
+        self.assert_invalid_live(live)
 
     def test_retry_once(self):
         for first in ((503, {}, ''), TimeoutError(), wa.URLError(TimeoutError())):

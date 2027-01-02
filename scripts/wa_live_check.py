@@ -146,27 +146,39 @@ def baseline(row):
     return row.get('baselineHash', row['contentHash'])
 
 
-class BaselineRollback(ValueError):
+class UnsafeLiveState(ValueError):
+    """Retrying could hide deployed protections."""
+
+
+class BaselineRollback(UnsafeLiveState):
     """A deployed approval supersedes this revision's baseline."""
 
 
 def merge(base, live):
     if live['schemaVersion'] != base['schemaVersion'] or not live['revision']:
         raise ValueError('schema')
-    if not isinstance(live['revision'], str) or not isinstance(live['sources'], dict):
+    if not isinstance(live['revision'], str):
         raise ValueError('invalid revision')
+    sources = live.get('sources')
+    if not isinstance(sources, dict) or not sources:
+        raise UnsafeLiveState('invalid live sources')
+    # No per-source addition marker exists in this schema.
+    missing = base['sources'].keys() - sources.keys()
+    if missing and live['revision'] != base['revision']:
+        raise UnsafeLiveState(f'missing live sources: {sorted(missing)}')
     updates = {}
     for key, row in base['sources'].items():
-        if key not in live['sources'] and live['revision'] != base['revision']:
-            continue  # Newly registered source.
-        prev = live['sources'][key]
-        if baseline(prev) != baseline(row):
-            if prev.get('reviewedAt') is not None and stamp(row['reviewedAt']) < stamp(prev['reviewedAt']):
-                raise BaselineRollback(f'{key} baseline rollback blocked')
+        if key in missing:
             continue
-        if prev['url'] != row['url']:
-            continue
-        if stamp(row['reviewedAt']) > stamp(prev['reviewedAt']):
+        prev = sources[key]
+        try:
+            live_review = stamp(prev['reviewedAt'])
+        except (KeyError, TypeError, ValueError) as exc:
+            raise UnsafeLiveState(f'{key} invalid live reviewedAt') from exc
+        repo_review = stamp(row['reviewedAt'])
+        if live_review > repo_review:
+            raise BaselineRollback(f'{key} baseline rollback blocked')
+        if live_review < repo_review or prev['url'] != row['url'] or baseline(prev) != baseline(row):
             continue
         if prev['reviewState'] not in ('approved', 'pending_review', 'link_only'):
             raise ValueError('state')
@@ -209,8 +221,7 @@ def restore(base, url, get=request):
                 raise ValueError('live unavailable')
             merge(base, json.loads(body))
             return
-        except BaselineRollback as exc:
-            # A stale retry must not override evidence of a newer approval.
+        except UnsafeLiveState as exc:
             raise SystemExit(str(exc)) from exc
         except (HTTPException, OSError, ValueError, KeyError, TypeError):
             if attempt:
