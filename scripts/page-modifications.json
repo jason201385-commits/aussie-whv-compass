@@ -81,11 +81,11 @@
   },
   "job-guide-meat-works.html": {
     "lastModified": "2027-01-02",
-    "sha256": "223141de49de19d6b300ccd2044b16c0d8a3ccfbb822f47d641ca2ebad951e34"
+    "sha256": "aabd46b3e90713cf2823ca4454ac0a0e762d66436114e945bd827149d49f439b"
   },
   "job-guide-packing-shed.html": {
     "lastModified": "2027-01-02",
-    "sha256": "c4dae7167270949d46492fe2076da9bd13d2a2d4e35cd5adbee0efd82b0f9bf5"
+    "sha256": "b1d6ddb0e23f530f3c96a67336889a3f996f49422a4e57fe84792028e3b194d9"
   },
   "job-guide-picking.html": {
     "lastModified": "2027-01-02",
@@ -117,7 +117,7 @@
   },
   "jobs.html": {
     "lastModified": "2027-01-02",
-    "sha256": "2414cf1de7b7fc90868348544595c05778fcad4532d4a60b5ea463320eb30a1c"
+    "sha256": "bca2b6dfb66acaf6eebea285ac9458e8c24062bf3dbc67dcb9c3cb70a4b1efb4"
   },
   "lang/ar/index.html": {
     "lastModified": "2026-08-30",
@@ -290,6 +290,10 @@
   "prep.html": {
     "lastModified": "2026-10-09",
     "sha256": "bfb1092c983b0fc77b6f2e739c9b15e440009e721eb352789c59b36bdeda9d9e"
+  },
+  "processor-directory.html": {
+    "lastModified": "2027-01-02",
+    "sha256": "0d368abdebfe0805f6f37d729ad0d35affd0aaaaedeeaabdf57667983e28fc48"
   },
   "resume-builder.html": {
     "lastModified": "2027-01-02",

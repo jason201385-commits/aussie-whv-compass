@@ -1738,7 +1738,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "cbf2d1c6aacc340fa220dd3eb9f154600d732aa1f428f15215b79c51b8c9ffa0",
+      "markdownSha256": "6337f2e17d8227f057dce2a28c4b533f62b6cc77e7839f8a0cc6ec7fd2188ca0",
       "sections": [
         {
           "title": "澳洲打工度假職缺",
@@ -1751,9 +1751,120 @@
         "https://www.aussiewhvcompass.com/harvest-calendar.html",
         "https://www.aussiewhvcompass.com/job-guides.html",
         "https://www.aussiewhvcompass.com/map.html",
+        "https://www.aussiewhvcompass.com/processor-directory.html",
         "https://www.aussiewhvcompass.com/resume-builder.html",
         "https://www.aussiewhvcompass.com/work.html#channels",
         "https://www.aussiewhvcompass.com/work.html#verify"
+      ]
+    },
+    {
+      "canonicalUrl": "https://www.aussiewhvcompass.com/processor-directory.html",
+      "markdownUrl": "https://www.aussiewhvcompass.com/ai/processor-directory.md",
+      "title": "澳洲肉廠／加工廠名錄",
+      "language": "zh-Hant",
+      "sourceContentLastModified": "2027-01-02",
+      "reviewedByDomainProfessional": false,
+      "riskLevel": "high",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "markdownSha256": "4846e2c87cea777269152d2bd3efff0a3974b5cd4be83e4de28ac2dcf155e460",
+      "sections": [
+        {
+          "title": "澳洲肉廠／加工廠名錄",
+          "url": "https://www.aussiewhvcompass.com/processor-directory.html#main-content"
+        },
+        {
+          "title": "西澳肉廠",
+          "url": "https://www.aussiewhvcompass.com/processor-directory.html#wa"
+        },
+        {
+          "title": "Harvey Beef",
+          "url": "https://www.aussiewhvcompass.com/processor-directory.html#harvey-beef"
+        },
+        {
+          "title": "V&V Walsh",
+          "url": "https://www.aussiewhvcompass.com/processor-directory.html#vv-walsh"
+        },
+        {
+          "title": "Fletcher International Exports",
+          "url": "https://www.aussiewhvcompass.com/processor-directory.html#fletcher-wa"
+        },
+        {
+          "title": "WAMMCO",
+          "url": "https://www.aussiewhvcompass.com/processor-directory.html#wammco"
+        },
+        {
+          "title": "全澳肉品業者",
+          "url": "https://www.aussiewhvcompass.com/processor-directory.html#national"
+        },
+        {
+          "title": "JBS Australia",
+          "url": "https://www.aussiewhvcompass.com/processor-directory.html#jbs"
+        },
+        {
+          "title": "Teys Australia",
+          "url": "https://www.aussiewhvcompass.com/processor-directory.html#teys"
+        },
+        {
+          "title": "NH Foods Australia",
+          "url": "https://www.aussiewhvcompass.com/processor-directory.html#nh-foods"
+        },
+        {
+          "title": "Thomas Foods International",
+          "url": "https://www.aussiewhvcompass.com/processor-directory.html#thomas-foods"
+        },
+        {
+          "title": "Fletcher International Exports",
+          "url": "https://www.aussiewhvcompass.com/processor-directory.html#fletcher-nsw"
+        },
+        {
+          "title": "Kilcoy Global Foods",
+          "url": "https://www.aussiewhvcompass.com/processor-directory.html#kilcoy"
+        },
+        {
+          "title": "西澳果蔬包裝廠",
+          "url": "https://www.aussiewhvcompass.com/processor-directory.html#packing"
+        },
+        {
+          "title": "Karragullen Cool Storage",
+          "url": "https://www.aussiewhvcompass.com/processor-directory.html#karragullen"
+        },
+        {
+          "title": "Ceres Farm",
+          "url": "https://www.aussiewhvcompass.com/processor-directory.html#ceres"
+        }
+      ],
+      "sourceLinks": [
+        "https://au.teysgroup.com/capabilities/production/",
+        "https://au.teysgroup.com/people/careers/",
+        "https://careers.jbssa.com.au/go/Processing/4698610/",
+        "https://careers.jbssa.com.au/job/Dinmore-Skilled-Meat-Workers-Boners%2C-Slicers-%26-Kill-Floor-Workers-QLD-4303/1360515066/",
+        "https://ceresfarm.com.au/employment/",
+        "https://ceresfarm.com.au/produce/",
+        "https://fletchint.com.au/",
+        "https://fletchint.com.au/contacts/",
+        "https://fletchint.com.au/working-holiday-jobs/",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462",
+        "https://karragullencoolstorage.com.au/employment/",
+        "https://thomasfoods.com/bigger-better-stronger/",
+        "https://thomasfoods.com/careers-at-tfi-murray-bridge-sa/",
+        "https://vvwalsh.com.au/",
+        "https://vvwalsh.com.au/contact-us/",
+        "https://vvwalsh.com.au/employment/",
+        "https://wammco.com.au/about-us/",
+        "https://wammco.com.au/jobs/",
+        "https://www.aussiewhvcompass.com/job-guide-meat-works.html",
+        "https://www.aussiewhvcompass.com/job-guide-packing-shed.html",
+        "https://www.aussiewhvcompass.com/jobs.html",
+        "https://www.aussiewhvcompass.com/processor-directory.html#visa",
+        "https://www.harvestroad.com/our-businesses/our-sites",
+        "https://www.harvestroad.com/work-with-us/career-opportunities",
+        "https://www.harveybeef.com.au/contact-us",
+        "https://www.kilcoyglobalfoods.com/careers",
+        "https://www.kilcoyglobalfoods.com/news/kgf-kilcoy-earns-aa-brcgs-rating-for-food-safety",
+        "https://www.nh-foods.com.au/about/facilities/#processing",
+        "https://www.nh-foods.com.au/people/opportunities/?loc=oakey-beef-exports"
       ]
     },
     {
@@ -2880,7 +2991,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "3b2b75caca960906c4985bf0709f3ef8739b7195b2fcbfd373005df472182577",
+      "markdownSha256": "dfe8c42c2cf88e14a259690310971e1cbb6d7bb29b4cb517dbfbde77270748e2",
       "sections": [
         {
           "title": "肉廠 Meat Works / Abattoir",
@@ -2944,6 +3055,7 @@
         "https://www.aussiewhvcompass.com/job-guides.html#%E9%9B%86%E7%B0%BD%E6%80%8E%E9%BA%BC%E7%9C%8B",
         "https://www.aussiewhvcompass.com/jobs.html?category=meat",
         "https://www.aussiewhvcompass.com/map.html",
+        "https://www.aussiewhvcompass.com/processor-directory.html",
         "https://www.aussiewhvcompass.com/visa-days.html",
         "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000059-summary",
         "https://www.fairwork.gov.au/pay-and-wages/minimum-wages",
@@ -2967,7 +3079,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "050c373bae2450deb1ba2f07c7157913222aadc599e22eec1670310936b3f0bc",
+      "markdownSha256": "e004dd0a9b5e12d07cfc05e6a449a965d948df4488be5a170a72be0a884eb024",
       "sections": [
         {
           "title": "果蔬包裝廠 Packing Shed",
@@ -3032,6 +3144,7 @@
         "https://www.aussiewhvcompass.com/job-guides.html#%E9%9B%86%E7%B0%BD%E6%80%8E%E9%BA%BC%E7%9C%8B",
         "https://www.aussiewhvcompass.com/jobs.html?category=farm",
         "https://www.aussiewhvcompass.com/map.html",
+        "https://www.aussiewhvcompass.com/processor-directory.html",
         "https://www.aussiewhvcompass.com/visa-days.html",
         "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000028-summary",
         "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000084-summary",

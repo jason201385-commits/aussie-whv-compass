@@ -49,6 +49,8 @@
   - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/map.md)
 - [澳洲打工度假職缺](https://www.aussiewhvcompass.com/jobs.html): 免費瀏覽澳洲農場、採收、肉廠、工廠及餐旅職缺，按州別與 417 集簽初篩結果找工作。
   - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/jobs.md)
+- [澳洲肉廠／加工廠名錄](https://www.aussiewhvcompass.com/processor-directory.html): 從西澳肉廠、全澳肉品業者到西澳果蔬包裝廠，按州找官方招募入口，核對 417／462 集簽條件。
+  - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/processor-directory.md)
 - [常見詐騙手法：認手法，不認名字](https://www.aussiewhvcompass.com/scam.html): 澳洲打工度假常見詐騙與剝削手法：先付錢才有工作、賣 88 天、假房東、假移民局電話、黑工假承攬，並依情境整理官方求助入口。
   - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/scam.md)
 - [英文不好怎麼辦？](https://www.aussiewhvcompass.com/english.html): 澳洲打工度假的英文解方：出發前免費自學資源、抵澳後的免費會話班與語言交換、各類工作實際需要的英文程度。

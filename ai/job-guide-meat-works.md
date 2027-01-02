@@ -16,7 +16,7 @@
 
 想找規律班表，先問在哪條線，裝箱和持刀剔骨的門檻差很多。 2027-01-02 查核
 
-[常見工作圖鑑](https://www.aussiewhvcompass.com/job-guides.html) · [瀏覽職缺](https://www.aussiewhvcompass.com/jobs.html?category=meat) · [集簽天數計算器](https://www.aussiewhvcompass.com/visa-days.html) · [查上工郵遞區號](https://www.aussiewhvcompass.com/map.html)
+[肉廠／加工廠名錄](https://www.aussiewhvcompass.com/processor-directory.html) · [常見工作圖鑑](https://www.aussiewhvcompass.com/job-guides.html) · [瀏覽職缺](https://www.aussiewhvcompass.com/jobs.html?category=meat) · [集簽天數計算器](https://www.aussiewhvcompass.com/visa-days.html) · [查上工郵遞區號](https://www.aussiewhvcompass.com/map.html)
 
 ## 工作內容
 

@@ -16,7 +16,7 @@
 
 怕曬可以先看包裝線，能不能排滿班還是得看田裡送來多少貨。 2027-01-02 查核
 
-[常見工作圖鑑](https://www.aussiewhvcompass.com/job-guides.html) · [瀏覽職缺](https://www.aussiewhvcompass.com/jobs.html?category=farm) · [集簽天數計算器](https://www.aussiewhvcompass.com/visa-days.html) · [查上工郵遞區號](https://www.aussiewhvcompass.com/map.html)
+[肉廠／加工廠名錄](https://www.aussiewhvcompass.com/processor-directory.html) · [常見工作圖鑑](https://www.aussiewhvcompass.com/job-guides.html) · [瀏覽職缺](https://www.aussiewhvcompass.com/jobs.html?category=farm) · [集簽天數計算器](https://www.aussiewhvcompass.com/visa-days.html) · [查上工郵遞區號](https://www.aussiewhvcompass.com/map.html)
 
 ## 工作內容
 

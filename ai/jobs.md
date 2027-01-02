@@ -18,7 +18,7 @@
 
 [查核雇主與薪資](https://www.aussiewhvcompass.com/work.html#verify) · [集簽透明地圖](https://www.aussiewhvcompass.com/map.html) · [其他求職管道](https://www.aussiewhvcompass.com/work.html#channels)
 
-[常見工作圖鑑](https://www.aussiewhvcompass.com/job-guides.html) · 比較工作條件與 417／462 集簽資格
+[肉廠／加工廠名錄](https://www.aussiewhvcompass.com/processor-directory.html) · [常見工作圖鑑](https://www.aussiewhvcompass.com/job-guides.html) · 比較工作條件與 417／462 集簽資格
 
 求職工具 [英文履歷與求職信](https://www.aussiewhvcompass.com/resume-builder.html) · [採收月曆](https://www.aussiewhvcompass.com/harvest-calendar.html) · [新手常見問題](https://www.aussiewhvcompass.com/faq.html)
 
