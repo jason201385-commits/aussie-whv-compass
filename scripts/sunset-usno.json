@@ -1,0 +1,32 @@
+[
+  {
+    "spot": "cottesloe-beach",
+    "date": "2027-01-02",
+    "url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-01-02&coords=-31.993973,115.751030&tz=8",
+    "sunset": "19:27"
+  },
+  {
+    "spot": "cable-beach",
+    "date": "2027-06-21",
+    "url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-06-21&coords=-17.935693,122.213012&tz=8",
+    "sunset": "17:24"
+  },
+  {
+    "spot": "red-bluff",
+    "date": "2027-03-21",
+    "url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-03-21&coords=-27.743877,114.145815&tz=8",
+    "sunset": "18:34"
+  },
+  {
+    "spot": "busselton-jetty",
+    "date": "2027-12-22",
+    "url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-12-22&coords=-33.644438,115.344860&tz=8",
+    "sunset": "19:29"
+  },
+  {
+    "spot": "bathers-beach",
+    "date": "2028-02-29",
+    "url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2028-02-29&coords=-32.059292,115.746297&tz=8",
+    "sunset": "18:53"
+  }
+]

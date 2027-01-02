@@ -320,6 +320,8 @@ SEARCH ALL GUIDES
 
 直接跳到： [這工合法嗎](https://www.aussiewhvcompass.com/work.html#verify) [集簽天數怎麼算](https://www.aussiewhvcompass.com/visa.html#counting) [押金先給嗎](https://www.aussiewhvcompass.com/housing.html#bond) [三大號順序](https://www.aussiewhvcompass.com/prep.html#first-week) [英文很爛](https://www.aussiewhvcompass.com/english.html#reality) [要帶多少錢](https://www.aussiewhvcompass.com/cost.html#budget) [462抽籤](https://www.aussiewhvcompass.com/lang/en/visa/#choose) [保險買哪邊](https://www.aussiewhvcompass.com/health.html#insurance)
 
+想去西澳海邊走走？查[海邊看夕陽](https://www.aussiewhvcompass.com/sunset.html)的地點和時間。
+
 想問問其他背包客？到[澳打論壇](https://www.aussiewhvcompass.com/forum.html)提問或分享經驗。
 
 ## 生活卡關？先處理眼前這一件

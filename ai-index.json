@@ -15,7 +15,7 @@
       "riskLevel": "general",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "3afa38c7b5ce5d87e8bce81e13a398eb763da9af94503013162c4e7d14388707",
+      "markdownSha256": "b99a8db1c40096d81ab47f116a55e90f346d9ab8395beaae46e5461a6e5d45fc",
       "sections": [
         {
           "title": "澳洲打工度假，你現在在哪一步？",
@@ -274,6 +274,7 @@
         "https://www.aussiewhvcompass.com/scam.html#help",
         "https://www.aussiewhvcompass.com/scam.html#quiz",
         "https://www.aussiewhvcompass.com/simulator.html",
+        "https://www.aussiewhvcompass.com/sunset.html",
         "https://www.aussiewhvcompass.com/third-party-register.json?v=20270102-03",
         "https://www.aussiewhvcompass.com/visa-days.html",
         "https://www.aussiewhvcompass.com/visa.html",
@@ -4679,6 +4680,111 @@
       ]
     },
     {
+      "canonicalUrl": "https://www.aussiewhvcompass.com/sunset.html",
+      "markdownUrl": "https://www.aussiewhvcompass.com/ai/sunset.md",
+      "title": "海邊看夕陽｜西澳海灘、棧橋與日落時間",
+      "language": "zh-Hant",
+      "sourceContentLastModified": "2027-01-02",
+      "reviewedByDomainProfessional": false,
+      "riskLevel": "general",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "markdownSha256": "98d6240a66975667e2f21cb28ef720db5791dd05fe886246c09934276059ef51",
+      "sections": [
+        {
+          "title": "海邊看夕陽",
+          "url": "https://www.aussiewhvcompass.com/sunset.html#main-content"
+        },
+        {
+          "title": "西澳海岸 13 個看夕陽的地方",
+          "url": "https://www.aussiewhvcompass.com/sunset.html#spots"
+        },
+        {
+          "title": "Cottesloe Beach",
+          "url": "https://www.aussiewhvcompass.com/sunset.html#cottesloe-beach"
+        },
+        {
+          "title": "Scarborough Beach",
+          "url": "https://www.aussiewhvcompass.com/sunset.html#scarborough-beach"
+        },
+        {
+          "title": "City Beach",
+          "url": "https://www.aussiewhvcompass.com/sunset.html#city-beach"
+        },
+        {
+          "title": "Bathers Beach",
+          "url": "https://www.aussiewhvcompass.com/sunset.html#bathers-beach"
+        },
+        {
+          "title": "West End",
+          "url": "https://www.aussiewhvcompass.com/sunset.html#west-end"
+        },
+        {
+          "title": "Back Beach",
+          "url": "https://www.aussiewhvcompass.com/sunset.html#back-beach"
+        },
+        {
+          "title": "Busselton Jetty",
+          "url": "https://www.aussiewhvcompass.com/sunset.html#busselton-jetty"
+        },
+        {
+          "title": "Yallingup Beach",
+          "url": "https://www.aussiewhvcompass.com/sunset.html#yallingup-beach"
+        },
+        {
+          "title": "Conto Beach",
+          "url": "https://www.aussiewhvcompass.com/sunset.html#conto-beach"
+        },
+        {
+          "title": "Tarcoola Beach",
+          "url": "https://www.aussiewhvcompass.com/sunset.html#tarcoola-beach"
+        },
+        {
+          "title": "Separation Point Lookout",
+          "url": "https://www.aussiewhvcompass.com/sunset.html#separation-point-lookout"
+        },
+        {
+          "title": "Red Bluff",
+          "url": "https://www.aussiewhvcompass.com/sunset.html#red-bluff"
+        },
+        {
+          "title": "Cable Beach",
+          "url": "https://www.aussiewhvcompass.com/sunset.html#cable-beach"
+        },
+        {
+          "title": "傍晚安全與拍照禮儀",
+          "url": "https://www.aussiewhvcompass.com/sunset.html#safety"
+        }
+      ],
+      "sourceLinks": [
+        "https://beachsafe.org.au/surf-safety/flags-and-signs",
+        "https://exploreparks.dbca.wa.gov.au/photography-parks",
+        "https://exploreparks.dbca.wa.gov.au/site/conto-beach",
+        "https://gml.noaa.gov/grad/solcalc/calcdetails.html",
+        "https://www.aussiewhvcompass.com/sunset.html#back-beach",
+        "https://www.aussiewhvcompass.com/sunset.html#cottesloe-beach",
+        "https://www.aussiewhvcompass.com/sunset.html#safety",
+        "https://www.aussiewhvcompass.com/sunset.html#tarcoola-beach",
+        "https://www.aussiewhvcompass.com/wa-live.html#weather",
+        "https://www.cancer.org.au/cancer-information/causes-and-prevention/sun-safety/uv-index",
+        "https://www.rottnestisland.com/visit/getting-here/by-ferry",
+        "https://www.sharksmart.com.au/",
+        "https://www.wa.gov.au/system/files/2023-11/rsc-guidetowa-english.pdf#page=34",
+        "https://www.westernaustralia.com/en/attraction/back-beach/56b268932880253d74c50b34",
+        "https://www.westernaustralia.com/en/attraction/bathers-beach/5a8fc21219b1d99855022afc",
+        "https://www.westernaustralia.com/en/attraction/busselton-jetty/56b267072880253d74c4f3ce",
+        "https://www.westernaustralia.com/en/attraction/cable-beach/56b2669daeeeaaf773cf9303",
+        "https://www.westernaustralia.com/en/attraction/city-beach/56b2678e2880253d74c4fb2b",
+        "https://www.westernaustralia.com/en/attraction/cottesloe-beach/56b2678fd5f1565045daabd8",
+        "https://www.westernaustralia.com/en/attraction/red-bluff/56b266a0aeeeaaf773cf9341",
+        "https://www.westernaustralia.com/en/attraction/scarborough-beach/56b266a82880253d74c4ec7d",
+        "https://www.westernaustralia.com/en/attraction/separation-point-lookout/56b26752aeeeaaf773cfa30d",
+        "https://www.westernaustralia.com/en/attraction/tarcoola-beach/56b268e87b935fbe730e80e1",
+        "https://www.westernaustralia.com/en/attraction/west-end/56b268ca2cbcbe7073ae276b",
+        "https://www.westernaustralia.com/en/attraction/yallingup-beach/56b267322cbcbe7073ae1159"
+      ]
+    },
+    {
       "canonicalUrl": "https://www.aussiewhvcompass.com/wa-live.html",
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/wa-live.md",
       "title": "西澳即時報｜417 職缺、學生簽、天氣與活動",
@@ -4688,7 +4794,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "2791894d85ab1d33c17da9ed452fbc6fc1e7ebfade48807f4e77bace1c43b6e0",
+      "markdownSha256": "492ca636616aec5a08bf2dc61a1a8d2e5522c989d60f059dbad8d9fdec73c07c",
       "sections": [
         {
           "title": "西澳即時報",
@@ -4724,7 +4830,8 @@
         }
       ],
       "sourceLinks": [
-        "https://www.aussiewhvcompass.com/starter-route.html#jobs"
+        "https://www.aussiewhvcompass.com/starter-route.html#jobs",
+        "https://www.aussiewhvcompass.com/sunset.html"
       ]
     },
     {

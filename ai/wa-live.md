@@ -56,4 +56,6 @@
 
 [Section permalink](https://www.aussiewhvcompass.com/wa-live.html#places)
 
+[海邊看夕陽｜西澳景點與日落時間](https://www.aussiewhvcompass.com/sunset.html)
+
 月份與天數為本站建議。開放狀態未驗證，出發前請查管理單位公告。

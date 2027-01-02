@@ -45,7 +45,7 @@
   },
   "index.html": {
     "lastModified": "2027-01-02",
-    "sha256": "87ecfbd24ab559250b839c3fb64654c8bbf03ed458c20501fe8afa28c01f00d9"
+    "sha256": "5718930a987d26eba10aa6aa43a95d924197fec6776834691ea4b3ce8e344b55"
   },
   "job-guide-au-pair.html": {
     "lastModified": "2027-01-02",
@@ -323,6 +323,10 @@
     "lastModified": "2027-01-02",
     "sha256": "cb93b311102c16305e227d09fce0c1648d50d1e468a137e1f3752072143af8d2"
   },
+  "sunset.html": {
+    "lastModified": "2027-01-02",
+    "sha256": "171c283e004677e4b72207995df2147eaa3f4b01d069f1455373eb04fb9f1923"
+  },
   "visa-days.html": {
     "lastModified": "2027-01-02",
     "sha256": "6a9d1734bf85618ac811ffd4da5353cc33a5988237537487cc1267462f589543"
@@ -333,7 +337,7 @@
   },
   "wa-live.html": {
     "lastModified": "2027-01-02",
-    "sha256": "ba82551612624de055d689c0e0388a8a1430b8a3e8005de24bddaef1ff800046"
+    "sha256": "b7ef618d2919367994694cc153587118857e830e3f3ede81cc8d5cb0a3692f7c"
   },
   "why.html": {
     "lastModified": "2027-01-02",

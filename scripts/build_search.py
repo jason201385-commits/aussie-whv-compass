@@ -39,7 +39,7 @@ MAX_INDEX_BYTES = 232580
 INDEX_PREFIX = "window.WHV_SEARCH_INDEX = "
 INDEX_SUFFIX = (
     ";(function(i){i.entries.forEach(function(e){var p=i.pages[e.page];"
-    "if(e.f){e.title=e.f[0];e.href=(e.f[1][0]==='#'?p[0]:'')+e.f[1];"
+    "if(e.f){e.title=e.f[0]||'本頁總覽';e.href=(e.f[1][0]==='#'?p[0]:'')+e.f[1]||p[0];"
     "e.text=e.f[2];e.keywords=e.f[3]||'';delete e.f;}"
     "e.page=p[0];e.pageTitle=p[1];});delete i.pages;})(window.WHV_SEARCH_INDEX);\n"
 )
@@ -76,6 +76,7 @@ PAGES = [
     "communities.html",
     "starter-route.html",
     "forum.html",
+    "sunset.html",
     "wa-live.html",
     "news.html",
     "jobs.html",
@@ -118,6 +119,7 @@ ALIASES = {
     "communities.html": "社團 社群 群組 找人 line facebook reddit 在地 認識 朋友 公開討論 微信",
     "news.html": "新聞 消息 最新 今天 本週 本月 工作 租屋 防詐 健康 官方 來源 關鍵字",
     "forum.html": "討論區 社群 問答",
+    "sunset.html": "sunset 晚霞 沙灘",
     "starter-route.html": "新手路線 行前清單",
     "wa-live.html": "WA Perth 西澳即時報",
     "jobs.html": "Adzuna 職缺地圖",
@@ -436,9 +438,14 @@ def render_payload(payload: dict[str, object]) -> str:
         fields = ("title", "href", "text", "keywords")
         if "f" in encoded:
             raise ValueError("f is reserved for packed search fields")
-        if all(isinstance(encoded.get(k), str) for k in fields) and not encoded["href"].startswith("#"):
+        if all(isinstance(encoded.get(k), str) for k in fields) and encoded["title"] and encoded["href"] and not encoded["href"].startswith("#"):
             title, href, text, keywords = (encoded.pop(k) for k in fields)
-            if href.startswith(pair[0] + "#"):
+            # Omit repeated overview labels and page URLs already stored in pages.
+            if title == "本頁總覽":
+                title = ""
+            if href == pair[0]:
+                href = ""
+            elif href.startswith(pair[0] + "#"):
                 href = href[len(pair[0]):]
             encoded["f"] = [title, href, text] + ([keywords] if keywords else [])
         entries.append(encoded)
@@ -475,7 +482,7 @@ def parse_index(source: str) -> dict[str, object]:
             title, href, text = values[:3]
             if href.startswith("#"):
                 href = restored["page"] + href
-            restored.update(title=title, href=href, text=text, keywords=values[3] if len(values) == 4 else "")
+            restored.update(title=title or "本頁總覽", href=href or restored["page"], text=text, keywords=values[3] if len(values) == 4 else "")
         entries.append(restored)
     return {key: entries if key == "entries" else value for key, value in encoded.items() if key != "pages"}
 
