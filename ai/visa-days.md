@@ -28,7 +28,7 @@
 
 切換目標會沿用同一份紀錄。請只輸入該次申請的合格期間，二簽看首簽工作，三簽看二簽工作。先[核對工作地區及產業](https://www.aussiewhvcompass.com/map.html#tm-postcode-panel)。
 
-資料僅存於你的瀏覽器，不會傳送到任何伺服器。共用裝置請記得清除。匯出檔含雇主及備註，請自行保管。
+你輸入的工作紀錄只保存在你的瀏覽器，計算器不會傳送這些紀錄。本站使用 [Cloudflare Web Analytics](https://www.aussiewhvcompass.com/about.html#analytics) 統計造訪次數。共用裝置請記得清除。匯出檔含雇主及備註，請自行保管。
 
 ## 天數怎麼算？
 

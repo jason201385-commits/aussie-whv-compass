@@ -2,7 +2,7 @@
 
 - 原始網頁: https://www.aussiewhvcompass.com/why.html
 - 語言: zh-Hant
-- 來源內容修改日期（不是本次事實查核）: 2026-08-31
+- 來源內容修改日期（不是本次事實查核）: 2027-01-02
 - 編輯狀態: human-edited-unreviewed-by-domain-professional
 - 證據卡範圍: no-evidence-card
 - 證據卡查核日期: 未記錄
@@ -56,7 +56,7 @@
 
 [Section permalink](https://www.aussiewhvcompass.com/why.html#slow-title)
 
-不用一次寫完。答案會每 600 毫秒**自動存在你自己的瀏覽器**，不會上傳到任何地方；原有答案、文字匯出與行前海報都會繼續相容。
+不用一次寫完。答案會每 600 毫秒**自動存在你自己的瀏覽器**，工作表不會傳送答案。本站使用 [Cloudflare Web Analytics](https://www.aussiewhvcompass.com/about.html#analytics) 統計造訪次數。原有答案、文字匯出與行前海報都會繼續相容。
 
 ## 這份工具怎麼設計，以及不能代表什麼
 

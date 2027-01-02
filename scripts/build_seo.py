@@ -21,7 +21,7 @@ ROOT = Path(__file__).resolve().parent.parent
 MODIFICATIONS = ROOT / "scripts" / "page-modifications.json"
 PAGE_METADATA = json.loads(MODIFICATIONS.read_text(encoding="utf-8"))
 ORIGIN = "https://www.aussiewhvcompass.com"
-ASSET_VERSION = "20270102-01"
+ASSET_VERSION = "20270102-02"
 LICENSE_URL = "https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hant"
 OG_IMAGE = f"{ORIGIN}/assets/og-cover.png"
 I18N_DATA = ROOT / "assets" / "i18n-locales.json"
