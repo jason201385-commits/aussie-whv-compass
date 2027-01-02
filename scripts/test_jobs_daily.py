@@ -142,6 +142,40 @@ class Daily(unittest.TestCase):
             with patch.object(daily, "read", side_effect=HTTPError(daily.LIVE, code, "", {}, None)):
                 self.assertEqual(daily.restore(saved, daily.LIVE), (saved, failed))
 
+    def test_restore_divergent_first_seen(self):
+        tomorrow = NOW + timedelta(days=1)
+        old = daily.parse(fixture(POST), SOURCE, NOW)
+        fresh = daily.parse(fixture(dict(POST, title="Fruit Packer")), SOURCE, tomorrow)
+        with patch.object(daily, "fetch", side_effect=[old, fresh]):
+            earlier = daily.build({}, NOW, True, [SOURCE])
+            latest = daily.build({}, tomorrow, True, [SOURCE])
+        expected = dict(latest["jobs"][0], firstSeen=earlier["builtAt"])
+        for live, cache in [(earlier, latest), (latest, earlier)]:
+            with self.subTest(live=live["builtAt"]), patch.object(daily, "SOURCES", [SOURCE]), patch.object(
+                    daily, "read", return_value=json.dumps(live)):
+                merged, failed = daily.restore(cache, daily.LIVE)
+                self.assertFalse(failed)
+                self.assertEqual(merged["jobs"], [expected])
+                today = daily.build(merged, tomorrow, False, [SOURCE])
+                self.assertIn("今日新增（0）", daily.render(today, False))
+                with patch.object(daily, "fetch", return_value=daily.parse(fixture(POST), SOURCE, tomorrow)):
+                    following = daily.build(today, tomorrow + timedelta(days=1), True, [SOURCE])
+                self.assertEqual(following["jobs"][0]["firstSeen"], earlier["builtAt"])
+
+    def test_relisting_after_successful_removal(self):
+        tomorrow = NOW + timedelta(days=1)
+        later = tomorrow + timedelta(days=1)
+        with patch.object(daily, "fetch", side_effect=[
+                daily.parse(fixture(POST), SOURCE, NOW), {}, daily.parse(fixture(POST), SOURCE, later)]):
+            old = daily.build({}, NOW, True, [SOURCE])
+            removed = daily.build(old, tomorrow, True, [SOURCE])
+            with patch.object(daily, "read", return_value=json.dumps(removed)):
+                merged, failed = daily.restore(old, daily.LIVE)
+            self.assertFalse(failed)
+            self.assertEqual(merged["jobs"], [])
+            relisted = daily.build(merged, later, True, [SOURCE])
+            self.assertEqual(relisted["jobs"][0]["firstSeen"], relisted["builtAt"])
+
     def test_restore_per_employer(self):
         other = dict(SOURCE, url="https://fixture.test/other")
         sources = [SOURCE, other]

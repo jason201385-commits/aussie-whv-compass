@@ -369,7 +369,19 @@ def restore(local, url):
         if success.get("lastSuccess"):
             entry["lastSuccess"] = success["lastSuccess"]
         merged["sources"].append(entry)
-        merged["jobs"].extend(j for j in snapshot["jobs"] if j["source"] == source_url)
+
+        # Both snapshots listing the same URL at this source imply continuity.
+        # Only the latest successful list supplies rows, so a confirmed removal
+        # clears the history and build() dates a later relisting as new.
+        first_seen = {}
+        for _, state in candidates:
+            for job in state["jobs"]:
+                if job["source"] == source_url:
+                    key = job["url"]
+                    first_seen[key] = min(first_seen.get(key, job["firstSeen"]), job["firstSeen"])
+        for job in snapshot["jobs"]:
+            if job["source"] == source_url:
+                merged["jobs"].append(dict(job, firstSeen=first_seen[job["url"]]))
     return merged, False
 
 
