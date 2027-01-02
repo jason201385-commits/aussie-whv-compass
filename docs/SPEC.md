@@ -27,7 +27,7 @@
 
 | 檔案 | 旅程階段 | 內容 | 問題入口 | 證據卡 |
 |---|---|---|---|---|
-| `index.html` | 入口 | 安全列（5 個直達連結）、緊湊 hero（問句 h1）、釐清器（4 階段 × 護照 radiogroup × 需求 → 21 個出口；462 摘要卡）、6 題找職類、搜尋（8 個錨點 chip、查詢改寫）、站內查找與選用 Cloudflare AI、四張入口卡（新聞、社團目錄、工具箱、續讀／收藏）、社團目錄、遊戲區、頁尾承諾一行 | — | — |
+| `index.html` | 入口 | 安全列（5 個直達連結）、緊湊 hero（問句 h1）、釐清器（4 階段 × 護照 radiogroup × 需求 → 21 個出口；462 摘要卡）、6 題找職類、搜尋（8 個錨點 chip、查詢改寫）、站內查找與選用 Cloudflare AI、五張入口卡（新聞、西澳即時報、社團目錄、工具箱、續讀／收藏）、社團目錄、遊戲區、頁尾承諾一行 | — | — |
 | `why.html` | 還在考慮 | 自我釐清快思測驗＋慢想工作表 | 有 | — |
 | `visa.html` | 還在考慮 | 簽證與集簽＋郵遞區號初篩 | 有 | 有 |
 | `prep.html` | 決定要去 | 行前準備與落地 SOP＋互動清單＋行前海報 | 有 | — |
@@ -47,6 +47,7 @@
 | `free.html` | 回程與延續／初登澳（工具頁） | 離澳免費二手版；GitHub 公開 Issue＋審核標籤、同城篩選、刊登草稿 | 有 | — |
 | `market.html` | 回程與延續／初登澳 | 離澳出清 × 初登澳補給：交換草稿產生器與平台入口 | 有 | 有 |
 | `communities.html` | 落地後找人 | 各地社團目錄：地區 × 需求的公開入口；不進全站 nav（同工具頁規則） | 有 | 有 |
+| `wa-live.html` | 西澳生活 | 417 職缺、學生簽證、政策與民意、九城天氣、活動及景點。由首頁入口卡進入，不進全站 nav | — | — |
 | `news.html` | 全階段 | 四張人工核對的近期重要提醒、官方快查、近 90 天／今天／本週／本月的自動新聞；來源與生效日期分列、每則回鏈來源；不進全站 nav | — | — |
 | `pr.html` | 已在澳洲 | PR 路徑總覽 | 有 | 有 |
 | `about.html` | 回程與延續（旅程第 12 站） | 關於、資料分層、回報、私人需求單、自願找路測試、共編、合作治理、贊助、授權、免責 | — | — |
@@ -56,7 +57,7 @@
   housing → work → scam → pr（已在澳洲）→ leave → about（回程與延續）；`index`、`simulator`、`market` 不在線性順序內。
   上表「旅程階段」欄以此為準。
 - 每頁：toc（長頁為「完整內容與參考資料」）、來源標註、頁尾免責、回饋列。
-- 導覽：根層內容頁 `.nav-links` 統一 13 連結（why→free→visa→about）。`simulator.html`、`market.html`、`communities.html`、`map.html`、`jobs.html`、`visa-days.html`、`rules-2027.html`、`official-links.html` 與 `news.html` 是工具／動態資訊頁，不進全站 nav、頁內不標 `aria-current`（`news.html` 從首頁入口卡與搜尋進入，`check.ps1` 強制）。
+- 導覽：根層內容頁 `.nav-links` 統一 13 連結（why→free→visa→about）。`simulator.html`、`market.html`、`communities.html`、`map.html`、`jobs.html`、`wa-live.html`、`visa-days.html`、`rules-2027.html`、`official-links.html` 與 `news.html` 是工具／動態資訊頁，不進全站 nav、頁內不標 `aria-current`（`news.html` 從首頁入口卡與搜尋進入，`check.ps1` 強制）。
 - 內容基準日 2026-08-28／29；換匯段落 2026-09-01 查核。
 
 手機導覽加固（P1-30）：站名與 AI 入口在第一列，語言與搜尋在第二列；主題仍維持單列橫向捲動。JavaScript 增強提供 44px 左右按鈕、首尾停用與依剩餘內容切換的邊緣遮罩，當前頁置中；桌機隱藏按鈕，無 JavaScript 保留原始主題連結。瀏覽器回放檢查站名完整、無全頁水平溢位、按鈕與 Tab 可到最後一個主題。

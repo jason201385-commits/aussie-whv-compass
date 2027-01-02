@@ -72,6 +72,7 @@ def excluded(node):
             or node.attrs.get('aria-hidden') == 'true'
             or 'display:none' in style or 'visibility:hidden' in style
             or node.attrs.get('data-ai-exclude') == 'true'
+            or 'wa-dynamic' in classes
             or node.attrs.get('role') == 'status'
             or bool(classes & {'tool-row', 'result-grid', 'result-verdict', 'fb-list'}))
 

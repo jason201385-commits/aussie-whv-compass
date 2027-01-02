@@ -2,7 +2,7 @@
 
 - 原始網頁: https://www.aussiewhvcompass.com/news.html
 - 語言: zh-Hant
-- 來源內容修改日期（不是本次事實查核）: 2026-12-01
+- 來源內容修改日期（不是本次事實查核）: 2027-01-02
 - 編輯狀態: human-edited-unreviewed-by-domain-professional
 - 證據卡範圍: no-evidence-card
 - 證據卡查核日期: 未記錄
@@ -15,6 +15,8 @@ NEWS & IMPORTANT UPDATES
 # 近期新聞與重要提醒
 
 [Section permalink](https://www.aussiewhvcompass.com/news.html#main-content)
+
+[西澳即時報｜417 職缺、學生簽證、天氣與活動](https://www.aussiewhvcompass.com/wa-live.html#policy)
 
 先看和生活、租屋與安全有關的提醒，再查看官方新聞。每則都能回到原文，日期與適用地區分開標示。2026-10 查核
 

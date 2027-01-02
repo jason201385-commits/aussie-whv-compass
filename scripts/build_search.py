@@ -74,6 +74,7 @@ PAGES = [
     "leave.html",
     "pr.html",
     "communities.html",
+    "wa-live.html",
     "news.html",
     "jobs.html",
     "processor-directory.html",
@@ -114,6 +115,7 @@ ALIASES = {
     "pr.html": "永居 移民 PR 雇主擔保 技術移民 留澳",
     "communities.html": "社團 社群 群組 找人 line facebook reddit 在地 認識 朋友 公開討論 微信",
     "news.html": "新聞 消息 最新 今天 本週 本月 工作 租屋 防詐 健康 官方 來源 關鍵字",
+    "wa-live.html": "WA Perth 西澳即時報",
     "jobs.html": "Adzuna 職缺地圖",
     "about.html": "關於 合作 幫忙 聯絡 email 需求單 贊助 授權 免責 回饋",
     "lang/en/visa/index.html": "462 中國 大陸 抽籤 名額 Work and Holiday 學歷 英文",
@@ -347,7 +349,8 @@ def make_entry(page: str, page_title: str, title: str, href: str, text: str, key
         "title": title,
         "href": href,
         "text": text[:4000],
-        "keywords": keywords,
+        "keywords": " ".join(word for word in dict.fromkeys(keywords.split())
+                             if word not in page_title and word not in title and word not in text[:4000]),
     }
     if href in TASK_BY_HREF:
         entry["answer"] = search_answer(TASK_BY_HREF[href], TASK_DATA["sources"])

@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "revision": "2027-01-02.1",
+  "generatedAt": "2027-01-02T15:19:45+08:00",
+  "sections": {
+    "work": {
+      "sources": [
+        "J"
+      ],
+      "items": [],
+      "lastSuccessAt": "2027-01-02T15:19:44+08:00",
+      "status": "approved"
+    },
+    "student": {
+      "sources": [
+        "P",
+        "V",
+        "E",
+        "N"
+      ],
+      "items": [
+        {
+          "id": "npl2027",
+          "kind": "planning",
+          "scope": "AU",
+          "titleZh": "2027 National Planning Level",
+          "summaryZh": "全澳教育規劃量",
+          "publishedAt": "2026-07-03",
+          "effectiveAt": null,
+          "period": "2027",
+          "note": "公告未列法規生效日",
+          "checkedAt": "2027-01-02T15:19:45+08:00",
+          "reviewState": "approved",
+          "sources": [
+            {
+              "sourceId": "N",
+              "url": "https://www.education.gov.au/managed-system-international-education/announcements/national-planning-level-2027-announced",
+              "locator": "公告首段",
+              "contentHash": "00cfc180b4f789f601213a7dd97f5e5516e97061e1f6cd4504177370a27dc0a0"
+            }
+          ],
+          "facts": [
+            {
+              "factId": "npl",
+              "value": "295,000",
+              "unit": "規劃量",
+              "population": "國際教育",
+              "period": "2027",
+              "region": "AU",
+              "sourceId": "N",
+              "locator": "公告首段"
+            }
+          ]
+        }
+      ],
+      "lastSuccessAt": "2027-01-02T15:19:44+08:00",
+      "status": "approved"
+    },
+    "policy": {
+      "sources": [
+        "U"
+      ],
+      "items": [],
+      "lastSuccessAt": "2027-01-02T15:19:45+08:00",
+      "status": "approved"
+    }
+  },
+  "sources": {
+    "J": {
+      "url": "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417",
+      "etag": null,
+      "lastModified": null,
+      "contentHash": "74ed8e76e9b14e3a4ef59695b9f997a40c8171f7baec733cdb003e273d8dc955",
+      "checkedAt": "2027-01-02T15:19:44+08:00",
+      "reviewedAt": "2027-01-02T15:19:44+08:00",
+      "reviewState": "approved",
+      "status": "200",
+      "failures": 0
+    },
+    "P": {
+      "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times/visa-processing-priorities/student-visa",
+      "etag": null,
+      "lastModified": null,
+      "contentHash": "8aea831161634e5aeaf4b1c940364929f94b1907067238f26ec19ffb38f8bd1f",
+      "checkedAt": "2027-01-02T15:19:44+08:00",
+      "reviewedAt": "2027-01-02T15:19:44+08:00",
+      "reviewState": "approved",
+      "status": "200",
+      "failures": 0
+    },
+    "V": {
+      "url": "https://www.homeaffairs.gov.au/research-and-statistics/statistics/visa-statistics/study",
+      "etag": null,
+      "lastModified": null,
+      "contentHash": "1b78c828f812dd789bd129e3881d0e42a057066bee9fe66ccb07f0c4cc78904b",
+      "checkedAt": "2027-01-02T15:19:44+08:00",
+      "reviewedAt": "2027-01-02T15:19:44+08:00",
+      "reviewState": "approved",
+      "status": "200",
+      "failures": 0
+    },
+    "U": {
+      "url": "https://www.homeaffairs.gov.au/research-and-statistics/statistics/visa-statistics/visit",
+      "etag": null,
+      "lastModified": null,
+      "contentHash": "aa2b7cc725abba4a16026b9aa158b8a7f8b36410e9cd04d066613441b9cb5c92",
+      "checkedAt": "2027-01-02T15:19:45+08:00",
+      "reviewedAt": "2027-01-02T15:19:45+08:00",
+      "reviewState": "approved",
+      "status": "200",
+      "failures": 0
+    },
+    "E": {
+      "url": "https://www.education.gov.au/international-education-data-and-research/international-student-monthly-summary-and-data-tables",
+      "etag": "\"1798811786:dtagent10349261020121938FKQH\"",
+      "lastModified": "Fri, 01 Jan 2027 13:56:25 GMT",
+      "contentHash": "5bce5a0b69af9a9d0e89f5468b61af16bd4da97bcca9df449d1fc438cfa00e36",
+      "checkedAt": "2027-01-02T15:19:45+08:00",
+      "reviewedAt": "2027-01-02T15:19:45+08:00",
+      "reviewState": "approved",
+      "status": "200",
+      "failures": 0
+    },
+    "N": {
+      "url": "https://www.education.gov.au/managed-system-international-education/announcements/national-planning-level-2027-announced",
+      "etag": "\"1798811999:dtagent10349261020121938FKQH\"",
+      "lastModified": "Fri, 01 Jan 2027 13:59:58 GMT",
+      "contentHash": "00cfc180b4f789f601213a7dd97f5e5516e97061e1f6cd4504177370a27dc0a0",
+      "checkedAt": "2027-01-02T15:19:45+08:00",
+      "reviewedAt": "2027-01-02T15:19:45+08:00",
+      "reviewState": "approved",
+      "status": "200",
+      "failures": 0
+    }
+  }
+}
