@@ -157,9 +157,11 @@ NO-TYPING CHECK
 
 [Section permalink](https://www.aussiewhvcompass.com/lang/en/work/#season-title)
 
-Choose a month to see items listed in the Western Australian producer profiles and the Victoria, Tasmania and Northern Territory government tables. Where this review found no comparable state or territory month table, the result says so instead of filling the gap with private data.
+Choose a month to see seasonal work in Victoria and Tasmania and fruit availability in the Northern Territory. Western Australia shows individual producers and a 2022 capsicum trial at Carnarvon Research Station. The first picks for three separate plantings fell in May, July and September. Supply dates alone do not establish harvest dates.
 
 Sources: [Agriculture Victoria](https://agriculture.vic.gov.au/crops-and-horticulture/Workforce-and-Harvest/how-to-get-a-harvest-job) · [NRE Tasmania](https://nre.tas.gov.au/agriculture/multifaceted-agriculture/harvest-jobs) · [NT Government](https://nt.gov.au/industry/agriculture/food-crops-plants-and-quarantine/fruit-crops/fruit-availability-and-storage) | data retrieved 2026-08-30
+
+WA DPIRD · checked 2027-01-02 · Adapted from [Nguyen and Lantzke (2023), section 3.3](https://www.mdpi.com/2037-0164/14/4/68) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [2026 Exporter Directory](https://www.dpird.wa.gov.au/siteassets/documents/businesses/waed/wa-exporter-directory-2026.pdf) (PDF pages 102 and 186) is © State of Western Australia. See [DPIRD reuse terms](https://www.dpird.wa.gov.au/terms-of-use/).
 
 CHECK THE ROLE BEFORE CHOOSING AN ARRIVAL DATE
 

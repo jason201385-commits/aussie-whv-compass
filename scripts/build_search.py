@@ -55,6 +55,7 @@ PAGES = [
     "visa.html",
     "resume-builder.html",
     "harvest-calendar.html",
+    "map.html",
     "faq.html",
     "visa-days.html",
     "rules-2027.html",
@@ -92,6 +93,7 @@ ALIASES = {
     "index.html": "澳洲打工度假 WHV 攻略 導覽 工具 搜尋",
     "why.html": "適不適合 自我探索 價值觀 心理 快思 慢想 決定 出發",
     "resume-builder.html": "英文履歷 求職信 應徵信 resume CV cover letter email PDF",
+    "map.html": "集簽地圖 郵區 postcode",
     "harvest-calendar.html": "本月該去哪 採收季節 月曆 西澳 WA Eastbrook Manjimup 農場",
     "faq.html": "新手常見問題 FAQ 台灣 打工度假",
     "visa-days.html": "集簽計算機 88天 120天 179天 出勤 薪資單",
@@ -371,15 +373,22 @@ def entries_for(page: str) -> list[dict[str, object]]:
     if page in JOB_GUIDES:
         overview = compact(" ".join(parser.preface))
     elif page in {"visa-days.html", "rules-2027.html", "index.html", "faq.html"}:
-        overview = compact(description + " " + " ".join(parser.preface))
+        preface = compact(" ".join(parser.preface))
+        overview = preface if preface.startswith(description) else compact(description + " " + preface)
     else:
         overview = description
     output = [
         make_entry(page, page_title, "本頁總覽", base_href, overview, ALIASES[page]),
     ]
+    seen_text = set()
     for section in parser.sections:
         anchor = f"#{section['id']}" if section["id"] else ""
-        output.append(make_entry(page, page_title, str(section["title"]), base_href + anchor, str(section["text"]), ""))
+        # Map sections repeat controls and navigation. Index their headings,
+        # and only include identical section bodies once per page.
+        text = str(section["text"])
+        body = "" if page == "map.html" or text in seen_text else text
+        seen_text.add(text)
+        output.append(make_entry(page, page_title, str(section["title"]), base_href + anchor, body, ""))
     for item in parser.entries:
         output.append(make_entry(page, page_title, str(item["title"]), base_href + "#" + str(item["id"]), str(item["text"]), ""))
     return output

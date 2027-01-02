@@ -442,6 +442,8 @@
         "<br><span class=\"fact-meta\">約 " + escapeHtml(months) + "（採收／供應參考，不保證職缺）</span></li>";
     });
     html += "</ul>";
+    if (code === "WA") html += '<p class="fact-meta">僅列試驗站與個別業者紀錄，4 月採收待確認。<a href="harvest-calendar.html#sources">DPIRD 來源與授權</a></p>';
+    if (code === "NT") html += '<p class="fact-meta">僅列果品供應期。</p>';
     seasonBox.innerHTML = html;
   }
 

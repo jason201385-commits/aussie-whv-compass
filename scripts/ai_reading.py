@@ -142,6 +142,16 @@ class Reading:
             result = ['| ' + ' | '.join(r) + ' |' for r in rows]
             result.insert(1, '| ' + ' | '.join(['---'] * width) + ' |')
             return '\n\n' + '\n'.join(result) + '\n\n'
+        # A linked card has one destination. Keep its heading out of the
+        # permalink renderer so the Markdown link cannot contain another link.
+        if tag == 'a' and anchor == 'guide-cards':
+            heading = next((c for c in node.children if isinstance(c, Node) and c.tag == 'h3'), None)
+            href = safe_url(node.attrs.get('href'), self.base)
+            if heading and not excluded(heading) and href:
+                title = compact(''.join(self.render(c) for c in heading.children))
+                summary = compact(''.join(self.render(c) for c in node.children if c is not heading))
+                self.links.append(href)
+                return f'\n\n- [{title}]({href}) — {summary}\n\n'
         body = ''.join(self.render(child, anchor) for child in node.children)
         if tag in ('h1', 'h2', 'h3', 'h4', 'h5', 'h6'):
             title = compact(body)

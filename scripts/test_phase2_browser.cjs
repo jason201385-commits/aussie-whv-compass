@@ -79,15 +79,28 @@ const base = "http://127.0.0.1:8181/";
         }
         for (let i = 1; i <= 12; i++) {
           await page.selectOption("#harvest-month", String(i));
-          assert.match(
-            await page.textContent("#harvest-results article"),
-            i <= 3 || i >= 10
-              ? /Eastbrook/
-              : i >= 6 && i <= 8
-                ? /Manjimup/
-                : /待確認/,
-          );
+          const wa = page.locator("#harvest-results article").first();
+          const text = await wa.textContent();
+          assert.equal(text.includes("Eastbrook"), i <= 3 || i >= 10);
+          assert.equal(text.includes("Manjimup"), i >= 6 && i <= 8);
+          assert.equal(text.includes("Carnarvon"), [5, 7, 9].includes(i));
+          if (i === 4) assert.match(text, /本月待確認/);
+          if (i >= 6 && i <= 8) assert.match(text, /黑松露供應（採收待確認）/);
+          if (i === 7) {
+            assert.equal(await wa.locator("a").count(), 2);
+            assert.match(text, /CC BY 4.0/);
+          }
         }
+        await fit();
+      }
+      for (const path of ["work.html", "lang/en/work/"]) {
+        await page.goto(base + path);
+        await page.click('[data-season-month="7"]');
+        const wa = page.locator("#season-details article").filter({ hasText: "Carnarvon" });
+        assert.match(await wa.textContent(), /Manjimup/);
+        assert.equal(await wa.locator("a").count(), 2);
+        await page.click('[data-season-month="4"]');
+        assert.match(await page.textContent("#season-details"), /待確認|Pending verification/);
         await fit();
       }
       await page.goto(base + "faq.html");

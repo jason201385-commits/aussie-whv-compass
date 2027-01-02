@@ -13,7 +13,6 @@
     results.replaceChildren();
     for (const code of ["WA", "VIC", "TAS", "NT"]) {
       const state = data.states.find((s) => s.code === code);
-      const source = data.sources[code];
       const entries = state.entries.filter((e) =>
         e.months.includes(Number(month.value)),
       );
@@ -41,11 +40,19 @@
             textContent: "本月待確認",
           }),
         );
-      const link = document.createElement("a");
-      link.href = source.url;
-      link.textContent =
-        code + " 來源 · " + (source.checked || data.retrieved) + " 查核";
-      card.append(heading, list, link);
+      card.append(heading, list);
+      for (const key of new Set(entries.map((e) => e.source))) {
+        const source = data.sources[key];
+        const link = document.createElement("a");
+        link.href = source.url;
+        link.textContent = (code === "WA" ? source.name : code + " 來源")
+          + (source.licence ? " · " + source.licence : "")
+          + " · " + (source.checked || data.retrieved) + " 查核";
+        const citation = document.createElement("p");
+        citation.className = "fact-meta";
+        citation.append(link);
+        card.append(citation);
+      }
       results.append(card);
     }
   }

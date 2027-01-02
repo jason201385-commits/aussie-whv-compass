@@ -29,7 +29,7 @@
   },
   "harvest-calendar.html": {
     "lastModified": "2027-01-02",
-    "sha256": "23cbc3bbc8fdc53f73c1738693428245efd7b72017368d9d55f0b19df4daf1e9"
+    "sha256": "01a12f23d7a3dbc6696938eb80b71b195e69411fa8571e0b0fbdff9431420cc9"
   },
   "health.html": {
     "lastModified": "2026-08-31",
@@ -169,7 +169,7 @@
   },
   "lang/en/work/index.html": {
     "lastModified": "2027-01-02",
-    "sha256": "478c33edcdfdbc947b1d780e7bde3d0af36ea7dc0b66f92c106f394a8a5bcada"
+    "sha256": "56c98521178780f02000c3aab082e242fc20a4ec991b94395508545da4d06658"
   },
   "lang/es/index.html": {
     "lastModified": "2026-08-30",
@@ -273,7 +273,7 @@
   },
   "map.html": {
     "lastModified": "2027-01-02",
-    "sha256": "09bb0265eea4dfaf298f77f9f699afaa8e4b645ffa35102d13981097d14acdc5"
+    "sha256": "f3f20b19a3095f3ae28281aecde5c40f64287a26002bd4fa465d480217393abe"
   },
   "market.html": {
     "lastModified": "2027-01-02",
@@ -329,6 +329,6 @@
   },
   "work.html": {
     "lastModified": "2027-01-02",
-    "sha256": "a4e87417cf68c5d99921b623d012da8cf2b656d9c6f068aa18aeacbef4952ed6"
+    "sha256": "647cfa0ec4c84b3d984afa88a491faf84a3325388331c4b3401b9f703783acb8"
   }
 }

@@ -50,11 +50,11 @@
 
 ABS 圖層只有州／領地界線。本站尚無經核對、可用於指定工作的郵遞區號多邊形，因此不繪製郵區陰影。請用[實際上工郵遞區號初篩](https://www.aussiewhvcompass.com/map.html#tm-postcode-panel)。
 
-### 該州採收月份參考
+### 該州季節工作與供應月份
 
 [Section permalink](https://www.aussiewhvcompass.com/map.html#transparency-map)
 
-依月份比較各州採收地區
+依月份比較各州採收與供應地區
 
  月份
 
