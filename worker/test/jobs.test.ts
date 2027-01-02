@@ -33,7 +33,7 @@ const start = Date.parse("2026-10-02T00:00:00Z");
 function mock(days: number, results: unknown[] = [sample]) {
   return {
     now: () => new Date(start + days * 86400000),
-    jobsFetch: vi.fn(async (_url: RequestInfo | URL) => Response.json({ results })),
+    jobsFetch: vi.fn(async (_request: RequestInfo | URL) => Response.json({ results })),
   };
 }
 const db = env.DB;
@@ -79,7 +79,7 @@ it("ages listings independently of provider failures and serves active filtered 
   const app = createApp(deps);
   await syncJobs(bindings, "cron", deps);
   expect(deps.jobsFetch).toHaveBeenCalledTimes(2);
-  expect(String(deps.jobsFetch.mock.calls[0]?.[0])).toContain("where=Western+Australia");
+  expect(new Request(deps.jobsFetch.mock.calls[0]![0]).url).toContain("where=Western+Australia");
   const api = async (q = "") =>
     (
       await app.fetch(new Request("https://test.invalid/api/jobs?" + q), bindings, createExecutionContext())
@@ -227,7 +227,9 @@ it("ignores rotating search categories and resolves conflicting duplicates in ei
   for (const day of [0, 1]) {
     const deps = mock(day);
     await syncJobs(bindings, "cron", deps);
-    const queries = deps.jobsFetch.mock.calls.map(([url]) => new URL(String(url)).searchParams.get("what"));
+    const queries = deps.jobsFetch.mock.calls.map(([input]) =>
+      new URL(new Request(input).url).searchParams.get("what"),
+    );
     expect(new Set(queries).size).toBe(2);
     expect((await db.prepare("SELECT category,eligibility FROM jobs").all()).results).toEqual([
       { category: "farm", eligibility: "eligible" },
@@ -417,4 +419,78 @@ it("marks contradictory versions and historical aliases maybe in either order", 
   }
   await syncJobs(bindings, "cron", mock(5, [negative]));
   expect(await db.prepare("SELECT eligibility FROM jobs").first()).toEqual({ eligibility: "not" });
+});
+
+const lastRun = () =>
+  db.prepare("SELECT status,reason,reserved FROM job_sync_runs ORDER BY id DESC LIMIT 1").first();
+
+it.each([301, 302, 307, 308, 401, 429, 500])("stops at HTTP %i and charges the attempt", async (status) => {
+  const jobsFetch = vi.fn(async (input: RequestInfo | URL, init?: RequestInit) => {
+    const request = new Request(input, init);
+    expect(request.redirect).toBe("manual");
+    return new Response('{"results":[]}', { status, headers: { Location: "https://other.invalid/" } });
+  });
+  const result = await syncJobs(bindings, "cron", { now: mock(0).now, jobsFetch });
+  expect(jobsFetch).toHaveBeenCalledTimes(1);
+  expect(result).toEqual({ status: "failed", reason: `http_${status}`, reserved: 1 });
+  expect(await lastRun()).toEqual(result);
+});
+
+it.each([0, 1])("refunds unissued slots on construction failure after %i calls", async (sent) => {
+  const deps = mock(0);
+  const limited = { ...bindings, JOBS_TRIAL_LIMIT: "3", JOBS_DAILY_CALLS: "3" };
+  // Reproduce the unsupported option in the Workers constructor, before fetch.
+  vi.stubGlobal("Request", new Proxy(Request, {
+    construct(target, [input, init]) {
+      if (String(input).startsWith("https://api.adzuna.com/") && deps.jobsFetch.mock.calls.length === sent)
+        return new target(input, { ...init, redirect: "error" });
+      return new target(input, init);
+    },
+  }));
+  try {
+    expect(await syncJobs(limited, "cron", deps)).toEqual({
+      status: "failed", reason: "request_construction_failed", reserved: sent,
+    });
+  } finally {
+    vi.unstubAllGlobals();
+  }
+  expect(deps.jobsFetch).toHaveBeenCalledTimes(sent);
+  expect(await lastRun()).toMatchObject({ reserved: sent, reason: "request_construction_failed" });
+  expect(await syncJobs(limited, "cron", mock(1))).toEqual({ status: "success", reserved: 3 - sent });
+});
+
+it("charges ambiguous fetch failures without recording the credential-bearing error", async () => {
+  const deps = mock(0);
+  deps.jobsFetch.mockImplementationOnce(async (input) => {
+    throw new TypeError("timeout " + new Request(input).url);
+  });
+  const result = await syncJobs(bindings, "manual", deps);
+  expect(result).toEqual({ status: "failed", reason: "fetch_failed", reserved: 1 });
+  expect(await lastRun()).toEqual(result);
+  expect(await syncJobs({ ...bindings, JOBS_TRIAL_LIMIT: "1" }, "manual", mock(1))).toMatchObject({
+    status: "skipped",
+  });
+});
+
+it.each([
+  ["invalid_response", "app_id=fixture&app_key=fixture"],
+  ["unusable_ads", '{"results":[{}]}'],
+])("charges the call on %s", async (reason, body) => {
+  const deps = mock(0);
+  deps.jobsFetch.mockResolvedValueOnce(new Response(body));
+  expect(await syncJobs(bindings, "manual", deps)).toEqual({ status: "failed", reason, reserved: 1 });
+  expect(await lastRun()).toEqual({ status: "failed", reason, reserved: 1 });
+});
+
+it("keeps both calls charged if D1 rejects the listing batch", async () => {
+  await db.prepare(`CREATE TRIGGER reject_listing BEFORE INSERT ON jobs
+    BEGIN SELECT RAISE(ABORT, 'synthetic write failure'); END`).run();
+  try {
+    const result = await syncJobs(bindings, "cron", mock(0));
+    expect(result).toEqual({ status: "failed", reason: "d1_write_failed", reserved: 2 });
+    expect(await lastRun()).toEqual(result);
+    expect(await row()).toBeNull();
+  } finally {
+    await db.prepare("DROP TRIGGER reject_listing").run();
+  }
 });

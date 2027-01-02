@@ -118,11 +118,15 @@ export async function syncJobs(env: JobBindings, trigger: "manual" | "cron", dep
     )
     .first<{ id: number; reserved: number }>();
   if (!run) return skip("budget_or_cooldown");
+  let attempted = 0;
+  // Only controlled codes reach D1 or the caller. Exceptions can include the full URL.
+  let reason = "request_construction_failed";
   try {
     const ads = new Map<string, NonNullable<ReturnType<typeof parseAd>>>();
     const verdicts = new Map<string, Set<string>>();
     const caution = { eligible: 0, not: 1, maybe: 2, unknown: 3 };
     for (let i = 0; i < run.reserved; i++) {
+      reason = "request_construction_failed";
       const category = keywords[(Math.floor(+time / day) + i) % keywords.length]!;
       const query = new URLSearchParams({
         app_id: id,
@@ -133,11 +137,21 @@ export async function syncJobs(env: JobBindings, trigger: "manual" | "cron", dep
       });
       if (i === 0) query.set("where", "Western Australia");
       const signal = AbortSignal.timeout(4500);
-      const response = await (deps.jobsFetch ?? fetch)(
+      const request = new Request(
         "https://api.adzuna.com/v1/api/jobs/au/search/1?" + query,
-        { headers: { Accept: "application/json" }, redirect: "error", signal },
+        { headers: { Accept: "application/json" }, redirect: "manual", signal },
       );
-      if (!response.ok) throw Error();
+      reason = "fetch_failed";
+      // Once handed to fetch, even a synchronous failure may have cost a call.
+      attempted++;
+      const response = await (deps.jobsFetch ?? fetch)(request);
+      if (!response.ok) {
+        reason = Number.isInteger(response.status) && response.status >= 100 && response.status <= 599
+          ? `http_${response.status}`
+          : "http_error";
+        throw Error();
+      }
+      reason = "invalid_response";
       const body = JSON.parse(await readBoundedResponse(response, 65536, signal)) as {
         results: Parameters<typeof parseAd>[0][];
       };
@@ -160,7 +174,10 @@ export async function syncJobs(env: JobBindings, trigger: "manual" | "cron", dep
         )
           ads.set(ad.source_id, ad);
       }
-      if (body.results.length && !usable) throw Error();
+      if (body.results.length && !usable) {
+        reason = "unusable_ads";
+        throw Error();
+      }
     }
     for (const [id, seen] of verdicts) {
       if (seen.has("eligible") && seen.has("not")) {
@@ -176,6 +193,7 @@ export async function syncJobs(env: JobBindings, trigger: "manual" | "cron", dep
         caution[a.eligibility] - caution[b.eligibility] ||
         (a.source_id < b.source_id ? -1 : a.source_id > b.source_id ? 1 : 0),
     );
+    reason = "d1_write_failed";
     // Only a fully validated run can refresh listings or last success.
     await db.batch([
       ...ordered.flatMap((ad) => upsert(db, ad, now, before(14))),
@@ -185,12 +203,12 @@ export async function syncJobs(env: JobBindings, trigger: "manual" | "cron", dep
     ]);
     return { status: "success", reserved: run.reserved };
   } catch {
-    // Provider errors may contain the credential-bearing request URL.
+    // Release only slots that never reached fetch, together with the failure record.
     await db
-      .prepare("UPDATE job_sync_runs SET status='failed',finished_at=?,reason='sync_failed' WHERE id=?")
-      .bind((deps.now?.() ?? new Date()).toISOString(), run.id)
+      .prepare("UPDATE job_sync_runs SET status='failed',finished_at=?,reason=?,reserved=? WHERE id=?")
+      .bind((deps.now?.() ?? new Date()).toISOString(), reason, attempted, run.id)
       .run();
-    return { status: "failed", reserved: run.reserved };
+    return { status: "failed", reserved: attempted, reason };
   }
 }
 
