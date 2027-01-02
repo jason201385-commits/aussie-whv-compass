@@ -74,6 +74,7 @@ PAGES = [
     "communities.html",
     "news.html",
     "jobs.html",
+    "processor-directory.html",
     *JOB_GUIDES,
     "about.html",
     "index.html",
@@ -84,6 +85,7 @@ EXTRA_PAGES = {
 }
 ALL_PAGES = PAGES + list(EXTRA_PAGES)
 ALIASES = {
+    "processor-directory.html": "肉品 包裝廠 packing shed abattoir 應徵",
     **dict.fromkeys(JOB_GUIDES, ""),
     "free.html": "離澳免費二手版 免費二手板 免費贈送 送物 搬家 出清 同城 面交 二手 生活補給 giveaway free stuff",
     "index.html": "澳洲打工度假 WHV 攻略 導覽 工具 搜尋",
