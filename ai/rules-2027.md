@@ -36,9 +36,9 @@
 
 [Section permalink](https://www.aussiewhvcompass.com/rules-2027.html#lanrenbao-transition-steps)
 
-- **先核對送件日。**若能在 2027-02-28（含）前完成二簽 88 天或三簽 179 天的指定工作，符合其他資格並在該期限內透過 ImmiAccount 有效送件，可直接申請，免登記與邀請。
+- **先核對送件日。**過渡期送件期限為 2027-02-28 23:59 AEDT（伯斯及台灣 20:59）。先完成二簽 88 天或三簽 179 天的指定工作並符合其他資格，在期限內透過 ImmiAccount 有效送件，就能直接申請，免登記與邀請。
 
-- **趕不上過渡期就先登記。**不必等到做滿天數。在 ImmiAccount 選 Visa pre-application registration，按 417／462 和二簽／三簽選表。送出後確認電子信箱和護照資料正確，留意隨機抽選通知。
+- **趕不上過渡期就先登記。**不必等到做滿天數。在 ImmiAccount 選 Visa pre-application registration，按 417／462 和二簽／三簽選表。送出登記前，核對護照資料和電子信箱，並繳交 A$25 登記費（未獲選也不退費）。送出後留意隨機抽選通知。
 
 - **收到邀請就記下核發日。**邀請自核發日起有效 12 個月。若在 2027 年 1 月或 2 月獲邀，走新制須等到 3 月 1 日才能送件。核對[工作證明](https://www.aussiewhvcompass.com/visa.html#lanrenbao-evidence)與其他資格後，在邀請有效期內另送簽證申請。
 

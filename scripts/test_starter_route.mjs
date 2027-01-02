@@ -138,6 +138,16 @@ test("starter route guides include three takeaways, actions, pitfalls and dated 
       assert.match(visible, /拿到書面核准前不要訂機票/);
       assert.match(visible, /自行申請，不必找代辦/);
     }
+    if (id === "lanrenbao-transition") {
+      const steps = visible.split("步驟")[1].split("常見地雷")[0];
+      assert.match(steps, /2027-02-28 23:59 AEDT（伯斯及台灣 20:59）/);
+      assert.match(steps, /二簽 88 天或三簽 179 天.*期限內.*有效送件/);
+      assert.match(visible, /2027-03-01 起須先登記、獲邀.*二簽改為 120 天，三簽維持 179 天/);
+      assert.match(visible, /持英國護照申請者免指定工作、登記和邀請/);
+      assert.match(steps, /送出登記前.*護照資料.*電子信箱.*A\$25 登記費.*不退費/);
+      assert.match(steps, /邀請自核發日起有效 12 個月/);
+      assert.match(steps, /登記或獲邀都不會延長停留期限.*沒有其他允許停留的簽證.*須在到期前離澳/);
+    }
     const guide = article.replace(/<h3 id="[^"]+">/g, "<h3>");
     const summary = guide.match(
       /<h3>三行摘要<\/h3>\s*<ul>([\s\S]*?)<\/ul>/,
