@@ -366,7 +366,7 @@
 | 行李帶滿 30kg 衣服和成藥 | 用不到＋申報風險＋回程超重費 | 衣物在地買便宜，藥品少量附處方 |
 | 落地才開始找住宿 | 被急迫感逼著踩詐騙 | 先訂 1–2 週緩衝住宿（[住宿租屋](https://www.aussiewhvcompass.com/housing.html)） |
 
-在 TFN 申報表第 1 題註明已向 ATO 申請或查詢稅號，可在 28 天內向雇主提供 TFN。逾期未提供時，預扣率依稅務居民身分而異。[ATO 申報與預扣規則](https://www.ato.gov.au/tax-rates-and-codes/payg-withholding-schedule-1-statement-of-formulas-for-calculating-amounts-to-be-withheld/payee-declarations)・[ATO 申請資格與郵寄地址](https://www.ato.gov.au/individuals-and-families/tax-file-number/apply-for-a-tfn/foreign-passport-holders-permanent-migrants-and-temporary-visitors-tfn-application)｜2027-01-02 查核
+打工度假者若在 TFN 申報表第 1 題註明已向 ATO 申請或查詢稅號，可在 28 天內向雇主提供 TFN。若逾期仍未提供，除非 ATO 另有指示，雇主須按 45% 預扣稅款。[ATO 打工度假者預扣規則（Schedule 15）](https://www.ato.gov.au/tax-rates-and-codes/schedule-15-tax-table-for-working-holiday-makers)・[ATO 申請資格與郵寄地址](https://www.ato.gov.au/individuals-and-families/tax-file-number/apply-for-a-tfn/foreign-passport-holders-permanent-migrants-and-temporary-visitors-tfn-application)｜2027-01-02 查核
 
 ## 七、互動檢查清單
 

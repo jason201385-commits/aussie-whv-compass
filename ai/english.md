@@ -77,7 +77,7 @@
 
 - **布里斯本**：Brisbane Square Library 有志工帶的免費 conversation group，場次與星期會調整，出發前先查市府活動頁。[市府活動頁](https://www.brisbane.qld.gov.au/events-arts-and-culture/what-s-on-in-brisbane)
 
-- **坎培拉**：Libraries ACT 的會話班需先預約。[官方報名說明](https://www.library.act.gov.au/whats-on2/english-conversation-classes)｜2027-01-02 查核
+- **坎培拉**：Libraries ACT 多個分館提供會話班，也有線上場次，需先預約。[官方報名說明](https://www.library.act.gov.au/whats-on2/english-conversation-classes)｜2027-01-02 查核
 
 - **墨爾本**：State Library Victoria 整理的英語學習資源與各區免費課程清單。[州立圖書館指南](https://guides.slv.vic.gov.au/learningEnglish/learning)
 

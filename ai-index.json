@@ -948,7 +948,7 @@
       "riskLevel": "medium",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "fb0d90ef0a68f970aab3d059181e80e4eec97080dc4fa7114c6bbbeb033ec8df",
+      "markdownSha256": "a32d7294b2e192034e4ee3da3c3b98bd16975c5145763cfe5e1c8b2a44b87941",
       "sections": [
         {
           "title": "行前準備與落地 SOP",
@@ -1105,7 +1105,7 @@
         "https://www.acma.gov.au/id-checks-prepaid-mobiles",
         "https://www.adelaidemetro.com.au/plan-a-trip/plan-my-journey",
         "https://www.ato.gov.au/individuals-and-families/tax-file-number/apply-for-a-tfn/foreign-passport-holders-permanent-migrants-and-temporary-visitors-tfn-application",
-        "https://www.ato.gov.au/tax-rates-and-codes/payg-withholding-schedule-1-statement-of-formulas-for-calculating-amounts-to-be-withheld/payee-declarations",
+        "https://www.ato.gov.au/tax-rates-and-codes/schedule-15-tax-table-for-working-holiday-makers",
         "https://www.aussiewhvcompass.com/cost.html#budget",
         "https://www.aussiewhvcompass.com/cost.html#exchange",
         "https://www.aussiewhvcompass.com/cost.html#math",
@@ -3971,7 +3971,7 @@
       "riskLevel": "general",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "d9618ca1e227a6b91299fdded70a893a625d3745ae9ba55e87e3075eb73288d4",
+      "markdownSha256": "ea3f53c18e86fc3075229901496a2cf9a50ee75d3a21f9be22b28bf1fc9fbcc3",
       "sections": [
         {
           "title": "英文不好，可以去嗎？",
