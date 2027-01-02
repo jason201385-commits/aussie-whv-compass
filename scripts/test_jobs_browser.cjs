@@ -28,7 +28,7 @@ const fixture = {
     {
       title: "Harvest Worker (synthetic)",
       company: "Example Fields",
-      category: "harvest",
+      category: "farm",
       location: "Western Australia",
       state: "WA",
       postcode: "",
@@ -71,6 +71,9 @@ const fixture = {
     await page.waitForSelector("#job-map .leaflet-interactive", { timeout: 5000 });
     assert.equal(await page.locator("#job-list a[rel='noopener nofollow'][target='_blank']").count(), 2);
     assert.equal(await page.getByText("Jobs by Adzuna").count(), 2);
+    assert.deepEqual(await page.locator("select[name=category] option").evaluateAll(options => options.map(o => o.value)),
+      ["", "farm", "meat", "factory", "hospitality", "cleaning", "construction"]);
+    assert.equal(await page.getByText(/農場與採收/).and(page.locator("#job-list small")).count(), 2);
     assert.doesNotMatch(await page.locator("#job-status").innerText(), /暫停/);
     fs.writeFileSync(path.join(dir, "jobs.html"), await page.content());
     fs.writeFileSync(path.join(dir, "jobs.json"), JSON.stringify(fixture, null, 2));

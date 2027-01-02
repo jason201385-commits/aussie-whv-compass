@@ -125,12 +125,12 @@
   <p class="task-actions"><a href="work.html#verify">查核雇主與薪資</a> · <a href="map.html">集簽透明地圖</a> · <a href="work.html#channels">其他求職管道</a></p>
   <form id="job-filter">
     <label>州別<select name="state"><option value="">全澳</option><option>WA</option><option>NSW</option><option>VIC</option><option>QLD</option><option>SA</option><option>NT</option><option>TAS</option><option>ACT</option><option value="NORFOLK">諾福克島</option></select></label>
-    <label>職類<select name="category"><option value="">所有職類</option><option value="farm">農場</option><option value="harvest">採收</option><option value="meat works">肉廠</option><option value="factory">工廠</option><option value="hospitality">餐旅</option><option value="unknown">未分類</option></select></label>
+    <label>職類<select name="category"><option value="">所有職類</option><option value="farm">農場與採收</option><option value="meat">肉品加工</option><option value="factory">工廠與倉儲</option><option value="hospitality">餐旅</option><option value="cleaning">清潔與房務</option><option value="construction">營建</option></select></label>
     <label>417 集簽初篩<select name="eligibility"><option value="">全部結果</option><option value="eligible">初步符合</option><option value="maybe">待確認</option><option value="not">地區不符</option><option value="unknown">無法判斷</option></select></label>
     <label>關鍵字<input name="keyword" type="search" maxlength="80" placeholder="英文職稱、公司或地點"></label>
     <button type="submit" class="btn">查詢職缺</button>
   </form>
-  <p class="note">417 依職稱推定職類，搭配工作地與郵遞區號初篩，462 未評估。請向雇主確認實際工作地與職務，並核對<a href="https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/specified-work" rel="noopener">內政部指定工作清單</a>。地區符合不代表簽證會核准。</p>
+  <p class="note">417 依職稱、職類與工作地初篩。部分郵遞區號由地名或座標推估，清潔職務需另確認是否屬旅宿業，462 未評估。請向雇主確認實際工作地與職務，並核對<a href="https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/specified-work" rel="noopener">內政部指定工作清單</a>。地區符合不代表簽證會核准。</p>
   <p id="job-status" role="status">正在載入職缺…</p>
   <noscript>請開啟 JavaScript 查看職缺。</noscript>
   <div class="job-layout">
@@ -149,6 +149,7 @@
 <footer class="site-footer">
   <p><svg class="icon" aria-hidden="true"><use href="#i-compass"/></svg> 澳打指南針 — 公開攻略免費・開源維護・<a href="about.html#maintain">回報錯誤與聯絡</a></p>
   <p>澳打指南針 · 開源攻略 · <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hant" rel="noopener">CC BY-SA 4.0</a> · <a href="https://github.com/jason201385-commits/aussie-whv-compass" rel="noopener">GitHub</a></p>
+  <p class="fact-meta">地名與郵遞區號索引改編自 <a href="https://www.geonames.org/">GeoNames</a> <a href="https://download.geonames.org/export/zip/AU.zip">澳洲郵遞區號資料</a>（2027-01-02 下載，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>）。</p>
   <p class="fact-meta">Adzuna 提供的第三方職缺內容不適用本站的 CC BY-SA 4.0 授權，權利歸原權利人所有。</p>
   <p class="fact-meta">本站不是澳洲政府、移民代理、法律或醫療服務。</p>
 <!-- AI_READING_FOOTER_BEGIN -->
@@ -162,6 +163,6 @@
 <script src="assets/api-config.js?v=20261011-01" defer></script>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
 <script src="assets/main.js?v=20261011-01" defer></script>
-<script src="assets/jobs.js?v=20270101-02" defer></script>
+<script src="assets/jobs.js?v=20270102-01" defer></script>
 </body>
 </html>

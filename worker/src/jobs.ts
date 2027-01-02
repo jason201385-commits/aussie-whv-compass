@@ -2,7 +2,7 @@ import { timingSafeEqual } from "node:crypto";
 import { HttpError, jsonResponse } from "./http";
 import { readBoundedResponse } from "./news";
 import { redactDiagnostic, responseShape } from "./job-debug";
-import { parseAd, publicRedirect } from "./job-parser";
+import { parseAd, publicRedirect, retag, type StoredJob } from "./job-parser";
 
 export const MAX_JOB_CALLS = 4;
 export interface JobBindings {
@@ -22,10 +22,13 @@ const day = 86400000;
 const conflictReason = "同一職缺的集簽初篩結果不一致，請確認工作地與職務。";
 
 const pageSize = 50;
-const nationalSearches = [
-  "farm farmhand harvest picker orchard",
-  "meat abattoir factory manufacturing",
-  "hospitality housekeeper chef barista",
+const searches = [
+  "farm farmhand harvest picker packing",
+  "meat abattoir processing",
+  "factory warehouse",
+  "hospitality kitchen chef barista waiter",
+  "cleaning housekeeping housekeeper",
+  '"construction labourer" "trade assistant"',
 ];
 
 type Listing = NonNullable<ReturnType<typeof parseAd>>;
@@ -121,8 +124,8 @@ export async function syncJobs(env: JobBindings, trigger: "manual" | "cron", dep
   const daily = Number(env.JOBS_DAILY_CALLS ?? 2);
   const trial = Number(env.JOBS_TRIAL_LIMIT ?? 24);
   if (!Number.isInteger(trial) || trial < 1 || trial > 25) return skip("disabled");
-  if (!Number.isInteger(daily) || daily < 1 || daily > MAX_JOB_CALLS + 1) return skip("disabled");
-  // The temporary fifth slot is manual-only, even if cron runs after a manual call.
+  if (!Number.isInteger(daily) || daily < 1 || daily > 8) return skip("disabled");
+  // Slots above four are manual-only, even if cron runs after a manual call.
   const limit = trigger === "cron" ? Math.min(daily, MAX_JOB_CALLS) : daily;
   // One atomic reservation shared across isolates. Never refund uncertain calls.
   const run = await db
@@ -133,7 +136,9 @@ export async function syncJobs(env: JobBindings, trigger: "manual" | "cron", dep
         coalesce(sum(reserved),0) total,max(started_at) latest FROM job_sync_runs WHERE reserved>0
     ) WHERE used<? AND total<? AND (latest IS NULL OR latest<?)
     ON CONFLICT(id) DO UPDATE SET reserved=excluded.reserved
-    RETURNING id,reserved,NOT EXISTS(SELECT 1 FROM job_sync_debug) AS capture`,
+    RETURNING id,reserved,
+      (SELECT coalesce(sum(reserved),0) FROM job_sync_runs WHERE started_at>=? AND started_at<?) AS used,
+      NOT EXISTS(SELECT 1 FROM job_sync_debug) AS capture`,
     )
     .bind(
       claimId,
@@ -146,11 +151,15 @@ export async function syncJobs(env: JobBindings, trigger: "manual" | "cron", dep
       limit,
       trial,
       new Date(+time - 120000).toISOString(),
+      now.slice(0, 10),
+      now,
     )
-    .first<{ id: number; reserved: number; capture: number }>();
+    .first<{ id: number; reserved: number; used: number; capture: number }>();
   if (!run) return skip("budget_or_cooldown");
   const counts: Record<string, number> = {};
+  let filtered = 0;
   function rejected(code: string) {
+    if (code === "irrelevant_role" || code === "uncategorized_role") filtered++;
     counts[code] = (counts[code] ?? 0) + 1;
   }
   let attempted = 0;
@@ -169,9 +178,8 @@ export async function syncJobs(env: JobBindings, trigger: "manual" | "cron", dep
       response = undefined;
       signal = undefined;
       reason = "request_construction_failed";
-      const terms = i === 0
-        ? "farm farmhand harvest picker meat abattoir factory hospitality"
-        : nationalSearches[(Math.floor(+time / day) + i - 1) % nationalSearches.length]!;
+      const slot = run.used + i;
+      const terms = searches[(Math.floor(+time / day) + slot) % searches.length]!;
       const query = new URLSearchParams({
         app_id: id,
         app_key: key,
@@ -179,7 +187,7 @@ export async function syncJobs(env: JobBindings, trigger: "manual" | "cron", dep
         results_per_page: String(pageSize),
         sort_by: "date",
       });
-      if (i === 0) query.set("where", "Western Australia");
+      if (slot === 0) query.set("where", "Western Australia");
       signal = AbortSignal.timeout(15000);
       const request = new Request(
         "https://api.adzuna.com/v1/api/jobs/au/search/1?" + query,
@@ -213,6 +221,7 @@ export async function syncJobs(env: JobBindings, trigger: "manual" | "cron", dep
         }
       }
       if (!response.ok || !body || !Array.isArray(body.results)) throw Error();
+      filtered = 0;
       let usable = 0;
       for (const item of body.results.slice(0, pageSize)) {
         const ad = parseAd(item, rejected);
@@ -231,7 +240,7 @@ export async function syncJobs(env: JobBindings, trigger: "manual" | "cron", dep
         )
           ads.set(ad.source_id, ad);
       }
-      if (body.results.length && !usable) {
+      if (body.results.length && !usable && !filtered) {
         reason = "unusable_ads";
         throw Error();
       }
@@ -281,7 +290,7 @@ export async function syncJobs(env: JobBindings, trigger: "manual" | "cron", dep
   }
 }
 
-export async function manualSync(request: Request, env: JobBindings, deps: JobDependencies) {
+async function authorize(request: Request, env: JobBindings) {
   const token = env.JOBS_SYNC_TOKEN;
   const digest = (s: string) => crypto.subtle.digest("SHA-256", new TextEncoder().encode(s));
   if (
@@ -292,6 +301,10 @@ export async function manualSync(request: Request, env: JobBindings, deps: JobDe
     )
   )
     throw new HttpError(401, "unauthorized", "未授權。");
+}
+
+export async function manualSync(request: Request, env: JobBindings, deps: JobDependencies) {
+  await authorize(request, env);
   const result = await syncJobs(env, "manual", deps);
   return jsonResponse(
     result,
@@ -342,4 +355,42 @@ export async function getJobs(url: URL, db: D1Database) {
     lastSuccess: sync!.results[0]?.updated,
     visa462: "未評估",
   });
+}
+
+// One bounded read and one set-based write per invocation. The trial permits
+// at most 25 * 50 listings, so 15 batches cover even a completely full trial.
+const batchSize = 85;
+export async function retagBatch(db: D1Database, after: number) {
+  const { results } = await db.prepare(`SELECT id,source_id,company,title,category,snippet,location,state,postcode,
+    reason,lat,lng,last_seen FROM jobs WHERE status!='hidden' AND id>? ORDER BY id LIMIT ?`)
+    .bind(after, batchSize + 1).all<StoredJob>();
+  const more = results.length > batchSize;
+  if (more) results.pop();
+  const changes = results.map(row => ({ id: row.id, seen: row.last_seen, edit: retag(row) }));
+  // Never overwrite a newer sync or re-enable a hidden listing.
+  const { results: written } = await db.prepare(`UPDATE jobs AS j SET
+    status=CASE WHEN edit IS NULL THEN 'hidden' ELSE status END,
+    fingerprint=coalesce(edit->>'fingerprint',fingerprint),
+    category=coalesce(edit->>'category',category), postcode=coalesce(edit->>'postcode',postcode),
+    eligibility=coalesce(edit->>'eligibility',eligibility), reason=coalesce(edit->>'reason',reason),
+    list_date=coalesce(edit->>'list_date',list_date), snippet=coalesce(edit->>'snippet',snippet)
+    FROM (SELECT value->>'id' AS target,value->>'seen' AS seen,value->>'edit' AS edit FROM json_each(?))
+    WHERE j.id=target AND j.last_seen=seen AND j.status!='hidden' RETURNING status`)
+    .bind(JSON.stringify(changes)).all<{status: string}>();
+  const hidden = written.filter(row => row.status === "hidden").length;
+  return { scanned: results.length, hidden, updated: written.length-hidden, next: more ? results.at(-1)!.id : 0 };
+}
+
+export async function manualRetag(request: Request, env: JobBindings, ctx: ExecutionContext) {
+  await authorize(request, env);
+  const counts = { ok: true, scanned: 0, updated: 0, hidden: 0 };
+  let after = 0;
+  do {
+    const batch = await ctx.exports.JobMaintenance.retagPage(after);
+    counts.scanned += batch.scanned;
+    counts.updated += batch.updated;
+    counts.hidden += batch.hidden;
+    after = batch.next;
+  } while (after);
+  return jsonResponse(counts);
 }

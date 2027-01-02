@@ -3,6 +3,17 @@
   "generatedAt": "2026-09-04",
   "canonicalOrigin": "https://www.aussiewhvcompass.com",
   "editorialPolicyUrl": "https://www.aussiewhvcompass.com/about.html#recommendation-policy",
+  "datasets": [
+    {
+      "name": "GeoNames AU postal codes",
+      "attribution": "GeoNames (https://www.geonames.org/), adapted locality and coordinate index",
+      "source": "https://download.geonames.org/export/zip/AU.zip",
+      "downloadedAt": "2027-01-02",
+      "license": "CC BY 4.0",
+      "licenseNotice": "https://download.geonames.org/export/zip/readme.txt",
+      "placement": "https://www.aussiewhvcompass.com/jobs.html"
+    }
+  ],
   "currentState": {
     "paidPlacementActive": false,
     "affiliateLinksActive": false,
