@@ -42,6 +42,7 @@ PAGES = [
     "cost.html",
     "housing.html",
     "bunbury.html",
+    "kangaroo.html",
     "market.html",
     "free.html",
     "work.html",
@@ -78,6 +79,7 @@ RISK_LEVELS = {
     "official-links.html": "high",
     "cost.html": "high",
     "bunbury.html": "high",
+    "kangaroo.html": "high",
     "housing.html": "high",
     "market.html": "high",
     "free.html": "medium",
@@ -288,7 +290,7 @@ def build_sitemap() -> str:
 def build_llms(page_sources: dict[str, str]) -> str:
     groups = [
         ("開始前", ["starter-route.html", "faq.html", "why.html", "visa.html", "visa-days.html", "rules-2027.html", "official-links.html", "prep.html", "simulator.html"]),
-        ("在澳洲生活與工作", ["wa-live.html", "sunset.html", "news.html", "cost.html", "housing.html", "bunbury.html", "market.html", "free.html", "work.html", "resume-builder.html", "harvest-calendar.html", "map.html", "jobs.html", "processor-directory.html", "scam.html", "english.html", "health.html", "communities.html", "forum.html"]),
+        ("在澳洲生活與工作", ["wa-live.html", "sunset.html", "news.html", "cost.html", "housing.html", "bunbury.html", "kangaroo.html", "market.html", "free.html", "work.html", "resume-builder.html", "harvest-calendar.html", "map.html", "jobs.html", "processor-directory.html", "scam.html", "english.html", "health.html", "communities.html", "forum.html"]),
         ("常見工作圖鑑", JOB_GUIDES),
         ("離開或留下", ["leave.html", "pr.html"]),
         ("關於與合作", ["about.html"]),

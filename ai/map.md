@@ -14,7 +14,7 @@
 
 [Section permalink](https://www.aussiewhvcompass.com/map.html#main-content)
 
-[西澳即時報｜417 職缺、學生簽證、天氣與活動](https://www.aussiewhvcompass.com/wa-live.html#places)
+[西澳即時報｜417 職缺、學生簽證、天氣與活動](https://www.aussiewhvcompass.com/wa-live.html#places) [西澳袋鼠地圖](https://www.aussiewhvcompass.com/kangaroo.html)
 
 依內政部指定工作清單標示涉及的州／領地；點州／領地或橘色樞紐，會列出該地**公開求職管道**（政府職缺板、州官方說明、Seek／Indeed／Jora 搜尋深連結），再疊上採收月份。永久免費、不上傳你的查詢、不爬雇主名單。2026-09-05 上線
 

@@ -65,6 +65,7 @@ PAGES = [
     "cost.html",
     "housing.html",
     "bunbury.html",
+    "kangaroo.html",
     "market.html",
     "free.html",
     "work.html",
@@ -107,6 +108,7 @@ ALIASES = {
     "prep.html": "出發 行李 TFN 銀行 開戶 手機 SIM 落地 清單",
     "simulator.html": "澳洲打工度假 模擬器 生存遊戲 抵澳30天 情境 租屋 找工作 payslip 緊急 預算",
     "cost.html": "生活費 薪水 存錢 稅 超市 便宜 吃飯 食譜 買車 二手車 PPSR 衣服 二手衣",
+    "kangaroo.html": "kangaroo 袋鼠 WILDCARE",
     "bunbury.html": "找房 租房 中古車 買車 WA",
     "housing.html": "找房 訂房 住宿 hostel share house 合租 bond 押金 房租 看房",
     "market.html": "離澳 出清 初登澳 補給 二手 交換 拍賣 marketplace gumtree ebay 買賣",
@@ -245,6 +247,7 @@ class PageParser(HTMLParser):
         self.page = page
         self.in_main = 0
         self.skip_depth = 0
+        self.has_exit_safety = False
         self.heading: dict[str, object] | None = None
         self.h1 = ""
         self.preface: list[str] = []
@@ -264,6 +267,12 @@ class PageParser(HTMLParser):
             if tag not in self.VOID_TAGS:
                 self.skip_depth += 1
             return
+        # The homepage repeats the same safety notice on every exit card.
+        if attrs_dict.get("class") == "clarifier-exit-safety":
+            if self.has_exit_safety:
+                self.skip_depth = 1
+                return
+            self.has_exit_safety = True
         # Use a concise local-search synopsis for long cross-linked policy notices.
         if "data-search-summary" in attrs_dict:
             self.handle_data(str(attrs_dict["data-search-summary"] or ""))
@@ -337,10 +346,19 @@ class PageParser(HTMLParser):
         if self.current is None:
             return
         parts = self.current["parts"]
-        if self.page == "communities.html" and self.current["id"] == "community-results-title":
-            # Deduplicate card notices before joining them to distinct headings.
+        # Keep one copy of identical labels and notices within each card list.
+        if (self.page, self.current["id"]) in {
+            ("communities.html", "community-results-title"),
+            ("kangaroo.html", "parks"),
+            ("news.html", "news-important-title"),
+        }:
             parts = dict.fromkeys(parts)
         text = compact(" ".join(parts))
+        if self.page == "index.html" and self.current["id"] == "communities-title":
+            # Each regional link ends with the same public discussion disclaimer.
+            notice = "公開在地討論・非 WHV 專屬・無合作關係"
+            first, separator, rest = text.partition(notice)
+            text = first + separator + rest.replace(" " + notice, "")
         self.sections.append({"title": self.current["title"], "id": self.current["id"], "text": text})
         self.current = None
 

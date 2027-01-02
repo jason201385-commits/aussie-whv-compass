@@ -42,6 +42,16 @@
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "attribution": "Open-Meteo · GeoNames（非商用，本站整理）"
+    },
+    {
+      "name": "iNaturalist WA kangaroo observations",
+      "source": "https://api.inaturalist.org/v1/observations",
+      "downloadedAt": "2027-01-02",
+      "license": "CC0 or CC BY per observation (license_code)",
+      "licenseNotice": "https://www.inaturalist.org/terms",
+      "attribution": "iNaturalist observers credited per record by login and observation ID. Research grade only, aggregated to 0.1° cells. No media.",
+      "credits": "https://www.aussiewhvcompass.com/data/kangaroo/credits.json",
+      "placement": "https://www.aussiewhvcompass.com/kangaroo.html"
     }
   ],
   "currentState": {
@@ -230,5 +240,24 @@
     "personalOrUnverifiedAllegationsPublished": false,
     "changeHistoryRetained": true
   },
-  "correctionLog": []
+  "correctionLog": [],
+  "apiReviews": [
+    {
+      "name": "iNaturalist",
+      "checkedAt": "2027-01-02",
+      "terms": "https://www.inaturalist.org/terms",
+      "usage": "https://www.inaturalist.org/pages/api+recommended+practices",
+      "docs": "https://api.inaturalist.org/v1/docs/",
+      "rateLimit": "100/min maximum, requested <=60/min and ~10,000/day. Build only, 2s delay, max 100 requests/run, abort on HTTP errors including 429.",
+      "scope": "Public observations only. Contributors retain rights. Check each license and credit observers. No media or private coordinates."
+    },
+    {
+      "name": "Atlas of Living Australia",
+      "checkedAt": "2027-01-02",
+      "terms": "https://ala.org.au/terms-of-use/",
+      "docs": "https://docs.ala.org.au/",
+      "rateLimit": "Common APIs use key-based monitoring and rate limiting. HTTP 429 for excessive requests. No universal numeric quota verified.",
+      "scope": "Reviewed only, unused. Follow provider licences and required attribution, respect sensitive data restrictions."
+    }
+  ]
 }

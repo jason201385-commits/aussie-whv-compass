@@ -1,0 +1,1918 @@
+{
+  "downloaded": "2027-01-02",
+  "observationUrl": "https://www.inaturalist.org/observations/{id}",
+  "licenses": {
+    "cc0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "cc-by": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "records": [
+    {
+      "id": 145748317,
+      "observer": "davidthompson5",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2023-01-02",
+      "lat": -33.9,
+      "lon": 116.2
+    },
+    {
+      "id": 150484922,
+      "observer": "helium_luo",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2023-03-07",
+      "lat": -32.0,
+      "lon": 116.0
+    },
+    {
+      "id": 156386650,
+      "observer": "davidthompson5",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2023-04-24",
+      "lat": -31.7,
+      "lon": 115.8
+    },
+    {
+      "id": 156412987,
+      "observer": "dizzyurid",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2023-04-21",
+      "lat": -35.0,
+      "lon": 117.3
+    },
+    {
+      "id": 161346683,
+      "observer": "davidthompson5",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2023-05-13",
+      "lat": -33.2,
+      "lon": 115.7
+    },
+    {
+      "id": 161347420,
+      "observer": "davidthompson5",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2023-05-13",
+      "lat": -33.2,
+      "lon": 115.7
+    },
+    {
+      "id": 161347525,
+      "observer": "davidthompson5",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2023-05-13",
+      "lat": -33.3,
+      "lon": 115.7
+    },
+    {
+      "id": 179489075,
+      "observer": "bmichanderson",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2023-08-18",
+      "lat": -32.8,
+      "lon": 117.0
+    },
+    {
+      "id": 184346410,
+      "observer": "hjcjim",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2023-09-22",
+      "lat": -35.0,
+      "lon": 117.9
+    },
+    {
+      "id": 186032599,
+      "observer": "simoncolenutt",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2023-09-08",
+      "lat": -32.8,
+      "lon": 117.0
+    },
+    {
+      "id": 186141842,
+      "observer": "simoncolenutt",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2023-09-12",
+      "lat": -34.9,
+      "lon": 118.4
+    },
+    {
+      "id": 186141889,
+      "observer": "simoncolenutt",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2023-09-12",
+      "lat": -34.9,
+      "lon": 118.4
+    },
+    {
+      "id": 187365607,
+      "observer": "marcelfinlay",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2023-10-13",
+      "lat": -30.2,
+      "lon": 115.2
+    },
+    {
+      "id": 187365610,
+      "observer": "marcelfinlay",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2023-10-13",
+      "lat": -30.2,
+      "lon": 115.2
+    },
+    {
+      "id": 188612138,
+      "observer": "thebeachcomber",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2023-10-20",
+      "lat": -34.3,
+      "lon": 119.4
+    },
+    {
+      "id": 188612841,
+      "observer": "thebeachcomber",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2023-10-21",
+      "lat": -34.2,
+      "lon": 119.6
+    },
+    {
+      "id": 188636131,
+      "observer": "thebeachcomber",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2023-10-16",
+      "lat": -33.1,
+      "lon": 118.2
+    },
+    {
+      "id": 189099655,
+      "observer": "thebeachcomber",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2023-10-21",
+      "lat": -33.5,
+      "lon": 119.1
+    },
+    {
+      "id": 190923246,
+      "observer": "helium_luo",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2023-11-13",
+      "lat": -32.0,
+      "lon": 116.0
+    },
+    {
+      "id": 192816728,
+      "observer": "dgoldspink",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2023-12-02",
+      "lat": -31.7,
+      "lon": 115.8
+    },
+    {
+      "id": 194805060,
+      "observer": "helium_luo",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2023-12-25",
+      "lat": -32.0,
+      "lon": 116.0
+    },
+    {
+      "id": 195041855,
+      "observer": "karld",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2023-12-28",
+      "lat": -32.6,
+      "lon": 115.7
+    },
+    {
+      "id": 195154775,
+      "observer": "helium_luo",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2023-12-29",
+      "lat": -32.0,
+      "lon": 116.0
+    },
+    {
+      "id": 196905985,
+      "observer": "helium_luo",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-01-17",
+      "lat": -32.0,
+      "lon": 116.0
+    },
+    {
+      "id": 198993038,
+      "observer": "hueyl",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2023-07-23",
+      "lat": -33.6,
+      "lon": 115.4
+    },
+    {
+      "id": 198994615,
+      "observer": "hueyl",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2023-07-22",
+      "lat": -33.6,
+      "lon": 115.4
+    },
+    {
+      "id": 198994616,
+      "observer": "hueyl",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2023-07-22",
+      "lat": -33.6,
+      "lon": 115.4
+    },
+    {
+      "id": 201247202,
+      "observer": "lee_i1978",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-02-07",
+      "lat": -32.0,
+      "lon": 115.9
+    },
+    {
+      "id": 202261383,
+      "observer": "helium_luo",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-03-13",
+      "lat": -32.0,
+      "lon": 116.0
+    },
+    {
+      "id": 203572568,
+      "observer": "helium_luo",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-03-23",
+      "lat": -32.0,
+      "lon": 116.0
+    },
+    {
+      "id": 204115266,
+      "observer": "duffelbag",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-03-27",
+      "lat": -31.9,
+      "lon": 116.1
+    },
+    {
+      "id": 205056352,
+      "observer": "duffelbag",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-04-02",
+      "lat": -31.8,
+      "lon": 116.0
+    },
+    {
+      "id": 206947172,
+      "observer": "pimelea",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-02-22",
+      "lat": -35.0,
+      "lon": 117.3
+    },
+    {
+      "id": 225227299,
+      "observer": "annbentley",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-06-24",
+      "lat": -34.8,
+      "lon": 116.0
+    },
+    {
+      "id": 226132571,
+      "observer": "serpentarius",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2024-06-30",
+      "lat": -31.5,
+      "lon": 115.7
+    },
+    {
+      "id": 227253778,
+      "observer": "westaus",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-07-05",
+      "lat": -31.5,
+      "lon": 115.7
+    },
+    {
+      "id": 235320414,
+      "observer": "shuetrim",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-08-12",
+      "lat": -27.7,
+      "lon": 114.2
+    },
+    {
+      "id": 236085400,
+      "observer": "serpentarius",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2024-08-16",
+      "lat": -31.7,
+      "lon": 115.8
+    },
+    {
+      "id": 236085402,
+      "observer": "serpentarius",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2024-08-16",
+      "lat": -31.7,
+      "lon": 115.8
+    },
+    {
+      "id": 237058402,
+      "observer": "leonperrie",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-08-20",
+      "lat": -32.0,
+      "lon": 116.1
+    },
+    {
+      "id": 237812434,
+      "observer": "helium_luo",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-08-25",
+      "lat": -32.0,
+      "lon": 116.0
+    },
+    {
+      "id": 238381996,
+      "observer": "naturewatchwidow",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-08-26",
+      "lat": -32.6,
+      "lon": 116.4
+    },
+    {
+      "id": 238911216,
+      "observer": "helium_luo",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-08-31",
+      "lat": -32.0,
+      "lon": 116.0
+    },
+    {
+      "id": 239348697,
+      "observer": "naturewatchwidow",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-08-31",
+      "lat": -33.1,
+      "lon": 116.3
+    },
+    {
+      "id": 240121297,
+      "observer": "naturewatchwidow",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-09-06",
+      "lat": -33.9,
+      "lon": 116.0
+    },
+    {
+      "id": 240878708,
+      "observer": "annbentley",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-09-09",
+      "lat": -34.8,
+      "lon": 116.0
+    },
+    {
+      "id": 241395043,
+      "observer": "naturewatchwidow",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-09-07",
+      "lat": -33.9,
+      "lon": 116.0
+    },
+    {
+      "id": 241793543,
+      "observer": "thebeachcomber",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-09-09",
+      "lat": -32.7,
+      "lon": 119.1
+    },
+    {
+      "id": 241871969,
+      "observer": "thebeachcomber",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-09-07",
+      "lat": -33.6,
+      "lon": 119.9
+    },
+    {
+      "id": 242037990,
+      "observer": "naturewatchwidow",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-09-15",
+      "lat": -34.5,
+      "lon": 116.1
+    },
+    {
+      "id": 242645895,
+      "observer": "bit",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-09-19",
+      "lat": -34.9,
+      "lon": 118.4
+    },
+    {
+      "id": 243770704,
+      "observer": "bit",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-09-18",
+      "lat": -34.9,
+      "lon": 118.4
+    },
+    {
+      "id": 244255606,
+      "observer": "naturewatchwidow",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-09-27",
+      "lat": -35.0,
+      "lon": 117.3
+    },
+    {
+      "id": 244255755,
+      "observer": "leonperrie",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-09-27",
+      "lat": -35.0,
+      "lon": 117.2
+    },
+    {
+      "id": 244482642,
+      "observer": "swampdiva",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-09-28",
+      "lat": -34.7,
+      "lon": 116.6
+    },
+    {
+      "id": 245889835,
+      "observer": "davidthompson5",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-10-03",
+      "lat": -34.9,
+      "lon": 116.8
+    },
+    {
+      "id": 248380892,
+      "observer": "liquidanbar",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-10-19",
+      "lat": -27.7,
+      "lon": 114.2
+    },
+    {
+      "id": 249646669,
+      "observer": "bit",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-09-19",
+      "lat": -34.9,
+      "lon": 118.4
+    },
+    {
+      "id": 249772421,
+      "observer": "bit",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-09-21",
+      "lat": -32.8,
+      "lon": 117.0
+    },
+    {
+      "id": 250279163,
+      "observer": "matthew473",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2024-11-01",
+      "lat": -32.6,
+      "lon": 117.3
+    },
+    {
+      "id": 251336690,
+      "observer": "gwynmwilliams",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-09-12",
+      "lat": -30.1,
+      "lon": 115.2
+    },
+    {
+      "id": 252012861,
+      "observer": "rosawoodsii",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-11-16",
+      "lat": -33.8,
+      "lon": 115.0
+    },
+    {
+      "id": 252289537,
+      "observer": "shaunak",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-11-18",
+      "lat": -31.5,
+      "lon": 115.7
+    },
+    {
+      "id": 252810110,
+      "observer": "rlawrenz",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-11-08",
+      "lat": -33.6,
+      "lon": 115.1
+    },
+    {
+      "id": 256176128,
+      "observer": "serpentarius",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2024-12-13",
+      "lat": -31.7,
+      "lon": 115.8
+    },
+    {
+      "id": 256351300,
+      "observer": "penguinempress",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-11-09",
+      "lat": -31.9,
+      "lon": 116.2
+    },
+    {
+      "id": 257100997,
+      "observer": "ivanparr",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-12-01",
+      "lat": -32.1,
+      "lon": 116.0
+    },
+    {
+      "id": 257101001,
+      "observer": "ivanparr",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-12-01",
+      "lat": -32.0,
+      "lon": 116.1
+    },
+    {
+      "id": 257101002,
+      "observer": "ivanparr",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-12-01",
+      "lat": -32.0,
+      "lon": 116.1
+    },
+    {
+      "id": 257191391,
+      "observer": "johnwitton",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-01-02",
+      "lat": -32.0,
+      "lon": 115.9
+    },
+    {
+      "id": 257203615,
+      "observer": "serpentarius",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2024-12-19",
+      "lat": -31.7,
+      "lon": 115.8
+    },
+    {
+      "id": 257203670,
+      "observer": "serpentarius",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2024-12-19",
+      "lat": -31.7,
+      "lon": 115.8
+    },
+    {
+      "id": 257570521,
+      "observer": "calebcatto",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-01-06",
+      "lat": -33.4,
+      "lon": 115.7
+    },
+    {
+      "id": 258829975,
+      "observer": "calebcatto",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-01-03",
+      "lat": -32.4,
+      "lon": 116.0
+    },
+    {
+      "id": 258829991,
+      "observer": "calebcatto",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-01-03",
+      "lat": -32.4,
+      "lon": 116.0
+    },
+    {
+      "id": 258907016,
+      "observer": "calebcatto",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-01-03",
+      "lat": -32.3,
+      "lon": 116.1
+    },
+    {
+      "id": 258990406,
+      "observer": "calebcatto",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-01-18",
+      "lat": -34.5,
+      "lon": 118.0
+    },
+    {
+      "id": 259044929,
+      "observer": "calebcatto",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-01-17",
+      "lat": -34.4,
+      "lon": 118.2
+    },
+    {
+      "id": 259044948,
+      "observer": "calebcatto",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-01-17",
+      "lat": -34.4,
+      "lon": 118.2
+    },
+    {
+      "id": 261534735,
+      "observer": "serpentarius",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2025-01-18",
+      "lat": -31.7,
+      "lon": 115.8
+    },
+    {
+      "id": 262073448,
+      "observer": "trailhapa",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-02-17",
+      "lat": -34.0,
+      "lon": 115.0
+    },
+    {
+      "id": 262261346,
+      "observer": "calebcatto",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-01-05",
+      "lat": -32.6,
+      "lon": 115.7
+    },
+    {
+      "id": 265144816,
+      "observer": "timothy_perrett",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2024-07-19",
+      "lat": -32.0,
+      "lon": 116.1
+    },
+    {
+      "id": 266830104,
+      "observer": "nigelmarsh",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2025-03-15",
+      "lat": -34.4,
+      "lon": 119.4
+    },
+    {
+      "id": 266844760,
+      "observer": "nigelmarsh",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2025-03-22",
+      "lat": -34.7,
+      "lon": 117.9
+    },
+    {
+      "id": 267803511,
+      "observer": "lallen",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2023-09-13",
+      "lat": -34.8,
+      "lon": 116.0
+    },
+    {
+      "id": 267803512,
+      "observer": "lallen",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2023-09-13",
+      "lat": -34.8,
+      "lon": 116.1
+    },
+    {
+      "id": 269269840,
+      "observer": "rossj3",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-04-07",
+      "lat": -33.7,
+      "lon": 115.4
+    },
+    {
+      "id": 269269883,
+      "observer": "rossj3",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-04-07",
+      "lat": -33.7,
+      "lon": 115.4
+    },
+    {
+      "id": 278264535,
+      "observer": "calebcatto",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-01-27",
+      "lat": -33.9,
+      "lon": 120.0
+    },
+    {
+      "id": 279869884,
+      "observer": "helium_luo",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-05-10",
+      "lat": -32.0,
+      "lon": 116.0
+    },
+    {
+      "id": 285544846,
+      "observer": "wilsowildlife",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-05-29",
+      "lat": -32.0,
+      "lon": 115.9
+    },
+    {
+      "id": 285544848,
+      "observer": "wilsowildlife",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-05-29",
+      "lat": -32.0,
+      "lon": 115.9
+    },
+    {
+      "id": 285544850,
+      "observer": "wilsowildlife",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-05-29",
+      "lat": -32.0,
+      "lon": 115.9
+    },
+    {
+      "id": 285585444,
+      "observer": "pimelea",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-05-20",
+      "lat": -34.9,
+      "lon": 118.4
+    },
+    {
+      "id": 285585852,
+      "observer": "pimelea",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-05-20",
+      "lat": -34.9,
+      "lon": 118.4
+    },
+    {
+      "id": 288411774,
+      "observer": "kim_lapere",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-05-15",
+      "lat": -31.8,
+      "lon": 115.8
+    },
+    {
+      "id": 291778291,
+      "observer": "calebcatto",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-01-06",
+      "lat": -33.4,
+      "lon": 115.7
+    },
+    {
+      "id": 292959058,
+      "observer": "gwynmwilliams",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-09-11",
+      "lat": -31.2,
+      "lon": 115.5
+    },
+    {
+      "id": 294341725,
+      "observer": "gwynmwilliams",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-09-12",
+      "lat": -30.5,
+      "lon": 115.1
+    },
+    {
+      "id": 305823432,
+      "observer": "gwynmwilliams",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-09-12",
+      "lat": -30.1,
+      "lon": 115.2
+    },
+    {
+      "id": 307364680,
+      "observer": "gwynmwilliams",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-09-13",
+      "lat": -30.6,
+      "lon": 115.2
+    },
+    {
+      "id": 309620568,
+      "observer": "ifindfunga",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-08-26",
+      "lat": -33.8,
+      "lon": 115.7
+    },
+    {
+      "id": 309645119,
+      "observer": "hugo_innes",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-08-23",
+      "lat": -29.0,
+      "lon": 115.6
+    },
+    {
+      "id": 310183559,
+      "observer": "ana676",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-08-30",
+      "lat": -32.0,
+      "lon": 115.9
+    },
+    {
+      "id": 310183565,
+      "observer": "ana676",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-08-30",
+      "lat": -32.0,
+      "lon": 115.9
+    },
+    {
+      "id": 310440500,
+      "observer": "richardlitt",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2025-08-31",
+      "lat": -31.5,
+      "lon": 115.7
+    },
+    {
+      "id": 310745129,
+      "observer": "richardlitt",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2025-09-01",
+      "lat": -31.5,
+      "lon": 115.7
+    },
+    {
+      "id": 314318929,
+      "observer": "gwynmwilliams",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-09-16",
+      "lat": -32.8,
+      "lon": 117.0
+    },
+    {
+      "id": 314769387,
+      "observer": "gwynmwilliams",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-09-16",
+      "lat": -33.5,
+      "lon": 117.1
+    },
+    {
+      "id": 317205247,
+      "observer": "em_lamond",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-09-28",
+      "lat": -33.4,
+      "lon": 115.7
+    },
+    {
+      "id": 317783452,
+      "observer": "calebcatto",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-01-12",
+      "lat": -35.0,
+      "lon": 116.8
+    },
+    {
+      "id": 318642795,
+      "observer": "gwynmwilliams",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-09-18",
+      "lat": -34.9,
+      "lon": 118.2
+    },
+    {
+      "id": 318667814,
+      "observer": "gwynmwilliams",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2024-09-19",
+      "lat": -34.9,
+      "lon": 118.4
+    },
+    {
+      "id": 322530788,
+      "observer": "helium_luo",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-10-23",
+      "lat": -32.0,
+      "lon": 116.0
+    },
+    {
+      "id": 324104202,
+      "observer": "annbentley",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-10-22",
+      "lat": -34.2,
+      "lon": 116.1
+    },
+    {
+      "id": 325193138,
+      "observer": "nicole0002",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2025-11-04",
+      "lat": -32.1,
+      "lon": 115.9
+    },
+    {
+      "id": 325596838,
+      "observer": "sheriff_woody_pct",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-09-07",
+      "lat": -32.0,
+      "lon": 116.3
+    },
+    {
+      "id": 326054186,
+      "observer": "sheriff_woody_pct",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-09-10",
+      "lat": -32.6,
+      "lon": 116.4
+    },
+    {
+      "id": 326105917,
+      "observer": "sheriff_woody_pct",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-09-20",
+      "lat": -33.7,
+      "lon": 116.0
+    },
+    {
+      "id": 326107782,
+      "observer": "sheriff_woody_pct",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-09-22",
+      "lat": -34.1,
+      "lon": 116.0
+    },
+    {
+      "id": 326294501,
+      "observer": "sheriff_woody_pct",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-09-30",
+      "lat": -35.0,
+      "lon": 116.6
+    },
+    {
+      "id": 326295075,
+      "observer": "sheriff_woody_pct",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-10-01",
+      "lat": -35.0,
+      "lon": 116.6
+    },
+    {
+      "id": 326312408,
+      "observer": "serpentarius",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2025-11-13",
+      "lat": -32.0,
+      "lon": 116.1
+    },
+    {
+      "id": 326383015,
+      "observer": "sheriff_woody_pct",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-10-05",
+      "lat": -35.0,
+      "lon": 117.0
+    },
+    {
+      "id": 328314535,
+      "observer": "peterneish",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2025-11-26",
+      "lat": -35.1,
+      "lon": 116.9
+    },
+    {
+      "id": 328707782,
+      "observer": "jmillsand",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2025-11-25",
+      "lat": -34.9,
+      "lon": 118.4
+    },
+    {
+      "id": 328883305,
+      "observer": "jmillsand",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2025-11-26",
+      "lat": -34.9,
+      "lon": 118.4
+    },
+    {
+      "id": 328883332,
+      "observer": "jmillsand",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2025-11-27",
+      "lat": -32.8,
+      "lon": 117.0
+    },
+    {
+      "id": 328883373,
+      "observer": "jmillsand",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2025-11-22",
+      "lat": -33.9,
+      "lon": 115.7
+    },
+    {
+      "id": 328883386,
+      "observer": "jmillsand",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2025-11-22",
+      "lat": -34.0,
+      "lon": 115.7
+    },
+    {
+      "id": 328898240,
+      "observer": "kittenpunk",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-11-27",
+      "lat": -32.1,
+      "lon": 115.9
+    },
+    {
+      "id": 331074955,
+      "observer": "duffelbag",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-12-16",
+      "lat": -32.8,
+      "lon": 117.0
+    },
+    {
+      "id": 331075048,
+      "observer": "duffelbag",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-12-17",
+      "lat": -33.8,
+      "lon": 121.9
+    },
+    {
+      "id": 331309116,
+      "observer": "duffelbag",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-12-19",
+      "lat": -34.2,
+      "lon": 119.6
+    },
+    {
+      "id": 331417406,
+      "observer": "duffelbag",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-12-20",
+      "lat": -35.0,
+      "lon": 118.2
+    },
+    {
+      "id": 331660931,
+      "observer": "serpentarius",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2025-12-22",
+      "lat": -31.7,
+      "lon": 115.8
+    },
+    {
+      "id": 331765958,
+      "observer": "helium_luo",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-12-23",
+      "lat": -32.0,
+      "lon": 116.0
+    },
+    {
+      "id": 331912937,
+      "observer": "afivewave",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-12-24",
+      "lat": -35.0,
+      "lon": 116.9
+    },
+    {
+      "id": 332740192,
+      "observer": "smathichong",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-12-28",
+      "lat": -34.1,
+      "lon": 116.0
+    },
+    {
+      "id": 333107327,
+      "observer": "afivewave",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2025-12-29",
+      "lat": -34.9,
+      "lon": 118.4
+    },
+    {
+      "id": 333971134,
+      "observer": "serpentarius",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2026-01-07",
+      "lat": -27.7,
+      "lon": 114.2
+    },
+    {
+      "id": 334730018,
+      "observer": "rob_beattie1",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2026-01-12",
+      "lat": -32.3,
+      "lon": 115.8
+    },
+    {
+      "id": 337792774,
+      "observer": "klabusterbaer",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2026-02-08",
+      "lat": -33.6,
+      "lon": 115.1
+    },
+    {
+      "id": 337915281,
+      "observer": "helium_luo",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2026-02-09",
+      "lat": -32.0,
+      "lon": 116.0
+    },
+    {
+      "id": 338402033,
+      "observer": "serpentarius",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2026-02-12",
+      "lat": -31.7,
+      "lon": 115.8
+    },
+    {
+      "id": 338403892,
+      "observer": "serpentarius",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2026-02-13",
+      "lat": -31.7,
+      "lon": 115.8
+    },
+    {
+      "id": 338428744,
+      "observer": "bitsandbugs",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2026-01-31",
+      "lat": -33.2,
+      "lon": 115.7
+    },
+    {
+      "id": 338428746,
+      "observer": "bitsandbugs",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2026-01-31",
+      "lat": -33.2,
+      "lon": 115.7
+    },
+    {
+      "id": 338428749,
+      "observer": "bitsandbugs",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2026-01-31",
+      "lat": -33.2,
+      "lon": 115.7
+    },
+    {
+      "id": 338428752,
+      "observer": "bitsandbugs",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2026-01-31",
+      "lat": -33.2,
+      "lon": 115.7
+    },
+    {
+      "id": 338428759,
+      "observer": "bitsandbugs",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2026-01-31",
+      "lat": -33.2,
+      "lon": 115.7
+    },
+    {
+      "id": 338428767,
+      "observer": "bitsandbugs",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2026-02-01",
+      "lat": -33.2,
+      "lon": 115.7
+    },
+    {
+      "id": 338428769,
+      "observer": "bitsandbugs",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2026-02-01",
+      "lat": -33.2,
+      "lon": 115.7
+    },
+    {
+      "id": 338547863,
+      "observer": "davidthompson5",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2026-02-14",
+      "lat": -33.6,
+      "lon": 115.1
+    },
+    {
+      "id": 338687753,
+      "observer": "smathichong",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2026-02-15",
+      "lat": -31.5,
+      "lon": 115.7
+    },
+    {
+      "id": 339669558,
+      "observer": "bitsandbugs",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2026-02-15",
+      "lat": -34.2,
+      "lon": 115.1
+    },
+    {
+      "id": 339724371,
+      "observer": "bitsandbugs",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2026-02-22",
+      "lat": -33.3,
+      "lon": 115.7
+    },
+    {
+      "id": 342426464,
+      "observer": "serpentarius",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2026-03-11",
+      "lat": -31.8,
+      "lon": 115.8
+    },
+    {
+      "id": 343774345,
+      "observer": "pampasorro",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2026-03-19",
+      "lat": -32.0,
+      "lon": 115.9
+    },
+    {
+      "id": 354102486,
+      "observer": "gavin_n",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2025-11-29",
+      "lat": -32.0,
+      "lon": 115.9
+    },
+    {
+      "id": 354978767,
+      "observer": "bitsandbugs",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2026-04-05",
+      "lat": -33.3,
+      "lon": 115.7
+    },
+    {
+      "id": 354978774,
+      "observer": "bitsandbugs",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2026-04-05",
+      "lat": -33.3,
+      "lon": 115.7
+    },
+    {
+      "id": 355068296,
+      "observer": "bitsandbugs",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2026-04-26",
+      "lat": -33.3,
+      "lon": 115.7
+    },
+    {
+      "id": 355068297,
+      "observer": "bitsandbugs",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2026-04-26",
+      "lat": -33.3,
+      "lon": 115.7
+    },
+    {
+      "id": 355068299,
+      "observer": "bitsandbugs",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2026-04-26",
+      "lat": -33.3,
+      "lon": 115.7
+    },
+    {
+      "id": 358901644,
+      "observer": "bitsandbugs",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2026-05-04",
+      "lat": -30.2,
+      "lon": 115.3
+    },
+    {
+      "id": 358901657,
+      "observer": "bitsandbugs",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2026-05-04",
+      "lat": -30.2,
+      "lon": 115.3
+    },
+    {
+      "id": 358917406,
+      "observer": "bitsandbugs",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2026-05-04",
+      "lat": -30.5,
+      "lon": 115.1
+    },
+    {
+      "id": 363033077,
+      "observer": "serpentarius",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2026-05-17",
+      "lat": -27.7,
+      "lon": 114.2
+    },
+    {
+      "id": 363033095,
+      "observer": "serpentarius",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2026-05-17",
+      "lat": -27.7,
+      "lon": 114.2
+    },
+    {
+      "id": 373802510,
+      "observer": "hjcjim",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2026-06-21",
+      "lat": -33.4,
+      "lon": 116.0
+    },
+    {
+      "id": 373912570,
+      "observer": "afivewave",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2026-06-20",
+      "lat": -32.0,
+      "lon": 116.0
+    },
+    {
+      "id": 377883398,
+      "observer": "millierewild",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2026-07-04",
+      "lat": -31.9,
+      "lon": 115.8
+    },
+    {
+      "id": 377886860,
+      "observer": "millierewild",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2026-07-04",
+      "lat": -31.9,
+      "lon": 115.8
+    },
+    {
+      "id": 383465665,
+      "observer": "millierewild",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2026-07-21",
+      "lat": -31.9,
+      "lon": 115.8
+    },
+    {
+      "id": 384415233,
+      "observer": "millierewild",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2026-07-24",
+      "lat": -31.9,
+      "lon": 115.8
+    },
+    {
+      "id": 385459490,
+      "observer": "millierewild",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2026-07-27",
+      "lat": -31.9,
+      "lon": 115.8
+    },
+    {
+      "id": 385459644,
+      "observer": "millierewild",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2026-07-27",
+      "lat": -31.9,
+      "lon": 115.8
+    },
+    {
+      "id": 385459732,
+      "observer": "millierewild",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2026-07-27",
+      "lat": -31.9,
+      "lon": 115.8
+    },
+    {
+      "id": 387125484,
+      "observer": "serpentarius",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2026-08-01",
+      "lat": -31.8,
+      "lon": 115.8
+    },
+    {
+      "id": 387125485,
+      "observer": "serpentarius",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2026-08-01",
+      "lat": -31.8,
+      "lon": 115.8
+    },
+    {
+      "id": 388600780,
+      "observer": "millierewild",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2026-08-06",
+      "lat": -31.9,
+      "lon": 115.8
+    },
+    {
+      "id": 390774067,
+      "observer": "millierewild",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2026-08-13",
+      "lat": -31.8,
+      "lon": 115.8
+    },
+    {
+      "id": 395210915,
+      "observer": "smathichong",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2026-08-24",
+      "lat": -31.9,
+      "lon": 116.1
+    },
+    {
+      "id": 395211075,
+      "observer": "smathichong",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2026-08-24",
+      "lat": -31.9,
+      "lon": 116.1
+    },
+    {
+      "id": 399195321,
+      "observer": "will_ashley",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2026-08-20",
+      "lat": -34.0,
+      "lon": 122.2
+    },
+    {
+      "id": 401685451,
+      "observer": "lukelythgoe",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2026-08-22",
+      "lat": -31.9,
+      "lon": 116.1
+    },
+    {
+      "id": 404212393,
+      "observer": "desertnaturalist",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2026-09-04",
+      "lat": -32.1,
+      "lon": 116.0
+    },
+    {
+      "id": 404456946,
+      "observer": "serpentarius",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2026-09-27",
+      "lat": -27.7,
+      "lon": 114.2
+    },
+    {
+      "id": 404467813,
+      "observer": "serpentarius",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2026-09-28",
+      "lat": -27.7,
+      "lon": 114.2
+    },
+    {
+      "id": 404584678,
+      "observer": "millierewild",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2026-09-30",
+      "lat": -31.9,
+      "lon": 115.8
+    },
+    {
+      "id": 406939767,
+      "observer": "millierewild",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2026-09-28",
+      "lat": -31.9,
+      "lon": 115.8
+    },
+    {
+      "id": 407203400,
+      "observer": "afivewave",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2026-10-09",
+      "lat": -32.8,
+      "lon": 116.9
+    },
+    {
+      "id": 409880477,
+      "observer": "jbish",
+      "license": "cc-by",
+      "species": "Osphranter rufus",
+      "date": "2026-10-04",
+      "lat": -27.6,
+      "lon": 114.2
+    },
+    {
+      "id": 412101404,
+      "observer": "millierewild",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2026-09-20",
+      "lat": -31.7,
+      "lon": 115.7
+    },
+    {
+      "id": 412222725,
+      "observer": "paul_prior",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2026-10-11",
+      "lat": -34.4,
+      "lon": 116.1
+    },
+    {
+      "id": 412573989,
+      "observer": "davidthompson5",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2026-11-03",
+      "lat": -31.7,
+      "lon": 123.2
+    },
+    {
+      "id": 413380970,
+      "observer": "paul_prior",
+      "license": "cc-by",
+      "species": "Osphranter rufus",
+      "date": "2026-09-30",
+      "lat": -29.4,
+      "lon": 116.6
+    },
+    {
+      "id": 413489660,
+      "observer": "millierewild",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2026-11-08",
+      "lat": -32.3,
+      "lon": 116.0
+    },
+    {
+      "id": 413908315,
+      "observer": "paul_prior",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2026-10-03",
+      "lat": -27.7,
+      "lon": 114.2
+    },
+    {
+      "id": 414002648,
+      "observer": "paul_prior",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2026-10-04",
+      "lat": -30.1,
+      "lon": 115.1
+    },
+    {
+      "id": 414006860,
+      "observer": "paul_prior",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2026-10-04",
+      "lat": -30.2,
+      "lon": 115.2
+    },
+    {
+      "id": 414055517,
+      "observer": "paul_prior",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2026-10-04",
+      "lat": -30.2,
+      "lon": 115.2
+    },
+    {
+      "id": 414081293,
+      "observer": "paul_prior",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2026-10-04",
+      "lat": -31.5,
+      "lon": 115.7
+    },
+    {
+      "id": 414136710,
+      "observer": "em_lamond",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2026-11-07",
+      "lat": -32.8,
+      "lon": 116.9
+    },
+    {
+      "id": 414731991,
+      "observer": "paul_prior",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2026-10-09",
+      "lat": -34.9,
+      "lon": 118.4
+    },
+    {
+      "id": 416327235,
+      "observer": "rebecca68182",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2026-11-21",
+      "lat": -31.9,
+      "lon": 116.1
+    },
+    {
+      "id": 417408249,
+      "observer": "bitsandbugs",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2026-11-21",
+      "lat": -27.7,
+      "lon": 114.2
+    },
+    {
+      "id": 417408250,
+      "observer": "bitsandbugs",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2026-11-21",
+      "lat": -27.7,
+      "lon": 114.2
+    },
+    {
+      "id": 418561254,
+      "observer": "stephenmatthews",
+      "license": "cc0",
+      "species": "Macropus fuliginosus",
+      "date": "2026-11-26",
+      "lat": -33.5,
+      "lon": 115.5
+    },
+    {
+      "id": 421431997,
+      "observer": "afivewave",
+      "license": "cc-by",
+      "species": "Macropus fuliginosus",
+      "date": "2026-12-22",
+      "lat": -34.3,
+      "lon": 118.1
+    }
+  ]
+}

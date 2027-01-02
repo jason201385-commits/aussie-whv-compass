@@ -73,6 +73,7 @@
 | `job-guides.html` | 找工作 | 澳打常見工作圖鑑 | — | — |
 | `processor-directory.html` | 找工作 | 澳洲肉廠／加工廠名錄 | — | — |
 | `resume-builder.html` | 找工作 | 英文履歷與求職信產生器 | — | — |
+| `kangaroo.html` | 西澳生活 | 袋鼠觀察網格、DBCA 景點與自駕安全 | — | 有 |
 | `wa-live.html` | 西澳生活 | 417 職缺、學生簽證、政策與民意、九城天氣、活動及景點。由首頁入口卡進入，不進全站 nav | — | — |
 | `sunset.html` | 西澳生活 | 海邊看夕陽，13 個景點、珀斯時間日落試算、地圖與安全提醒，由首頁和西澳即時報進入 | — | — |
 | `news.html` | 全階段 | 四張人工核對的近期重要提醒、官方快查、近 90 天／今天／本週／本月的自動新聞；來源與生效日期分列、每則回鏈來源；不進全站 nav | — | — |
@@ -84,7 +85,7 @@
   housing → work → scam → pr（已在澳洲）→ leave → about（回程與延續）；`index`、`simulator`、`market` 不在線性順序內。
   上表「旅程階段」欄以此為準。
 - 每頁：toc（長頁為「完整內容與參考資料」）、來源標註、頁尾免責、回饋列。
-- 導覽：根層內容頁 `.nav-links` 統一 13 連結（why→free→visa→about）。`simulator.html`、`market.html`、`communities.html`、`map.html`、`jobs.html`、`starter-route.html`、`forum.html`、`sunset.html`、`wa-live.html`、`visa-days.html`、`rules-2027.html`、`official-links.html` 與 `news.html` 是工具／動態資訊頁，不進全站 nav、頁內不標 `aria-current`（`news.html` 從首頁入口卡與搜尋進入，`check.ps1` 強制）。
+- 導覽：根層內容頁 `.nav-links` 統一 13 連結（why→free→visa→about）。`simulator.html`、`market.html`、`communities.html`、`map.html`、`jobs.html`、`starter-route.html`、`forum.html`、`sunset.html`、`wa-live.html`、`kangaroo.html`、`visa-days.html`、`rules-2027.html`、`official-links.html` 與 `news.html` 是工具／動態資訊頁，不進全站 nav、頁內不標 `aria-current`（`news.html` 從首頁入口卡與搜尋進入，`check.ps1` 強制）。
 - 內容基準日 2026-08-28／29；換匯段落 2026-09-01 查核。
 
 手機導覽加固（P1-30）：站名與 AI 入口在第一列，語言與搜尋在第二列；主題仍維持單列橫向捲動。JavaScript 增強提供 44px 左右按鈕、首尾停用與依剩餘內容切換的邊緣遮罩，當前頁置中；桌機隱藏按鈕，無 JavaScript 保留原始主題連結。瀏覽器回放檢查站名完整、無全頁水平溢位、按鈕與 Tab 可到最後一個主題。
@@ -133,7 +134,7 @@ P1-29 時間範圍：前台無合法 URL 選項時預設「近 90 天」，API �
 | 多國語言 Quick Start | 全站語言 select＋`lang/` | 38 種語言 | 49 個現行 417／462 首簽護照國家／地區映射到靜態 locale；`hreflang`、canonical、RTL、reviewStatus；不保存選擇 | 每語言一頁快速入口＋官方 417／462 連結；7 個完整英文頁為 editorial beta，未經母語專業校對不得標 reviewed | `python scripts/build_i18n.py --check`；check.ps1 七個「完整英文…頁」區塊 |
 | 頁尾旅程導覽 | 12 個線性內容頁（`main.js` 注入） | — | 依 `JOURNEY_ORDER` 產生上一站／完整旅程／下一站；首頁、模擬器與市集不注入 | 目前階段與第 x/12 頁 | check.ps1 頁面基線 |
 | 長頁答案卡與問題入口（P0-11） | visa、cost、housing、work、scam 五頁各一張 `section.answer-card`（取代 quick-answer hub 與證據卡）；其餘 7 頁（why、prep、market、english、health、leave、pr）維持 `#quick-answers` | — | 答案卡：類別標籤＋「417／462 適用」＋查核月 → 主結論 h2（≤ 35 字，無「，」「；」、無英文縮寫）→ 3 個要點（各 ≤ 25 字，同頁錨點）→ 主按鈕直達工具輸入區（visa `#postcode-tool`、cost `#save-calc`、housing `#housing-search-tool`、work `#verify`、scam `#help`）＋官方連結 → `<details class="answer-card-evidence">`（無 JS 可展開；`data-evidence-status="stale"` 時預設 `open`）→ `#full-contents`；quick-answers：4 張真實問題卡各一句「先做」＋同頁深連結；未命中提供 `#full-contents` 捷徑；生命危險卡用 `tel:000`；手機長距離錨點即時跳轉 | 直達段落或工具輸入區 | check.ps1「P0-11」與「長篇攻略先列真實問題」區塊（字數、縮寫、主按鈕目標元素、details）；答案卡高度與第一個正文 h2 位置見 DECISIONS D-2026-09-03-02 |
-| 分層證據卡 | 9 頁（visa、cost、work、health、scam、housing、leave、market、pr）；其中 P0-11 五頁的四列 meta 收進答案卡 `<details class="answer-card-evidence">` | — | 白話下一步 → 理由 → 來源機構、查核日期、編輯狀態常駐；`data-evidence-status="checked|stale"`；`<details>` 展開，不依賴 JS | 過期標「待重新確認」並保留官方出口 | check.ps1「高風險主題必須先給安全下一步」與「P0-11」區塊 |
+| 分層證據卡 | 10 頁（visa、cost、work、health、scam、housing、leave、market、pr、kangaroo）；其中 P0-11 五頁的四列 meta 收進答案卡 `<details class="answer-card-evidence">` | — | 白話下一步 → 理由 → 來源機構、查核日期、編輯狀態常駐；`data-evidence-status="checked|stale"`；`<details>` 展開，不依賴 JS | 過期標「待重新確認」並保留官方出口 | check.ps1「高風險主題必須先給安全下一步」與「P0-11」區塊 |
 | 採收季節月曆 | `work.html`；`lang/en/work/` | 月份按鈕 | 資料 `assets/seasons.js`（VIC、TAS、NT 官方來源；其他州標無官方資料）；VIC／TAS 為採收規劃表、NT 只作產季訊號，不得混稱職缺表 | 月份 × 州別作物＋來源回鏈；四季職類與條件式抵達建議 | check.ps1「完整英文工作頁」；`seasons.js` 納入共用資產版本 |
 
 ### 1.3 回饋機制

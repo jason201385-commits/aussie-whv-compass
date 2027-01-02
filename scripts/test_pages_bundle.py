@@ -33,6 +33,7 @@ class PagesBundleTests(unittest.TestCase):
         build(self.out)
         self.assertEqual((self.out / "CNAME").read_text().strip(), "www.aussiewhvcompass.com")
         for name in (
+            "kangaroo.html", "data/kangaroo/grid.json", "data/kangaroo/credits.json",
             "index.html", ".nojekyll", "robots.txt", "sitemap.xml", "llms.txt",
             "llms-full.txt", "ai-index.json", "answers.json", "community-directory.json",
             "content-status.json", "third-party-register.json", "crawler-policy.txt",
