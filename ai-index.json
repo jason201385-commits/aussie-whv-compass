@@ -386,10 +386,10 @@
       "riskLevel": "high",
       "evidenceCardScope": "first-action-only",
       "evidenceCardCheckedAt": "2026-08-30",
-      "markdownSha256": "72a648331564f399e6dfea5f92f8f6acd160298e04215260a683135372cccdcd",
+      "markdownSha256": "0fe71b797fa9fa71487fbd57de95c3648a07eac2f9ae3091de05244a22e8ab21",
       "sections": [
         {
-          "title": "簽證與集簽",
+          "title": "簽證與指定工作（俗稱集簽）",
           "url": "https://www.aussiewhvcompass.com/visa.html#main-content"
         },
         {
@@ -397,12 +397,36 @@
           "url": "https://www.aussiewhvcompass.com/visa.html#visa-first-action"
         },
         {
-          "title": "首簽（First Working Holiday visa）",
+          "title": "台灣護照與 417 首簽資格懶人包",
           "url": "https://www.aussiewhvcompass.com/visa.html#first"
         },
         {
-          "title": "申請流程（全程線上，自己來就好）",
+          "title": "三行摘要",
+          "url": "https://www.aussiewhvcompass.com/visa.html#main-content"
+        },
+        {
+          "title": "步驟",
+          "url": "https://www.aussiewhvcompass.com/visa.html#main-content"
+        },
+        {
+          "title": "常見地雷",
+          "url": "https://www.aussiewhvcompass.com/visa.html#main-content"
+        },
+        {
+          "title": "ImmiAccount 送件、簽證費與健檢懶人包",
           "url": "https://www.aussiewhvcompass.com/visa.html#apply"
+        },
+        {
+          "title": "三行摘要",
+          "url": "https://www.aussiewhvcompass.com/visa.html#main-content"
+        },
+        {
+          "title": "步驟",
+          "url": "https://www.aussiewhvcompass.com/visa.html#main-content"
+        },
+        {
+          "title": "常見地雷",
+          "url": "https://www.aussiewhvcompass.com/visa.html#main-content"
         },
         {
           "title": "四個節點先記住",
@@ -463,24 +487,33 @@
       ],
       "sourceLinks": [
         "https://github.com/jason201385-commits/aussie-whv-compass/issues/new?template=report.yml&page=visa.html%23where&title=%5B%E7%AD%94%E6%A1%88%E5%8D%A1%5D+%E9%80%99%E4%BB%BD%E5%B7%A5%E4%BD%9C%E8%83%BD%E9%9B%86%E7%B0%BD%E5%97%8E%EF%BC%9F",
+        "https://immi.homeaffairs.gov.au/help-support/applying-online-or-on-paper/online/after-you-apply",
+        "https://immi.homeaffairs.gov.au/help-support/applying-online-or-on-paper/online/attach-documents-to-your-application",
+        "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/health/arrange-your-health-examinations",
+        "https://immi.homeaffairs.gov.au/programs-subsite/Pages/working-holiday-maker/latest-news/new-work-and-holiday-462-visa-preapplication-process.aspx",
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/fees-and-charges/explanation-of-visa-application-charges/what-happens-if-i-have-not-paid-the-correct-amount",
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462",
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-activity-408/australian-government-endorsed-events-workplace-justice-pilot",
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417",
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/first-working-holiday-417",
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/first-working-holiday-417?bk=HowTo",
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/second-working-holiday-417",
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/specified-work",
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/third-working-holiday-417",
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times/global-visa-processing-times",
+        "https://immi.homeaffairs.gov.au/visas/visa-pricing-estimator",
         "https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news",
         "https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-registration-and-invitation-process-for-second-and-third-whms",
         "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions",
         "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/6-month-work-limitation",
         "https://online.immi.gov.au/",
         "https://www.abc.net.au/news/2026-08-18/australia-working-holiday-maker-visa-program-pause/107046986",
+        "https://www.aussiewhvcompass.com/cost.html#runway",
         "https://www.aussiewhvcompass.com/english.html",
         "https://www.aussiewhvcompass.com/job-guides.html",
         "https://www.aussiewhvcompass.com/map.html",
         "https://www.aussiewhvcompass.com/official-links.html",
+        "https://www.aussiewhvcompass.com/prep.html#lanrenbao-packing",
         "https://www.aussiewhvcompass.com/rules-2027.html",
         "https://www.aussiewhvcompass.com/scam.html",
         "https://www.aussiewhvcompass.com/starter-route.html#prepare",
@@ -502,6 +535,9 @@
         "https://www.aussiewhvcompass.com/visa.html#whm-transition",
         "https://www.aussiewhvcompass.com/wa-live.html#student",
         "https://www.fairwork.gov.au/find-help-for/visa-holders-migrants",
+        "https://www.legislation.gov.au/F1996B03551/latest/text",
+        "https://www.legislation.gov.au/F2026L00874/asmade/2026-06-30/text/original/pdf#page=51",
+        "https://www.legislation.gov.au/F2026L00878/latest/text",
         "https://www.mara.gov.au/"
       ]
     },
@@ -874,7 +910,7 @@
       "riskLevel": "medium",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "a24d499abd1a564448f22a89eaf8db352fac16afd396118085fd8c016ae865e4",
+      "markdownSha256": "b3f208bb91a746438eb2641640f3a189ca33a1b8cbcd7458158a75d435a27586",
       "sections": [
         {
           "title": "行前準備與落地 SOP",
@@ -895,6 +931,22 @@
         {
           "title": "八個城市的官方交通查詢入口",
           "url": "https://www.aussiewhvcompass.com/prep.html#transport-planners"
+        },
+        {
+          "title": "海外保險、落地預算與行李懶人包",
+          "url": "https://www.aussiewhvcompass.com/prep.html#lanrenbao-packing"
+        },
+        {
+          "title": "三行摘要",
+          "url": "https://www.aussiewhvcompass.com/prep.html#main-content"
+        },
+        {
+          "title": "步驟",
+          "url": "https://www.aussiewhvcompass.com/prep.html#main-content"
+        },
+        {
+          "title": "常見地雷",
+          "url": "https://www.aussiewhvcompass.com/prep.html#main-content"
         },
         {
           "title": "一、出發前時間軸",
@@ -965,6 +1017,7 @@
         "https://github.com/jason201385-commits/aussie-whv-compass/issues/new?template=report.yml&page=prep.html%2372h&title=%5B%E7%AD%94%E6%A1%88%E5%8D%A1%5D+%E5%89%9B%E8%90%BD%E5%9C%B0+72+%E5%B0%8F%E6%99%82%E5%85%88%E5%81%9A%E4%BB%80%E9%BA%BC%EF%BC%9F",
         "https://github.com/jason201385-commits/aussie-whv-compass/issues/new?template=report.yml&page=prep.html%23first-city&title=%5B%E7%AD%94%E6%A1%88%E5%8D%A1%5D+%E7%AC%AC%E4%B8%80%E7%AB%99%E5%8E%BB%E5%93%AA%EF%BC%9F",
         "https://github.com/jason201385-commits/aussie-whv-compass/issues/new?template=report.yml&page=prep.html%23first-week&title=%5B%E7%AD%94%E6%A1%88%E5%8D%A1%5D+TFN%E3%80%81%E9%8A%80%E8%A1%8C%E3%80%81myGov%E3%80%81super+%E5%85%88%E8%BE%A6%E5%93%AA%E5%80%8B%EF%BC%9F",
+        "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/health/adequate-health-insurance",
         "https://moneysmart.gov.au/budgeting/how-to-do-a-budget",
         "https://my.gov.au/en/services/work/currently-employed/superannuation/how-super-works-and-choosing-a-fund",
         "https://my.gov.au/en/services/work/currently-employed/tax-when-you-work/getting-a-tax-file-number",
@@ -976,6 +1029,7 @@
         "https://web.customs.gov.tw/taipei/singlehtml/3394?cntId=cus2_3394_3394_1359",
         "https://www.abf.gov.au/crossing/Pages/incoming-passenger-card.aspx",
         "https://www.abf.gov.au/entering-and-leaving-australia/can-you-bring-it-in",
+        "https://www.abf.gov.au/entering-and-leaving-australia/can-you-bring-it-in/categories/food",
         "https://www.adelaidemetro.com.au/plan-a-trip/plan-my-journey",
         "https://www.aussiewhvcompass.com/cost.html#budget",
         "https://www.aussiewhvcompass.com/cost.html#exchange",
@@ -996,6 +1050,7 @@
         "https://www.aussiewhvcompass.com/prep.html#first-city",
         "https://www.aussiewhvcompass.com/prep.html#first-week",
         "https://www.aussiewhvcompass.com/prep.html#full-contents",
+        "https://www.aussiewhvcompass.com/prep.html#lanrenbao-packing",
         "https://www.aussiewhvcompass.com/prep.html#luggage",
         "https://www.aussiewhvcompass.com/prep.html#mistakes",
         "https://www.aussiewhvcompass.com/prep.html#money",
@@ -1003,6 +1058,7 @@
         "https://www.aussiewhvcompass.com/prep.html#transport-planners",
         "https://www.aussiewhvcompass.com/starter-route.html#arrival",
         "https://www.aussiewhvcompass.com/visa.html",
+        "https://www.aussiewhvcompass.com/visa.html#apply",
         "https://www.aussiewhvcompass.com/visa.html#changes",
         "https://www.aussiewhvcompass.com/why.html",
         "https://www.aussiewhvcompass.com/work.html#resume",
@@ -4257,7 +4313,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "1e33da1de1a9e7635316866b4ada461ca4a9663200f40b97a3e0ac3e6bc8052f",
+      "markdownSha256": "bb78b8faba7f66759675a232a28f4dcdafae01ca363bc36309e57fa5a44f434d",
       "sections": [
         {
           "title": "新手路線",
@@ -4270,6 +4326,10 @@
         {
           "title": "待辦清單",
           "url": "https://www.aussiewhvcompass.com/starter-route.html#prepare-tasks"
+        },
+        {
+          "title": "行前懶人包",
+          "url": "https://www.aussiewhvcompass.com/starter-route.html#main-content"
         },
         {
           "title": "站內工具與攻略",
@@ -4358,6 +4418,7 @@
         "https://www.aussiewhvcompass.com/official-links.html",
         "https://www.aussiewhvcompass.com/pr.html",
         "https://www.aussiewhvcompass.com/prep.html",
+        "https://www.aussiewhvcompass.com/prep.html#lanrenbao-packing",
         "https://www.aussiewhvcompass.com/processor-directory.html",
         "https://www.aussiewhvcompass.com/resume-builder.html",
         "https://www.aussiewhvcompass.com/rules-2027.html",
@@ -4365,6 +4426,8 @@
         "https://www.aussiewhvcompass.com/simulator.html",
         "https://www.aussiewhvcompass.com/visa-days.html",
         "https://www.aussiewhvcompass.com/visa.html",
+        "https://www.aussiewhvcompass.com/visa.html#apply",
+        "https://www.aussiewhvcompass.com/visa.html#first",
         "https://www.aussiewhvcompass.com/wa-live.html",
         "https://www.consumerprotection.wa.gov.au/rental-bonds",
         "https://www.servicesaustralia.gov.au/when-reciprocal-health-care-agreements-apply-and-you-visit-australia?context=22481"
