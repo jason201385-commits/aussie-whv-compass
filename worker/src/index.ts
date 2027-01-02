@@ -1,4 +1,4 @@
-import { getJobs, manualSync, syncJobs, JOBS_CRON, type JobBindings, type JobDependencies } from "./jobs";
+import { getJobs, manualSync, syncJobs, MAX_JOB_CALLS, type JobBindings, type JobDependencies } from "./jobs";
 import { answerAssistQuestion, type AssistBindings, type AssistDependencies } from "./assist";
 import {
   searchLicensedAccommodation,
@@ -153,25 +153,40 @@ export function createApp(dependencies: AppDependencies = {}) {
   return {
     fetch: createFetchHandler(dependencies),
     async scheduled(controller, env): Promise<void> {
-      if (controller.cron === JOBS_CRON) {
-        const result = await syncJobs(env, "cron", dependencies);
-        console.log(JSON.stringify({ event: "jobs_sync", ...result }));
-        return;
-      }
       if (controller.cron === NEWS_SYNC_CRON) {
-        const results = await syncOfficialNews(env.DB, dependencies);
-        console.log(JSON.stringify({
-          event: "official_news_sync",
-          sources: results.map((result) => ({
-            sourceId: result.sourceId,
-            status: result.status,
-            fetched: result.fetchedCount,
-            candidates: result.candidateCount,
-            verified: result.verifiedCount,
-            rejected: result.rejectedCount,
-            errorCode: result.errorCode,
-          })),
-        }));
+        const scheduled = new Date(controller.scheduledTime);
+        const now = dependencies.now?.() ?? new Date();
+        // Ignore stale deliveries across UTC midnight. D1 serializes same-day retries.
+        const jobsDue = scheduled.getUTCHours() === 0 &&
+          scheduled.toISOString().slice(0, 10) === now.toISOString().slice(0, 10);
+        const newsDependencies = jobsDue ? { ...dependencies, maxNewsRequests: 50 - MAX_JOB_CALLS } : dependencies;
+        const news = async () => {
+          const results = await syncOfficialNews(env.DB, newsDependencies);
+          console.log(JSON.stringify({
+            event: "official_news_sync",
+            sources: results.map((result) => ({
+              sourceId: result.sourceId,
+              status: result.status,
+              fetched: result.fetchedCount,
+              candidates: result.candidateCount,
+              verified: result.verifiedCount,
+              rejected: result.rejectedCount,
+              errorCode: result.errorCode,
+            })),
+          }));
+        };
+        if (!jobsDue) return news();
+
+        // Await both before propagating an exception to Cron monitoring.
+        const results = await Promise.allSettled([
+          news(),
+          syncJobs(env, "cron", dependencies).then((result) => {
+            console.log(JSON.stringify({ event: "jobs_sync", ...result }));
+          }),
+        ]);
+        for (const result of results) {
+          if (result.status === "rejected") throw result.reason;
+        }
         return;
       }
       const now = dependencies.now?.() ?? new Date();

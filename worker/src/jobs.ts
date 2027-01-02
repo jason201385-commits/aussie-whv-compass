@@ -3,7 +3,7 @@ import { HttpError, jsonResponse } from "./http";
 import { readBoundedResponse } from "./news";
 import { keywords, parseAd } from "./job-parser";
 
-export const JOBS_CRON = "7 22 * * *";
+export const MAX_JOB_CALLS = 4;
 export interface JobBindings {
   DB: D1Database;
   JOBS_DAILY_CALLS?: string;
@@ -59,6 +59,19 @@ export async function syncJobs(env: JobBindings, trigger: "manual" | "cron", dep
   const time = deps.now?.() ?? new Date();
   const now = time.toISOString();
   const before = (days: number) => new Date(+time - days * day).toISOString();
+  // Claim the UTC day atomically, even if this attempt skips or fails.
+  // Manual runs always insert a new row and share the same reservation rules.
+  let claimId: number | null = null;
+  if (trigger === "cron") {
+    const claim = await db.prepare(
+      `INSERT INTO job_sync_runs(started_at,trigger_type,status)
+       SELECT ?,'cron','running' WHERE NOT EXISTS (
+         SELECT 1 FROM job_sync_runs WHERE trigger_type='cron' AND started_at>=?
+       ) RETURNING id`,
+    ).bind(now, now.slice(0, 10)).first<{ id: number }>();
+    if (!claim) return { status: "skipped", reason: "already_attempted" };
+    claimId = claim.id;
+  }
   // Independent, indexed maintenance. Only the age of a confirmed sighting
   // matters, never the number of failures or the provider's result count.
   await db.batch([
@@ -68,9 +81,10 @@ export async function syncJobs(env: JobBindings, trigger: "manual" | "cron", dep
   async function skip(reason: string) {
     await db
       .prepare(
-        "INSERT INTO job_sync_runs(started_at,finished_at,trigger_type,status,reason) VALUES(?,?,?,'skipped',?)",
+        `INSERT INTO job_sync_runs(id,started_at,finished_at,trigger_type,status,reason) VALUES(?,?,?,?,'skipped',?)
+         ON CONFLICT(id) DO UPDATE SET finished_at=excluded.finished_at,status='skipped',reason=excluded.reason`,
       )
-      .bind(now, now, trigger, reason)
+      .bind(claimId, now, now, trigger, reason)
       .run();
     return { status: "skipped", reason };
   }
@@ -78,18 +92,20 @@ export async function syncJobs(env: JobBindings, trigger: "manual" | "cron", dep
   const limit = Number(env.JOBS_DAILY_CALLS ?? 2);
   const trial = Number(env.JOBS_TRIAL_LIMIT ?? 25);
   if (!Number.isInteger(trial) || trial < 1 || trial > 25) return skip("disabled");
-  if (!Number.isInteger(limit) || limit < 1 || limit > 4) return skip("disabled");
+  if (!Number.isInteger(limit) || limit < 1 || limit > MAX_JOB_CALLS) return skip("disabled");
   // One atomic reservation shared across isolates. Never refund uncertain calls.
   const run = await db
     .prepare(
-      `INSERT INTO job_sync_runs(started_at,trigger_type,status,reserved)
-    SELECT ?,?,'running',min(?,?-used,?-total) FROM (
+      `INSERT INTO job_sync_runs(id,started_at,trigger_type,status,reserved)
+    SELECT ?,?,?,'running',min(?,?-used,?-total) FROM (
       SELECT coalesce(sum(CASE WHEN started_at>=? THEN reserved ELSE 0 END),0) used,
         coalesce(sum(reserved),0) total,max(started_at) latest FROM job_sync_runs WHERE reserved>0
     ) WHERE used<? AND total<? AND (latest IS NULL OR latest<?)
+    ON CONFLICT(id) DO UPDATE SET reserved=excluded.reserved
     RETURNING id,reserved`,
     )
     .bind(
+      claimId,
       now,
       trigger,
       trigger === "manual" ? 1 : limit,
