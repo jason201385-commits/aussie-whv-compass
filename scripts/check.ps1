@@ -159,10 +159,10 @@ foreach ($p in $pages) {
     $links = ($nav -split '<a ').Count - 1
     $expectedNavLinks = 13
     if ($links -ne $expectedNavLinks) { Write-Output "FAIL [$p] nav 連結數=$links（應為 $expectedNavLinks；工具頁不進全站 nav，見 docs/SPEC.md §1.1）"; $errors++ }
-    if ($nav -match 'href="(?:simulator|market|communities|map|news|jobs)\.html"') { Write-Output "FAIL [$p] 全站 nav 不得含 simulator.html、market.html、communities.html、map.html、news.html 或 jobs.html（工具／動態資訊頁不進 nav）"; $errors++ }
+    if ($nav -match 'href="(?:simulator|market|communities|map|news|jobs|job-guides|job-guide-[a-z-]+)\.html"') { Write-Output "FAIL [$p] 全站 nav 不得含 simulator.html、market.html、communities.html、map.html、news.html、jobs.html 或工作圖鑑（工具／動態資訊頁不進 nav）"; $errors++ }
   }
-  $offNavPages = @('visa-days.html', 'rules-2027.html', 'official-links.html', 'simulator.html', 'market.html', 'communities.html', 'map.html', 'news.html', 'jobs.html')
-  if ($p -in $offNavPages) {
+  $offNavPages = @('visa-days.html', 'rules-2027.html', 'official-links.html', 'simulator.html', 'market.html', 'communities.html', 'map.html', 'news.html', 'jobs.html', 'job-guides.html')
+  if ($p -in $offNavPages -or $p -like 'job-guide-*.html') {
     if ([regex]::Matches($t, 'aria-current="page"').Count -ne 0) {
       Write-Output "FAIL [$p] 不在全站 nav 的工具頁不得標 aria-current=page"; $errors++
     }

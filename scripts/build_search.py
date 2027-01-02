@@ -25,6 +25,7 @@ import re
 import sys
 from html.parser import HTMLParser
 from pathlib import Path
+from job_guides import JOB_GUIDES
 from build_task_answers import load as load_task_answers, search_answer
 
 
@@ -70,6 +71,7 @@ PAGES = [
     "communities.html",
     "news.html",
     "jobs.html",
+    *JOB_GUIDES,
     "about.html",
     "index.html",
 ]
@@ -79,6 +81,7 @@ EXTRA_PAGES = {
 }
 ALL_PAGES = PAGES + list(EXTRA_PAGES)
 ALIASES = {
+    **dict.fromkeys(JOB_GUIDES, ""),
     "free.html": "離澳免費二手版 免費二手板 免費贈送 送物 搬家 出清 同城 面交 二手 生活補給 giveaway free stuff",
     "index.html": "澳洲打工度假 WHV 攻略 導覽 工具 搜尋",
     "why.html": "適不適合 自我探索 價值觀 心理 快思 慢想 決定 出發",
@@ -354,8 +357,13 @@ def entries_for(page: str) -> list[dict[str, object]]:
     extra = EXTRA_PAGES.get(page)
     base_href = extra["href"] if extra else page
     page_title = extra["pageTitle"] if extra else (parser.h1 or re.sub(r"[｜|].*$", "", title_tag).strip())
-    # Only index the description on the live jobs page, omitting filters and loading text.
-    overview = description if page == "jobs.html" else compact(description + " " + " ".join(parser.preface))
+    # Keep tool overviews concise, skipping repeated instructions and filter labels.
+    if page in JOB_GUIDES:
+        overview = compact(" ".join(parser.preface))
+    elif page in {"jobs.html", "simulator.html", "communities.html", "news.html", "market.html", "free.html"}:
+        overview = description
+    else:
+        overview = compact(description + " " + " ".join(parser.preface))
     output = [
         make_entry(page, page_title, "本頁總覽", base_href, overview, ALIASES[page]),
     ]

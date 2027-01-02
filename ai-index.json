@@ -15,7 +15,7 @@
       "riskLevel": "general",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "088530b901f29430b106d2301da81592ea2a5e193cc7c52fd65eb1cbadab2c68",
+      "markdownSha256": "532d55a07c4a899a0fbc81b8a19c683725c4553bae67987cb2719138cc502f15",
       "sections": [
         {
           "title": "澳洲打工度假，你現在在哪一步？",
@@ -240,6 +240,7 @@
         "https://www.aussiewhvcompass.com/housing.html#book",
         "https://www.aussiewhvcompass.com/housing.html#housing-search-tool",
         "https://www.aussiewhvcompass.com/housing.html#options",
+        "https://www.aussiewhvcompass.com/job-guides.html",
         "https://www.aussiewhvcompass.com/jobs.html",
         "https://www.aussiewhvcompass.com/lang/",
         "https://www.aussiewhvcompass.com/lang/en/visa/",
@@ -381,7 +382,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "first-action-only",
       "evidenceCardCheckedAt": "2026-08-30",
-      "markdownSha256": "0ae5ab790fa50ed59eeb3298406473c769e86485aa1d4390c12537807a308747",
+      "markdownSha256": "a1ef6b0e8118acf0a37173de107291efb5505471a2195c3050d94212248965c1",
       "sections": [
         {
           "title": "簽證與集簽",
@@ -473,6 +474,7 @@
         "https://online.immi.gov.au/",
         "https://www.abc.net.au/news/2026-08-18/australia-working-holiday-maker-visa-program-pause/107046986",
         "https://www.aussiewhvcompass.com/english.html",
+        "https://www.aussiewhvcompass.com/job-guides.html",
         "https://www.aussiewhvcompass.com/map.html",
         "https://www.aussiewhvcompass.com/official-links.html",
         "https://www.aussiewhvcompass.com/rules-2027.html",
@@ -1313,7 +1315,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "first-action-only",
       "evidenceCardCheckedAt": "2026-08-30",
-      "markdownSha256": "941481d5f12185ea175bf14c1e8c7a0dab7ce8d44289c28678fe282572808658",
+      "markdownSha256": "3dbb83f59970af4ab6e3b4e0eb29a5cbf0ad6f192de7be69b834cb937dde8aa3",
       "sections": [
         {
           "title": "工作機會在哪裡？",
@@ -1426,6 +1428,7 @@
         "https://www.aussiewhvcompass.com/english.html#work-english",
         "https://www.aussiewhvcompass.com/health.html",
         "https://www.aussiewhvcompass.com/health.html#women",
+        "https://www.aussiewhvcompass.com/job-guides.html",
         "https://www.aussiewhvcompass.com/jobs.html",
         "https://www.aussiewhvcompass.com/map.html",
         "https://www.aussiewhvcompass.com/map.html#open-job-portals",
@@ -1558,7 +1561,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "1c4d4e4be62baf53fb0c07f6704ff03467b9a1aab83e407e1068f709d355cec0",
+      "markdownSha256": "296dc204e662d046208c962283093effd9b149fad69dde265b693338e9aa2d11",
       "sections": [
         {
           "title": "澳洲打工度假職缺",
@@ -1567,9 +1570,1805 @@
       ],
       "sourceLinks": [
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/specified-work",
+        "https://www.aussiewhvcompass.com/job-guides.html",
         "https://www.aussiewhvcompass.com/map.html",
         "https://www.aussiewhvcompass.com/work.html#channels",
         "https://www.aussiewhvcompass.com/work.html#verify"
+      ]
+    },
+    {
+      "canonicalUrl": "https://www.aussiewhvcompass.com/job-guides.html",
+      "markdownUrl": "https://www.aussiewhvcompass.com/ai/job-guides.md",
+      "title": "澳打常見工作圖鑑",
+      "language": "zh-Hant",
+      "sourceContentLastModified": "2027-01-02",
+      "reviewedByDomainProfessional": false,
+      "riskLevel": "high",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "markdownSha256": "74c28badce6385b7691a5bc6f9ca9c5a5fb0bf7cbd53084c5fad7deb0515f79f",
+      "sections": [
+        {
+          "title": "澳打常見工作圖鑑",
+          "url": "https://www.aussiewhvcompass.com/job-guides.html#main-content"
+        },
+        {
+          "title": "工作索引與比較",
+          "url": "https://www.aussiewhvcompass.com/job-guides.html#%E5%B7%A5%E4%BD%9C%E7%B4%A2%E5%BC%95%E8%88%87%E6%AF%94%E8%BC%83"
+        },
+        {
+          "title": "採果與農場 Picking, Pruning & Thinning",
+          "url": "https://www.aussiewhvcompass.com/job-guides.html#guide-cards"
+        },
+        {
+          "title": "果蔬包裝廠 Packing Shed",
+          "url": "https://www.aussiewhvcompass.com/job-guides.html#guide-cards"
+        },
+        {
+          "title": "肉廠 Meat Works / Abattoir",
+          "url": "https://www.aussiewhvcompass.com/job-guides.html#guide-cards"
+        },
+        {
+          "title": "海鮮、漁業與珍珠場 Seafood, Fishing & Pearling",
+          "url": "https://www.aussiewhvcompass.com/job-guides.html#guide-cards"
+        },
+        {
+          "title": "葡萄園與釀酒季 Vineyard / Vintage",
+          "url": "https://www.aussiewhvcompass.com/job-guides.html#guide-cards"
+        },
+        {
+          "title": "咖啡師 Barista",
+          "url": "https://www.aussiewhvcompass.com/job-guides.html#guide-cards"
+        },
+        {
+          "title": "餐廳外場與吧台 Front of House / Bar Staff",
+          "url": "https://www.aussiewhvcompass.com/job-guides.html#guide-cards"
+        },
+        {
+          "title": "廚房助手與廚師 Kitchen Hand / Cook / Chef",
+          "url": "https://www.aussiewhvcompass.com/job-guides.html#guide-cards"
+        },
+        {
+          "title": "飯店房務 Housekeeping / Room Attendant",
+          "url": "https://www.aussiewhvcompass.com/job-guides.html#guide-cards"
+        },
+        {
+          "title": "商業與居家清潔 Cleaner",
+          "url": "https://www.aussiewhvcompass.com/job-guides.html#guide-cards"
+        },
+        {
+          "title": "工地雜工 Construction Labourer",
+          "url": "https://www.aussiewhvcompass.com/job-guides.html#guide-cards"
+        },
+        {
+          "title": "倉庫與工廠 Warehouse / Factory Hand",
+          "url": "https://www.aussiewhvcompass.com/job-guides.html#guide-cards"
+        },
+        {
+          "title": "長照與身障支持 Aged Care / Disability Support",
+          "url": "https://www.aussiewhvcompass.com/job-guides.html#guide-cards"
+        },
+        {
+          "title": "礦區營地餐旅 FIFO Camp Hospitality",
+          "url": "https://www.aussiewhvcompass.com/job-guides.html#guide-cards"
+        },
+        {
+          "title": "旅遊業 Tourism / Tour Guide",
+          "url": "https://www.aussiewhvcompass.com/job-guides.html#guide-cards"
+        },
+        {
+          "title": "住家保母與農場換宿 Au Pair / WWOOF",
+          "url": "https://www.aussiewhvcompass.com/job-guides.html#guide-cards"
+        },
+        {
+          "title": "搬家與送貨 Removalist / Delivery Driver",
+          "url": "https://www.aussiewhvcompass.com/job-guides.html#guide-cards"
+        },
+        {
+          "title": "零售門市 Retail Assistant",
+          "url": "https://www.aussiewhvcompass.com/job-guides.html#guide-cards"
+        },
+        {
+          "title": "集簽怎麼看",
+          "url": "https://www.aussiewhvcompass.com/job-guides.html#%E9%9B%86%E7%B0%BD%E6%80%8E%E9%BA%BC%E7%9C%8B"
+        },
+        {
+          "title": "2027-03-01 新制",
+          "url": "https://www.aussiewhvcompass.com/job-guides.html#2027-03-01-%E6%96%B0%E5%88%B6"
+        },
+        {
+          "title": "怎麼計算工作與查郵區",
+          "url": "https://www.aussiewhvcompass.com/job-guides.html#%E6%80%8E%E9%BA%BC%E8%A8%88%E7%AE%97%E5%B7%A5%E4%BD%9C%E8%88%87%E6%9F%A5%E9%83%B5%E5%8D%80"
+        },
+        {
+          "title": "同一雇主六個月限制",
+          "url": "https://www.aussiewhvcompass.com/job-guides.html#%E5%90%8C%E4%B8%80%E9%9B%87%E4%B8%BB%E5%85%AD%E5%80%8B%E6%9C%88%E9%99%90%E5%88%B6"
+        },
+        {
+          "title": "薪水怎麼核對",
+          "url": "https://www.aussiewhvcompass.com/job-guides.html#%E8%96%AA%E6%B0%B4%E6%80%8E%E9%BA%BC%E6%A0%B8%E5%B0%8D"
+        },
+        {
+          "title": "可核對的職級範例",
+          "url": "https://www.aussiewhvcompass.com/job-guides.html#%E5%8F%AF%E6%A0%B8%E5%B0%8D%E7%9A%84%E8%81%B7%E7%B4%9A%E7%AF%84%E4%BE%8B"
+        },
+        {
+          "title": "平台即時外送最低保障",
+          "url": "https://www.aussiewhvcompass.com/job-guides.html#%E5%B9%B3%E5%8F%B0%E5%8D%B3%E6%99%82%E5%A4%96%E9%80%81%E6%9C%80%E4%BD%8E%E4%BF%9D%E9%9A%9C"
+        },
+        {
+          "title": "園藝計件怎麼對帳",
+          "url": "https://www.aussiewhvcompass.com/job-guides.html#%E5%9C%92%E8%97%9D%E8%A8%88%E4%BB%B6%E6%80%8E%E9%BA%BC%E5%B0%8D%E5%B8%B3"
+        },
+        {
+          "title": "無薪工作與試工",
+          "url": "https://www.aussiewhvcompass.com/job-guides.html#%E7%84%A1%E8%96%AA%E5%B7%A5%E4%BD%9C%E8%88%87%E8%A9%A6%E5%B7%A5"
+        },
+        {
+          "title": "未能查證",
+          "url": "https://www.aussiewhvcompass.com/job-guides.html#%E6%9C%AA%E8%83%BD%E6%9F%A5%E8%AD%89"
+        },
+        {
+          "title": "已查到部分時薪，仍待確認的職級",
+          "url": "https://www.aussiewhvcompass.com/job-guides.html#%E5%B7%B2%E6%9F%A5%E5%88%B0%E9%83%A8%E5%88%86%E6%99%82%E8%96%AA%EF%BC%8C%E4%BB%8D%E5%BE%85%E7%A2%BA%E8%AA%8D%E7%9A%84%E8%81%B7%E7%B4%9A"
+        },
+        {
+          "title": "接受職缺前還要確認",
+          "url": "https://www.aussiewhvcompass.com/job-guides.html#%E6%8E%A5%E5%8F%97%E8%81%B7%E7%BC%BA%E5%89%8D%E9%82%84%E8%A6%81%E7%A2%BA%E8%AA%8D"
+        },
+        {
+          "title": "資料來源總表",
+          "url": "https://www.aussiewhvcompass.com/job-guides.html#%E8%B3%87%E6%96%99%E4%BE%86%E6%BA%90%E7%B8%BD%E8%A1%A8"
+        }
+      ],
+      "sourceLinks": [
+        "https://abr.business.gov.au/",
+        "https://auspost.com.au/postcode/6000",
+        "https://auspost.com.au/postcode/6161",
+        "https://auspost.com.au/postcode/6220",
+        "https://auspost.com.au/postcode/6230",
+        "https://auspost.com.au/postcode/6258",
+        "https://auspost.com.au/postcode/6285",
+        "https://auspost.com.au/postcode/6701",
+        "https://auspost.com.au/postcode/6725",
+        "https://auspost.com.au/postcode/6743",
+        "https://auspost.com.au/postcode/6751",
+        "https://horticulture.fairwork.gov.au/how-to-use-piece-rates",
+        "https://horticulture.fairwork.gov.au/pay-and-piece-rates",
+        "https://horticulture.fairwork.gov.au/pay-piecework-rates/how-to-use-piecework-agreements-wine-award",
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462",
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/first-working-holiday-417?bk=Eligibility",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/6-month-work-limitation",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462",
+        "https://immunisationhandbook.health.gov.au/contents/vaccine-preventable-diseases/q-fever",
+        "https://margaretriver.wine/classic-conditions-deliver-standout-margaret-river-vintage-2025/",
+        "https://margaretriver.wine/reports-statistics/",
+        "https://www.abc.net.au/news/rural/2016-09-22/first-wa-mangoes-for-2016-picked-and-sent-to-perth-markets/7865406",
+        "https://www.aussiewhvcompass.com/job-guide-au-pair.html",
+        "https://www.aussiewhvcompass.com/job-guide-barista.html",
+        "https://www.aussiewhvcompass.com/job-guide-care.html",
+        "https://www.aussiewhvcompass.com/job-guide-cleaning.html",
+        "https://www.aussiewhvcompass.com/job-guide-construction.html",
+        "https://www.aussiewhvcompass.com/job-guide-delivery.html",
+        "https://www.aussiewhvcompass.com/job-guide-delivery.html#%E8%96%AA%E8%B3%87%E6%80%8E%E9%BA%BC%E7%AE%97",
+        "https://www.aussiewhvcompass.com/job-guide-fifo-camp.html",
+        "https://www.aussiewhvcompass.com/job-guide-front-of-house.html",
+        "https://www.aussiewhvcompass.com/job-guide-housekeeping.html",
+        "https://www.aussiewhvcompass.com/job-guide-kitchen.html",
+        "https://www.aussiewhvcompass.com/job-guide-meat-works.html",
+        "https://www.aussiewhvcompass.com/job-guide-packing-shed.html",
+        "https://www.aussiewhvcompass.com/job-guide-picking.html",
+        "https://www.aussiewhvcompass.com/job-guide-retail.html",
+        "https://www.aussiewhvcompass.com/job-guide-seafood.html",
+        "https://www.aussiewhvcompass.com/job-guide-tourism.html",
+        "https://www.aussiewhvcompass.com/job-guide-vineyard.html",
+        "https://www.aussiewhvcompass.com/job-guide-warehouse.html",
+        "https://www.aussiewhvcompass.com/job-guides.html#%E9%9B%86%E7%B0%BD%E6%80%8E%E9%BA%BC%E7%9C%8B",
+        "https://www.aussiewhvcompass.com/jobs.html",
+        "https://www.aussiewhvcompass.com/map.html",
+        "https://www.aussiewhvcompass.com/rules-2027.html",
+        "https://www.aussiewhvcompass.com/visa-days.html",
+        "https://www.carnarvon.org.au/things-to-do/carnarvon/carnarvon-fruit-loop-drive-trail/food-trail.aspx",
+        "https://www.dpird.wa.gov.au/environment-and-sustainability/sustainable-fisheries/pearl-oyster-fishery-in-western-australia/",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000003-summary",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000004-summary",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000009-summary",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000010-summary",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000018-summary",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000020-summary",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000022-summary",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000028-summary",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000038-summary",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000059-summary",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000063-summary",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000068-summary",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000073-summary",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000080-summary",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000084-summary",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000090-summary",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000093-summary",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000100-summary",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000104-summary",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000114-summary",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000119-summary",
+        "https://www.fairwork.gov.au/employment-conditions/agreements/finding-an-agreement",
+        "https://www.fairwork.gov.au/find-help-for/contract-cleaning/entitlements-for-employees-under-the-cleaning-award",
+        "https://www.fairwork.gov.au/find-help-for/independent-contractors/sham-contracting",
+        "https://www.fairwork.gov.au/find-help-for/regulated-workers/minimum-standards-for-on-demand-delivery-workers/rules-in-the-on-demand-delivery-order",
+        "https://www.fairwork.gov.au/find-help-for/regulated-workers/understanding-regulated-workers",
+        "https://www.fairwork.gov.au/newsroom/media-releases/2016-media-releases/november-2016/20161109-oaks-cleaners-back-pay",
+        "https://www.fairwork.gov.au/newsroom/media-releases/2019-media-releases/july-2019/20190717-kit-lam-litigation-media-release-final",
+        "https://www.fairwork.gov.au/newsroom/media-releases/2026-media-releases/july-2026/20260701-minimum-wage-increase-media-release",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages/pay-guides",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages/piece-rates-and-commission-payments",
+        "https://www.fairwork.gov.au/starting-employment/unpaid-work",
+        "https://www.fairwork.gov.au/starting-employment/unpaid-work/unpaid-trials",
+        "https://www.harveybeef.com.au/careers",
+        "https://www.harveybeef.com.au/contact-us",
+        "https://www.health.gov.au/sites/default/files/2026-03/aged-care-worker-screening-guidance-material_0.pdf#page=9",
+        "https://www.healthywa.wa.gov.au/Articles/N_R/Q-fever",
+        "https://www.jobsandskills.gov.au/data/occupation-and-industry-profiles/occupations-anzsco/431112-baristas",
+        "https://www.manjimup.wa.gov.au/our-places-and-spaces/heritage-connections/apple-picker",
+        "https://www.ndiscommission.gov.au/provider-registration/apply-registration/worker-screening-registered-providers",
+        "https://www.scamwatch.gov.au/types-of-scams/jobs-and-employment-scams",
+        "https://www.seek.com.au/",
+        "https://www.southernports.com.au/our-story/our-ports/port-of-bunbury",
+        "https://www.wa.gov.au/organisation/private-sector-labour-relations/domestic-and-support-workers-employed-household-employers",
+        "https://www.wa.gov.au/organisation/private-sector-labour-relations/wa-awards-common-jobs",
+        "https://www.wa.gov.au/organisation/private-sector-labour-relations/which-system-of-employment-law-applies",
+        "https://www.wa.gov.au/organisation/racing-gaming-and-liquor/mandatory-training-licensees-approved-managers-and-employees",
+        "https://www.wa.gov.au/service/employment/employment-and-industrial-relations-matters/minimum-pay-rates-award-free-employees",
+        "https://www.wa.gov.au/system/files/2023-12/factsheet_org12_working_with_children_check_child_minding_sector.pdf#page=1",
+        "https://www.wa.gov.au/system/files/2025-10/ndis_check_application_process_infographic.pdf#page=1",
+        "https://www.workforceaustralia.gov.au/individuals/jobs/",
+        "https://www.worksafe.wa.gov.au/candidates-provide-evidence-they-are-located-western-australia",
+        "https://www.worksafe.wa.gov.au/construction-induction-training",
+        "https://www.worksafe.wa.gov.au/high-risk-work-licence-classes",
+        "https://www.worksafe.wa.gov.au/personal-protective-equipment-ppe",
+        "https://www.worksafe.wa.gov.au/publications/code-practice-hazardous-manual-tasks"
+      ]
+    },
+    {
+      "canonicalUrl": "https://www.aussiewhvcompass.com/job-guide-au-pair.html",
+      "markdownUrl": "https://www.aussiewhvcompass.com/ai/job-guide-au-pair.md",
+      "title": "住家保母與農場換宿 Au Pair / WWOOF",
+      "language": "zh-Hant",
+      "sourceContentLastModified": "2027-01-02",
+      "reviewedByDomainProfessional": false,
+      "riskLevel": "high",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "markdownSha256": "d6e491f26b3f6bf5a01b0bb129ec9cda5a2173a417da9cc5fd194e9dcdc409da",
+      "sections": [
+        {
+          "title": "住家保母與農場換宿 Au Pair / WWOOF",
+          "url": "https://www.aussiewhvcompass.com/job-guide-au-pair.html#main-content"
+        },
+        {
+          "title": "工作內容",
+          "url": "https://www.aussiewhvcompass.com/job-guide-au-pair.html#%E5%B7%A5%E4%BD%9C%E5%85%A7%E5%AE%B9"
+        },
+        {
+          "title": "優點",
+          "url": "https://www.aussiewhvcompass.com/job-guide-au-pair.html#%E5%84%AA%E9%BB%9E"
+        },
+        {
+          "title": "缺點／風險",
+          "url": "https://www.aussiewhvcompass.com/job-guide-au-pair.html#%E7%BC%BA%E9%BB%9E%EF%BC%8F%E9%A2%A8%E9%9A%AA"
+        },
+        {
+          "title": "薪資怎麼算",
+          "url": "https://www.aussiewhvcompass.com/job-guide-au-pair.html#%E8%96%AA%E8%B3%87%E6%80%8E%E9%BA%BC%E7%AE%97"
+        },
+        {
+          "title": "需要的條件與證照",
+          "url": "https://www.aussiewhvcompass.com/job-guide-au-pair.html#%E9%9C%80%E8%A6%81%E7%9A%84%E6%A2%9D%E4%BB%B6%E8%88%87%E8%AD%89%E7%85%A7"
+        },
+        {
+          "title": "417／462 集簽資格",
+          "url": "https://www.aussiewhvcompass.com/job-guide-au-pair.html#417%EF%BC%8F462-%E9%9B%86%E7%B0%BD%E8%B3%87%E6%A0%BC"
+        },
+        {
+          "title": "適合誰／不適合誰",
+          "url": "https://www.aussiewhvcompass.com/job-guide-au-pair.html#%E9%81%A9%E5%90%88%E8%AA%B0%EF%BC%8F%E4%B8%8D%E9%81%A9%E5%90%88%E8%AA%B0"
+        },
+        {
+          "title": "自我評估 checklist",
+          "url": "https://www.aussiewhvcompass.com/job-guide-au-pair.html#%E8%87%AA%E6%88%91%E8%A9%95%E4%BC%B0-checklist"
+        },
+        {
+          "title": "求職管道",
+          "url": "https://www.aussiewhvcompass.com/job-guide-au-pair.html#%E6%B1%82%E8%81%B7%E7%AE%A1%E9%81%93"
+        },
+        {
+          "title": "常見詐騙與注意事項",
+          "url": "https://www.aussiewhvcompass.com/job-guide-au-pair.html#%E5%B8%B8%E8%A6%8B%E8%A9%90%E9%A8%99%E8%88%87%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85"
+        },
+        {
+          "title": "西澳在地提醒",
+          "url": "https://www.aussiewhvcompass.com/job-guide-au-pair.html#%E8%A5%BF%E6%BE%B3%E5%9C%A8%E5%9C%B0%E6%8F%90%E9%86%92"
+        },
+        {
+          "title": "資料來源",
+          "url": "https://www.aussiewhvcompass.com/job-guide-au-pair.html#%E8%B3%87%E6%96%99%E4%BE%86%E6%BA%90"
+        }
+      ],
+      "sourceLinks": [
+        "https://horticulture.fairwork.gov.au/pay-and-piece-rates",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462",
+        "https://www.aussiewhvcompass.com/job-guides.html",
+        "https://www.aussiewhvcompass.com/job-guides.html#%E9%9B%86%E7%B0%BD%E6%80%8E%E9%BA%BC%E7%9C%8B",
+        "https://www.aussiewhvcompass.com/jobs.html",
+        "https://www.aussiewhvcompass.com/map.html",
+        "https://www.aussiewhvcompass.com/visa-days.html",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000028-summary",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000104-summary",
+        "https://www.fairwork.gov.au/newsroom/media-releases/2019-media-releases/july-2019/20190717-kit-lam-litigation-media-release-final",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages/pay-guides",
+        "https://www.fairwork.gov.au/starting-employment/unpaid-work",
+        "https://www.seek.com.au/",
+        "https://www.wa.gov.au/organisation/private-sector-labour-relations/domestic-and-support-workers-employed-household-employers",
+        "https://www.wa.gov.au/organisation/private-sector-labour-relations/which-system-of-employment-law-applies",
+        "https://www.wa.gov.au/service/employment/employment-and-industrial-relations-matters/minimum-pay-rates-award-free-employees",
+        "https://www.wa.gov.au/system/files/2023-12/factsheet_org12_working_with_children_check_child_minding_sector.pdf#page=1",
+        "https://www.workforceaustralia.gov.au/individuals/jobs/"
+      ]
+    },
+    {
+      "canonicalUrl": "https://www.aussiewhvcompass.com/job-guide-barista.html",
+      "markdownUrl": "https://www.aussiewhvcompass.com/ai/job-guide-barista.md",
+      "title": "咖啡師 Barista",
+      "language": "zh-Hant",
+      "sourceContentLastModified": "2027-01-02",
+      "reviewedByDomainProfessional": false,
+      "riskLevel": "high",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "markdownSha256": "29eb7c9c0f18d443583524270e4c28c167f84a4772f14e0989344f9e98c88ed1",
+      "sections": [
+        {
+          "title": "咖啡師 Barista",
+          "url": "https://www.aussiewhvcompass.com/job-guide-barista.html#main-content"
+        },
+        {
+          "title": "工作內容",
+          "url": "https://www.aussiewhvcompass.com/job-guide-barista.html#%E5%B7%A5%E4%BD%9C%E5%85%A7%E5%AE%B9"
+        },
+        {
+          "title": "優點",
+          "url": "https://www.aussiewhvcompass.com/job-guide-barista.html#%E5%84%AA%E9%BB%9E"
+        },
+        {
+          "title": "缺點／風險",
+          "url": "https://www.aussiewhvcompass.com/job-guide-barista.html#%E7%BC%BA%E9%BB%9E%EF%BC%8F%E9%A2%A8%E9%9A%AA"
+        },
+        {
+          "title": "薪資怎麼算",
+          "url": "https://www.aussiewhvcompass.com/job-guide-barista.html#%E8%96%AA%E8%B3%87%E6%80%8E%E9%BA%BC%E7%AE%97"
+        },
+        {
+          "title": "需要的條件與證照",
+          "url": "https://www.aussiewhvcompass.com/job-guide-barista.html#%E9%9C%80%E8%A6%81%E7%9A%84%E6%A2%9D%E4%BB%B6%E8%88%87%E8%AD%89%E7%85%A7"
+        },
+        {
+          "title": "417／462 集簽資格",
+          "url": "https://www.aussiewhvcompass.com/job-guide-barista.html#417%EF%BC%8F462-%E9%9B%86%E7%B0%BD%E8%B3%87%E6%A0%BC"
+        },
+        {
+          "title": "適合誰／不適合誰",
+          "url": "https://www.aussiewhvcompass.com/job-guide-barista.html#%E9%81%A9%E5%90%88%E8%AA%B0%EF%BC%8F%E4%B8%8D%E9%81%A9%E5%90%88%E8%AA%B0"
+        },
+        {
+          "title": "自我評估 checklist",
+          "url": "https://www.aussiewhvcompass.com/job-guide-barista.html#%E8%87%AA%E6%88%91%E8%A9%95%E4%BC%B0-checklist"
+        },
+        {
+          "title": "求職管道",
+          "url": "https://www.aussiewhvcompass.com/job-guide-barista.html#%E6%B1%82%E8%81%B7%E7%AE%A1%E9%81%93"
+        },
+        {
+          "title": "常見詐騙與注意事項",
+          "url": "https://www.aussiewhvcompass.com/job-guide-barista.html#%E5%B8%B8%E8%A6%8B%E8%A9%90%E9%A8%99%E8%88%87%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85"
+        },
+        {
+          "title": "西澳在地提醒",
+          "url": "https://www.aussiewhvcompass.com/job-guide-barista.html#%E8%A5%BF%E6%BE%B3%E5%9C%A8%E5%9C%B0%E6%8F%90%E9%86%92"
+        },
+        {
+          "title": "資料來源",
+          "url": "https://www.aussiewhvcompass.com/job-guide-barista.html#%E8%B3%87%E6%96%99%E4%BE%86%E6%BA%90"
+        }
+      ],
+      "sourceLinks": [
+        "https://auspost.com.au/postcode/6000",
+        "https://auspost.com.au/postcode/6161",
+        "https://auspost.com.au/postcode/6285",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462",
+        "https://www.aussiewhvcompass.com/job-guides.html",
+        "https://www.aussiewhvcompass.com/job-guides.html#%E9%9B%86%E7%B0%BD%E6%80%8E%E9%BA%BC%E7%9C%8B",
+        "https://www.aussiewhvcompass.com/jobs.html?category=hospitality",
+        "https://www.aussiewhvcompass.com/map.html",
+        "https://www.aussiewhvcompass.com/visa-days.html",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000003-summary",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000009-summary",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000119-summary",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages/pay-guides",
+        "https://www.fairwork.gov.au/starting-employment/unpaid-work/unpaid-trials",
+        "https://www.jobsandskills.gov.au/data/occupation-and-industry-profiles/occupations-anzsco/431112-baristas",
+        "https://www.seek.com.au/",
+        "https://www.wa.gov.au/organisation/private-sector-labour-relations/which-system-of-employment-law-applies",
+        "https://www.wa.gov.au/organisation/racing-gaming-and-liquor/mandatory-training-licensees-approved-managers-and-employees",
+        "https://www.workforceaustralia.gov.au/individuals/jobs/"
+      ]
+    },
+    {
+      "canonicalUrl": "https://www.aussiewhvcompass.com/job-guide-care.html",
+      "markdownUrl": "https://www.aussiewhvcompass.com/ai/job-guide-care.md",
+      "title": "長照與身障支持 Aged Care / Disability Support",
+      "language": "zh-Hant",
+      "sourceContentLastModified": "2027-01-02",
+      "reviewedByDomainProfessional": false,
+      "riskLevel": "high",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "markdownSha256": "f8c9b28915fb000136215b931d204bf611fa7564fa83d6ada42458412fa7ef77",
+      "sections": [
+        {
+          "title": "長照與身障支持 Aged Care / Disability Support",
+          "url": "https://www.aussiewhvcompass.com/job-guide-care.html#main-content"
+        },
+        {
+          "title": "工作內容",
+          "url": "https://www.aussiewhvcompass.com/job-guide-care.html#%E5%B7%A5%E4%BD%9C%E5%85%A7%E5%AE%B9"
+        },
+        {
+          "title": "優點",
+          "url": "https://www.aussiewhvcompass.com/job-guide-care.html#%E5%84%AA%E9%BB%9E"
+        },
+        {
+          "title": "缺點／風險",
+          "url": "https://www.aussiewhvcompass.com/job-guide-care.html#%E7%BC%BA%E9%BB%9E%EF%BC%8F%E9%A2%A8%E9%9A%AA"
+        },
+        {
+          "title": "薪資怎麼算",
+          "url": "https://www.aussiewhvcompass.com/job-guide-care.html#%E8%96%AA%E8%B3%87%E6%80%8E%E9%BA%BC%E7%AE%97"
+        },
+        {
+          "title": "需要的條件與證照",
+          "url": "https://www.aussiewhvcompass.com/job-guide-care.html#%E9%9C%80%E8%A6%81%E7%9A%84%E6%A2%9D%E4%BB%B6%E8%88%87%E8%AD%89%E7%85%A7"
+        },
+        {
+          "title": "417／462 集簽資格",
+          "url": "https://www.aussiewhvcompass.com/job-guide-care.html#417%EF%BC%8F462-%E9%9B%86%E7%B0%BD%E8%B3%87%E6%A0%BC"
+        },
+        {
+          "title": "適合誰／不適合誰",
+          "url": "https://www.aussiewhvcompass.com/job-guide-care.html#%E9%81%A9%E5%90%88%E8%AA%B0%EF%BC%8F%E4%B8%8D%E9%81%A9%E5%90%88%E8%AA%B0"
+        },
+        {
+          "title": "自我評估 checklist",
+          "url": "https://www.aussiewhvcompass.com/job-guide-care.html#%E8%87%AA%E6%88%91%E8%A9%95%E4%BC%B0-checklist"
+        },
+        {
+          "title": "求職管道",
+          "url": "https://www.aussiewhvcompass.com/job-guide-care.html#%E6%B1%82%E8%81%B7%E7%AE%A1%E9%81%93"
+        },
+        {
+          "title": "常見詐騙與注意事項",
+          "url": "https://www.aussiewhvcompass.com/job-guide-care.html#%E5%B8%B8%E8%A6%8B%E8%A9%90%E9%A8%99%E8%88%87%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85"
+        },
+        {
+          "title": "西澳在地提醒",
+          "url": "https://www.aussiewhvcompass.com/job-guide-care.html#%E8%A5%BF%E6%BE%B3%E5%9C%A8%E5%9C%B0%E6%8F%90%E9%86%92"
+        },
+        {
+          "title": "資料來源",
+          "url": "https://www.aussiewhvcompass.com/job-guide-care.html#%E8%B3%87%E6%96%99%E4%BE%86%E6%BA%90"
+        }
+      ],
+      "sourceLinks": [
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462",
+        "https://www.aussiewhvcompass.com/job-guides.html",
+        "https://www.aussiewhvcompass.com/job-guides.html#%E9%9B%86%E7%B0%BD%E6%80%8E%E9%BA%BC%E7%9C%8B",
+        "https://www.aussiewhvcompass.com/jobs.html",
+        "https://www.aussiewhvcompass.com/map.html",
+        "https://www.aussiewhvcompass.com/visa-days.html",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000018-summary",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000100-summary",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages/pay-guides",
+        "https://www.health.gov.au/sites/default/files/2026-03/aged-care-worker-screening-guidance-material_0.pdf#page=9",
+        "https://www.ndiscommission.gov.au/provider-registration/apply-registration/worker-screening-registered-providers",
+        "https://www.seek.com.au/",
+        "https://www.wa.gov.au/organisation/private-sector-labour-relations/which-system-of-employment-law-applies",
+        "https://www.wa.gov.au/system/files/2025-10/ndis_check_application_process_infographic.pdf#page=1",
+        "https://www.workforceaustralia.gov.au/individuals/jobs/",
+        "https://www.worksafe.wa.gov.au/publications/code-practice-hazardous-manual-tasks"
+      ]
+    },
+    {
+      "canonicalUrl": "https://www.aussiewhvcompass.com/job-guide-cleaning.html",
+      "markdownUrl": "https://www.aussiewhvcompass.com/ai/job-guide-cleaning.md",
+      "title": "商業與居家清潔 Cleaner",
+      "language": "zh-Hant",
+      "sourceContentLastModified": "2027-01-02",
+      "reviewedByDomainProfessional": false,
+      "riskLevel": "high",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "markdownSha256": "95885f3e196e525eaf406447b0381391688a5ad474626bf4c26e4bad3bace905",
+      "sections": [
+        {
+          "title": "商業與居家清潔 Cleaner",
+          "url": "https://www.aussiewhvcompass.com/job-guide-cleaning.html#main-content"
+        },
+        {
+          "title": "工作內容",
+          "url": "https://www.aussiewhvcompass.com/job-guide-cleaning.html#%E5%B7%A5%E4%BD%9C%E5%85%A7%E5%AE%B9"
+        },
+        {
+          "title": "優點",
+          "url": "https://www.aussiewhvcompass.com/job-guide-cleaning.html#%E5%84%AA%E9%BB%9E"
+        },
+        {
+          "title": "缺點／風險",
+          "url": "https://www.aussiewhvcompass.com/job-guide-cleaning.html#%E7%BC%BA%E9%BB%9E%EF%BC%8F%E9%A2%A8%E9%9A%AA"
+        },
+        {
+          "title": "薪資怎麼算",
+          "url": "https://www.aussiewhvcompass.com/job-guide-cleaning.html#%E8%96%AA%E8%B3%87%E6%80%8E%E9%BA%BC%E7%AE%97"
+        },
+        {
+          "title": "需要的條件與證照",
+          "url": "https://www.aussiewhvcompass.com/job-guide-cleaning.html#%E9%9C%80%E8%A6%81%E7%9A%84%E6%A2%9D%E4%BB%B6%E8%88%87%E8%AD%89%E7%85%A7"
+        },
+        {
+          "title": "417／462 集簽資格",
+          "url": "https://www.aussiewhvcompass.com/job-guide-cleaning.html#417%EF%BC%8F462-%E9%9B%86%E7%B0%BD%E8%B3%87%E6%A0%BC"
+        },
+        {
+          "title": "適合誰／不適合誰",
+          "url": "https://www.aussiewhvcompass.com/job-guide-cleaning.html#%E9%81%A9%E5%90%88%E8%AA%B0%EF%BC%8F%E4%B8%8D%E9%81%A9%E5%90%88%E8%AA%B0"
+        },
+        {
+          "title": "自我評估 checklist",
+          "url": "https://www.aussiewhvcompass.com/job-guide-cleaning.html#%E8%87%AA%E6%88%91%E8%A9%95%E4%BC%B0-checklist"
+        },
+        {
+          "title": "求職管道",
+          "url": "https://www.aussiewhvcompass.com/job-guide-cleaning.html#%E6%B1%82%E8%81%B7%E7%AE%A1%E9%81%93"
+        },
+        {
+          "title": "常見詐騙與注意事項",
+          "url": "https://www.aussiewhvcompass.com/job-guide-cleaning.html#%E5%B8%B8%E8%A6%8B%E8%A9%90%E9%A8%99%E8%88%87%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85"
+        },
+        {
+          "title": "西澳在地提醒",
+          "url": "https://www.aussiewhvcompass.com/job-guide-cleaning.html#%E8%A5%BF%E6%BE%B3%E5%9C%A8%E5%9C%B0%E6%8F%90%E9%86%92"
+        },
+        {
+          "title": "資料來源",
+          "url": "https://www.aussiewhvcompass.com/job-guide-cleaning.html#%E8%B3%87%E6%96%99%E4%BE%86%E6%BA%90"
+        }
+      ],
+      "sourceLinks": [
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462",
+        "https://www.aussiewhvcompass.com/job-guides.html",
+        "https://www.aussiewhvcompass.com/job-guides.html#%E9%9B%86%E7%B0%BD%E6%80%8E%E9%BA%BC%E7%9C%8B",
+        "https://www.aussiewhvcompass.com/jobs.html?category=cleaning",
+        "https://www.aussiewhvcompass.com/map.html",
+        "https://www.aussiewhvcompass.com/visa-days.html",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000009-summary",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000022-summary",
+        "https://www.fairwork.gov.au/find-help-for/contract-cleaning/entitlements-for-employees-under-the-cleaning-award",
+        "https://www.fairwork.gov.au/find-help-for/independent-contractors/sham-contracting",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages/pay-guides",
+        "https://www.seek.com.au/",
+        "https://www.wa.gov.au/organisation/private-sector-labour-relations/domestic-and-support-workers-employed-household-employers",
+        "https://www.wa.gov.au/organisation/private-sector-labour-relations/wa-awards-common-jobs",
+        "https://www.wa.gov.au/organisation/private-sector-labour-relations/which-system-of-employment-law-applies",
+        "https://www.workforceaustralia.gov.au/individuals/jobs/"
+      ]
+    },
+    {
+      "canonicalUrl": "https://www.aussiewhvcompass.com/job-guide-construction.html",
+      "markdownUrl": "https://www.aussiewhvcompass.com/ai/job-guide-construction.md",
+      "title": "工地雜工 Construction Labourer",
+      "language": "zh-Hant",
+      "sourceContentLastModified": "2027-01-02",
+      "reviewedByDomainProfessional": false,
+      "riskLevel": "high",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "markdownSha256": "eb29f7286a91c22e70544852547dee114d829519210cfdbebef61141af3605a8",
+      "sections": [
+        {
+          "title": "工地雜工 Construction Labourer",
+          "url": "https://www.aussiewhvcompass.com/job-guide-construction.html#main-content"
+        },
+        {
+          "title": "工作內容",
+          "url": "https://www.aussiewhvcompass.com/job-guide-construction.html#%E5%B7%A5%E4%BD%9C%E5%85%A7%E5%AE%B9"
+        },
+        {
+          "title": "優點",
+          "url": "https://www.aussiewhvcompass.com/job-guide-construction.html#%E5%84%AA%E9%BB%9E"
+        },
+        {
+          "title": "缺點／風險",
+          "url": "https://www.aussiewhvcompass.com/job-guide-construction.html#%E7%BC%BA%E9%BB%9E%EF%BC%8F%E9%A2%A8%E9%9A%AA"
+        },
+        {
+          "title": "薪資怎麼算",
+          "url": "https://www.aussiewhvcompass.com/job-guide-construction.html#%E8%96%AA%E8%B3%87%E6%80%8E%E9%BA%BC%E7%AE%97"
+        },
+        {
+          "title": "需要的條件與證照",
+          "url": "https://www.aussiewhvcompass.com/job-guide-construction.html#%E9%9C%80%E8%A6%81%E7%9A%84%E6%A2%9D%E4%BB%B6%E8%88%87%E8%AD%89%E7%85%A7"
+        },
+        {
+          "title": "417／462 集簽資格",
+          "url": "https://www.aussiewhvcompass.com/job-guide-construction.html#417%EF%BC%8F462-%E9%9B%86%E7%B0%BD%E8%B3%87%E6%A0%BC"
+        },
+        {
+          "title": "適合誰／不適合誰",
+          "url": "https://www.aussiewhvcompass.com/job-guide-construction.html#%E9%81%A9%E5%90%88%E8%AA%B0%EF%BC%8F%E4%B8%8D%E9%81%A9%E5%90%88%E8%AA%B0"
+        },
+        {
+          "title": "自我評估 checklist",
+          "url": "https://www.aussiewhvcompass.com/job-guide-construction.html#%E8%87%AA%E6%88%91%E8%A9%95%E4%BC%B0-checklist"
+        },
+        {
+          "title": "求職管道",
+          "url": "https://www.aussiewhvcompass.com/job-guide-construction.html#%E6%B1%82%E8%81%B7%E7%AE%A1%E9%81%93"
+        },
+        {
+          "title": "常見詐騙與注意事項",
+          "url": "https://www.aussiewhvcompass.com/job-guide-construction.html#%E5%B8%B8%E8%A6%8B%E8%A9%90%E9%A8%99%E8%88%87%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85"
+        },
+        {
+          "title": "西澳在地提醒",
+          "url": "https://www.aussiewhvcompass.com/job-guide-construction.html#%E8%A5%BF%E6%BE%B3%E5%9C%A8%E5%9C%B0%E6%8F%90%E9%86%92"
+        },
+        {
+          "title": "資料來源",
+          "url": "https://www.aussiewhvcompass.com/job-guide-construction.html#%E8%B3%87%E6%96%99%E4%BE%86%E6%BA%90"
+        }
+      ],
+      "sourceLinks": [
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462",
+        "https://www.aussiewhvcompass.com/job-guides.html",
+        "https://www.aussiewhvcompass.com/job-guides.html#%E9%9B%86%E7%B0%BD%E6%80%8E%E9%BA%BC%E7%9C%8B",
+        "https://www.aussiewhvcompass.com/jobs.html?category=construction",
+        "https://www.aussiewhvcompass.com/map.html",
+        "https://www.aussiewhvcompass.com/visa-days.html",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000020-summary",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages/pay-guides",
+        "https://www.seek.com.au/",
+        "https://www.wa.gov.au/organisation/private-sector-labour-relations/which-system-of-employment-law-applies",
+        "https://www.workforceaustralia.gov.au/individuals/jobs/",
+        "https://www.worksafe.wa.gov.au/candidates-provide-evidence-they-are-located-western-australia",
+        "https://www.worksafe.wa.gov.au/construction-induction-training",
+        "https://www.worksafe.wa.gov.au/high-risk-work-licence-classes",
+        "https://www.worksafe.wa.gov.au/personal-protective-equipment-ppe"
+      ]
+    },
+    {
+      "canonicalUrl": "https://www.aussiewhvcompass.com/job-guide-delivery.html",
+      "markdownUrl": "https://www.aussiewhvcompass.com/ai/job-guide-delivery.md",
+      "title": "搬家與送貨 Removalist / Delivery Driver",
+      "language": "zh-Hant",
+      "sourceContentLastModified": "2027-01-02",
+      "reviewedByDomainProfessional": false,
+      "riskLevel": "high",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "markdownSha256": "2af189992d0ae208c4e9d582061e02d922cf7c56516f111f85d8e0335ef71d32",
+      "sections": [
+        {
+          "title": "搬家與送貨 Removalist / Delivery Driver",
+          "url": "https://www.aussiewhvcompass.com/job-guide-delivery.html#main-content"
+        },
+        {
+          "title": "工作內容",
+          "url": "https://www.aussiewhvcompass.com/job-guide-delivery.html#%E5%B7%A5%E4%BD%9C%E5%85%A7%E5%AE%B9"
+        },
+        {
+          "title": "優點",
+          "url": "https://www.aussiewhvcompass.com/job-guide-delivery.html#%E5%84%AA%E9%BB%9E"
+        },
+        {
+          "title": "缺點／風險",
+          "url": "https://www.aussiewhvcompass.com/job-guide-delivery.html#%E7%BC%BA%E9%BB%9E%EF%BC%8F%E9%A2%A8%E9%9A%AA"
+        },
+        {
+          "title": "薪資怎麼算",
+          "url": "https://www.aussiewhvcompass.com/job-guide-delivery.html#%E8%96%AA%E8%B3%87%E6%80%8E%E9%BA%BC%E7%AE%97"
+        },
+        {
+          "title": "需要的條件與證照",
+          "url": "https://www.aussiewhvcompass.com/job-guide-delivery.html#%E9%9C%80%E8%A6%81%E7%9A%84%E6%A2%9D%E4%BB%B6%E8%88%87%E8%AD%89%E7%85%A7"
+        },
+        {
+          "title": "417／462 集簽資格",
+          "url": "https://www.aussiewhvcompass.com/job-guide-delivery.html#417%EF%BC%8F462-%E9%9B%86%E7%B0%BD%E8%B3%87%E6%A0%BC"
+        },
+        {
+          "title": "適合誰／不適合誰",
+          "url": "https://www.aussiewhvcompass.com/job-guide-delivery.html#%E9%81%A9%E5%90%88%E8%AA%B0%EF%BC%8F%E4%B8%8D%E9%81%A9%E5%90%88%E8%AA%B0"
+        },
+        {
+          "title": "自我評估 checklist",
+          "url": "https://www.aussiewhvcompass.com/job-guide-delivery.html#%E8%87%AA%E6%88%91%E8%A9%95%E4%BC%B0-checklist"
+        },
+        {
+          "title": "求職管道",
+          "url": "https://www.aussiewhvcompass.com/job-guide-delivery.html#%E6%B1%82%E8%81%B7%E7%AE%A1%E9%81%93"
+        },
+        {
+          "title": "常見詐騙與注意事項",
+          "url": "https://www.aussiewhvcompass.com/job-guide-delivery.html#%E5%B8%B8%E8%A6%8B%E8%A9%90%E9%A8%99%E8%88%87%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85"
+        },
+        {
+          "title": "西澳在地提醒",
+          "url": "https://www.aussiewhvcompass.com/job-guide-delivery.html#%E8%A5%BF%E6%BE%B3%E5%9C%A8%E5%9C%B0%E6%8F%90%E9%86%92"
+        },
+        {
+          "title": "資料來源",
+          "url": "https://www.aussiewhvcompass.com/job-guide-delivery.html#%E8%B3%87%E6%96%99%E4%BE%86%E6%BA%90"
+        }
+      ],
+      "sourceLinks": [
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462",
+        "https://www.aussiewhvcompass.com/job-guides.html",
+        "https://www.aussiewhvcompass.com/job-guides.html#%E9%9B%86%E7%B0%BD%E6%80%8E%E9%BA%BC%E7%9C%8B",
+        "https://www.aussiewhvcompass.com/jobs.html",
+        "https://www.aussiewhvcompass.com/map.html",
+        "https://www.aussiewhvcompass.com/visa-days.html",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000038-summary",
+        "https://www.fairwork.gov.au/find-help-for/independent-contractors/sham-contracting",
+        "https://www.fairwork.gov.au/find-help-for/regulated-workers/minimum-standards-for-on-demand-delivery-workers/rules-in-the-on-demand-delivery-order",
+        "https://www.fairwork.gov.au/find-help-for/regulated-workers/understanding-regulated-workers",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages/pay-guides",
+        "https://www.seek.com.au/",
+        "https://www.wa.gov.au/organisation/private-sector-labour-relations/which-system-of-employment-law-applies",
+        "https://www.workforceaustralia.gov.au/individuals/jobs/",
+        "https://www.worksafe.wa.gov.au/publications/code-practice-hazardous-manual-tasks"
+      ]
+    },
+    {
+      "canonicalUrl": "https://www.aussiewhvcompass.com/job-guide-fifo-camp.html",
+      "markdownUrl": "https://www.aussiewhvcompass.com/ai/job-guide-fifo-camp.md",
+      "title": "礦區營地餐旅 FIFO Camp Hospitality",
+      "language": "zh-Hant",
+      "sourceContentLastModified": "2027-01-02",
+      "reviewedByDomainProfessional": false,
+      "riskLevel": "high",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "markdownSha256": "0cbd36e84fe82cb4ccc2732d73f564eae8573f443393533cad86d1a5a4218a43",
+      "sections": [
+        {
+          "title": "礦區營地餐旅 FIFO Camp Hospitality",
+          "url": "https://www.aussiewhvcompass.com/job-guide-fifo-camp.html#main-content"
+        },
+        {
+          "title": "工作內容",
+          "url": "https://www.aussiewhvcompass.com/job-guide-fifo-camp.html#%E5%B7%A5%E4%BD%9C%E5%85%A7%E5%AE%B9"
+        },
+        {
+          "title": "優點",
+          "url": "https://www.aussiewhvcompass.com/job-guide-fifo-camp.html#%E5%84%AA%E9%BB%9E"
+        },
+        {
+          "title": "缺點／風險",
+          "url": "https://www.aussiewhvcompass.com/job-guide-fifo-camp.html#%E7%BC%BA%E9%BB%9E%EF%BC%8F%E9%A2%A8%E9%9A%AA"
+        },
+        {
+          "title": "薪資怎麼算",
+          "url": "https://www.aussiewhvcompass.com/job-guide-fifo-camp.html#%E8%96%AA%E8%B3%87%E6%80%8E%E9%BA%BC%E7%AE%97"
+        },
+        {
+          "title": "需要的條件與證照",
+          "url": "https://www.aussiewhvcompass.com/job-guide-fifo-camp.html#%E9%9C%80%E8%A6%81%E7%9A%84%E6%A2%9D%E4%BB%B6%E8%88%87%E8%AD%89%E7%85%A7"
+        },
+        {
+          "title": "417／462 集簽資格",
+          "url": "https://www.aussiewhvcompass.com/job-guide-fifo-camp.html#417%EF%BC%8F462-%E9%9B%86%E7%B0%BD%E8%B3%87%E6%A0%BC"
+        },
+        {
+          "title": "適合誰／不適合誰",
+          "url": "https://www.aussiewhvcompass.com/job-guide-fifo-camp.html#%E9%81%A9%E5%90%88%E8%AA%B0%EF%BC%8F%E4%B8%8D%E9%81%A9%E5%90%88%E8%AA%B0"
+        },
+        {
+          "title": "自我評估 checklist",
+          "url": "https://www.aussiewhvcompass.com/job-guide-fifo-camp.html#%E8%87%AA%E6%88%91%E8%A9%95%E4%BC%B0-checklist"
+        },
+        {
+          "title": "求職管道",
+          "url": "https://www.aussiewhvcompass.com/job-guide-fifo-camp.html#%E6%B1%82%E8%81%B7%E7%AE%A1%E9%81%93"
+        },
+        {
+          "title": "常見詐騙與注意事項",
+          "url": "https://www.aussiewhvcompass.com/job-guide-fifo-camp.html#%E5%B8%B8%E8%A6%8B%E8%A9%90%E9%A8%99%E8%88%87%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85"
+        },
+        {
+          "title": "西澳在地提醒",
+          "url": "https://www.aussiewhvcompass.com/job-guide-fifo-camp.html#%E8%A5%BF%E6%BE%B3%E5%9C%A8%E5%9C%B0%E6%8F%90%E9%86%92"
+        },
+        {
+          "title": "資料來源",
+          "url": "https://www.aussiewhvcompass.com/job-guide-fifo-camp.html#%E8%B3%87%E6%96%99%E4%BE%86%E6%BA%90"
+        }
+      ],
+      "sourceLinks": [
+        "https://auspost.com.au/postcode/6751",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462",
+        "https://www.aussiewhvcompass.com/job-guides.html",
+        "https://www.aussiewhvcompass.com/job-guides.html#%E9%9B%86%E7%B0%BD%E6%80%8E%E9%BA%BC%E7%9C%8B",
+        "https://www.aussiewhvcompass.com/jobs.html?category=hospitality",
+        "https://www.aussiewhvcompass.com/map.html",
+        "https://www.aussiewhvcompass.com/visa-days.html",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000009-summary",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000022-summary",
+        "https://www.fairwork.gov.au/find-help-for/contract-cleaning/entitlements-for-employees-under-the-cleaning-award",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages/pay-guides",
+        "https://www.seek.com.au/",
+        "https://www.wa.gov.au/organisation/private-sector-labour-relations/which-system-of-employment-law-applies",
+        "https://www.wa.gov.au/organisation/racing-gaming-and-liquor/mandatory-training-licensees-approved-managers-and-employees",
+        "https://www.workforceaustralia.gov.au/individuals/jobs/"
+      ]
+    },
+    {
+      "canonicalUrl": "https://www.aussiewhvcompass.com/job-guide-front-of-house.html",
+      "markdownUrl": "https://www.aussiewhvcompass.com/ai/job-guide-front-of-house.md",
+      "title": "餐廳外場與吧台 Front of House / Bar Staff",
+      "language": "zh-Hant",
+      "sourceContentLastModified": "2027-01-02",
+      "reviewedByDomainProfessional": false,
+      "riskLevel": "high",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "markdownSha256": "a62bfecfb94ca85a468444cb0cc08720c0e3d393970928efa66ab8157654039d",
+      "sections": [
+        {
+          "title": "餐廳外場與吧台 Front of House / Bar Staff",
+          "url": "https://www.aussiewhvcompass.com/job-guide-front-of-house.html#main-content"
+        },
+        {
+          "title": "工作內容",
+          "url": "https://www.aussiewhvcompass.com/job-guide-front-of-house.html#%E5%B7%A5%E4%BD%9C%E5%85%A7%E5%AE%B9"
+        },
+        {
+          "title": "優點",
+          "url": "https://www.aussiewhvcompass.com/job-guide-front-of-house.html#%E5%84%AA%E9%BB%9E"
+        },
+        {
+          "title": "缺點／風險",
+          "url": "https://www.aussiewhvcompass.com/job-guide-front-of-house.html#%E7%BC%BA%E9%BB%9E%EF%BC%8F%E9%A2%A8%E9%9A%AA"
+        },
+        {
+          "title": "薪資怎麼算",
+          "url": "https://www.aussiewhvcompass.com/job-guide-front-of-house.html#%E8%96%AA%E8%B3%87%E6%80%8E%E9%BA%BC%E7%AE%97"
+        },
+        {
+          "title": "需要的條件與證照",
+          "url": "https://www.aussiewhvcompass.com/job-guide-front-of-house.html#%E9%9C%80%E8%A6%81%E7%9A%84%E6%A2%9D%E4%BB%B6%E8%88%87%E8%AD%89%E7%85%A7"
+        },
+        {
+          "title": "417／462 集簽資格",
+          "url": "https://www.aussiewhvcompass.com/job-guide-front-of-house.html#417%EF%BC%8F462-%E9%9B%86%E7%B0%BD%E8%B3%87%E6%A0%BC"
+        },
+        {
+          "title": "適合誰／不適合誰",
+          "url": "https://www.aussiewhvcompass.com/job-guide-front-of-house.html#%E9%81%A9%E5%90%88%E8%AA%B0%EF%BC%8F%E4%B8%8D%E9%81%A9%E5%90%88%E8%AA%B0"
+        },
+        {
+          "title": "自我評估 checklist",
+          "url": "https://www.aussiewhvcompass.com/job-guide-front-of-house.html#%E8%87%AA%E6%88%91%E8%A9%95%E4%BC%B0-checklist"
+        },
+        {
+          "title": "求職管道",
+          "url": "https://www.aussiewhvcompass.com/job-guide-front-of-house.html#%E6%B1%82%E8%81%B7%E7%AE%A1%E9%81%93"
+        },
+        {
+          "title": "常見詐騙與注意事項",
+          "url": "https://www.aussiewhvcompass.com/job-guide-front-of-house.html#%E5%B8%B8%E8%A6%8B%E8%A9%90%E9%A8%99%E8%88%87%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85"
+        },
+        {
+          "title": "西澳在地提醒",
+          "url": "https://www.aussiewhvcompass.com/job-guide-front-of-house.html#%E8%A5%BF%E6%BE%B3%E5%9C%A8%E5%9C%B0%E6%8F%90%E9%86%92"
+        },
+        {
+          "title": "資料來源",
+          "url": "https://www.aussiewhvcompass.com/job-guide-front-of-house.html#%E8%B3%87%E6%96%99%E4%BE%86%E6%BA%90"
+        }
+      ],
+      "sourceLinks": [
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462",
+        "https://www.aussiewhvcompass.com/job-guides.html",
+        "https://www.aussiewhvcompass.com/job-guides.html#%E9%9B%86%E7%B0%BD%E6%80%8E%E9%BA%BC%E7%9C%8B",
+        "https://www.aussiewhvcompass.com/jobs.html?category=hospitality",
+        "https://www.aussiewhvcompass.com/map.html",
+        "https://www.aussiewhvcompass.com/visa-days.html",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000009-summary",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000119-summary",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages/pay-guides",
+        "https://www.seek.com.au/",
+        "https://www.wa.gov.au/organisation/private-sector-labour-relations/which-system-of-employment-law-applies",
+        "https://www.wa.gov.au/organisation/racing-gaming-and-liquor/mandatory-training-licensees-approved-managers-and-employees",
+        "https://www.workforceaustralia.gov.au/individuals/jobs/"
+      ]
+    },
+    {
+      "canonicalUrl": "https://www.aussiewhvcompass.com/job-guide-housekeeping.html",
+      "markdownUrl": "https://www.aussiewhvcompass.com/ai/job-guide-housekeeping.md",
+      "title": "飯店房務 Housekeeping / Room Attendant",
+      "language": "zh-Hant",
+      "sourceContentLastModified": "2027-01-02",
+      "reviewedByDomainProfessional": false,
+      "riskLevel": "high",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "markdownSha256": "e1432b7c1f74a8691575c3ad258f691b41b370fbb221febfe1093ab44d07299e",
+      "sections": [
+        {
+          "title": "飯店房務 Housekeeping / Room Attendant",
+          "url": "https://www.aussiewhvcompass.com/job-guide-housekeeping.html#main-content"
+        },
+        {
+          "title": "工作內容",
+          "url": "https://www.aussiewhvcompass.com/job-guide-housekeeping.html#%E5%B7%A5%E4%BD%9C%E5%85%A7%E5%AE%B9"
+        },
+        {
+          "title": "優點",
+          "url": "https://www.aussiewhvcompass.com/job-guide-housekeeping.html#%E5%84%AA%E9%BB%9E"
+        },
+        {
+          "title": "缺點／風險",
+          "url": "https://www.aussiewhvcompass.com/job-guide-housekeeping.html#%E7%BC%BA%E9%BB%9E%EF%BC%8F%E9%A2%A8%E9%9A%AA"
+        },
+        {
+          "title": "薪資怎麼算",
+          "url": "https://www.aussiewhvcompass.com/job-guide-housekeeping.html#%E8%96%AA%E8%B3%87%E6%80%8E%E9%BA%BC%E7%AE%97"
+        },
+        {
+          "title": "需要的條件與證照",
+          "url": "https://www.aussiewhvcompass.com/job-guide-housekeeping.html#%E9%9C%80%E8%A6%81%E7%9A%84%E6%A2%9D%E4%BB%B6%E8%88%87%E8%AD%89%E7%85%A7"
+        },
+        {
+          "title": "417／462 集簽資格",
+          "url": "https://www.aussiewhvcompass.com/job-guide-housekeeping.html#417%EF%BC%8F462-%E9%9B%86%E7%B0%BD%E8%B3%87%E6%A0%BC"
+        },
+        {
+          "title": "適合誰／不適合誰",
+          "url": "https://www.aussiewhvcompass.com/job-guide-housekeeping.html#%E9%81%A9%E5%90%88%E8%AA%B0%EF%BC%8F%E4%B8%8D%E9%81%A9%E5%90%88%E8%AA%B0"
+        },
+        {
+          "title": "自我評估 checklist",
+          "url": "https://www.aussiewhvcompass.com/job-guide-housekeeping.html#%E8%87%AA%E6%88%91%E8%A9%95%E4%BC%B0-checklist"
+        },
+        {
+          "title": "求職管道",
+          "url": "https://www.aussiewhvcompass.com/job-guide-housekeeping.html#%E6%B1%82%E8%81%B7%E7%AE%A1%E9%81%93"
+        },
+        {
+          "title": "常見詐騙與注意事項",
+          "url": "https://www.aussiewhvcompass.com/job-guide-housekeeping.html#%E5%B8%B8%E8%A6%8B%E8%A9%90%E9%A8%99%E8%88%87%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85"
+        },
+        {
+          "title": "西澳在地提醒",
+          "url": "https://www.aussiewhvcompass.com/job-guide-housekeeping.html#%E8%A5%BF%E6%BE%B3%E5%9C%A8%E5%9C%B0%E6%8F%90%E9%86%92"
+        },
+        {
+          "title": "資料來源",
+          "url": "https://www.aussiewhvcompass.com/job-guide-housekeeping.html#%E8%B3%87%E6%96%99%E4%BE%86%E6%BA%90"
+        }
+      ],
+      "sourceLinks": [
+        "https://auspost.com.au/postcode/6285",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462",
+        "https://www.aussiewhvcompass.com/job-guides.html",
+        "https://www.aussiewhvcompass.com/job-guides.html#%E9%9B%86%E7%B0%BD%E6%80%8E%E9%BA%BC%E7%9C%8B",
+        "https://www.aussiewhvcompass.com/jobs.html?category=hospitality",
+        "https://www.aussiewhvcompass.com/map.html",
+        "https://www.aussiewhvcompass.com/visa-days.html",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000009-summary",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000022-summary",
+        "https://www.fairwork.gov.au/find-help-for/contract-cleaning/entitlements-for-employees-under-the-cleaning-award",
+        "https://www.fairwork.gov.au/newsroom/media-releases/2016-media-releases/november-2016/20161109-oaks-cleaners-back-pay",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages/pay-guides",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages/piece-rates-and-commission-payments",
+        "https://www.seek.com.au/",
+        "https://www.wa.gov.au/organisation/private-sector-labour-relations/which-system-of-employment-law-applies",
+        "https://www.workforceaustralia.gov.au/individuals/jobs/",
+        "https://www.worksafe.wa.gov.au/publications/code-practice-hazardous-manual-tasks"
+      ]
+    },
+    {
+      "canonicalUrl": "https://www.aussiewhvcompass.com/job-guide-kitchen.html",
+      "markdownUrl": "https://www.aussiewhvcompass.com/ai/job-guide-kitchen.md",
+      "title": "廚房助手與廚師 Kitchen Hand / Cook / Chef",
+      "language": "zh-Hant",
+      "sourceContentLastModified": "2027-01-02",
+      "reviewedByDomainProfessional": false,
+      "riskLevel": "high",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "markdownSha256": "3fc08b9d080b31cda11145da1c8eb8cba448479e4d08e16ed3165bf1e7a43b6e",
+      "sections": [
+        {
+          "title": "廚房助手與廚師 Kitchen Hand / Cook / Chef",
+          "url": "https://www.aussiewhvcompass.com/job-guide-kitchen.html#main-content"
+        },
+        {
+          "title": "工作內容",
+          "url": "https://www.aussiewhvcompass.com/job-guide-kitchen.html#%E5%B7%A5%E4%BD%9C%E5%85%A7%E5%AE%B9"
+        },
+        {
+          "title": "優點",
+          "url": "https://www.aussiewhvcompass.com/job-guide-kitchen.html#%E5%84%AA%E9%BB%9E"
+        },
+        {
+          "title": "缺點／風險",
+          "url": "https://www.aussiewhvcompass.com/job-guide-kitchen.html#%E7%BC%BA%E9%BB%9E%EF%BC%8F%E9%A2%A8%E9%9A%AA"
+        },
+        {
+          "title": "薪資怎麼算",
+          "url": "https://www.aussiewhvcompass.com/job-guide-kitchen.html#%E8%96%AA%E8%B3%87%E6%80%8E%E9%BA%BC%E7%AE%97"
+        },
+        {
+          "title": "需要的條件與證照",
+          "url": "https://www.aussiewhvcompass.com/job-guide-kitchen.html#%E9%9C%80%E8%A6%81%E7%9A%84%E6%A2%9D%E4%BB%B6%E8%88%87%E8%AD%89%E7%85%A7"
+        },
+        {
+          "title": "417／462 集簽資格",
+          "url": "https://www.aussiewhvcompass.com/job-guide-kitchen.html#417%EF%BC%8F462-%E9%9B%86%E7%B0%BD%E8%B3%87%E6%A0%BC"
+        },
+        {
+          "title": "適合誰／不適合誰",
+          "url": "https://www.aussiewhvcompass.com/job-guide-kitchen.html#%E9%81%A9%E5%90%88%E8%AA%B0%EF%BC%8F%E4%B8%8D%E9%81%A9%E5%90%88%E8%AA%B0"
+        },
+        {
+          "title": "自我評估 checklist",
+          "url": "https://www.aussiewhvcompass.com/job-guide-kitchen.html#%E8%87%AA%E6%88%91%E8%A9%95%E4%BC%B0-checklist"
+        },
+        {
+          "title": "求職管道",
+          "url": "https://www.aussiewhvcompass.com/job-guide-kitchen.html#%E6%B1%82%E8%81%B7%E7%AE%A1%E9%81%93"
+        },
+        {
+          "title": "常見詐騙與注意事項",
+          "url": "https://www.aussiewhvcompass.com/job-guide-kitchen.html#%E5%B8%B8%E8%A6%8B%E8%A9%90%E9%A8%99%E8%88%87%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85"
+        },
+        {
+          "title": "西澳在地提醒",
+          "url": "https://www.aussiewhvcompass.com/job-guide-kitchen.html#%E8%A5%BF%E6%BE%B3%E5%9C%A8%E5%9C%B0%E6%8F%90%E9%86%92"
+        },
+        {
+          "title": "資料來源",
+          "url": "https://www.aussiewhvcompass.com/job-guide-kitchen.html#%E8%B3%87%E6%96%99%E4%BE%86%E6%BA%90"
+        }
+      ],
+      "sourceLinks": [
+        "https://auspost.com.au/postcode/6725",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462",
+        "https://www.aussiewhvcompass.com/job-guides.html",
+        "https://www.aussiewhvcompass.com/job-guides.html#%E9%9B%86%E7%B0%BD%E6%80%8E%E9%BA%BC%E7%9C%8B",
+        "https://www.aussiewhvcompass.com/jobs.html?category=hospitality",
+        "https://www.aussiewhvcompass.com/map.html",
+        "https://www.aussiewhvcompass.com/visa-days.html",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000009-summary",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000119-summary",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages/pay-guides",
+        "https://www.seek.com.au/",
+        "https://www.wa.gov.au/organisation/private-sector-labour-relations/which-system-of-employment-law-applies",
+        "https://www.workforceaustralia.gov.au/individuals/jobs/"
+      ]
+    },
+    {
+      "canonicalUrl": "https://www.aussiewhvcompass.com/job-guide-meat-works.html",
+      "markdownUrl": "https://www.aussiewhvcompass.com/ai/job-guide-meat-works.md",
+      "title": "肉廠 Meat Works / Abattoir",
+      "language": "zh-Hant",
+      "sourceContentLastModified": "2027-01-02",
+      "reviewedByDomainProfessional": false,
+      "riskLevel": "high",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "markdownSha256": "3b2b75caca960906c4985bf0709f3ef8739b7195b2fcbfd373005df472182577",
+      "sections": [
+        {
+          "title": "肉廠 Meat Works / Abattoir",
+          "url": "https://www.aussiewhvcompass.com/job-guide-meat-works.html#main-content"
+        },
+        {
+          "title": "工作內容",
+          "url": "https://www.aussiewhvcompass.com/job-guide-meat-works.html#%E5%B7%A5%E4%BD%9C%E5%85%A7%E5%AE%B9"
+        },
+        {
+          "title": "優點",
+          "url": "https://www.aussiewhvcompass.com/job-guide-meat-works.html#%E5%84%AA%E9%BB%9E"
+        },
+        {
+          "title": "缺點／風險",
+          "url": "https://www.aussiewhvcompass.com/job-guide-meat-works.html#%E7%BC%BA%E9%BB%9E%EF%BC%8F%E9%A2%A8%E9%9A%AA"
+        },
+        {
+          "title": "薪資怎麼算",
+          "url": "https://www.aussiewhvcompass.com/job-guide-meat-works.html#%E8%96%AA%E8%B3%87%E6%80%8E%E9%BA%BC%E7%AE%97"
+        },
+        {
+          "title": "需要的條件與證照",
+          "url": "https://www.aussiewhvcompass.com/job-guide-meat-works.html#%E9%9C%80%E8%A6%81%E7%9A%84%E6%A2%9D%E4%BB%B6%E8%88%87%E8%AD%89%E7%85%A7"
+        },
+        {
+          "title": "417／462 集簽資格",
+          "url": "https://www.aussiewhvcompass.com/job-guide-meat-works.html#417%EF%BC%8F462-%E9%9B%86%E7%B0%BD%E8%B3%87%E6%A0%BC"
+        },
+        {
+          "title": "適合誰／不適合誰",
+          "url": "https://www.aussiewhvcompass.com/job-guide-meat-works.html#%E9%81%A9%E5%90%88%E8%AA%B0%EF%BC%8F%E4%B8%8D%E9%81%A9%E5%90%88%E8%AA%B0"
+        },
+        {
+          "title": "自我評估 checklist",
+          "url": "https://www.aussiewhvcompass.com/job-guide-meat-works.html#%E8%87%AA%E6%88%91%E8%A9%95%E4%BC%B0-checklist"
+        },
+        {
+          "title": "求職管道",
+          "url": "https://www.aussiewhvcompass.com/job-guide-meat-works.html#%E6%B1%82%E8%81%B7%E7%AE%A1%E9%81%93"
+        },
+        {
+          "title": "常見詐騙與注意事項",
+          "url": "https://www.aussiewhvcompass.com/job-guide-meat-works.html#%E5%B8%B8%E8%A6%8B%E8%A9%90%E9%A8%99%E8%88%87%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85"
+        },
+        {
+          "title": "西澳在地提醒",
+          "url": "https://www.aussiewhvcompass.com/job-guide-meat-works.html#%E8%A5%BF%E6%BE%B3%E5%9C%A8%E5%9C%B0%E6%8F%90%E9%86%92"
+        },
+        {
+          "title": "資料來源",
+          "url": "https://www.aussiewhvcompass.com/job-guide-meat-works.html#%E8%B3%87%E6%96%99%E4%BE%86%E6%BA%90"
+        }
+      ],
+      "sourceLinks": [
+        "https://auspost.com.au/postcode/6220",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462",
+        "https://immunisationhandbook.health.gov.au/contents/vaccine-preventable-diseases/q-fever",
+        "https://www.aussiewhvcompass.com/job-guides.html",
+        "https://www.aussiewhvcompass.com/job-guides.html#%E9%9B%86%E7%B0%BD%E6%80%8E%E9%BA%BC%E7%9C%8B",
+        "https://www.aussiewhvcompass.com/jobs.html?category=meat",
+        "https://www.aussiewhvcompass.com/map.html",
+        "https://www.aussiewhvcompass.com/visa-days.html",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000059-summary",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages/pay-guides",
+        "https://www.harveybeef.com.au/careers",
+        "https://www.harveybeef.com.au/contact-us",
+        "https://www.healthywa.wa.gov.au/Articles/N_R/Q-fever",
+        "https://www.seek.com.au/",
+        "https://www.wa.gov.au/organisation/private-sector-labour-relations/which-system-of-employment-law-applies",
+        "https://www.workforceaustralia.gov.au/individuals/jobs/",
+        "https://www.worksafe.wa.gov.au/publications/code-practice-hazardous-manual-tasks"
+      ]
+    },
+    {
+      "canonicalUrl": "https://www.aussiewhvcompass.com/job-guide-packing-shed.html",
+      "markdownUrl": "https://www.aussiewhvcompass.com/ai/job-guide-packing-shed.md",
+      "title": "果蔬包裝廠 Packing Shed",
+      "language": "zh-Hant",
+      "sourceContentLastModified": "2027-01-02",
+      "reviewedByDomainProfessional": false,
+      "riskLevel": "high",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "markdownSha256": "050c373bae2450deb1ba2f07c7157913222aadc599e22eec1670310936b3f0bc",
+      "sections": [
+        {
+          "title": "果蔬包裝廠 Packing Shed",
+          "url": "https://www.aussiewhvcompass.com/job-guide-packing-shed.html#main-content"
+        },
+        {
+          "title": "工作內容",
+          "url": "https://www.aussiewhvcompass.com/job-guide-packing-shed.html#%E5%B7%A5%E4%BD%9C%E5%85%A7%E5%AE%B9"
+        },
+        {
+          "title": "優點",
+          "url": "https://www.aussiewhvcompass.com/job-guide-packing-shed.html#%E5%84%AA%E9%BB%9E"
+        },
+        {
+          "title": "缺點／風險",
+          "url": "https://www.aussiewhvcompass.com/job-guide-packing-shed.html#%E7%BC%BA%E9%BB%9E%EF%BC%8F%E9%A2%A8%E9%9A%AA"
+        },
+        {
+          "title": "薪資怎麼算",
+          "url": "https://www.aussiewhvcompass.com/job-guide-packing-shed.html#%E8%96%AA%E8%B3%87%E6%80%8E%E9%BA%BC%E7%AE%97"
+        },
+        {
+          "title": "需要的條件與證照",
+          "url": "https://www.aussiewhvcompass.com/job-guide-packing-shed.html#%E9%9C%80%E8%A6%81%E7%9A%84%E6%A2%9D%E4%BB%B6%E8%88%87%E8%AD%89%E7%85%A7"
+        },
+        {
+          "title": "417／462 集簽資格",
+          "url": "https://www.aussiewhvcompass.com/job-guide-packing-shed.html#417%EF%BC%8F462-%E9%9B%86%E7%B0%BD%E8%B3%87%E6%A0%BC"
+        },
+        {
+          "title": "適合誰／不適合誰",
+          "url": "https://www.aussiewhvcompass.com/job-guide-packing-shed.html#%E9%81%A9%E5%90%88%E8%AA%B0%EF%BC%8F%E4%B8%8D%E9%81%A9%E5%90%88%E8%AA%B0"
+        },
+        {
+          "title": "自我評估 checklist",
+          "url": "https://www.aussiewhvcompass.com/job-guide-packing-shed.html#%E8%87%AA%E6%88%91%E8%A9%95%E4%BC%B0-checklist"
+        },
+        {
+          "title": "求職管道",
+          "url": "https://www.aussiewhvcompass.com/job-guide-packing-shed.html#%E6%B1%82%E8%81%B7%E7%AE%A1%E9%81%93"
+        },
+        {
+          "title": "常見詐騙與注意事項",
+          "url": "https://www.aussiewhvcompass.com/job-guide-packing-shed.html#%E5%B8%B8%E8%A6%8B%E8%A9%90%E9%A8%99%E8%88%87%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85"
+        },
+        {
+          "title": "西澳在地提醒",
+          "url": "https://www.aussiewhvcompass.com/job-guide-packing-shed.html#%E8%A5%BF%E6%BE%B3%E5%9C%A8%E5%9C%B0%E6%8F%90%E9%86%92"
+        },
+        {
+          "title": "資料來源",
+          "url": "https://www.aussiewhvcompass.com/job-guide-packing-shed.html#%E8%B3%87%E6%96%99%E4%BE%86%E6%BA%90"
+        }
+      ],
+      "sourceLinks": [
+        "https://auspost.com.au/postcode/6258",
+        "https://horticulture.fairwork.gov.au/how-to-use-piece-rates",
+        "https://horticulture.fairwork.gov.au/pay-and-piece-rates",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462",
+        "https://www.aussiewhvcompass.com/job-guides.html",
+        "https://www.aussiewhvcompass.com/job-guides.html#%E9%9B%86%E7%B0%BD%E6%80%8E%E9%BA%BC%E7%9C%8B",
+        "https://www.aussiewhvcompass.com/jobs.html?category=farm",
+        "https://www.aussiewhvcompass.com/map.html",
+        "https://www.aussiewhvcompass.com/visa-days.html",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000028-summary",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000084-summary",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages/pay-guides",
+        "https://www.manjimup.wa.gov.au/our-places-and-spaces/heritage-connections/apple-picker",
+        "https://www.seek.com.au/",
+        "https://www.wa.gov.au/organisation/private-sector-labour-relations/which-system-of-employment-law-applies",
+        "https://www.workforceaustralia.gov.au/individuals/jobs/"
+      ]
+    },
+    {
+      "canonicalUrl": "https://www.aussiewhvcompass.com/job-guide-picking.html",
+      "markdownUrl": "https://www.aussiewhvcompass.com/ai/job-guide-picking.md",
+      "title": "採果與農場 Picking, Pruning & Thinning",
+      "language": "zh-Hant",
+      "sourceContentLastModified": "2027-01-02",
+      "reviewedByDomainProfessional": false,
+      "riskLevel": "high",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "markdownSha256": "5e3a4eec7eaa5c8a8bbc753f845697f29c3b57ba32c590f589672770ed74d910",
+      "sections": [
+        {
+          "title": "採果與農場 Picking, Pruning & Thinning",
+          "url": "https://www.aussiewhvcompass.com/job-guide-picking.html#main-content"
+        },
+        {
+          "title": "工作內容",
+          "url": "https://www.aussiewhvcompass.com/job-guide-picking.html#%E5%B7%A5%E4%BD%9C%E5%85%A7%E5%AE%B9"
+        },
+        {
+          "title": "優點",
+          "url": "https://www.aussiewhvcompass.com/job-guide-picking.html#%E5%84%AA%E9%BB%9E"
+        },
+        {
+          "title": "缺點／風險",
+          "url": "https://www.aussiewhvcompass.com/job-guide-picking.html#%E7%BC%BA%E9%BB%9E%EF%BC%8F%E9%A2%A8%E9%9A%AA"
+        },
+        {
+          "title": "薪資怎麼算",
+          "url": "https://www.aussiewhvcompass.com/job-guide-picking.html#%E8%96%AA%E8%B3%87%E6%80%8E%E9%BA%BC%E7%AE%97"
+        },
+        {
+          "title": "需要的條件與證照",
+          "url": "https://www.aussiewhvcompass.com/job-guide-picking.html#%E9%9C%80%E8%A6%81%E7%9A%84%E6%A2%9D%E4%BB%B6%E8%88%87%E8%AD%89%E7%85%A7"
+        },
+        {
+          "title": "417／462 集簽資格",
+          "url": "https://www.aussiewhvcompass.com/job-guide-picking.html#417%EF%BC%8F462-%E9%9B%86%E7%B0%BD%E8%B3%87%E6%A0%BC"
+        },
+        {
+          "title": "適合誰／不適合誰",
+          "url": "https://www.aussiewhvcompass.com/job-guide-picking.html#%E9%81%A9%E5%90%88%E8%AA%B0%EF%BC%8F%E4%B8%8D%E9%81%A9%E5%90%88%E8%AA%B0"
+        },
+        {
+          "title": "自我評估 checklist",
+          "url": "https://www.aussiewhvcompass.com/job-guide-picking.html#%E8%87%AA%E6%88%91%E8%A9%95%E4%BC%B0-checklist"
+        },
+        {
+          "title": "求職管道",
+          "url": "https://www.aussiewhvcompass.com/job-guide-picking.html#%E6%B1%82%E8%81%B7%E7%AE%A1%E9%81%93"
+        },
+        {
+          "title": "常見詐騙與注意事項",
+          "url": "https://www.aussiewhvcompass.com/job-guide-picking.html#%E5%B8%B8%E8%A6%8B%E8%A9%90%E9%A8%99%E8%88%87%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85"
+        },
+        {
+          "title": "西澳在地提醒",
+          "url": "https://www.aussiewhvcompass.com/job-guide-picking.html#%E8%A5%BF%E6%BE%B3%E5%9C%A8%E5%9C%B0%E6%8F%90%E9%86%92"
+        },
+        {
+          "title": "資料來源",
+          "url": "https://www.aussiewhvcompass.com/job-guide-picking.html#%E8%B3%87%E6%96%99%E4%BE%86%E6%BA%90"
+        }
+      ],
+      "sourceLinks": [
+        "https://auspost.com.au/postcode/6701",
+        "https://auspost.com.au/postcode/6743",
+        "https://horticulture.fairwork.gov.au/how-to-use-piece-rates",
+        "https://horticulture.fairwork.gov.au/pay-and-piece-rates",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462",
+        "https://www.abc.net.au/news/rural/2016-09-22/first-wa-mangoes-for-2016-picked-and-sent-to-perth-markets/7865406",
+        "https://www.aussiewhvcompass.com/job-guides.html",
+        "https://www.aussiewhvcompass.com/job-guides.html#%E9%9B%86%E7%B0%BD%E6%80%8E%E9%BA%BC%E7%9C%8B",
+        "https://www.aussiewhvcompass.com/jobs.html?category=farm",
+        "https://www.aussiewhvcompass.com/map.html",
+        "https://www.aussiewhvcompass.com/visa-days.html",
+        "https://www.carnarvon.org.au/things-to-do/carnarvon/carnarvon-fruit-loop-drive-trail/food-trail.aspx",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000028-summary",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages/pay-guides",
+        "https://www.seek.com.au/",
+        "https://www.wa.gov.au/organisation/private-sector-labour-relations/which-system-of-employment-law-applies",
+        "https://www.workforceaustralia.gov.au/individuals/jobs/"
+      ]
+    },
+    {
+      "canonicalUrl": "https://www.aussiewhvcompass.com/job-guide-retail.html",
+      "markdownUrl": "https://www.aussiewhvcompass.com/ai/job-guide-retail.md",
+      "title": "零售門市 Retail Assistant",
+      "language": "zh-Hant",
+      "sourceContentLastModified": "2027-01-02",
+      "reviewedByDomainProfessional": false,
+      "riskLevel": "high",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "markdownSha256": "4abbe0a7b67698a1ceb1484514dce1147eca478e896ea8b4f621e5fae0a7796c",
+      "sections": [
+        {
+          "title": "零售門市 Retail Assistant",
+          "url": "https://www.aussiewhvcompass.com/job-guide-retail.html#main-content"
+        },
+        {
+          "title": "工作內容",
+          "url": "https://www.aussiewhvcompass.com/job-guide-retail.html#%E5%B7%A5%E4%BD%9C%E5%85%A7%E5%AE%B9"
+        },
+        {
+          "title": "優點",
+          "url": "https://www.aussiewhvcompass.com/job-guide-retail.html#%E5%84%AA%E9%BB%9E"
+        },
+        {
+          "title": "缺點／風險",
+          "url": "https://www.aussiewhvcompass.com/job-guide-retail.html#%E7%BC%BA%E9%BB%9E%EF%BC%8F%E9%A2%A8%E9%9A%AA"
+        },
+        {
+          "title": "薪資怎麼算",
+          "url": "https://www.aussiewhvcompass.com/job-guide-retail.html#%E8%96%AA%E8%B3%87%E6%80%8E%E9%BA%BC%E7%AE%97"
+        },
+        {
+          "title": "需要的條件與證照",
+          "url": "https://www.aussiewhvcompass.com/job-guide-retail.html#%E9%9C%80%E8%A6%81%E7%9A%84%E6%A2%9D%E4%BB%B6%E8%88%87%E8%AD%89%E7%85%A7"
+        },
+        {
+          "title": "417／462 集簽資格",
+          "url": "https://www.aussiewhvcompass.com/job-guide-retail.html#417%EF%BC%8F462-%E9%9B%86%E7%B0%BD%E8%B3%87%E6%A0%BC"
+        },
+        {
+          "title": "適合誰／不適合誰",
+          "url": "https://www.aussiewhvcompass.com/job-guide-retail.html#%E9%81%A9%E5%90%88%E8%AA%B0%EF%BC%8F%E4%B8%8D%E9%81%A9%E5%90%88%E8%AA%B0"
+        },
+        {
+          "title": "自我評估 checklist",
+          "url": "https://www.aussiewhvcompass.com/job-guide-retail.html#%E8%87%AA%E6%88%91%E8%A9%95%E4%BC%B0-checklist"
+        },
+        {
+          "title": "求職管道",
+          "url": "https://www.aussiewhvcompass.com/job-guide-retail.html#%E6%B1%82%E8%81%B7%E7%AE%A1%E9%81%93"
+        },
+        {
+          "title": "常見詐騙與注意事項",
+          "url": "https://www.aussiewhvcompass.com/job-guide-retail.html#%E5%B8%B8%E8%A6%8B%E8%A9%90%E9%A8%99%E8%88%87%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85"
+        },
+        {
+          "title": "西澳在地提醒",
+          "url": "https://www.aussiewhvcompass.com/job-guide-retail.html#%E8%A5%BF%E6%BE%B3%E5%9C%A8%E5%9C%B0%E6%8F%90%E9%86%92"
+        },
+        {
+          "title": "資料來源",
+          "url": "https://www.aussiewhvcompass.com/job-guide-retail.html#%E8%B3%87%E6%96%99%E4%BE%86%E6%BA%90"
+        }
+      ],
+      "sourceLinks": [
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462",
+        "https://www.aussiewhvcompass.com/job-guides.html",
+        "https://www.aussiewhvcompass.com/job-guides.html#%E9%9B%86%E7%B0%BD%E6%80%8E%E9%BA%BC%E7%9C%8B",
+        "https://www.aussiewhvcompass.com/jobs.html",
+        "https://www.aussiewhvcompass.com/map.html",
+        "https://www.aussiewhvcompass.com/visa-days.html",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000004-summary",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages/pay-guides",
+        "https://www.seek.com.au/",
+        "https://www.wa.gov.au/organisation/private-sector-labour-relations/wa-awards-common-jobs",
+        "https://www.wa.gov.au/organisation/private-sector-labour-relations/which-system-of-employment-law-applies",
+        "https://www.workforceaustralia.gov.au/individuals/jobs/"
+      ]
+    },
+    {
+      "canonicalUrl": "https://www.aussiewhvcompass.com/job-guide-seafood.html",
+      "markdownUrl": "https://www.aussiewhvcompass.com/ai/job-guide-seafood.md",
+      "title": "海鮮、漁業與珍珠場 Seafood, Fishing & Pearling",
+      "language": "zh-Hant",
+      "sourceContentLastModified": "2027-01-02",
+      "reviewedByDomainProfessional": false,
+      "riskLevel": "high",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "markdownSha256": "7942d1367a6d832f8d63a0b39bf7a17f476c11a9fc7489f4ba42c1359bfb19e0",
+      "sections": [
+        {
+          "title": "海鮮、漁業與珍珠場 Seafood, Fishing & Pearling",
+          "url": "https://www.aussiewhvcompass.com/job-guide-seafood.html#main-content"
+        },
+        {
+          "title": "工作內容",
+          "url": "https://www.aussiewhvcompass.com/job-guide-seafood.html#%E5%B7%A5%E4%BD%9C%E5%85%A7%E5%AE%B9"
+        },
+        {
+          "title": "優點",
+          "url": "https://www.aussiewhvcompass.com/job-guide-seafood.html#%E5%84%AA%E9%BB%9E"
+        },
+        {
+          "title": "缺點／風險",
+          "url": "https://www.aussiewhvcompass.com/job-guide-seafood.html#%E7%BC%BA%E9%BB%9E%EF%BC%8F%E9%A2%A8%E9%9A%AA"
+        },
+        {
+          "title": "薪資怎麼算",
+          "url": "https://www.aussiewhvcompass.com/job-guide-seafood.html#%E8%96%AA%E8%B3%87%E6%80%8E%E9%BA%BC%E7%AE%97"
+        },
+        {
+          "title": "需要的條件與證照",
+          "url": "https://www.aussiewhvcompass.com/job-guide-seafood.html#%E9%9C%80%E8%A6%81%E7%9A%84%E6%A2%9D%E4%BB%B6%E8%88%87%E8%AD%89%E7%85%A7"
+        },
+        {
+          "title": "417／462 集簽資格",
+          "url": "https://www.aussiewhvcompass.com/job-guide-seafood.html#417%EF%BC%8F462-%E9%9B%86%E7%B0%BD%E8%B3%87%E6%A0%BC"
+        },
+        {
+          "title": "適合誰／不適合誰",
+          "url": "https://www.aussiewhvcompass.com/job-guide-seafood.html#%E9%81%A9%E5%90%88%E8%AA%B0%EF%BC%8F%E4%B8%8D%E9%81%A9%E5%90%88%E8%AA%B0"
+        },
+        {
+          "title": "自我評估 checklist",
+          "url": "https://www.aussiewhvcompass.com/job-guide-seafood.html#%E8%87%AA%E6%88%91%E8%A9%95%E4%BC%B0-checklist"
+        },
+        {
+          "title": "求職管道",
+          "url": "https://www.aussiewhvcompass.com/job-guide-seafood.html#%E6%B1%82%E8%81%B7%E7%AE%A1%E9%81%93"
+        },
+        {
+          "title": "常見詐騙與注意事項",
+          "url": "https://www.aussiewhvcompass.com/job-guide-seafood.html#%E5%B8%B8%E8%A6%8B%E8%A9%90%E9%A8%99%E8%88%87%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85"
+        },
+        {
+          "title": "西澳在地提醒",
+          "url": "https://www.aussiewhvcompass.com/job-guide-seafood.html#%E8%A5%BF%E6%BE%B3%E5%9C%A8%E5%9C%B0%E6%8F%90%E9%86%92"
+        },
+        {
+          "title": "資料來源",
+          "url": "https://www.aussiewhvcompass.com/job-guide-seafood.html#%E8%B3%87%E6%96%99%E4%BE%86%E6%BA%90"
+        }
+      ],
+      "sourceLinks": [
+        "https://auspost.com.au/postcode/6725",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462",
+        "https://www.aussiewhvcompass.com/job-guides.html",
+        "https://www.aussiewhvcompass.com/job-guides.html#%E9%9B%86%E7%B0%BD%E6%80%8E%E9%BA%BC%E7%9C%8B",
+        "https://www.aussiewhvcompass.com/jobs.html",
+        "https://www.aussiewhvcompass.com/map.html",
+        "https://www.aussiewhvcompass.com/visa-days.html",
+        "https://www.dpird.wa.gov.au/environment-and-sustainability/sustainable-fisheries/pearl-oyster-fishery-in-western-australia/",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000068-summary",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000114-summary",
+        "https://www.fairwork.gov.au/newsroom/media-releases/2026-media-releases/july-2026/20260701-minimum-wage-increase-media-release",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages/pay-guides",
+        "https://www.seek.com.au/",
+        "https://www.wa.gov.au/organisation/private-sector-labour-relations/which-system-of-employment-law-applies",
+        "https://www.workforceaustralia.gov.au/individuals/jobs/"
+      ]
+    },
+    {
+      "canonicalUrl": "https://www.aussiewhvcompass.com/job-guide-tourism.html",
+      "markdownUrl": "https://www.aussiewhvcompass.com/ai/job-guide-tourism.md",
+      "title": "旅遊業 Tourism / Tour Guide",
+      "language": "zh-Hant",
+      "sourceContentLastModified": "2027-01-02",
+      "reviewedByDomainProfessional": false,
+      "riskLevel": "high",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "markdownSha256": "482f56b92f417e1716cd5fda3b0c5b575a452b9ea2141bbef66beb79872eec04",
+      "sections": [
+        {
+          "title": "旅遊業 Tourism / Tour Guide",
+          "url": "https://www.aussiewhvcompass.com/job-guide-tourism.html#main-content"
+        },
+        {
+          "title": "工作內容",
+          "url": "https://www.aussiewhvcompass.com/job-guide-tourism.html#%E5%B7%A5%E4%BD%9C%E5%85%A7%E5%AE%B9"
+        },
+        {
+          "title": "優點",
+          "url": "https://www.aussiewhvcompass.com/job-guide-tourism.html#%E5%84%AA%E9%BB%9E"
+        },
+        {
+          "title": "缺點／風險",
+          "url": "https://www.aussiewhvcompass.com/job-guide-tourism.html#%E7%BC%BA%E9%BB%9E%EF%BC%8F%E9%A2%A8%E9%9A%AA"
+        },
+        {
+          "title": "薪資怎麼算",
+          "url": "https://www.aussiewhvcompass.com/job-guide-tourism.html#%E8%96%AA%E8%B3%87%E6%80%8E%E9%BA%BC%E7%AE%97"
+        },
+        {
+          "title": "需要的條件與證照",
+          "url": "https://www.aussiewhvcompass.com/job-guide-tourism.html#%E9%9C%80%E8%A6%81%E7%9A%84%E6%A2%9D%E4%BB%B6%E8%88%87%E8%AD%89%E7%85%A7"
+        },
+        {
+          "title": "417／462 集簽資格",
+          "url": "https://www.aussiewhvcompass.com/job-guide-tourism.html#417%EF%BC%8F462-%E9%9B%86%E7%B0%BD%E8%B3%87%E6%A0%BC"
+        },
+        {
+          "title": "適合誰／不適合誰",
+          "url": "https://www.aussiewhvcompass.com/job-guide-tourism.html#%E9%81%A9%E5%90%88%E8%AA%B0%EF%BC%8F%E4%B8%8D%E9%81%A9%E5%90%88%E8%AA%B0"
+        },
+        {
+          "title": "自我評估 checklist",
+          "url": "https://www.aussiewhvcompass.com/job-guide-tourism.html#%E8%87%AA%E6%88%91%E8%A9%95%E4%BC%B0-checklist"
+        },
+        {
+          "title": "求職管道",
+          "url": "https://www.aussiewhvcompass.com/job-guide-tourism.html#%E6%B1%82%E8%81%B7%E7%AE%A1%E9%81%93"
+        },
+        {
+          "title": "常見詐騙與注意事項",
+          "url": "https://www.aussiewhvcompass.com/job-guide-tourism.html#%E5%B8%B8%E8%A6%8B%E8%A9%90%E9%A8%99%E8%88%87%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85"
+        },
+        {
+          "title": "西澳在地提醒",
+          "url": "https://www.aussiewhvcompass.com/job-guide-tourism.html#%E8%A5%BF%E6%BE%B3%E5%9C%A8%E5%9C%B0%E6%8F%90%E9%86%92"
+        },
+        {
+          "title": "資料來源",
+          "url": "https://www.aussiewhvcompass.com/job-guide-tourism.html#%E8%B3%87%E6%96%99%E4%BE%86%E6%BA%90"
+        }
+      ],
+      "sourceLinks": [
+        "https://auspost.com.au/postcode/6743",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462",
+        "https://www.aussiewhvcompass.com/job-guides.html",
+        "https://www.aussiewhvcompass.com/job-guides.html#%E9%9B%86%E7%B0%BD%E6%80%8E%E9%BA%BC%E7%9C%8B",
+        "https://www.aussiewhvcompass.com/jobs.html?category=hospitality",
+        "https://www.aussiewhvcompass.com/map.html",
+        "https://www.aussiewhvcompass.com/visa-days.html",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000063-summary",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000080-summary",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000093-summary",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages/pay-guides",
+        "https://www.seek.com.au/",
+        "https://www.wa.gov.au/organisation/private-sector-labour-relations/which-system-of-employment-law-applies",
+        "https://www.wa.gov.au/organisation/racing-gaming-and-liquor/mandatory-training-licensees-approved-managers-and-employees",
+        "https://www.workforceaustralia.gov.au/individuals/jobs/"
+      ]
+    },
+    {
+      "canonicalUrl": "https://www.aussiewhvcompass.com/job-guide-vineyard.html",
+      "markdownUrl": "https://www.aussiewhvcompass.com/ai/job-guide-vineyard.md",
+      "title": "葡萄園與釀酒季 Vineyard / Vintage",
+      "language": "zh-Hant",
+      "sourceContentLastModified": "2027-01-02",
+      "reviewedByDomainProfessional": false,
+      "riskLevel": "high",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "markdownSha256": "50ff626936d461f498f005df45260825ef9c900da0bd59098850fd570080ccb9",
+      "sections": [
+        {
+          "title": "葡萄園與釀酒季 Vineyard / Vintage",
+          "url": "https://www.aussiewhvcompass.com/job-guide-vineyard.html#main-content"
+        },
+        {
+          "title": "工作內容",
+          "url": "https://www.aussiewhvcompass.com/job-guide-vineyard.html#%E5%B7%A5%E4%BD%9C%E5%85%A7%E5%AE%B9"
+        },
+        {
+          "title": "優點",
+          "url": "https://www.aussiewhvcompass.com/job-guide-vineyard.html#%E5%84%AA%E9%BB%9E"
+        },
+        {
+          "title": "缺點／風險",
+          "url": "https://www.aussiewhvcompass.com/job-guide-vineyard.html#%E7%BC%BA%E9%BB%9E%EF%BC%8F%E9%A2%A8%E9%9A%AA"
+        },
+        {
+          "title": "薪資怎麼算",
+          "url": "https://www.aussiewhvcompass.com/job-guide-vineyard.html#%E8%96%AA%E8%B3%87%E6%80%8E%E9%BA%BC%E7%AE%97"
+        },
+        {
+          "title": "需要的條件與證照",
+          "url": "https://www.aussiewhvcompass.com/job-guide-vineyard.html#%E9%9C%80%E8%A6%81%E7%9A%84%E6%A2%9D%E4%BB%B6%E8%88%87%E8%AD%89%E7%85%A7"
+        },
+        {
+          "title": "417／462 集簽資格",
+          "url": "https://www.aussiewhvcompass.com/job-guide-vineyard.html#417%EF%BC%8F462-%E9%9B%86%E7%B0%BD%E8%B3%87%E6%A0%BC"
+        },
+        {
+          "title": "適合誰／不適合誰",
+          "url": "https://www.aussiewhvcompass.com/job-guide-vineyard.html#%E9%81%A9%E5%90%88%E8%AA%B0%EF%BC%8F%E4%B8%8D%E9%81%A9%E5%90%88%E8%AA%B0"
+        },
+        {
+          "title": "自我評估 checklist",
+          "url": "https://www.aussiewhvcompass.com/job-guide-vineyard.html#%E8%87%AA%E6%88%91%E8%A9%95%E4%BC%B0-checklist"
+        },
+        {
+          "title": "求職管道",
+          "url": "https://www.aussiewhvcompass.com/job-guide-vineyard.html#%E6%B1%82%E8%81%B7%E7%AE%A1%E9%81%93"
+        },
+        {
+          "title": "常見詐騙與注意事項",
+          "url": "https://www.aussiewhvcompass.com/job-guide-vineyard.html#%E5%B8%B8%E8%A6%8B%E8%A9%90%E9%A8%99%E8%88%87%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85"
+        },
+        {
+          "title": "西澳在地提醒",
+          "url": "https://www.aussiewhvcompass.com/job-guide-vineyard.html#%E8%A5%BF%E6%BE%B3%E5%9C%A8%E5%9C%B0%E6%8F%90%E9%86%92"
+        },
+        {
+          "title": "資料來源",
+          "url": "https://www.aussiewhvcompass.com/job-guide-vineyard.html#%E8%B3%87%E6%96%99%E4%BE%86%E6%BA%90"
+        }
+      ],
+      "sourceLinks": [
+        "https://auspost.com.au/postcode/6285",
+        "https://horticulture.fairwork.gov.au/pay-and-piece-rates",
+        "https://horticulture.fairwork.gov.au/pay-piecework-rates/how-to-use-piecework-agreements-wine-award",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462",
+        "https://margaretriver.wine/classic-conditions-deliver-standout-margaret-river-vintage-2025/",
+        "https://margaretriver.wine/reports-statistics/",
+        "https://www.aussiewhvcompass.com/job-guides.html",
+        "https://www.aussiewhvcompass.com/job-guides.html#%E9%9B%86%E7%B0%BD%E6%80%8E%E9%BA%BC%E7%9C%8B",
+        "https://www.aussiewhvcompass.com/jobs.html?category=farm",
+        "https://www.aussiewhvcompass.com/map.html",
+        "https://www.aussiewhvcompass.com/visa-days.html",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000028-summary",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000090-summary",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages/pay-guides",
+        "https://www.seek.com.au/",
+        "https://www.wa.gov.au/organisation/private-sector-labour-relations/which-system-of-employment-law-applies",
+        "https://www.wa.gov.au/organisation/racing-gaming-and-liquor/mandatory-training-licensees-approved-managers-and-employees",
+        "https://www.workforceaustralia.gov.au/individuals/jobs/"
+      ]
+    },
+    {
+      "canonicalUrl": "https://www.aussiewhvcompass.com/job-guide-warehouse.html",
+      "markdownUrl": "https://www.aussiewhvcompass.com/ai/job-guide-warehouse.md",
+      "title": "倉庫與工廠 Warehouse / Factory Hand",
+      "language": "zh-Hant",
+      "sourceContentLastModified": "2027-01-02",
+      "reviewedByDomainProfessional": false,
+      "riskLevel": "high",
+      "evidenceCardScope": "no-evidence-card",
+      "evidenceCardCheckedAt": null,
+      "markdownSha256": "727d23be155725f115c00da54fbce38dcee5f4963c7e3a82d8d95b503709a67a",
+      "sections": [
+        {
+          "title": "倉庫與工廠 Warehouse / Factory Hand",
+          "url": "https://www.aussiewhvcompass.com/job-guide-warehouse.html#main-content"
+        },
+        {
+          "title": "工作內容",
+          "url": "https://www.aussiewhvcompass.com/job-guide-warehouse.html#%E5%B7%A5%E4%BD%9C%E5%85%A7%E5%AE%B9"
+        },
+        {
+          "title": "優點",
+          "url": "https://www.aussiewhvcompass.com/job-guide-warehouse.html#%E5%84%AA%E9%BB%9E"
+        },
+        {
+          "title": "缺點／風險",
+          "url": "https://www.aussiewhvcompass.com/job-guide-warehouse.html#%E7%BC%BA%E9%BB%9E%EF%BC%8F%E9%A2%A8%E9%9A%AA"
+        },
+        {
+          "title": "薪資怎麼算",
+          "url": "https://www.aussiewhvcompass.com/job-guide-warehouse.html#%E8%96%AA%E8%B3%87%E6%80%8E%E9%BA%BC%E7%AE%97"
+        },
+        {
+          "title": "需要的條件與證照",
+          "url": "https://www.aussiewhvcompass.com/job-guide-warehouse.html#%E9%9C%80%E8%A6%81%E7%9A%84%E6%A2%9D%E4%BB%B6%E8%88%87%E8%AD%89%E7%85%A7"
+        },
+        {
+          "title": "417／462 集簽資格",
+          "url": "https://www.aussiewhvcompass.com/job-guide-warehouse.html#417%EF%BC%8F462-%E9%9B%86%E7%B0%BD%E8%B3%87%E6%A0%BC"
+        },
+        {
+          "title": "適合誰／不適合誰",
+          "url": "https://www.aussiewhvcompass.com/job-guide-warehouse.html#%E9%81%A9%E5%90%88%E8%AA%B0%EF%BC%8F%E4%B8%8D%E9%81%A9%E5%90%88%E8%AA%B0"
+        },
+        {
+          "title": "自我評估 checklist",
+          "url": "https://www.aussiewhvcompass.com/job-guide-warehouse.html#%E8%87%AA%E6%88%91%E8%A9%95%E4%BC%B0-checklist"
+        },
+        {
+          "title": "求職管道",
+          "url": "https://www.aussiewhvcompass.com/job-guide-warehouse.html#%E6%B1%82%E8%81%B7%E7%AE%A1%E9%81%93"
+        },
+        {
+          "title": "常見詐騙與注意事項",
+          "url": "https://www.aussiewhvcompass.com/job-guide-warehouse.html#%E5%B8%B8%E8%A6%8B%E8%A9%90%E9%A8%99%E8%88%87%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85"
+        },
+        {
+          "title": "西澳在地提醒",
+          "url": "https://www.aussiewhvcompass.com/job-guide-warehouse.html#%E8%A5%BF%E6%BE%B3%E5%9C%A8%E5%9C%B0%E6%8F%90%E9%86%92"
+        },
+        {
+          "title": "資料來源",
+          "url": "https://www.aussiewhvcompass.com/job-guide-warehouse.html#%E8%B3%87%E6%96%99%E4%BE%86%E6%BA%90"
+        }
+      ],
+      "sourceLinks": [
+        "https://auspost.com.au/postcode/6230",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417",
+        "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462",
+        "https://www.aussiewhvcompass.com/job-guides.html",
+        "https://www.aussiewhvcompass.com/job-guides.html#%E9%9B%86%E7%B0%BD%E6%80%8E%E9%BA%BC%E7%9C%8B",
+        "https://www.aussiewhvcompass.com/jobs.html?category=factory",
+        "https://www.aussiewhvcompass.com/map.html",
+        "https://www.aussiewhvcompass.com/visa-days.html",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000010-summary",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000073-summary",
+        "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000084-summary",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages",
+        "https://www.fairwork.gov.au/pay-and-wages/minimum-wages/pay-guides",
+        "https://www.seek.com.au/",
+        "https://www.southernports.com.au/our-story/our-ports/port-of-bunbury",
+        "https://www.wa.gov.au/organisation/private-sector-labour-relations/which-system-of-employment-law-applies",
+        "https://www.workforceaustralia.gov.au/individuals/jobs/",
+        "https://www.worksafe.wa.gov.au/high-risk-work-licence-classes"
       ]
     },
     {

@@ -16,7 +16,7 @@
 
 台灣護照目前使用 Working Holiday visa（subclass 417）；本頁依內政部公開資料整理，個人結果仍以官方系統與核准信為準。2026-08-30 查核
 
-集簽工具箱 [集簽天數計算器](https://www.aussiewhvcompass.com/visa-days.html) · [2027 集簽新制時間軸](https://www.aussiewhvcompass.com/rules-2027.html) · [澳洲官方連結與急難求助](https://www.aussiewhvcompass.com/official-links.html)
+集簽工具箱 [常見工作圖鑑](https://www.aussiewhvcompass.com/job-guides.html) · [集簽天數計算器](https://www.aussiewhvcompass.com/visa-days.html) · [2027 集簽新制時間軸](https://www.aussiewhvcompass.com/rules-2027.html) · [澳洲官方連結與急難求助](https://www.aussiewhvcompass.com/official-links.html)
 
 簽證與集簽417／462 適用2026-08 查核
 

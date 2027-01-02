@@ -29,11 +29,87 @@
   },
   "index.html": {
     "lastModified": "2027-01-02",
-    "sha256": "dbac044deb086938496c26581ce8ac438eaa39668f591b9d24b83356c691cae0"
+    "sha256": "0562037869cec4c62bf62608a862e61fa359775cc235dd1c55ca3e520ff61c23"
+  },
+  "job-guide-au-pair.html": {
+    "lastModified": "2027-01-02",
+    "sha256": "65a20611f9e6e514013d58ad78a7c03579c5004f3ee469b1881fcd08a13d648c"
+  },
+  "job-guide-barista.html": {
+    "lastModified": "2027-01-02",
+    "sha256": "8a2892cb9bb8874b64085893dd06d90dd477ae25972e4ef5c3d0da0f08bf918f"
+  },
+  "job-guide-care.html": {
+    "lastModified": "2027-01-02",
+    "sha256": "dd409b7fc3b8e388917976a16dd927866e8351a049d72e0f870e591ac9020227"
+  },
+  "job-guide-cleaning.html": {
+    "lastModified": "2027-01-02",
+    "sha256": "5b93621ac44755afaa1eba8cea55c4a6e479cd036381b96088fd8e48570cc831"
+  },
+  "job-guide-construction.html": {
+    "lastModified": "2027-01-02",
+    "sha256": "92a7c75ab410270f9d306b22fda676be3de8d67f2b9bc64a8de3a783708d8451"
+  },
+  "job-guide-delivery.html": {
+    "lastModified": "2027-01-02",
+    "sha256": "9d12541ac9e0c21155f5fc831686e45bf1527286f0a4d5220b772fb5511cc4ad"
+  },
+  "job-guide-fifo-camp.html": {
+    "lastModified": "2027-01-02",
+    "sha256": "e20ea95ed6cb2c7d55cdd97e5aa58cc9ddfcfb333af5ac6d5eb4a7a7a0be31ec"
+  },
+  "job-guide-front-of-house.html": {
+    "lastModified": "2027-01-02",
+    "sha256": "dd06e834515f04d02da3296f9a63c7217ae6f375d83abab16cc4f48aa9001e26"
+  },
+  "job-guide-housekeeping.html": {
+    "lastModified": "2027-01-02",
+    "sha256": "b13106fa16c6f408f1665aeccaa65304ba187e1a6bf4b793c5e2b4fb783f3ea7"
+  },
+  "job-guide-kitchen.html": {
+    "lastModified": "2027-01-02",
+    "sha256": "e7a1fb65cc2e49d1209af407685da53ff191a9dfb4afdf14863c392547875359"
+  },
+  "job-guide-meat-works.html": {
+    "lastModified": "2027-01-02",
+    "sha256": "223141de49de19d6b300ccd2044b16c0d8a3ccfbb822f47d641ca2ebad951e34"
+  },
+  "job-guide-packing-shed.html": {
+    "lastModified": "2027-01-02",
+    "sha256": "c4dae7167270949d46492fe2076da9bd13d2a2d4e35cd5adbee0efd82b0f9bf5"
+  },
+  "job-guide-picking.html": {
+    "lastModified": "2027-01-02",
+    "sha256": "213489e7d162bf909244bdf36bcc9dd701fb4560cab263995b8b5ffb5f7ef286"
+  },
+  "job-guide-retail.html": {
+    "lastModified": "2027-01-02",
+    "sha256": "dac445746c0c678a9e3b51917b8936950efe49436a5fc7eb55285000f79b1bd4"
+  },
+  "job-guide-seafood.html": {
+    "lastModified": "2027-01-02",
+    "sha256": "93838a5f2022387a980e6864d0660ff45635ad677bf073c36ae9c47132b56c51"
+  },
+  "job-guide-tourism.html": {
+    "lastModified": "2027-01-02",
+    "sha256": "9e9b9abb81edb5181daa507dc94adab7f94217bb50d1df52f99a4054d2ed2359"
+  },
+  "job-guide-vineyard.html": {
+    "lastModified": "2027-01-02",
+    "sha256": "d8c99695bf386e4836e07be1eeb2935c7151407eef520e325c81c716f6c4f211"
+  },
+  "job-guide-warehouse.html": {
+    "lastModified": "2027-01-02",
+    "sha256": "6ad736ca458686d105e85e875f0b00f6a497025f9c66eea61ede718c72ee9472"
+  },
+  "job-guides.html": {
+    "lastModified": "2027-01-02",
+    "sha256": "dc33e911368fff8301e185a73061532fee095080e8f751b2d5162b69c63367ee"
   },
   "jobs.html": {
     "lastModified": "2027-01-02",
-    "sha256": "c8c5911e49d5158f8fd9587bd5fbf036ee79587df5f11cb75c52b677653d80db"
+    "sha256": "794586e37321ba321425c328cf6185bd80cf740c17a794403a851dc767a29c4e"
   },
   "lang/ar/index.html": {
     "lastModified": "2026-08-30",
@@ -225,7 +301,7 @@
   },
   "visa.html": {
     "lastModified": "2027-01-02",
-    "sha256": "205f889f7f8b9ad964a7cfb209aa00a620cd65e881bf124454fd24996f1f1af8"
+    "sha256": "86aa8a6cd9aa5a5e16f57f443ccfab814b514f9bb76ffe75b87b9a129f60cb46"
   },
   "why.html": {
     "lastModified": "2026-08-31",
@@ -233,6 +309,6 @@
   },
   "work.html": {
     "lastModified": "2027-01-02",
-    "sha256": "b5abe73ef522a34b7084678489dd6ffae50b74c3a8f1f639a594e2b1cfb7d625"
+    "sha256": "5578819b19949b19e357efa8bfdcaa74197958991cb2eccc6eb6a7244ff18a9f"
   }
 }
