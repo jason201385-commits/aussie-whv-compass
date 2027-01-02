@@ -88,3 +88,38 @@ test("four ordered static checklists with dated government sources", () => {
   }
   assert.match(html, /<button [^>]*id="route-reset"/);
 });
+
+test("stage one guides include three takeaways, actions, pitfalls and dated official sources", () => {
+  for (const href of [
+    "visa.html#first",
+    "visa.html#apply",
+    "prep.html#lanrenbao-packing",
+  ]) {
+    assert.ok(stages[0][1].includes(`href="${href}"`), href);
+    const [file, id] = href.split("#");
+    const page = readFileSync(file, "utf8");
+    const article = page
+      .split(`<article aria-labelledby="${id}">`)[1]
+      ?.split("</article>")[0];
+    assert.ok(article?.includes(`<h2 id="${id}">`), href);
+    assert.doesNotMatch(article, /保證|一定/);
+    const summary = article.match(
+      /<h3>三行摘要<\/h3>\s*<ul>([\s\S]*?)<\/ul>/,
+    )[1];
+    assert.equal([...summary.matchAll(/<li>.+?<\/li>/g)].length, 3);
+    assert.match(article, /<h3>步驟<\/h3>\s*<ol[^>]*>\s*<li>.+<\/li>\s*<li>/);
+    assert.match(article, /<h3>常見地雷<\/h3>\s*<p[^>]*>.+<\/p>/);
+    assert.match(
+      article,
+      /官方來源｜2027-01-02 查核.*href="https:\/\/[\w.-]+\.gov\.au\//,
+    );
+    for (const [, link] of article.matchAll(/href="([^"]+)"/g)) {
+      const url = new URL(link, new URL(file, base));
+      assert.equal(url.protocol, "https:");
+      if (url.origin !== base.origin) continue;
+      const target = readFileSync(url.pathname.slice(1), "utf8");
+      if (url.hash)
+        assert.ok(target.includes(`id="${url.hash.slice(1)}"`), link);
+    }
+  }
+});

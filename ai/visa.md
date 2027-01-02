@@ -20,7 +20,7 @@
 
 台灣護照目前使用 Working Holiday visa（subclass 417）；本頁依內政部公開資料整理，個人結果仍以官方系統與核准信為準。2026-08-30 查核
 
-集簽工具箱 [常見工作圖鑑](https://www.aussiewhvcompass.com/job-guides.html) · [集簽天數計算器](https://www.aussiewhvcompass.com/visa-days.html) · [2027 集簽新制時間軸](https://www.aussiewhvcompass.com/rules-2027.html) · [澳洲官方連結與急難求助](https://www.aussiewhvcompass.com/official-links.html)
+指定工作（俗稱集簽）工具箱 [常見工作圖鑑](https://www.aussiewhvcompass.com/job-guides.html) · [集簽天數計算器](https://www.aussiewhvcompass.com/visa-days.html) · [2027 集簽新制時間軸](https://www.aussiewhvcompass.com/rules-2027.html) · [澳洲官方連結與急難求助](https://www.aussiewhvcompass.com/official-links.html)
 
 簽證與集簽417／462 適用2026-08 查核
 
@@ -56,23 +56,77 @@
 
 **完整內容與參考資料** [這份工作到底能不能算二簽或三簽？](https://www.aussiewhvcompass.com/visa.html#where) [首簽](https://www.aussiewhvcompass.com/visa.html#first) [申請流程](https://www.aussiewhvcompass.com/visa.html#apply) [簽證能做什麼](https://www.aussiewhvcompass.com/visa.html#rights) [二簽與三簽（集簽）](https://www.aussiewhvcompass.com/visa.html#second) [天數怎麼算](https://www.aussiewhvcompass.com/visa.html#counting) [哪些工作與地區](https://www.aussiewhvcompass.com/visa.html#where) [證據保存](https://www.aussiewhvcompass.com/visa.html#evidence) [同雇主 6 個月限制](https://www.aussiewhvcompass.com/visa.html#sixmonth) [被剝削怎麼辦](https://www.aussiewhvcompass.com/visa.html#protect) [近年變動總整理](https://www.aussiewhvcompass.com/visa.html#changes)
 
-## 首簽（First Working Holiday visa）
+## 台灣護照與 417 首簽資格懶人包
 
 [Section permalink](https://www.aussiewhvcompass.com/visa.html#first)
 
-| 年齡 | **18–30 歲**（須在 31 歲生日前送出申請；30 歲送件、審理中滿 31 歲仍可下簽）。注意：英、德、韓等國已放寬到 35 歲，**台灣沒有**，別被別國資訊誤導。 |
-| --- | --- |
-| 費用 | **A$840**（2026-07-01 起；幾乎年年調漲，刷卡另有小額手續費） |
-| 財力 | 約 **A$5,000** ＋ 離澳機票（或買票的錢）；建議附上證明避免補件延遲 |
-| 基本條件 | 從澳洲**境外**線上申請；第一次持 417/462 入境；不得攜帶受撫養子女；符合健康與品行要求（近 10 年在任一國累計住滿 12 個月，可能被要求良民證） |
-| 效期 | 入境後停留 **12 個月**，期間可多次出入境；可讀書/受訓最多 4 個月 |
-| 名額 | 台灣的 417 **沒有名額上限、沒有抽籤**（抽籤制只影響 462 的中國、印度、越南等國） |
+### 三行摘要
 
-來源：[內政部 First WHV 417](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/first-working-holiday-417)｜2026-08-28 查核
+[Section permalink](https://www.aussiewhvcompass.com/visa.html#main-content)
 
-## 申請流程（全程線上，自己來就好）
+- 持台灣一般護照，申請時須滿 18 歲、未滿 31 歲。
+
+- 先查過往入境紀錄，首簽送件與核准時都須人在澳洲境外。
+
+- 準備在澳生活費及離澳旅費，在澳期間不得有受扶養子女隨行。
+
+### 步驟
+
+[Section permalink](https://www.aussiewhvcompass.com/visa.html#main-content)
+
+- **拿出護照對日期。**台灣的公務、外交護照不適用。用出生日期對照預計送件日，接近 31 歲生日就提早準備文件。
+
+- **翻出舊核准信和出入境紀錄。**曾持 462 在澳洲停留者不得申請 417。曾持 417 在澳洲停留，請先核對[二簽與三簽條件](https://www.aussiewhvcompass.com/visa.html#second)。
+
+- **檢查旅程安排。**以度假為主要目的，確認有合理機會找到工作。把生活費與離澳交通費分開列，依申請清單備妥財力證明，可先用[無收入緩衝試算](https://www.aussiewhvcompass.com/cost.html#runway)估算生活費。
+
+- 逐項核對官方首簽頁的健康與品行等要求，再看[線上送件步驟](https://www.aussiewhvcompass.com/visa.html#apply)。
+
+### 常見地雷
+
+[Section permalink](https://www.aussiewhvcompass.com/visa.html#main-content)
+
+別套用其他護照的年齡上限，也別把建立帳號的日期當成申請日。若曾獲核簽但沒赴澳，先分清核准日期與實際入境紀錄。
+
+官方來源｜2027-01-02 查核｜[澳洲內政部（Home Affairs）417 首簽](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/first-working-holiday-417)、[護照與年齡表（附表 1）](https://www.legislation.gov.au/F2026L00878/latest/text)、[澳洲移民規則（1225、417.211、417.411）](https://www.legislation.gov.au/F1996B03551/latest/text)
+
+## ImmiAccount 送件、簽證費與健檢懶人包
 
 [Section permalink](https://www.aussiewhvcompass.com/visa.html#apply)
+
+### 三行摘要
+
+[Section permalink](https://www.aussiewhvcompass.com/visa.html#main-content)
+
+- 核對[首簽資格](https://www.aussiewhvcompass.com/visa.html#first)後，在澳洲境外登入 ImmiAccount 填表。
+
+- 一般 417 首簽基本申請費為 A$840，付款前再核對系統總額。
+
+- 送件後查看 Messages，若收到健檢要求，依通知期限安排。
+
+### 步驟
+
+[Section permalink](https://www.aussiewhvcompass.com/visa.html#main-content)
+
+- 在官方估價工具選 417 首簽，填入護照國別、預計送件日期和所在地，記下估價。
+
+- 登入或建立 [ImmiAccount](https://online.immi.gov.au/)，選 First Working Holiday visa，對照護照填寫英文姓名、生日和護照號碼。
+
+- 依清單選擇文件類別並上傳，逐項查看 Received 下的檔名。送出前再讀一次答案，依系統指示付款並保存收據。
+
+- 打開案件的 Messages，記下補件項目與截止日。若需健檢，依指示完成病史問卷，找出轉介信上的 HAP ID，用它向指定健檢院所預約。
+
+- 收到核准信後，核對入境期限與簽證條件，另存副本，再安排[保險、預算與行李](https://www.aussiewhvcompass.com/prep.html#lanrenbao-packing)。
+
+### 常見地雷
+
+[Section permalink](https://www.aussiewhvcompass.com/visa.html#main-content)
+
+Received 只表示附件已收到。別拿繳費收據當核准信，也別照朋友的檢查項目自行掛號。若有人催你匯款，先看[防詐指南](https://www.aussiewhvcompass.com/scam.html)。
+
+官方來源｜2027-01-02 查核
+澳洲內政部（Home Affairs）
+[簽證費估算](https://immi.homeaffairs.gov.au/visas/visa-pricing-estimator)、[上傳文件](https://immi.homeaffairs.gov.au/help-support/applying-online-or-on-paper/online/attach-documents-to-your-application)、[送件後查詢](https://immi.homeaffairs.gov.au/help-support/applying-online-or-on-paper/online/after-you-apply)、[安排健檢](https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/health/arrange-your-health-examinations)、[移民規則第 1225 項](https://www.legislation.gov.au/F1996B03551/latest/text)
 
 ### 四個節點先記住
 
@@ -85,18 +139,6 @@
 - **等官方通知**需要體檢、辨識或補件再照通知做
 
 - **收到核准信**保存 grant letter，再依日期安排機票
-
-- 建立 [ImmiAccount](https://online.immi.gov.au/)，線上填表。
-
-- 上傳文件：護照個資頁、出生證明（要有父母姓名，可用戶籍謄本）、財力證明、改名證明（如適用）。非英文文件附英譯（境外譯者需附姓名聯絡方式與資歷，不用公證）。彩色掃描，多頁存成單一檔案。
-
-- 繳費後才開始審理，記下交易參考號。
-
-- 體檢與生物辨識：**不一定每個人都要**，等部門通知再做即可（也可事先用 My Health Declarations 自主體檢）。
-
-- 等核准信（grant letter），保存副本。官方明示近期收件量大、審理比以往慢——**拿到書面核准前不要訂機票**。
-
-**不需要代辦。**417 是設計給年輕人自己申請的簽證，表格全線上、無面試。付錢請人「保證下簽」不會提高核准率，還可能遇到[詐騙](https://www.aussiewhvcompass.com/scam.html)。看不懂英文可以搭配翻譯工具逐欄填。
 
 ### 簽證還沒下來？先看官方進度資訊
 

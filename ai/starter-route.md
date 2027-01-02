@@ -38,6 +38,12 @@
 
 - [ ] 隨身帶護照、核簽通知、保單和住宿地址，另存離線備份。
 
+### 行前懶人包
+
+[Section permalink](https://www.aussiewhvcompass.com/starter-route.html#main-content)
+
+[台灣護照與 417 首簽資格](https://www.aussiewhvcompass.com/visa.html#first) [ImmiAccount 送件、簽證費與健檢](https://www.aussiewhvcompass.com/visa.html#apply) [海外保險、落地預算與行李](https://www.aussiewhvcompass.com/prep.html#lanrenbao-packing)
+
 ### 站內工具與攻略
 
 [Section permalink](https://www.aussiewhvcompass.com/starter-route.html#prepare-tools)

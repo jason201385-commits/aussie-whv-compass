@@ -32,7 +32,7 @@
 
 [簽證還沒核准，我現在能準備什麼？**先做：**先準備護照、英文、預算與資料，不做不可退的大額承諾。看下簽前後時間軸](https://www.aussiewhvcompass.com/prep.html#timeline) [剛落地的 72 小時，事情要怎麼排？**先做：**先確保住宿、連線、交通與付款方式，再處理後續行政手續。查看落地 72 小時](https://www.aussiewhvcompass.com/prep.html#72h) [TFN、銀行、myGov 和 super 要先辦哪個？**先做：**先看各項用途與到職資料，不把帳密或證件交給陌生人代辦。查看第一週手續](https://www.aussiewhvcompass.com/prep.html#first-week) [我怕漏東漏西，只想要一張清單**先做：**直接使用本機互動清單；只勾你已完成的項目。打開行前檢查清單](https://www.aussiewhvcompass.com/prep.html#checklist)
 
-**完整內容與參考資料** [第一站城市比較](https://www.aussiewhvcompass.com/prep.html#first-city) [出發前時間軸](https://www.aussiewhvcompass.com/prep.html#timeline) [錢怎麼帶](https://www.aussiewhvcompass.com/prep.html#money) [行李](https://www.aussiewhvcompass.com/prep.html#luggage) [落地 72 小時](https://www.aussiewhvcompass.com/prep.html#72h) [第一週三大號](https://www.aussiewhvcompass.com/prep.html#first-week) [常見錯誤快查](https://www.aussiewhvcompass.com/prep.html#mistakes) [互動清單](https://www.aussiewhvcompass.com/prep.html#checklist)
+**完整內容與參考資料** [第一站城市比較](https://www.aussiewhvcompass.com/prep.html#first-city) [保險、預算與行李](https://www.aussiewhvcompass.com/prep.html#lanrenbao-packing) [出發前時間軸](https://www.aussiewhvcompass.com/prep.html#timeline) [錢怎麼帶](https://www.aussiewhvcompass.com/prep.html#money) [行李](https://www.aussiewhvcompass.com/prep.html#luggage) [落地 72 小時](https://www.aussiewhvcompass.com/prep.html#72h) [第一週三大號](https://www.aussiewhvcompass.com/prep.html#first-week) [常見錯誤快查](https://www.aussiewhvcompass.com/prep.html#mistakes) [互動清單](https://www.aussiewhvcompass.com/prep.html#checklist)
 
 ## 第一站去哪？先比住得起、到得了、做得來
 
@@ -91,6 +91,38 @@
 - 坎培拉 Canberra（ACT）：[Transport Canberra](https://www.transport.act.gov.au/home)
 
 比較方法為本站編輯建議；來源為上列政府／公共交通營運單位｜2026-09-17 查核（僅交通入口與比較方法，未查核城市行情）。
+
+## 海外保險、落地預算與行李懶人包
+
+[Section permalink](https://www.aussiewhvcompass.com/prep.html#lanrenbao-packing)
+
+### 三行摘要
+
+[Section permalink](https://www.aussiewhvcompass.com/prep.html#main-content)
+
+- 把打算做的工作列出來，逐項問保險公司是否承保。
+
+- 先扣掉押金等一次性支出，再算存款能撐幾週。
+
+- 重要文件隨身帶，食品先查入境規定再打包。
+
+### 步驟
+
+[Section permalink](https://www.aussiewhvcompass.com/prep.html#main-content)
+
+- **拿工作情境問保險公司。**例如「我在果園搬運時受傷，門診和住院各要自付多少？」請對方指出保單條款，核對保障起訖日、除外責任與理賠文件，存好海外聯絡電話。詳見[保險比較](https://www.aussiewhvcompass.com/health.html#insurance)。
+
+- **用澳幣試算。**從目前可動用的錢扣掉還沒付的機票、保費、押金、短租租金及短租期間的餐費、交通與通訊費，另留離澳與緊急備用金。把餘額除以短租結束後每週的房租、餐費、交通和通訊費合計，就是之後能支應的週數。用[試算器](https://www.aussiewhvcompass.com/cost.html#runway)換成較高週租再算一次。
+
+- **分袋打包。**護照、[核准信](https://www.aussiewhvcompass.com/visa.html#apply)、保單和第一晚地址放隨身包，存好離線副本。零食和伴手禮逐件查澳洲邊境執法局（ABF）的食品清單，抵澳時按入境卡問題如實申報。
+
+### 常見地雷
+
+[Section permalink](https://www.aussiewhvcompass.com/prep.html#main-content)
+
+別只比保費而漏看工作限制。押金還沒退、薪水還沒入帳，都別算進可用現金。真空包裝的肉乾也要先查輸入限制。
+
+官方來源｜2027-01-02 查核｜[澳洲內政部（Home Affairs）醫療保險指引](https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/health/adequate-health-insurance)、[ABF 食品入境與申報](https://www.abf.gov.au/entering-and-leaving-australia/can-you-bring-it-in/categories/food)。預算算法與分袋方式為本站建議。
 
 ## 一、出發前時間軸
 

@@ -3,6 +3,12 @@ const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
 
+function serveLocal(route) {
+  const url = new URL(route.request().url());
+  if (url.host !== "route.test") return route.abort();
+  return route.fulfill({ path: "." + url.pathname });
+}
+
 (async () => {
   const browser = await chromium.launch({
     executablePath: process.env.CHROMIUM_PATH || "/usr/bin/google-chrome",
@@ -10,6 +16,38 @@ const path = require("node:path");
   const logs = path.resolve("../aussie-whv-compass-jobs-logs");
   fs.mkdirSync(logs, { recursive: true });
   try {
+    const mobile = await browser.newPage({
+      viewport: { width: 390, height: 844 },
+    });
+    await mobile.route("**/*", serveLocal);
+    const articles = [
+      "visa.html#first",
+      "visa.html#apply",
+      "prep.html#lanrenbao-packing",
+    ];
+    for (const [index, href] of articles.entries()) {
+      await mobile.goto("https://route.test/" + href);
+      const article = mobile.locator(
+        `article[aria-labelledby="${href.split("#")[1]}"]`,
+      );
+      await article.waitFor();
+      await mobile.evaluate(() => document.fonts.ready);
+      assert.ok(
+        await article.evaluate(
+          (el) =>
+            document.documentElement.scrollWidth <= innerWidth &&
+            el.scrollWidth <= el.clientWidth,
+        ),
+        href,
+      );
+      const screenshot = path.join(
+        logs,
+        `local-article-${index + 1}-mobile.png`,
+      );
+      if (!fs.existsSync(screenshot))
+        await mobile.screenshot({ path: screenshot });
+    }
+    await mobile.close();
     for (const [width, mode] of [
       [1280, "normal"],
       [390, "normal"],
@@ -23,11 +61,7 @@ const path = require("node:path");
       const errors = [];
       page.on("pageerror", (error) => errors.push(error.message));
       page.setDefaultTimeout(5000);
-      await page.route("**/*", (route) => {
-        const url = new URL(route.request().url());
-        if (url.host !== "route.test") return route.abort();
-        return route.fulfill({ path: "." + url.pathname });
-      });
+      await page.route("**/*", serveLocal);
       if (mode === "blocked")
         await page.addInitScript(() => {
           Object.defineProperty(window, "localStorage", {
@@ -55,13 +89,12 @@ const path = require("node:path");
         assert.equal(await page.locator(".route-sources:visible").count(), 4);
       } else {
         if (mode === "normal") {
-          await page.screenshot({
-            path: path.join(
-              logs,
-              `local-starter-route-${width === 390 ? "mobile" : "desktop"}.png`,
-            ),
-            fullPage: true,
-          });
+          const screenshot = path.join(
+            logs,
+            `local-starter-route-${width === 390 ? "mobile" : "desktop"}.png`,
+          );
+          if (!fs.existsSync(screenshot))
+            await page.screenshot({ path: screenshot, fullPage: true });
         } else
           assert.match(
             await page.locator("#route-storage").textContent(),
