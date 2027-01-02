@@ -100,6 +100,9 @@ test("starter route guides include three takeaways, actions, pitfalls and dated 
     [2, "work.html#lanrenbao-jobs"],
     [2, "visa.html#lanrenbao-evidence"],
     [2, "rules-2027.html#lanrenbao-transition"],
+    [3, "leave.html#lanrenbao-move"],
+    [3, "leave.html#lanrenbao-tax"],
+    [3, "leave.html#lanrenbao-dasp"],
   ]) {
     assert.ok(stages[stage][1].includes(`href="${href}"`), href);
     const [file, id] = href.split("#");

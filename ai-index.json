@@ -4144,7 +4144,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "first-action-only",
       "evidenceCardCheckedAt": "2026-08-30",
-      "markdownSha256": "7f2c23aec77592ab5ca98e18403faafc9c3ca339aa27958a12839dabbf544713",
+      "markdownSha256": "35cd8a32aa27e7d1a1a31361b0c0e9848af745d24f2bb3f5f73f53858c9e1bdc",
       "sections": [
         {
           "title": "報稅、退休金與離澳",
@@ -4159,6 +4159,22 @@
           "url": "https://www.aussiewhvcompass.com/leave.html#leave-first-action"
         },
         {
+          "title": "打工度假者稅率與報稅懶人包",
+          "url": "https://www.aussiewhvcompass.com/leave.html#lanrenbao-tax"
+        },
+        {
+          "title": "三行摘要",
+          "url": "https://www.aussiewhvcompass.com/leave.html#lanrenbao-tax-summary"
+        },
+        {
+          "title": "步驟",
+          "url": "https://www.aussiewhvcompass.com/leave.html#lanrenbao-tax-steps"
+        },
+        {
+          "title": "常見地雷",
+          "url": "https://www.aussiewhvcompass.com/leave.html#lanrenbao-tax-pitfalls"
+        },
+        {
           "title": "一、報稅季實作",
           "url": "https://www.aussiewhvcompass.com/leave.html#tax"
         },
@@ -4167,12 +4183,44 @@
           "url": "https://www.aussiewhvcompass.com/leave.html#super"
         },
         {
+          "title": "離澳後的 DASP 申請懶人包",
+          "url": "https://www.aussiewhvcompass.com/leave.html#lanrenbao-dasp"
+        },
+        {
+          "title": "三行摘要",
+          "url": "https://www.aussiewhvcompass.com/leave.html#lanrenbao-dasp-summary"
+        },
+        {
+          "title": "步驟",
+          "url": "https://www.aussiewhvcompass.com/leave.html#lanrenbao-dasp-steps"
+        },
+        {
+          "title": "常見地雷",
+          "url": "https://www.aussiewhvcompass.com/leave.html#lanrenbao-dasp-pitfalls"
+        },
+        {
           "title": "三、DASP：先查資格、組成與付款方式",
           "url": "https://www.aussiewhvcompass.com/leave.html#dasp"
         },
         {
           "title": "DASP 扣繳粗估",
           "url": "https://www.aussiewhvcompass.com/leave.html#dasp-calc"
+        },
+        {
+          "title": "退租、物品出清與帳戶整理懶人包",
+          "url": "https://www.aussiewhvcompass.com/leave.html#lanrenbao-move"
+        },
+        {
+          "title": "三行摘要",
+          "url": "https://www.aussiewhvcompass.com/leave.html#lanrenbao-move-summary"
+        },
+        {
+          "title": "步驟",
+          "url": "https://www.aussiewhvcompass.com/leave.html#lanrenbao-move-steps"
+        },
+        {
+          "title": "常見地雷",
+          "url": "https://www.aussiewhvcompass.com/leave.html#lanrenbao-move-pitfalls"
         },
         {
           "title": "四、離澳 checklist",
@@ -4198,28 +4246,43 @@
       "sourceLinks": [
         "https://github.com/jason201385-commits/aussie-whv-compass/issues/new?template=report.yml&page=%E5%A0%B1%E7%A8%85%E3%80%81%E9%80%80%E4%BC%91%E9%87%91%E8%88%87%E9%9B%A2%E6%BE%B3%EF%BC%88leave.html%EF%BC%89",
         "https://github.com/jason201385-commits/aussie-whv-compass/issues/new?template=thanks.yml&page=%E5%A0%B1%E7%A8%85%E3%80%81%E9%80%80%E4%BC%91%E9%87%91%E8%88%87%E9%9B%A2%E6%BE%B3%EF%BC%88leave.html%EF%BC%89",
+        "https://my.gov.au/en/about/help/mygov-website/help-using-your-account/accessing-mygov-while-overseas",
         "https://myprofile.tpb.gov.au/public-register/",
+        "https://www.ato.gov.au/Individuals/your-tax-return/how-to-lodge-your-tax-return/Lodge-your-tax-return-online-with-myTax/",
         "https://www.ato.gov.au/businesses-and-organisations/super-for-employers/payday-super",
         "https://www.ato.gov.au/forms-and-instructions/departing-australia-super-payment-summary-instructions",
         "https://www.ato.gov.au/individuals-and-families/coming-to-australia-or-going-overseas/coming-to-australia/working-holiday-makers",
         "https://www.ato.gov.au/individuals-and-families/income-deductions-offsets-and-records/deductions-you-can-claim",
+        "https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/working-as-an-employee/income-statements/access-your-income-statement",
         "https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/growing-and-keeping-track-of-your-super/keeping-track-of-your-super",
         "https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/temporary-residents-and-superannuation/departing-australia-superannuation-payment-dasp",
+        "https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/temporary-residents-and-superannuation/departing-australia-superannuation-payment-dasp/help-with-the-dasp-online-application-system",
         "https://www.ato.gov.au/individuals-and-families/your-tax-return/how-to-lodge-your-tax-return/lodge-your-tax-return-before-leaving-australia",
+        "https://www.ato.gov.au/tax-rates-and-codes/schedule-15-tax-table-for-working-holiday-makers",
+        "https://www.ato.gov.au/tax-rates-and-codes/tax-rates-working-holiday-makers",
+        "https://www.aussiewhvcompass.com/cost.html#tax",
         "https://www.aussiewhvcompass.com/english.html",
         "https://www.aussiewhvcompass.com/free.html",
+        "https://www.aussiewhvcompass.com/housing.html#bond",
         "https://www.aussiewhvcompass.com/leave.html#career",
         "https://www.aussiewhvcompass.com/leave.html#checklist",
         "https://www.aussiewhvcompass.com/leave.html#dasp",
+        "https://www.aussiewhvcompass.com/leave.html#dasp-calc",
         "https://www.aussiewhvcompass.com/leave.html#full-contents",
+        "https://www.aussiewhvcompass.com/leave.html#lanrenbao-dasp",
+        "https://www.aussiewhvcompass.com/leave.html#lanrenbao-move",
+        "https://www.aussiewhvcompass.com/leave.html#lanrenbao-tax",
         "https://www.aussiewhvcompass.com/leave.html#pass-it-on",
         "https://www.aussiewhvcompass.com/leave.html#super",
         "https://www.aussiewhvcompass.com/leave.html#tax",
+        "https://www.aussiewhvcompass.com/market.html",
         "https://www.aussiewhvcompass.com/pr.html",
         "https://www.aussiewhvcompass.com/scam.html#job",
         "https://www.aussiewhvcompass.com/scam.html#visa-scam",
         "https://www.aussiewhvcompass.com/starter-route.html#departure",
+        "https://www.aussiewhvcompass.com/visa.html#lanrenbao-evidence",
         "https://www.aussiewhvcompass.com/why.html",
+        "https://www.consumer.vic.gov.au/library/publications/housing-and-accommodation/renting/renters-guide.pdf#page=38",
         "https://www.tpb.gov.au/finding-and-using-tax-practitioner"
       ]
     },
@@ -4430,7 +4493,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "7acce095b898ff0d22115c183a1d56eb11511b230a07ae7701c915d1960cf2d1",
+      "markdownSha256": "1e973ba3e9e11f98bb5e166b7ff59a80d2d8c39ba9bd036eb0f60e24a08d39dc",
       "sections": [
         {
           "title": "新手路線",
@@ -4505,6 +4568,10 @@
           "url": "https://www.aussiewhvcompass.com/starter-route.html#departure-tasks"
         },
         {
+          "title": "離澳懶人包",
+          "url": "https://www.aussiewhvcompass.com/starter-route.html#main-content"
+        },
+        {
           "title": "站內工具與攻略",
           "url": "https://www.aussiewhvcompass.com/starter-route.html#departure-tools"
         },
@@ -4539,6 +4606,9 @@
         "https://www.aussiewhvcompass.com/job-guides.html",
         "https://www.aussiewhvcompass.com/jobs.html",
         "https://www.aussiewhvcompass.com/leave.html",
+        "https://www.aussiewhvcompass.com/leave.html#lanrenbao-dasp",
+        "https://www.aussiewhvcompass.com/leave.html#lanrenbao-move",
+        "https://www.aussiewhvcompass.com/leave.html#lanrenbao-tax",
         "https://www.aussiewhvcompass.com/map.html",
         "https://www.aussiewhvcompass.com/market.html",
         "https://www.aussiewhvcompass.com/official-links.html",
