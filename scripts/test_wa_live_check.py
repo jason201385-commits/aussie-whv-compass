@@ -1,7 +1,7 @@
 import copy
 import json
 import unittest
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 import wa_live_check as wa
 
 HTML = '<main>National Planning Level 2027 Australian Government ' + 'body ' * 40 + '</main>'
@@ -39,7 +39,8 @@ class Check(unittest.TestCase):
         self.assertEqual(self.row['reviewState'], 'pending_review')
         self.assertEqual(self.row['checkedAt'], self.old)
 
-    def test_errors(self):
+    @patch.object(wa.time, 'sleep')
+    def test_errors(self, sleep):
         for code in (200, 503, 429, 403):
             self.row.pop('retryAt', None)
             self.run_check(code, '<main>login</main>', {'Retry-After': '120'})
@@ -47,19 +48,78 @@ class Check(unittest.TestCase):
             self.assertEqual(self.row['checkedAt'], self.old)
             self.assertEqual(self.row['contentHash'], wa.digest('N', HTML))
 
-    def test_merge(self):
+    def previous_revision(self):
         live = copy.deepcopy(self.base)
-        live['sources']['N'].update(etag='new', lastModified='updated', reviewState='pending_review', checkedAt='2027-01-02T07:20:00Z')
-        with patch.object(wa, 'stamp', side_effect=lambda s: wa.datetime.fromisoformat(s)):
-            wa.merge(self.base, live)
+        live['revision'] = 'older'
+        self.enterContext(patch.object(wa, 'stamp', side_effect=wa.datetime.fromisoformat))
+        return live
+
+    def test_cross_revision_pending(self):
+        live = self.previous_revision()
+        prev = live['sources']['N']
+        change = wa.check('N', prev, NOW, lambda *_: (200, {}, HTML.replace('body', 'new text')))
+        self.row['checkedAt'] = NOW
+        wa.merge(self.base, live)
         self.assertEqual(self.row['reviewState'], 'pending_review')
-        self.assertEqual(self.row['checkedAt'], '2027-01-02T07:20:00Z')
+        self.assertEqual(self.row['pendingHash'], change['newHash'])
+        self.assertEqual(self.row['checkedAt'], NOW)
+
+    def test_cross_revision_link_only(self):
+        live = self.previous_revision()
+        live['sources']['N']['reviewState'] = 'link_only'
+        self.row['checkedAt'] = NOW
+        wa.merge(self.base, live)
+        self.assertEqual(self.row['reviewState'], 'link_only')
+        get = Mock()
+        wa.check('N', self.row, NOW, get)
+        get.assert_not_called()
+
+    def test_cross_revision_newer_check(self):
+        live = self.previous_revision()
+        live['sources']['N'].update(etag='new', lastModified='updated', checkedAt=NOW)
+        del live['sources']['J']
+        wa.merge(self.base, live)
+        self.assertEqual(self.row['checkedAt'], NOW)
         self.assertEqual(self.row['etag'], 'new')
         self.assertEqual(self.row['lastModified'], 'updated')
-        live['revision'] = 'older'
-        live['sources']['N']['checkedAt'] = None
-        wa.merge(self.base, live)
-        self.assertTrue(self.row['checkedAt'])
+
+    def test_cross_revision_halt(self):
+        for halt in ({'status': '403'}, {'halted': True}):
+            with self.subTest(halt=halt):
+                base = copy.deepcopy(self.base)
+                live = self.previous_revision()
+                live['sources']['N'].update(halt)
+                wa.merge(base, live)
+                get = Mock()
+                wa.check('N', base['sources']['N'], NOW, get)
+                get.assert_not_called()
+
+    def test_cross_revision_reapproval(self):
+        for approval in ({'baselineHash': 'a' * 64, 'contentHash': 'a' * 64}, {'reviewedAt': NOW}):
+            with self.subTest(approval=approval):
+                base = copy.deepcopy(self.base)
+                live = self.previous_revision()
+                live['sources']['N'].update(reviewState='pending_review', pendingHash='b' * 64,
+                                            halted=True, status='403')
+                base['sources']['N'].update(approval)
+                expected = base['sources']['N'].copy()
+                wa.merge(base, live)
+                self.assertEqual(base['sources']['N'], expected)
+                self.assertEqual(base['sources']['N']['reviewState'], 'approved')
+
+    def test_retry_once(self):
+        for first in ((503, {}, ''), TimeoutError(), wa.URLError(TimeoutError())):
+            with self.subTest(first=first), patch.object(wa.time, 'sleep') as sleep:
+                get = Mock(side_effect=[first, (304, {}, '')])
+                wa.check('N', self.row, NOW, get)
+                sleep.assert_called_once_with(1)
+                self.assertEqual(get.call_count, 2)
+                self.assertEqual(self.row['checkedAt'], NOW)
+        with patch.object(wa.time, 'sleep'):
+            get = Mock(return_value=(500, {}, ''))
+            wa.check('N', self.row, NOW, get)
+            self.assertEqual(get.call_count, 2)
+            self.assertEqual(self.row['failures'], 1)
 
     def test_first_deploy_and_invalid(self):
         sitemap = '<urlset><loc>https://www.aussiewhvcompass.com/</loc></urlset>'
@@ -82,7 +142,6 @@ class Check(unittest.TestCase):
         self.assertEqual(self.row['reviewState'], 'pending_review')
 
     def test_missing_structure_and_short_read(self):
-        from unittest.mock import Mock
         for body in ('<html></html>', '<main>New content</main>'):
             self.assertEqual(self.run_check(200, body)['diffType'], 'structure')
             self.assertEqual(self.row['checkedAt'], self.old)

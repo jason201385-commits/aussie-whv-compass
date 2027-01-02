@@ -31,6 +31,15 @@ const assert = require("node:assert/strict");
             headers: { "Access-Control-Allow-Origin": "*" },
           });
         if (url.host === "wa.test") {
+          if (url.pathname === "/data/wa/places.json" && pending) {
+            const places = JSON.parse(fs.readFileSync("." + url.pathname));
+            places[0].openStatus = "unverified";
+            places[1].openStatus = "open";
+            places[1].openStatusDate = "2027-01-02";
+            places[2].openStatus = "open";
+            places[2].openStatusDate = "2027-01-03";
+            return json(places);
+          }
           if (url.pathname === "/data/wa/latest.json" && pending) {
             const data = JSON.parse(fs.readFileSync("." + url.pathname));
             data.sources.J.reviewState = data.sources.N.reviewState =
@@ -158,9 +167,44 @@ const assert = require("node:assert/strict");
         assert.match(await page.innerText("#forecast"), /22°C/);
         await page.clock.fastForward("02:01:00");
         assert(!(await page.locator("#forecast .temp").isVisible()));
-        await page.clock.fastForward(48 * 3600000);
+        const card = page.locator("#routes article").first();
+        const [place] = JSON.parse(fs.readFileSync("data/wa/places.json"));
+        const overview = await card.innerText();
+        for (const field of ["name", "town", "why", "transport", "booking", "limits"])
+          assert(overview.includes(place[field]), field);
+        assert(overview.includes(place.months.join("、")));
+        assert.match(overview, /開放狀態未驗證/);
+        assert.doesNotMatch(overview, /第 1 天｜|備案｜/);
+        for (const url of [...place.sources, "https://alerts.dbca.wa.gov.au/"])
+          assert(await card.locator(`a[href="${url}"]`).isVisible());
+        const summary = card.locator("details:not([open]) summary");
+        assert.equal(
+          await summary.innerText(),
+          "參考順序（出發前須先向管理單位確認開放狀態）",
+        );
+        await summary.click();
+        assert((await card.innerText()).includes(place.route[0]));
+        assert((await card.innerText()).includes(place.alternative));
+        const source = page.locator('[data-source="J"]').first();
+        const second = page.locator("#routes article").nth(1);
+        if (pending) assert.match(await second.innerText(), /第 1 天｜/);
+        await page.clock.fastForward("23:00:00");
+        if (pending) {
+          assert.match(await second.innerText(), /開放狀態未驗證/);
+          assert.doesNotMatch(await second.innerText(), /第 1 天｜|備案｜/);
+        }
+        assert.doesNotMatch(await source.innerText(), /更新延遲/);
+        await page.clock.fastForward("00:30:00");
+        assert.match(await source.innerText(), /更新延遲/);
         assert(!(await page.locator(".wa-verdict").first().isVisible()));
         assert(!(await page.locator('[data-rule="N"]').isVisible()));
+        if (pending) {
+          const third = page.locator("#routes article").nth(2);
+          assert.match(await third.innerText(), /第 1 天｜/);
+          await page.clock.fastForward(24 * 3600000);
+          assert.match(await third.innerText(), /開放狀態未驗證/);
+          assert.doesNotMatch(await third.innerText(), /第 1 天｜|備案｜/);
+        }
         assert(requests.every((p) => ["/api/jobs", "/api/news"].includes(p)));
       } else {
         assert(await page.locator("#prepare").isVisible());

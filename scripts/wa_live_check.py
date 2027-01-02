@@ -9,7 +9,7 @@ import json
 from pathlib import Path
 import re
 import time
-from urllib.error import HTTPError
+from urllib.error import HTTPError, URLError
 from urllib.parse import urlsplit
 from urllib.request import build_opener, HTTPRedirectHandler, Request
 
@@ -141,22 +141,28 @@ def stamp(s):
     return dt
 
 
+def baseline(row):
+    # Earlier snapshots only stored the approved digest in contentHash.
+    return row.get('baselineHash', row['contentHash'])
+
+
 def merge(base, live):
     if live['schemaVersion'] != base['schemaVersion'] or not live['revision']:
         raise ValueError('schema')
     if not isinstance(live['revision'], str) or not isinstance(live['sources'], dict):
         raise ValueError('invalid revision')
-    if live['revision'] != base['revision']:
-        return
     updates = {}
     for key, row in base['sources'].items():
+        if key not in live['sources'] and live['revision'] != base['revision']:
+            continue  # Newly registered source.
         prev = live['sources'][key]
-        if any(prev[k] != row[k] for k in ('url', 'contentHash', 'reviewedAt')):
-            raise ValueError('baseline')
+        if prev['url'] != row['url'] or baseline(prev) != baseline(row):
+            continue
+        if stamp(row['reviewedAt']) > stamp(prev['reviewedAt']):
+            continue
         if prev['reviewState'] not in ('approved', 'pending_review', 'link_only'):
             raise ValueError('state')
-        if row['contentHash'] and stamp(prev['checkedAt']) < stamp(row['checkedAt']):
-            raise ValueError('rollback')
+        newer = stamp(prev['checkedAt']) >= stamp(row['checkedAt'])
         for field in ('etag', 'lastModified'):
             if prev[field] is not None and not re.fullmatch(r'[ -~]{1,512}', prev[field]):
                 raise ValueError('invalid validator')
@@ -164,9 +170,18 @@ def merge(base, live):
             raise ValueError('invalid retry time')
         if type(prev['failures']) is not int or prev['failures'] < 0:
             raise ValueError('invalid failure count')
-        updates[key] = {k: prev[k] for k in ('etag', 'lastModified', 'checkedAt', 'reviewState',
-                                             'status', 'retryAt', 'failures')
-                        if k in prev}
+        # A pending change or a halt may freeze checkedAt for many revisions.
+        update = {'reviewedAt': prev['reviewedAt']}
+        if newer:
+            update.update({k: prev[k] for k in ('etag', 'lastModified', 'checkedAt', 'reviewState')})
+        if newer or prev['status'] == '403' or prev.get('halted') or prev.get('retryAt'):
+            update.update({k: prev[k] for k in ('status', 'retryAt', 'failures', 'halted')
+                           if k in prev})
+        if prev['reviewState'] != 'approved':
+            update['reviewState'] = prev['reviewState']
+        if 'pendingHash' in prev:
+            update['pendingHash'] = prev['pendingHash']
+        updates[key] = update
     for key, update in updates.items():
         base['sources'][key].update(update)
 
@@ -192,29 +207,45 @@ def restore(base, url, get=request):
             time.sleep(1)
 
 
+def fetch_source(get, url, headers):
+    try:
+        result = get(url, headers)
+        if not 500 <= result[0] < 600:
+            return result
+    except (TimeoutError, URLError) as exc:
+        if not isinstance(getattr(exc, 'reason', exc), TimeoutError):
+            raise
+    time.sleep(1)
+    return get(url, headers)
+
+
 def check(key, row, now, get=request):
-    if row.get('status') == '403' or not row.get('contentHash'):
+    if row.get('halted') or row.get('status') == '403':
+        return
+    if row['reviewState'] == 'link_only' or not row.get('contentHash'):
         return
     if row.get('retryAt') and datetime.fromisoformat(now) < datetime.fromisoformat(row['retryAt']):
         return
     headers = {name: row[field] for name, field in
                [('If-None-Match', 'etag'), ('If-Modified-Since', 'lastModified')] if row.get(field)}
     try:
-        code, meta, html = get(row['url'], headers)
+        code, meta, html = fetch_source(get, row['url'], headers)
         if code == 200:
             diff = 'body'
             try:
                 new = digest(key, html)
             except StructureChange as exc:
                 new, diff = str(exc), 'structure'
-            if new != row['contentHash']:
-                row.update(reviewState='pending_review', status='changed')
+            if new != baseline(row):
+                row.update(reviewState='pending_review', status='changed', pendingHash=new)
                 return dict(sourceId=key, url=row['url'], newHash=new,
                             diffType=diff, issueKey=key + '-' + new)
             row.update(etag=meta.get('ETag'), lastModified=meta.get('Last-Modified'))
         elif code != 304 or not headers:
             row['status'] = str(code)
             row['failures'] = row.get('failures', 0) + 1
+            if code == 403:
+                row['halted'] = True
             if code == 429:
                 delay = meta.get('Retry-After', '86400')
                 until = (datetime.fromisoformat(now) + timedelta(seconds=int(delay))
@@ -247,6 +278,8 @@ def main():
     p.add_argument('--changes', type=Path, required=True)
     args = p.parse_args()
     base = json.loads((DATA/'latest.json').read_text())
+    for row in base['sources'].values():
+        row.setdefault('baselineHash', row['contentHash'])
     if args.merge_live_url:
         restore(base, args.merge_live_url)
     changes = []

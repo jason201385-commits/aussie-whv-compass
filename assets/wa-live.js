@@ -103,6 +103,13 @@
     j.postcode
       ? (j.reason?.startsWith("依地點推估") ? "推估 " : "") + j.postcode
       : missing;
+  const dailyLimit = 26 * hour;
+  function dailyDelayed(row, now = Date.now()) {
+    const age = now - parse(row.checkedAt);
+    return row.failures > 0 || !(age >= 0 && age <= dailyLimit);
+  }
+  const openToday = (place, now = Date.now()) =>
+    place.openStatus === "open" && place.openStatusDate === dateAt(now);
   const staleJobs = (s, now = Date.now()) => now - parse(s) > 72 * hour;
   const safe = (url) => typeof url === "string" && /^https:\/\//i.test(url);
   const blockedNews = [];
@@ -200,6 +207,8 @@
       postcode,
       news,
       staleJobs,
+      dailyDelayed,
+      openToday,
       events,
       places,
       endWindow,
@@ -455,10 +464,8 @@
           row = sources[key];
         const pending =
           row.reviewState !== "approved" || (key === "N" && !planVerified);
-        const expires = parse(row.checkedAt) + 2 * day;
-        const delayed =
-          row.failures > 0 ||
-          !(expires > Date.now() && expires <= Date.now() + 2 * day);
+        const expires = parse(row.checkedAt) + dailyLimit + 1;
+        const delayed = dailyDelayed(row);
         node.classList.toggle("warning", pending || delayed);
         node.textContent =
           (pending ? "待複核 · " : "") +
@@ -471,7 +478,7 @@
         const rule = document.querySelector('[data-rule="' + key + '"]');
         if (key === "J") workState(!pending && !delayed);
         if (rule) rule.hidden = pending || delayed;
-        if (!pending && !delayed)
+        if (!delayed)
           setTimeout(() => {
             node.classList.add("warning");
             node.prepend("更新延遲 · ");
@@ -725,18 +732,36 @@
         );
         add(a, "p", p.months.join("、") + " 月｜" + p.why);
         add(a, "p", p.transport + " · " + p.booking);
-        p.route.forEach((stop, i) =>
-          add(a, "p", "第 " + (i + 1) + " 天｜" + stop),
-        );
-        add(a, "p", "備案｜" + p.alternative + "。" + p.limits + "。");
+        add(a, "p", "限制｜" + p.limits);
+        const open = openToday(p);
+        if (!open) add(a, "p", "開放狀態未驗證", "warning");
         p.sources.forEach((url, i) =>
-          link(a, "官方來源 " + (i + 1) + "　", url),
+          link(a, "官方查詢 " + (i + 1) + "　", url),
         );
+        link(a, "DBCA 警報　", "https://alerts.dbca.wa.gov.au/");
         link(a, "地圖", p.map);
         add(a, "small", "查核 " + p.checkedAt);
+        const itinerary = open ? a : add(a, "details");
+        if (!open)
+          add(
+            itinerary,
+            "summary",
+            "參考順序（出發前須先向管理單位確認開放狀態）",
+          );
+        p.route.forEach((stop, i) =>
+          add(itinerary, "p", "第 " + (i + 1) + " 天｜" + stop),
+        );
+        add(itinerary, "p", "備案｜" + p.alternative);
         updated(p.checkedAt);
       }
     }
-    render();
+    function refreshDaily() {
+      render();
+      const now = Date.now();
+      const today = dateAt(now);
+      if (rows.some((p) => p.openStatus === "open" && p.openStatusDate >= today))
+        setTimeout(refreshDaily, day - ((now + offset) % day));
+    }
+    refreshDaily();
   });
 })();

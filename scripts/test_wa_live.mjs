@@ -7,6 +7,21 @@ const read = (p) =>
   fs.readFileSync(new URL("../" + p, import.meta.url), "utf8");
 const hour = 3600000,
   now = Date.parse("2027-01-02T10:00:00+08:00");
+test("daily sources expire only after 26 hours", () => {
+  const row = { checkedAt: new Date(now - 26 * hour).toISOString() };
+  assert(!wa.dailyDelayed(row, now));
+  assert(wa.dailyDelayed(row, now + 1));
+  assert(wa.dailyDelayed({ ...row, failures: 1 }, now));
+  assert(wa.dailyDelayed({}, now));
+});
+test("only explicit opening information for today in Perth allows a route", () => {
+  const place = { openStatus: "open", openStatusDate: "2027-01-02" };
+  assert(wa.openToday(place, now));
+  assert(!wa.openToday(place, now + 14 * hour));
+  assert(!wa.openToday({ openStatus: "open" }, now));
+  assert(!wa.openToday({ ...place, openStatus: "unverified" }, now));
+  assert(!wa.openToday({}, now));
+});
 test("WA active results, deduplication and age", () => {
   const j = {
     state: "WA",
