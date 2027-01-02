@@ -52,7 +52,7 @@ WA tenant guide 提供簽約、condition report 與 bond 的起點；不在 WA �
 
 **先確認範圍：**快速搜尋器可輸入全澳地點，但平台仍可能要求你進站後重新確認篩選；只有無 JavaScript 的靜態備援入口預設為 **Perth**。Bond、租約、分租、condition report、通知與爭議流程依**房屋所在地的州或領地**及 agreement type 而異；本頁的 A$ 數字與 14 天期限只在標示「WA」時代表西澳規則，不是全澳通則。
 
-**完整內容與參考資料** [我現在就需要找短住或落腳處](https://www.aussiewhvcompass.com/housing.html#book) [直接找住處](https://www.aussiewhvcompass.com/housing.html#book) [住宿光譜](https://www.aussiewhvcompass.com/housing.html#options) [找房實戰](https://www.aussiewhvcompass.com/housing.html#find) [押金自保](https://www.aussiewhvcompass.com/housing.html#bond) [合約陷阱](https://www.aussiewhvcompass.com/housing.html#contract) [Share House 文化](https://www.aussiewhvcompass.com/housing.html#culture) [農區住宿與消防](https://www.aussiewhvcompass.com/housing.html#rural)
+**完整內容與參考資料** [我現在就需要找短住或落腳處](https://www.aussiewhvcompass.com/housing.html#book) [直接找住處](https://www.aussiewhvcompass.com/housing.html#book) [住宿光譜](https://www.aussiewhvcompass.com/housing.html#options) [長租看房、押金與防詐](https://www.aussiewhvcompass.com/housing.html#lanrenbao-rent) [找房實戰](https://www.aussiewhvcompass.com/housing.html#find) [押金自保](https://www.aussiewhvcompass.com/housing.html#bond) [合約陷阱](https://www.aussiewhvcompass.com/housing.html#contract) [Share House 文化](https://www.aussiewhvcompass.com/housing.html#culture) [農區住宿與消防](https://www.aussiewhvcompass.com/housing.html#rural)
 
 ## 一、現在就找：先選住宿類型，再開最相關的平台
 
@@ -80,13 +80,47 @@ WA tenant guide 提供簽約、condition report 與 bond 的起點；不在 WA �
 | --- | --- | --- |
 | Hostel 床位（dorm） | $25–80/晚（城市與旺季高） | 落地過渡期；長住換算常比 share house 貴 |
 | **Share house 單人房** | $180–350/週（各城市見[物價頁](https://www.aussiewhvcompass.com/cost.html#rent)） | **背包客主流選擇**；確認是否含帳單（bills）——$180 全包可能比 $160 不含更便宜 |
-| Working hostel | $150–250/週 | 農區集簽期；「先繳房租等工」是經典陷阱（[防詐騙](https://www.aussiewhvcompass.com/scam.html#job)） |
+| Working hostel | $150–250/週 | 在農區做指定工作（俗稱集簽）期間；「先繳房租等工」是經典陷阱（[防詐騙](https://www.aussiewhvcompass.com/scam.html#job)） |
 | Caravan park | $150–350/週 | 偏遠地區、有車族 |
 | 以工換宿（HelpX／Workaway 等） | 條件依個別安排 | 一般無薪換宿不能只靠平台名稱判定為 specified work；須另查 417 的工作內容、地區、報酬與官方志工例外 |
 | 雇主提供住宿 | $0–150/週（從薪資扣） | 農場常見；扣款須經你書面同意且金額合理 |
 | 車宿 | 油錢＋營地費 | 部分城市禁止路邊過夜、有罰則——先查當地 council 規定 |
 
 價位為 2026-08 社群與平台行情彙整（非官方），隨市場浮動；找房時以實際刊登為準。
+
+## 長租看房、押金與防詐懶人包
+
+[Section permalink](https://www.aussiewhvcompass.com/housing.html#lanrenbao-rent)
+
+### 三行摘要
+
+[Section permalink](https://www.aussiewhvcompass.com/housing.html#lanrenbao-rent-summary)
+
+- 先看房，另找管道確認誰有權出租。
+
+- 把租金、雜費和押金分開寫清楚。
+
+- 依房屋所在地和租住方式查押金流程，入住時記錄屋況。
+
+### 步驟
+
+[Section permalink](https://www.aussiewhvcompass.com/housing.html#lanrenbao-rent-steps)
+
+- **約看前查房源。**搜尋地址、用照片反向搜圖，比對其他刊登的租金與聯絡人。對方自稱仲介時，自己查公司電話回撥確認。
+
+- **現場逐項問。**確認實際出租的房間、門鎖和共用空間。拿[找房條件清單](https://www.aussiewhvcompass.com/housing.html#rental-brief)問清楚水電網路怎麼分、租期多長、跟誰簽約。遇到轉租，請對方出示出租授權。
+
+- **付款前對資料。**把租金、預付租金和押金（bond）分列，核對書面約定與收款人。先查[各州與領地押金機關](https://www.aussiewhvcompass.com/housing.html#bond-authorities)，分清共同承租、分租或寄宿適用的程序。
+
+- **付款後留證。**保留收據並追查押金交存紀錄。以西澳（WA）住宅租約為例，收到押金後須在 14 天內交存至 Bonds Administration。入住時把舊損傷拍照、寫進屋況報告，留存副本。
+
+### 常見地雷
+
+[Section permalink](https://www.aussiewhvcompass.com/housing.html#lanrenbao-rent-pitfalls)
+
+照片可能來自真實廣告。若對方拒絕看房卻催你匯款留房，先停下來[核對租屋詐騙警訊](https://www.aussiewhvcompass.com/scam.html#rent)。若已匯款才發現可疑，立刻聯絡銀行，保存對話和轉帳紀錄，查看[通報管道](https://www.aussiewhvcompass.com/scam.html#help)。
+
+官方來源｜2027-01-02 查核・[昆州 RTA 租屋防詐](https://www.rta.qld.gov.au/before-renting/choosing-a-rental-property/rental-scams)・[西澳消費者保護局押金規定](https://www.consumerprotection.wa.gov.au/rental-bonds)
 
 ## 三、找房實戰
 

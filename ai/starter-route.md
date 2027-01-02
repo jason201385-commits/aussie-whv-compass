@@ -80,6 +80,12 @@
 
 - [ ] 長租前實地看房，核對出租人、租約、押金和水電分攤方式，保留付款紀錄。
 
+### 落地懶人包
+
+[Section permalink](https://www.aussiewhvcompass.com/starter-route.html#main-content)
+
+[第一晚短租與手機 SIM 卡](https://www.aussiewhvcompass.com/prep.html#lanrenbao-sim) [銀行開戶、收件地址與 TFN](https://www.aussiewhvcompass.com/prep.html#lanrenbao-tfn) [長租看房、押金與防詐](https://www.aussiewhvcompass.com/housing.html#lanrenbao-rent)
+
 ### 站內工具與攻略
 
 [Section permalink](https://www.aussiewhvcompass.com/starter-route.html#arrival-tools)

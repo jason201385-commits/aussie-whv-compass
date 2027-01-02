@@ -910,7 +910,7 @@
       "riskLevel": "medium",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "b3f208bb91a746438eb2641640f3a189ca33a1b8cbcd7458158a75d435a27586",
+      "markdownSha256": "9cfb0f66c4fadc230e1f9c406a5e8552534af27a0e9523b1b3243c8443bcc21d",
       "sections": [
         {
           "title": "行前準備與落地 SOP",
@@ -985,12 +985,44 @@
           "url": "https://www.aussiewhvcompass.com/prep.html#main-content"
         },
         {
+          "title": "第一晚短租與手機 SIM 卡懶人包",
+          "url": "https://www.aussiewhvcompass.com/prep.html#lanrenbao-sim"
+        },
+        {
+          "title": "三行摘要",
+          "url": "https://www.aussiewhvcompass.com/prep.html#lanrenbao-sim-summary"
+        },
+        {
+          "title": "步驟",
+          "url": "https://www.aussiewhvcompass.com/prep.html#lanrenbao-sim-steps"
+        },
+        {
+          "title": "常見地雷",
+          "url": "https://www.aussiewhvcompass.com/prep.html#lanrenbao-sim-pitfalls"
+        },
+        {
           "title": "四、落地 72 小時",
           "url": "https://www.aussiewhvcompass.com/prep.html#72h"
         },
         {
           "title": "剛落地 72 小時先做什麼？",
           "url": "https://www.aussiewhvcompass.com/prep.html#task-arrival-title"
+        },
+        {
+          "title": "銀行開戶、收件地址與 TFN懶人包",
+          "url": "https://www.aussiewhvcompass.com/prep.html#lanrenbao-tfn"
+        },
+        {
+          "title": "三行摘要",
+          "url": "https://www.aussiewhvcompass.com/prep.html#lanrenbao-tfn-summary"
+        },
+        {
+          "title": "步驟",
+          "url": "https://www.aussiewhvcompass.com/prep.html#lanrenbao-tfn-steps"
+        },
+        {
+          "title": "常見地雷",
+          "url": "https://www.aussiewhvcompass.com/prep.html#lanrenbao-tfn-pitfalls"
         },
         {
           "title": "五、落地第一週：分清 TFN、銀行、myGov 與 super",
@@ -1018,6 +1050,7 @@
         "https://github.com/jason201385-commits/aussie-whv-compass/issues/new?template=report.yml&page=prep.html%23first-city&title=%5B%E7%AD%94%E6%A1%88%E5%8D%A1%5D+%E7%AC%AC%E4%B8%80%E7%AB%99%E5%8E%BB%E5%93%AA%EF%BC%9F",
         "https://github.com/jason201385-commits/aussie-whv-compass/issues/new?template=report.yml&page=prep.html%23first-week&title=%5B%E7%AD%94%E6%A1%88%E5%8D%A1%5D+TFN%E3%80%81%E9%8A%80%E8%A1%8C%E3%80%81myGov%E3%80%81super+%E5%85%88%E8%BE%A6%E5%93%AA%E5%80%8B%EF%BC%9F",
         "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/health/adequate-health-insurance",
+        "https://moneysmart.gov.au/banking/transaction-accounts-and-debit-cards",
         "https://moneysmart.gov.au/budgeting/how-to-do-a-budget",
         "https://my.gov.au/en/services/work/currently-employed/superannuation/how-super-works-and-choosing-a-fund",
         "https://my.gov.au/en/services/work/currently-employed/tax-when-you-work/getting-a-tax-file-number",
@@ -1030,7 +1063,10 @@
         "https://www.abf.gov.au/crossing/Pages/incoming-passenger-card.aspx",
         "https://www.abf.gov.au/entering-and-leaving-australia/can-you-bring-it-in",
         "https://www.abf.gov.au/entering-and-leaving-australia/can-you-bring-it-in/categories/food",
+        "https://www.acma.gov.au/choose-your-mobile-service-carefully",
+        "https://www.acma.gov.au/id-checks-prepaid-mobiles",
         "https://www.adelaidemetro.com.au/plan-a-trip/plan-my-journey",
+        "https://www.ato.gov.au/individuals-and-families/tax-file-number/apply-for-a-tfn/foreign-passport-holders-permanent-migrants-and-temporary-visitors-tfn-application",
         "https://www.aussiewhvcompass.com/cost.html#budget",
         "https://www.aussiewhvcompass.com/cost.html#exchange",
         "https://www.aussiewhvcompass.com/cost.html#math",
@@ -1041,6 +1077,7 @@
         "https://www.aussiewhvcompass.com/health.html",
         "https://www.aussiewhvcompass.com/health.html#insurance",
         "https://www.aussiewhvcompass.com/housing.html",
+        "https://www.aussiewhvcompass.com/housing.html#book",
         "https://www.aussiewhvcompass.com/housing.html#housing-search-tool",
         "https://www.aussiewhvcompass.com/map.html#open-job-portals",
         "https://www.aussiewhvcompass.com/pr.html",
@@ -1051,6 +1088,8 @@
         "https://www.aussiewhvcompass.com/prep.html#first-week",
         "https://www.aussiewhvcompass.com/prep.html#full-contents",
         "https://www.aussiewhvcompass.com/prep.html#lanrenbao-packing",
+        "https://www.aussiewhvcompass.com/prep.html#lanrenbao-sim",
+        "https://www.aussiewhvcompass.com/prep.html#lanrenbao-tfn",
         "https://www.aussiewhvcompass.com/prep.html#luggage",
         "https://www.aussiewhvcompass.com/prep.html#mistakes",
         "https://www.aussiewhvcompass.com/prep.html#money",
@@ -1061,8 +1100,10 @@
         "https://www.aussiewhvcompass.com/visa.html#apply",
         "https://www.aussiewhvcompass.com/visa.html#changes",
         "https://www.aussiewhvcompass.com/why.html",
+        "https://www.aussiewhvcompass.com/work.html#checklist",
         "https://www.aussiewhvcompass.com/work.html#resume",
         "https://www.austrac.gov.au/general-public/moving-money-overseas",
+        "https://www.consumer.vic.gov.au/consumers-and-businesses/products-and-services/business-practices/contracts/guidance-for-tourism-businesses",
         "https://www.metrotas.com.au/planner/",
         "https://www.transport.act.gov.au/home",
         "https://www.wa.gov.au/service/transport/passenger-services/plan-journey-public-transport"
@@ -1318,7 +1359,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "first-action-only",
       "evidenceCardCheckedAt": "2026-08-30",
-      "markdownSha256": "913a7d6dedb8cfa54497fd3c65150bfbfcbabac3fcab24d004c1fef3e7ac440c",
+      "markdownSha256": "3188da30c7d00ba9192ae7fbabb79fb0207c31e7b4289500602c89fafff84155",
       "sections": [
         {
           "title": "住宿與租屋",
@@ -1335,6 +1376,22 @@
         {
           "title": "二、住宿光譜與價格現實",
           "url": "https://www.aussiewhvcompass.com/housing.html#options"
+        },
+        {
+          "title": "長租看房、押金與防詐懶人包",
+          "url": "https://www.aussiewhvcompass.com/housing.html#lanrenbao-rent"
+        },
+        {
+          "title": "三行摘要",
+          "url": "https://www.aussiewhvcompass.com/housing.html#lanrenbao-rent-summary"
+        },
+        {
+          "title": "步驟",
+          "url": "https://www.aussiewhvcompass.com/housing.html#lanrenbao-rent-steps"
+        },
+        {
+          "title": "常見地雷",
+          "url": "https://www.aussiewhvcompass.com/housing.html#lanrenbao-rent-pitfalls"
         },
         {
           "title": "三、找房實戰",
@@ -1393,8 +1450,11 @@
         "https://www.aussiewhvcompass.com/housing.html#full-contents",
         "https://www.aussiewhvcompass.com/housing.html#housing-first-action",
         "https://www.aussiewhvcompass.com/housing.html#housing-search-tool",
+        "https://www.aussiewhvcompass.com/housing.html#lanrenbao-rent",
         "https://www.aussiewhvcompass.com/housing.html#options",
+        "https://www.aussiewhvcompass.com/housing.html#rental-brief",
         "https://www.aussiewhvcompass.com/housing.html#rural",
+        "https://www.aussiewhvcompass.com/scam.html#help",
         "https://www.aussiewhvcompass.com/scam.html#job",
         "https://www.aussiewhvcompass.com/scam.html#rent",
         "https://www.aussiewhvcompass.com/work.html#commute",
@@ -4313,7 +4373,7 @@
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "bb78b8faba7f66759675a232a28f4dcdafae01ca363bc36309e57fa5a44f434d",
+      "markdownSha256": "5b6f3e6dd150bc2df739fc0f22e98402623131c423de5e401035399587f7eb9c",
       "sections": [
         {
           "title": "新手路線",
@@ -4346,6 +4406,10 @@
         {
           "title": "待辦清單",
           "url": "https://www.aussiewhvcompass.com/starter-route.html#arrival-tasks"
+        },
+        {
+          "title": "落地懶人包",
+          "url": "https://www.aussiewhvcompass.com/starter-route.html#main-content"
         },
         {
           "title": "站內工具與攻略",
@@ -4410,6 +4474,7 @@
         "https://www.aussiewhvcompass.com/harvest-calendar.html",
         "https://www.aussiewhvcompass.com/health.html",
         "https://www.aussiewhvcompass.com/housing.html",
+        "https://www.aussiewhvcompass.com/housing.html#lanrenbao-rent",
         "https://www.aussiewhvcompass.com/job-guides.html",
         "https://www.aussiewhvcompass.com/jobs.html",
         "https://www.aussiewhvcompass.com/leave.html",
@@ -4419,6 +4484,8 @@
         "https://www.aussiewhvcompass.com/pr.html",
         "https://www.aussiewhvcompass.com/prep.html",
         "https://www.aussiewhvcompass.com/prep.html#lanrenbao-packing",
+        "https://www.aussiewhvcompass.com/prep.html#lanrenbao-sim",
+        "https://www.aussiewhvcompass.com/prep.html#lanrenbao-tfn",
         "https://www.aussiewhvcompass.com/processor-directory.html",
         "https://www.aussiewhvcompass.com/resume-builder.html",
         "https://www.aussiewhvcompass.com/rules-2027.html",
