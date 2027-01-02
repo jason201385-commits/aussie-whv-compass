@@ -1,3 +1,4 @@
+import hashlib
 import json
 import unittest
 from datetime import date, timedelta
@@ -82,6 +83,32 @@ class SocialJobs(unittest.TestCase):
         self.assertEqual(social.mask("6251\n9123 4567"), "6251\n［已遮蔽］")
         self.assertEqual(social.mask("31/02/2027"), "［已遮蔽］")
 
+    def test_wrapped_contacts_and_surrounding_text(self):
+        for original, expected in (
+            ("jane @ example . com", "［已遮蔽］"),
+            ("jane@\nexample.com", "［已遮蔽］"),
+            ("jane @ example . com . au", "［已遮蔽］"),
+            ("jane @ example . com . au。請附履歷", "［已遮蔽］。請附履歷"),
+            ("9123\n4567 @jane.doe", "［已遮蔽］ ［已遮蔽］"),
+            ("0412 345 678 @jane.doe", "［已遮蔽］ ［已遮蔽］"),
+            ("DM @jane.doe", "DM ［已遮蔽］"),
+            ("jane@example.com。請附履歷", "［已遮蔽］。請附履歷"),
+            ("jane@example.com. Apply now", "［已遮蔽］. Apply now"),
+            ("WA 6251 @jane.doe", "WA 6251 ［已遮蔽］"),
+            ("WA 6251 9123 4567 32.18/hr", "WA 6251 ［已遮蔽］ 32.18/hr"),
+            ("WA 9123 4567", "WA ［已遮蔽］"),
+            ("9123\n4567", "［已遮蔽］"),
+            ("WA 6251 9123 4567", "WA 6251 ［已遮蔽］"),
+            ("WA 6251 9123\r\n 4567", "WA 6251 ［已遮蔽］"),
+            ("3000\n9123 4567", "3000\n［已遮蔽］"),
+        ):
+            with self.subTest(original=original):
+                self.assertEqual(social.mask(original), expected)
+        for original in ("Start 2027/01/04", "Start 2027.01.04", "WA 6251 32.18/hr",
+                         "6251\n2027", "3000\n2027", "WA 6251-6255"):
+            with self.subTest(original=original):
+                self.assertEqual(social.mask(original), original)
+
     def test_approval_identity(self):
         row = self.muse["posts"][0]
         decision = self.review["decisions"][row["id"]]
@@ -93,6 +120,19 @@ class SocialJobs(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, field):
                 self.ingest()
             decision[field] = original
+
+    def test_approved_text(self):
+        # Verified against the 2027-01-02 originals with only two emails masked.
+        expected = {
+            "1b": "20693b112d255bab6556cf2def89f4109546a56666c981b071c24a562c35987c",
+            "2": "ee2c85d849e42444bb736be4d471b32ca2147dfffcbcb2752681a8b566a52568",
+            "3": "6ce00fe9b3a7519c4702f0ee0acfb78d963a984451d1a9e6443304247cbb3b15",
+            "4": "1758bd599af5fe3aa4431c51c129e460050b455a628092fb42c03450fe5d2e3b",
+            "6": "247704add2f47379a2c2b86c53042f75a9aba854615487036eca0283280e8151",
+            "7": "c838a5375bd3a84e05fc3b1d397cf736046384b186b11504e12ed0dbca289c19",
+        }
+        self.assertEqual({p["id"]: hashlib.sha256(p["text"].encode()).hexdigest()
+                          for p in self.ingest()}, expected)
 
     def test_originals(self):
         posts = self.ingest()

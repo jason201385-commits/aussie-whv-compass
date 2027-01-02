@@ -23,16 +23,27 @@ LINKS = {
 
 
 CONTACT_CHARS = {code: code - 0xFEE0 for code in range(0xFF01, 0xFF5F)}
-CONTACT_CHARS.update(str.maketrans("‐‑‒–—−。｡", "------.."))
+CONTACT_CHARS.update(str.maketrans("‐‑‒–—−｡", "------。"))
 INVISIBLE = frozenset("\u200b\u200c\u200d\ufeff\u2060")
 EMAIL_LOCAL = r"[\w.!#$%&'*+/=?^_`{|}~-]"
-DATE = r"(?<!\d)(?:\d{4}-\d{2}-\d{2}|\d{1,2}([./-])\d{1,2}\1\d{4})(?!\d)"
+DATE = r"(?<!\d)(?:\d{4}([./-])\d{2}\1\d{2}|\d{1,2}([./-])\d{1,2}\2\d{4})(?!\d)"
 RATES = (r"\$\s*\d{1,3}(?:\.\d{2})?(?:\s*-\s*\$?\d{1,3}(?:\.\d{2})?)?(?!\d)"
+         r"|(?<!\d)\d{2,3}\.\d{2}(?= */ *(?i:hr|hour|h)\b)"
          r"|(?<!\d)\d{2,3}\.\d{2}\s*-\s*\d{2,3}\.\d{2}(?!\d)")
-# A date or wage before a dotted handle is not an email local part.
-EMAIL_OR_HANDLE = (rf"(?<!{EMAIL_LOCAL})(?!(?:{DATE}|A?{RATES}) +@)"
-                   rf"{EMAIL_LOCAL}+ *@ *(?:[\w-]+\.)+[\w-]+|@[\w.-]+")
-# Only a recognized Australian prefix allows a number to span lines.
+# Preserve Chinese sentence stops after common email suffixes while accepting
+# the same character as a domain separator in e.g. 例子。公司.
+DOMAIN_DOT = (r"(?:\.|(?<![.。 ](?i:com|org|net|edu|gov))(?<![.。 ](?i:au|公司))。"
+              r"|。(?=(?i:au)\b))")
+# Allow spaced domain separators without absorbing a following sentence.
+DOMAIN = rf"[\w-]+ *{DOMAIN_DOT} *[\w-]+(?:(?:{DOMAIN_DOT}| +{DOMAIN_DOT} *)[\w-]+)*"
+EMAIL_OR_HANDLE = (rf"(?<!{EMAIL_LOCAL})(?!(?:{DATE}|A?{RATES}|(?i:DM)) +@)"
+                   rf"{EMAIL_LOCAL}+ *@\s*{DOMAIN}|@[\w.-]+")
+# Require a matching state prefix so "WA 9123 4567" remains a phone number.
+STATE_POSTCODE = (r"(?i:\b(?:WA +6|NSW +2|VIC +3|QLD +4|SA +5|TAS +7|ACT +2|NT +0))"
+                  r"\d{3}\b")
+# Limit unprefixed line wraps to a single break between two four-digit groups.
+WRAPPED_LOCAL = (r"(?<!\d)[23789]\d{3} *\r?\n *(?!19\d\d|20\d\d)"
+                 r"\d{4}(?!\d|[ ./-]+\d{4})")
 AU_PHONE = (r"(?<!\d)(?:\+?61[\s./-]*(?:\(0\)[\s./-]*)?\(?|\(?0)"
             r"[23478]\)?(?:[\s./-]*\d){8}(?!\d)")
 PHONE = r"(?<!\d)\+?\(?(?:\d[ ()/.-]*){7,14}\d(?!\d)"
@@ -41,10 +52,10 @@ PHONE = r"(?<!\d)\+?\(?(?:\d[ ()/.-]*){7,14}\d(?!\d)"
 def protect_date(match):
     try:
         if match[1]:
-            day, month, year = match[0].split(match[1])
-            date(int(year), int(month), int(day))
+            year, month, day = match[0].split(match[1])
         else:
-            date.fromisoformat(match[0])
+            day, month, year = match[0].split(match[2])
+        date(int(year), int(month), int(day))
     except ValueError:
         return match[0]
     return "X" * len(match[0])
@@ -82,14 +93,19 @@ def mask(text, private=()):
             text = re.sub(re.escape(token), "［已遮蔽］", text, flags=re.I)
     text = re.sub(r"\[masked\]", "［已遮蔽］", text, flags=re.I)
     normalized, offsets = contact_copy(text)
+    # A phone's final digits can look like the local part of a spaced email.
+    # Mark the gap before a handle in the matching copy only.
+    before_handle = rf"((?:{STATE_POSTCODE}|{AU_PHONE}|{WRAPPED_LOCAL}|{PHONE}) *) (?=@)"
+    normalized = re.sub(before_handle, r"\1:", normalized)
     text = mask_matches(text, normalized, offsets, EMAIL_OR_HANDLE)
     normalized, offsets = contact_copy(text)
     text = mask_matches(text, re.sub(DATE, protect_date, normalized), offsets, AU_PHONE)
     # Keep the broad fallback from joining hourly rates to nearby numbers.
     normalized, offsets = contact_copy(text)
     normalized = re.sub(DATE, protect_date, normalized)
-    normalized = re.sub(RATES, lambda m: "X" * len(m[0]), normalized)
-    return mask_matches(text, normalized, offsets, PHONE)
+    for pattern in (RATES, STATE_POSTCODE + r"(?= +(?:\d[ ./\r\n-]*){8}|-\d{4}\b)"):
+        normalized = re.sub(pattern, lambda m: "X" * len(m[0]), normalized)
+    return mask_matches(text, normalized, offsets, WRAPPED_LOCAL + "|" + PHONE)
 
 
 def read_review(path):
