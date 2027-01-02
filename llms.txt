@@ -24,7 +24,7 @@
   - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/rules-2027.md)
 - [澳洲官方連結與急難求助](https://www.aussiewhvcompass.com/official-links.html): 按需要找到政府入口。租屋押金（Bond）與駕照請選所在州或領地。
   - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/official-links.md)
-- [行前準備與落地 SOP](https://www.aussiewhvcompass.com/prep.html): 澳洲打工度假行前時間軸、行李帶什麼不帶什麼、落地 72 小時、第一週三大號（銀行、TFN、super）的正確順序——照著做就不會卡關。
+- [行前準備與落地 SOP](https://www.aussiewhvcompass.com/prep.html): 澳洲打工度假行前時間軸、行李清單、落地 72 小時安排，以及第一週開戶、申請 TFN 和處理 super 的注意事項。
   - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/prep.md)
 - [澳洲打工度假模擬器：抵澳 30 天](https://www.aussiewhvcompass.com/simulator.html): 先設定抵達月份、落腳地與交通，再走過抵澳 30 天的住宿、求職、薪資、健康、預算與生活情境；每一步都能回到官方來源與安全下一步。
   - [本頁 Markdown](https://www.aussiewhvcompass.com/ai/simulator.md)

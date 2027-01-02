@@ -1969,10 +1969,12 @@ Manjimup 有業者列出 6 月到 8 月下旬為黑松露供應季。是否有�
 | --- | --- | --- |
 | 簽證還沒下就辭職、訂機票 | 審理變慢時進退兩難 | 核准信到手才動（[簽證頁](https://www.aussiewhvcompass.com/visa.html)） |
 | 「有繳稅就有健保吧」 | 一次急診數百、住院一天數千 | 台灣不是互惠國，行前買保險（[健康安全](https://www.aussiewhvcompass.com/health.html)） |
-| 拖著不辦 TFN | 28 天寬限用完就被 45% 預扣，退稅要等報稅季 | 一有澳洲地址（hostel 也算）第一週就辦 |
+| 到職時漏填 TFN 申報表 | 雇主可能多預扣稅款 | 抵澳後先[確認申請資格與澳洲郵寄地址](https://www.aussiewhvcompass.com/prep.html#lanrenbao-tfn)。住旅舍先問能否代收、退房後怎麼領信。到職時如實填表 |
 | 雇主叫你「順便開個 super」 | 帳戶越開越多、管理費蠶食 | 自選一個帳戶用到底 |
 | 行李帶滿 30kg 衣服和成藥 | 用不到＋申報風險＋回程超重費 | 衣物在地買便宜，藥品少量附處方 |
 | 落地才開始找住宿 | 被急迫感逼著踩詐騙 | 先訂 1–2 週緩衝住宿（[住宿租屋](https://www.aussiewhvcompass.com/housing.html)） |
+
+打工度假者若在 TFN 申報表第 1 題註明已向 ATO 申請或查詢稅號，可在 28 天內向雇主提供 TFN。若逾期仍未提供，除非 ATO 另有指示，雇主須按 45% 預扣稅款。[ATO 打工度假者預扣規則（Schedule 15）](https://www.ato.gov.au/tax-rates-and-codes/schedule-15-tax-table-for-working-holiday-makers)・[ATO 申請資格與郵寄地址](https://www.ato.gov.au/individuals-and-families/tax-file-number/apply-for-a-tfn/foreign-passport-holders-permanent-migrants-and-temporary-visitors-tfn-application)｜2027-01-02 查核
 
 ## 七、互動檢查清單
 
@@ -2060,7 +2062,7 @@ HOW IT WORKS
 
 - 原始網頁: https://www.aussiewhvcompass.com/cost.html
 - 語言: zh-Hant
-- 來源內容修改日期（不是本次事實查核）: 2026-10-09
+- 來源內容修改日期（不是本次事實查核）: 2027-01-02
 - 編輯狀態: human-edited-unreviewed-by-domain-professional
 - 證據卡範圍: first-action-only
 - 證據卡查核日期: 2026-08-30
@@ -2179,9 +2181,9 @@ Fair Work 的最低工資頁提供全國基準；要確認個別工作，請把�
 
 - 合法薪資單（payslip）上看得到 super 提撥——**沒有 payslip、沒有 super 的現金工，代價遠不只眼前少的那幾塊時薪**。
 
-- 離澳且簽證失效後，可申請領回退休金（DASP），但曾持打工度假簽者稅率高達 **65%**——把 super 當成「離開時的驚喜獎金打 3.5 折」比較不會失望。
+- 離澳且簽證失效後，符合資格者可申請領回退休金（DASP）。若適用打工度假者（WHM）稅率，應稅部分（taxable component）中的 taxed element 和 untaxed element 都扣 **65%**，免稅部分（tax-free component）扣 **0%**。
 
-來源：super 12% 與 payday super 為 2026-07-01 現行制度（法律事務所整理，經多來源交叉）；DASP 65% 為現行法定稅率。官方入口：[ATO Super](https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super)・[DASP](https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/temporary-residents-and-superannuation/departing-australia-superannuation-payment-dasp)｜2026-08-28 查核
+來源：super 12% 與 payday super 為 2026-07-01 現行制度（法律事務所整理，經多來源交叉）。官方入口：[ATO Super](https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super)｜2026-08-28 查核・[ATO DASP 資格與稅率](https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/temporary-residents-and-superannuation/departing-australia-superannuation-payment-dasp)｜2027-01-02 查核
 
 ## 房租（合租單人房，週租）
 
@@ -2392,7 +2394,7 @@ Fair Work 的最低工資頁提供全國基準；要確認個別工作，請把�
 
 - **回程**：離澳前的 super（DASP）與退稅怎麼領回，見[報稅、退休金與離澳](https://www.aussiewhvcompass.com/leave.html)；帶現金回台灣一樣受兩邊海關申報規定約束（見[帶現金過海關](https://www.aussiewhvcompass.com/prep.html#money-customs)，方向相反、規則相同）。
 
-**社團「匯率比銀行好」的私下換匯，不要碰。**這不只是[詐騙高發區](https://www.aussiewhvcompass.com/scam.html)：在澳洲經營匯款服務必須向 AUSTRAC 註冊，無註冊經營是刑事重罪（最重可處 7 年徒刑）；AUSTRAC 也發布過犯罪集團吸收留學生與臨時簽證持有人當「錢騾」（money mule）的官方警告——幫陌生人「過個帳」可能讓你的帳戶被凍結、簽證與紀錄都受影響。合法業者一定會做身分驗證；**不跟你要證件的，多半就沒註冊**。
+**社團「匯率比銀行好」的私下換匯，不要碰。**這不只是[詐騙高發區](https://www.aussiewhvcompass.com/scam.html)：在澳洲經營匯款服務必須向 AUSTRAC 註冊，無註冊經營是刑事重罪（最重可處 7 年徒刑）；AUSTRAC 也發布過犯罪集團吸收留學生與臨時簽證持有人當「錢騾」（money mule）的官方警告——幫陌生人「過個帳」可能讓你的帳戶被凍結、簽證與紀錄都受影響。匯款前先到 [AUSTRAC 匯款業者名冊](https://online.apps.austrac.gov.au/rsr/)核對業者資料，別只憑對方有沒有要求出示證件來判斷。（名冊入口 2027-01-02 查核）
 
 來源：[ACCC Foreign currency and money exchange](https://www.accc.gov.au/consumers/specific-products-and-activities/foreign-currency-and-money-exchange)・[Moneysmart Sending money overseas](https://moneysmart.gov.au/banking/sending-money-overseas)・[AUSTRAC 無註冊匯款業者警告](https://www.austrac.gov.au/industry-and-business/your-industry/remittance-service-providers/unregistered-remittance-service-providers)・[外匯收支或交易申報辦法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0450009)｜2026-09-01 查核。各銀行費率隨時變動，匯款前以業者現行公告與實拿金額試算為準；本站無任何換匯業者合作或分潤。
 
@@ -7401,7 +7403,7 @@ Bunbury 6230 有商港。找港區周邊倉務時，可分開搜收貨（receiva
 
 - 原始網頁: https://www.aussiewhvcompass.com/scam.html
 - 語言: zh-Hant
-- 來源內容修改日期（不是本次事實查核）: 2026-09-03
+- 來源內容修改日期（不是本次事實查核）: 2027-01-02
 - 編輯狀態: human-edited-unreviewed-by-domain-professional
 - 證據卡範圍: first-action-only
 - 證據卡查核日期: 2026-08-30
@@ -7615,7 +7617,7 @@ Scamwatch 的原則是行動前先停下並查證。已匯款或交出帳號資�
 
 **手法**：盜用真實房源照片刊登超低價廣告，以「人在海外」「很搶手」拒絕帶看，堅持先收押金或預付租金——付款後人間蒸發。有的還會補寄假的官方入庫確認信騙第二筆。
 
-**鐵律**：**沒進到室內看過的房，一毛不匯。**租金明顯低於行情、催「今天付才保留」都是紅旗。落地第一週最急著找房、判斷力最弱——行前先訂好一兩週的緩衝住宿，就不會被「不付就沒地方住」逼著犯錯。
+**鐵律**：**沒進到室內看過的房，一毛不匯。**租金明顯低於行情、催「今天付才保留」都是紅旗。落地第一週最急著找房、判斷力最弱——行前先訂好一兩週的緩衝住宿，減少因為「不付就沒地方住」而倉促付款的風險。
 
 **押金常識**：bond 的交存、上限與分租規則依房屋所在地州／領地而異。以 WA 為例，head tenant 向 sub-tenant 收 bond，也必須交 Bonds Administration；不要因對方說「只是分租」就放棄索取租約、收據與 lodgement 紀錄。
 
@@ -7702,7 +7704,7 @@ Scamwatch 的原則是行動前先停下並查證。已匯款或交出帳號資�
 
 - 原始網頁: https://www.aussiewhvcompass.com/english.html
 - 語言: zh-Hant
-- 來源內容修改日期（不是本次事實查核）: 2026-09-04
+- 來源內容修改日期（不是本次事實查核）: 2027-01-02
 - 編輯狀態: human-edited-unreviewed-by-domain-professional
 - 證據卡範圍: no-evidence-card
 - 證據卡查核日期: 未記錄
@@ -7771,13 +7773,13 @@ Scamwatch 的原則是行動前先停下並查證。已匯款或交出帳號資�
 
 [Section permalink](https://www.aussiewhvcompass.com/english.html#main-content)
 
-各大城市的公立圖書館幾乎都有志工帶領的免費 English Conversation Class，**沒有簽證資格限制**，走進去報名就能上。實例（2026-08 查核仍在開課）：
+找免費英語會話班（English Conversation Class）時，先查各館的參加資格、名額與報名方式。以下是各地的查詢入口。
 
 - **雪梨**：City of Sydney 圖書館每週免費會話班。[活動頁](https://whatson.cityofsydney.nsw.gov.au/)
 
 - **布里斯本**：Brisbane Square Library 有志工帶的免費 conversation group，場次與星期會調整，出發前先查市府活動頁。[市府活動頁](https://www.brisbane.qld.gov.au/events-arts-and-culture/what-s-on-in-brisbane)
 
-- **坎培拉**：Libraries ACT 多個分館每週開班，含線上場次。[官方頁](https://www.library.act.gov.au/services/english-conversation-classes)
+- **坎培拉**：Libraries ACT 多個分館提供會話班，也有線上場次，需先預約。[官方報名說明](https://www.library.act.gov.au/whats-on2/english-conversation-classes)｜2027-01-02 查核
 
 - **墨爾本**：State Library Victoria 整理的英語學習資源與各區免費課程清單。[州立圖書館指南](https://guides.slv.vic.gov.au/learningEnglish/learning)
 

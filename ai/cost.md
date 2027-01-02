@@ -2,7 +2,7 @@
 
 - 原始網頁: https://www.aussiewhvcompass.com/cost.html
 - 語言: zh-Hant
-- 來源內容修改日期（不是本次事實查核）: 2026-10-09
+- 來源內容修改日期（不是本次事實查核）: 2027-01-02
 - 編輯狀態: human-edited-unreviewed-by-domain-professional
 - 證據卡範圍: first-action-only
 - 證據卡查核日期: 2026-08-30
@@ -121,9 +121,9 @@ Fair Work 的最低工資頁提供全國基準；要確認個別工作，請把�
 
 - 合法薪資單（payslip）上看得到 super 提撥——**沒有 payslip、沒有 super 的現金工，代價遠不只眼前少的那幾塊時薪**。
 
-- 離澳且簽證失效後，可申請領回退休金（DASP），但曾持打工度假簽者稅率高達 **65%**——把 super 當成「離開時的驚喜獎金打 3.5 折」比較不會失望。
+- 離澳且簽證失效後，符合資格者可申請領回退休金（DASP）。若適用打工度假者（WHM）稅率，應稅部分（taxable component）中的 taxed element 和 untaxed element 都扣 **65%**，免稅部分（tax-free component）扣 **0%**。
 
-來源：super 12% 與 payday super 為 2026-07-01 現行制度（法律事務所整理，經多來源交叉）；DASP 65% 為現行法定稅率。官方入口：[ATO Super](https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super)・[DASP](https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/temporary-residents-and-superannuation/departing-australia-superannuation-payment-dasp)｜2026-08-28 查核
+來源：super 12% 與 payday super 為 2026-07-01 現行制度（法律事務所整理，經多來源交叉）。官方入口：[ATO Super](https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super)｜2026-08-28 查核・[ATO DASP 資格與稅率](https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/temporary-residents-and-superannuation/departing-australia-superannuation-payment-dasp)｜2027-01-02 查核
 
 ## 房租（合租單人房，週租）
 
@@ -334,7 +334,7 @@ Fair Work 的最低工資頁提供全國基準；要確認個別工作，請把�
 
 - **回程**：離澳前的 super（DASP）與退稅怎麼領回，見[報稅、退休金與離澳](https://www.aussiewhvcompass.com/leave.html)；帶現金回台灣一樣受兩邊海關申報規定約束（見[帶現金過海關](https://www.aussiewhvcompass.com/prep.html#money-customs)，方向相反、規則相同）。
 
-**社團「匯率比銀行好」的私下換匯，不要碰。**這不只是[詐騙高發區](https://www.aussiewhvcompass.com/scam.html)：在澳洲經營匯款服務必須向 AUSTRAC 註冊，無註冊經營是刑事重罪（最重可處 7 年徒刑）；AUSTRAC 也發布過犯罪集團吸收留學生與臨時簽證持有人當「錢騾」（money mule）的官方警告——幫陌生人「過個帳」可能讓你的帳戶被凍結、簽證與紀錄都受影響。合法業者一定會做身分驗證；**不跟你要證件的，多半就沒註冊**。
+**社團「匯率比銀行好」的私下換匯，不要碰。**這不只是[詐騙高發區](https://www.aussiewhvcompass.com/scam.html)：在澳洲經營匯款服務必須向 AUSTRAC 註冊，無註冊經營是刑事重罪（最重可處 7 年徒刑）；AUSTRAC 也發布過犯罪集團吸收留學生與臨時簽證持有人當「錢騾」（money mule）的官方警告——幫陌生人「過個帳」可能讓你的帳戶被凍結、簽證與紀錄都受影響。匯款前先到 [AUSTRAC 匯款業者名冊](https://online.apps.austrac.gov.au/rsr/)核對業者資料，別只憑對方有沒有要求出示證件來判斷。（名冊入口 2027-01-02 查核）
 
 來源：[ACCC Foreign currency and money exchange](https://www.accc.gov.au/consumers/specific-products-and-activities/foreign-currency-and-money-exchange)・[Moneysmart Sending money overseas](https://moneysmart.gov.au/banking/sending-money-overseas)・[AUSTRAC 無註冊匯款業者警告](https://www.austrac.gov.au/industry-and-business/your-industry/remittance-service-providers/unregistered-remittance-service-providers)・[外匯收支或交易申報辦法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0450009)｜2026-09-01 查核。各銀行費率隨時變動，匯款前以業者現行公告與實拿金額試算為準；本站無任何換匯業者合作或分潤。
 

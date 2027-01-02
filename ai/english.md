@@ -2,7 +2,7 @@
 
 - 原始網頁: https://www.aussiewhvcompass.com/english.html
 - 語言: zh-Hant
-- 來源內容修改日期（不是本次事實查核）: 2026-09-04
+- 來源內容修改日期（不是本次事實查核）: 2027-01-02
 - 編輯狀態: human-edited-unreviewed-by-domain-professional
 - 證據卡範圍: no-evidence-card
 - 證據卡查核日期: 未記錄
@@ -71,13 +71,13 @@
 
 [Section permalink](https://www.aussiewhvcompass.com/english.html#main-content)
 
-各大城市的公立圖書館幾乎都有志工帶領的免費 English Conversation Class，**沒有簽證資格限制**，走進去報名就能上。實例（2026-08 查核仍在開課）：
+找免費英語會話班（English Conversation Class）時，先查各館的參加資格、名額與報名方式。以下是各地的查詢入口。
 
 - **雪梨**：City of Sydney 圖書館每週免費會話班。[活動頁](https://whatson.cityofsydney.nsw.gov.au/)
 
 - **布里斯本**：Brisbane Square Library 有志工帶的免費 conversation group，場次與星期會調整，出發前先查市府活動頁。[市府活動頁](https://www.brisbane.qld.gov.au/events-arts-and-culture/what-s-on-in-brisbane)
 
-- **坎培拉**：Libraries ACT 多個分館每週開班，含線上場次。[官方頁](https://www.library.act.gov.au/services/english-conversation-classes)
+- **坎培拉**：Libraries ACT 多個分館提供會話班，也有線上場次，需先預約。[官方報名說明](https://www.library.act.gov.au/whats-on2/english-conversation-classes)｜2027-01-02 查核
 
 - **墨爾本**：State Library Victoria 整理的英語學習資源與各區免費課程清單。[州立圖書館指南](https://guides.slv.vic.gov.au/learningEnglish/learning)
 
