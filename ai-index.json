@@ -10,12 +10,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/index.md",
       "title": "澳打指南針｜澳洲打工度假免費開源攻略",
       "language": "zh-Hant",
-      "sourceContentLastModified": "2026-11-28",
+      "sourceContentLastModified": "2027-01-02",
       "reviewedByDomainProfessional": false,
       "riskLevel": "general",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "1a60b2d888cfd58d962de99a6c0d963ac2d849595d1c6eeb2d2d227e8e398284",
+      "markdownSha256": "c8c18031104f64a869f48546577cc1f81ae0ac8421e371734fcabe988800d0b6",
       "sections": [
         {
           "title": "澳洲打工度假，你現在在哪一步？",
@@ -300,12 +300,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/why.md",
       "title": "自我釐清：我為什麼要去打工度假？",
       "language": "zh-Hant",
-      "sourceContentLastModified": "2026-10-11",
+      "sourceContentLastModified": "2026-08-31",
       "reviewedByDomainProfessional": false,
       "riskLevel": "medium",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "2e00f9035a37d749f2e563358467db62ecfac7ea1ae2559b882dea93b6bdd775",
+      "markdownSha256": "42f038d401e53076741a6ade09ab06eb407c9ea3dd738a3fae3d32667aa12d94",
       "sections": [
         {
           "title": "出發前，先想清楚為什麼",
@@ -373,12 +373,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/visa.md",
       "title": "簽證與集簽：417 一簽、二簽、三簽官方查核入口",
       "language": "zh-Hant",
-      "sourceContentLastModified": "2026-11-28",
+      "sourceContentLastModified": "2026-12-01",
       "reviewedByDomainProfessional": false,
       "riskLevel": "high",
       "evidenceCardScope": "first-action-only",
       "evidenceCardCheckedAt": "2026-08-30",
-      "markdownSha256": "e45c376ac95045f45bd7a6fa8a9c730e094b2c885a4eea3bb5b8daa9d845171d",
+      "markdownSha256": "d19fcde4213429c41ada173eba487c3e6afecd800f3fcbf437a2a8dced72d2c3",
       "sections": [
         {
           "title": "簽證與集簽",
@@ -491,12 +491,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/prep.md",
       "title": "行前準備與落地 SOP",
       "language": "zh-Hant",
-      "sourceContentLastModified": "2026-10-11",
+      "sourceContentLastModified": "2026-10-09",
       "reviewedByDomainProfessional": false,
       "riskLevel": "medium",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "5c433fc38b98f995a613d52e66a91a30933c564d9dfa9a788b6dfcc0aac14cc9",
+      "markdownSha256": "774e920638f0890d037ba50ec01a999f9de87d70e94b020c7f12e33b6fedc536",
       "sections": [
         {
           "title": "行前準備與落地 SOP",
@@ -638,12 +638,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/simulator.md",
       "title": "澳洲打工度假模擬器：抵澳 30 天",
       "language": "zh-Hant",
-      "sourceContentLastModified": "2026-10-11",
+      "sourceContentLastModified": "2026-09-12",
       "reviewedByDomainProfessional": false,
       "riskLevel": "medium",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "b4fd112c39e7b9f57408381273be9b340ad9f35016a42df2281fe57a914f3c15",
+      "markdownSha256": "a9a2a74b8871379392a444b9fd92dfe92f0f4a17db7a534fc718fcecc5494bf9",
       "sections": [
         {
           "title": "澳洲打工度假模擬器",
@@ -684,12 +684,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/cost.md",
       "title": "物價與薪水：帶多少錢、賺多少錢？",
       "language": "zh-Hant",
-      "sourceContentLastModified": "2026-10-11",
+      "sourceContentLastModified": "2026-10-09",
       "reviewedByDomainProfessional": false,
       "riskLevel": "high",
       "evidenceCardScope": "first-action-only",
       "evidenceCardCheckedAt": "2026-08-30",
-      "markdownSha256": "019ea7df013251d45baca983801c39f5f30419db3731a6c6f92665aeb79a2272",
+      "markdownSha256": "9f3ffb45d448d9487436ac3e305ad0588f712cbfd4a0cac8e8cfd889af110b16",
       "sections": [
         {
           "title": "物價與薪水",
@@ -878,12 +878,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/housing.md",
       "title": "住宿與租屋：找房、押金、Share House 生存",
       "language": "zh-Hant",
-      "sourceContentLastModified": "2026-10-11",
+      "sourceContentLastModified": "2026-10-09",
       "reviewedByDomainProfessional": false,
       "riskLevel": "high",
       "evidenceCardScope": "first-action-only",
       "evidenceCardCheckedAt": "2026-08-30",
-      "markdownSha256": "457b3b720570c784b6620174d7239f4c68c70da9c73690c8cc5fb06ff7cbd4c5",
+      "markdownSha256": "87f79e71eb96b74cd559655f1c07fc925f1c6be8f57c0d7b9b47efd8b86c699e",
       "sections": [
         {
           "title": "住宿與租屋",
@@ -1074,12 +1074,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/free.md",
       "title": "離澳免費二手版",
       "language": "zh-Hant",
-      "sourceContentLastModified": "2026-10-11",
+      "sourceContentLastModified": "2026-10-09",
       "reviewedByDomainProfessional": false,
       "riskLevel": "medium",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "30244d6e235a73905ce2416060274f2dde097b8c7deb1d946783b2f0c37a97b0",
+      "markdownSha256": "bc16c0ebe25e1b28c64d42af181e2fb219546829b778743d34273651bc26a3df",
       "sections": [
         {
           "title": "離澳免費二手版",
@@ -1120,12 +1120,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/work.md",
       "title": "工作機會在哪裡？求職管道、雇主查核與證照",
       "language": "zh-Hant",
-      "sourceContentLastModified": "2026-10-11",
+      "sourceContentLastModified": "2027-01-02",
       "reviewedByDomainProfessional": false,
       "riskLevel": "high",
       "evidenceCardScope": "first-action-only",
       "evidenceCardCheckedAt": "2026-08-30",
-      "markdownSha256": "fb65137cbc9ae5d4ecdfe47287d36bbb376f35b458efce7451c6dbcb63632448",
+      "markdownSha256": "5ed02fb04cc2f6fa5ef6a80462acee68aceda014a87630268fd7b0f2241352e5",
       "sections": [
         {
           "title": "工作機會在哪裡？",
@@ -1288,12 +1288,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/map.md",
       "title": "集簽透明地圖：指定工作地區與採收月份",
       "language": "zh-Hant",
-      "sourceContentLastModified": "2026-10-11",
+      "sourceContentLastModified": "2027-01-02",
       "reviewedByDomainProfessional": false,
       "riskLevel": "general",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "e8cf70c9abea230ab3cdb025cf22e35ccf3ef35546675f2ca1a9aa4a86bb6807",
+      "markdownSha256": "6ccd9766a70043cbbad845e09e36f4b45f00146f450dadff6332d78dfb04e1c8",
       "sections": [
         {
           "title": "集簽透明地圖",
@@ -1333,8 +1333,10 @@
         }
       ],
       "sourceLinks": [
+        "https://github.com/rowanhogan/australian-states",
         "https://horticulture.fairwork.gov.au/working-the-harvest-trail",
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/specified-work",
+        "https://www.aussiewhvcompass.com/assets/GEOJSON_SOURCE.txt",
         "https://www.aussiewhvcompass.com/cost.html",
         "https://www.aussiewhvcompass.com/map.html#open-job-portals",
         "https://www.aussiewhvcompass.com/map.html#tm-postcode-panel",
@@ -1355,12 +1357,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/jobs.md",
       "title": "澳洲打工度假職缺",
       "language": "zh-Hant",
-      "sourceContentLastModified": "2027-01-01",
+      "sourceContentLastModified": "2027-01-02",
       "reviewedByDomainProfessional": false,
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "db2241d21b3c1b5dc3983df91d1f66a08bf68116147940dc0eb76c647b301f96",
+      "markdownSha256": "1c4d4e4be62baf53fb0c07f6704ff03467b9a1aab83e407e1068f709d355cec0",
       "sections": [
         {
           "title": "澳洲打工度假職缺",
@@ -1379,12 +1381,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/scam.md",
       "title": "常見詐騙手法：認手法，不認名字",
       "language": "zh-Hant",
-      "sourceContentLastModified": "2026-10-11",
+      "sourceContentLastModified": "2026-09-03",
       "reviewedByDomainProfessional": false,
       "riskLevel": "high",
       "evidenceCardScope": "first-action-only",
       "evidenceCardCheckedAt": "2026-08-30",
-      "markdownSha256": "7e03d7b52af6351a29540ed98de049732bd72715977b2bf3ad417db44b3351e1",
+      "markdownSha256": "69c6e7586744f0b9e62a70c8d88140bc74dae23cfcbad23ca9ef21191cb0506b",
       "sections": [
         {
           "title": "常見詐騙與剝削手法",
@@ -1505,12 +1507,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/english.md",
       "title": "英文不好怎麼辦？",
       "language": "zh-Hant",
-      "sourceContentLastModified": "2026-10-11",
+      "sourceContentLastModified": "2026-09-04",
       "reviewedByDomainProfessional": false,
       "riskLevel": "general",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "10af008b7606d906abe0efed6ccd9bbbe4907dcaa54d9e623d2c7722e68d2351",
+      "markdownSha256": "768a3bc328ba684bdbf772e20f43565c7786d08eb34de6685e0281df5c65afcc",
       "sections": [
         {
           "title": "英文不好，可以去嗎？",
@@ -1592,12 +1594,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/health.md",
       "title": "保險、就醫、心理與安全",
       "language": "zh-Hant",
-      "sourceContentLastModified": "2026-10-11",
+      "sourceContentLastModified": "2026-08-31",
       "reviewedByDomainProfessional": false,
       "riskLevel": "high",
       "evidenceCardScope": "first-action-only",
       "evidenceCardCheckedAt": "2026-08-30",
-      "markdownSha256": "8c908edbf920afbca5d952d84a3eec4090fafa3e63981ea3777f12b4b4085af7",
+      "markdownSha256": "06838b40bc53a5f5d119ba511fc5ef8168062517ed39663987ebd715662f2c5c",
       "sections": [
         {
           "title": "保險、就醫、心理與安全",
@@ -1679,12 +1681,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/leave.md",
       "title": "報稅、退休金與離澳",
       "language": "zh-Hant",
-      "sourceContentLastModified": "2026-10-11",
+      "sourceContentLastModified": "2026-10-09",
       "reviewedByDomainProfessional": false,
       "riskLevel": "high",
       "evidenceCardScope": "first-action-only",
       "evidenceCardCheckedAt": "2026-08-30",
-      "markdownSha256": "39915924b8c6f91f0c00b276e70c4e9913dc4d3cb476083e6b6574cad181dd3f",
+      "markdownSha256": "f0ae4a0a4099b965a477cd5bbaf6e957b62510839317f9ac6c757544a13d0255",
       "sections": [
         {
           "title": "報稅、退休金與離澳",
@@ -1767,12 +1769,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/pr.md",
       "title": "如果想長期留澳：PR 公開路徑與官方查核入口",
       "language": "zh-Hant",
-      "sourceContentLastModified": "2026-10-11",
+      "sourceContentLastModified": "2026-08-31",
       "reviewedByDomainProfessional": false,
       "riskLevel": "high",
       "evidenceCardScope": "first-action-only",
       "evidenceCardCheckedAt": "2026-08-30",
-      "markdownSha256": "a5e58979cea0681fef9c229ba4abd5d26da6298872d1f3f3e0cf8e06e2c04102",
+      "markdownSha256": "921c147a43e59f268bac6dbc63232d3759b15726420c7b451d256f28f53881c8",
       "sections": [
         {
           "title": "如果想長期留澳：官方路徑查核地圖",
@@ -1964,12 +1966,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/news.md",
       "title": "澳洲打工度假新聞與重要提醒",
       "language": "zh-Hant",
-      "sourceContentLastModified": "2026-11-28",
+      "sourceContentLastModified": "2026-12-01",
       "reviewedByDomainProfessional": false,
       "riskLevel": "medium",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "8075ea6be2a3ab96a251fbcff85317dc808fcd1200ee29910a42bece16698c6a",
+      "markdownSha256": "4cfbeca07236c14c43b49a589ac53be7bcd62bebb8af2188d5669a874ff3d03f",
       "sections": [
         {
           "title": "近期新聞與重要提醒",
@@ -2191,12 +2193,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/en/visa.md",
       "title": "Australian Working Holiday visas: 417, 462 and specified work | Aussie WHV Compass",
       "language": "en",
-      "sourceContentLastModified": "2026-11-28",
+      "sourceContentLastModified": "2026-12-01",
       "reviewedByDomainProfessional": false,
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "d6c07852453693f1b9d8ff8ca9a2dd354515f90ecb44d6b8938c9d008016a92f",
+      "markdownSha256": "6ee52ffed430bccb33d2f1e82e3257afad79728bac235cf1deb024cb36d0f2bf",
       "sections": [
         {
           "title": "Working Holiday visas and specified work",
@@ -2302,12 +2304,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/en/prep.md",
       "title": "Prepare for Australia: departure and first-week setup | Aussie WHV Compass",
       "language": "en",
-      "sourceContentLastModified": "2026-10-11",
+      "sourceContentLastModified": "2026-09-04",
       "reviewedByDomainProfessional": false,
       "riskLevel": "medium",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "b68fe3e2e3ad1981b10d93a293f8b90a601153499733addd172cb681285be733",
+      "markdownSha256": "0378853d220723c6cece9d9315d7b17f7c933108e81c7ffe251da5299c0bd0d0",
       "sections": [
         {
           "title": "Prepare, arrive and set up your first week",
@@ -2393,12 +2395,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/en/cost.md",
       "title": "Cost of living and money plan for an Australian working holiday",
       "language": "en",
-      "sourceContentLastModified": "2026-10-11",
+      "sourceContentLastModified": "2026-09-05",
       "reviewedByDomainProfessional": false,
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "54cee1f735cf6ad160bb8cb56e6e5dffcb84c3fecaeb3ada47e31018d5c2b192",
+      "markdownSha256": "df35281914eecb5fc60273532797306912cd91cce1f037b398b0c96d9ec960ea",
       "sections": [
         {
           "title": "Cost of living and money plan",
@@ -2543,12 +2545,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/en/housing.md",
       "title": "Accommodation and renting in Australia | Aussie WHV Compass",
       "language": "en",
-      "sourceContentLastModified": "2026-10-11",
+      "sourceContentLastModified": "2026-10-09",
       "reviewedByDomainProfessional": false,
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "56a6870e435215c30e2bcefec7d25713620f9b09df5a1ff7eede78d69be8cd6f",
+      "markdownSha256": "ee7f71e6ca0f5b77b548d67eb67e56f39068b90a40ff475ee3ab36f3bd1e43de",
       "sections": [
         {
           "title": "Accommodation and renting in Australia",
@@ -2637,12 +2639,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/en/work.md",
       "title": "Find work in Australia: pay, job checks and workplace rights | Aussie WHV Compass",
       "language": "en",
-      "sourceContentLastModified": "2026-10-11",
+      "sourceContentLastModified": "2026-08-30",
       "reviewedByDomainProfessional": false,
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "4ce7070edf53ccd64b59b64da8deb100beb2c0d95a96f4d33722485a9714ae9b",
+      "markdownSha256": "cf8464c124b1b83ed711aff90a5feab07bad827862ae614e99cf0612f76f3b14",
       "sections": [
         {
           "title": "Find work and protect your workplace rights",
@@ -2771,12 +2773,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/en/scam.md",
       "title": "Avoid scams and exploitation in Australia | Aussie WHV Compass",
       "language": "en",
-      "sourceContentLastModified": "2026-10-11",
+      "sourceContentLastModified": "2026-08-30",
       "reviewedByDomainProfessional": false,
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "967680a9bdd8a99190eb32d6fa62fc2c2b1d6fafec52af6e34a1b8b13dde991b",
+      "markdownSha256": "8a9a7d7f14061b8d2ae78922e3dfb43cab8d4e444a4dc5d070b5c73e1c03af73",
       "sections": [
         {
           "title": "Avoid scams and exploitation in Australia",
@@ -2872,12 +2874,12 @@
       "markdownUrl": "https://www.aussiewhvcompass.com/ai/en/health.md",
       "title": "Healthcare, insurance and personal safety in Australia | Aussie WHV Compass",
       "language": "en",
-      "sourceContentLastModified": "2026-10-11",
+      "sourceContentLastModified": "2026-08-30",
       "reviewedByDomainProfessional": false,
       "riskLevel": "high",
       "evidenceCardScope": "no-evidence-card",
       "evidenceCardCheckedAt": null,
-      "markdownSha256": "9dbc12427288c6166dfb202a834b802e92211fb666af5b1ac91f3c90907a3a77",
+      "markdownSha256": "098a6afb2217532cdb02eb4fa517a363d71ffcfa386f090272bb1d58292f6177",
       "sections": [
         {
           "title": "Healthcare, insurance and personal safety",

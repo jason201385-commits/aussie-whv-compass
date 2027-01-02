@@ -1,2 +1,16 @@
-Source: https://github.com/rowanhogan/australian-states (states.geojson)
-Augmented with STATE_ABBR for Aussie WHV Compass map shading.
+assets/au-states.geojson
+Source credited by this project: rowanhogan/australian-states, states.geojson
+https://github.com/rowanhogan/australian-states/blob/5526d2a0f479be4847f220c7dcb2ec5a48d5aff0/states.geojson
+Local adaptation: simplified geometry and STATE_ABBR for display. Not a legal boundary.
+
+Unlicensed upstream (checked 2027-01-02). GitHub reports license: null.
+No explicit licence in the README, repository files or three-commit history.
+The exact import revision and underlying data rights are unverified.
+Do not apply the site's licence or assume CC BY 4.0 for this file.
+
+Owner action recommended: replace with ABS ASGS States and Territories
+(CC BY 4.0, check release-specific exceptions and credit ABS). Convert and
+simplify the official boundaries, map the eight state/territory abbreviations
+and run the map regressions before replacing this file.
+https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-4-july-2026-june-2031/access-and-downloads/digital-boundary-files
+https://www.abs.gov.au/participate-survey/privacy-and-security-abs/abs-conditions-use-and-copyright

@@ -2,7 +2,7 @@
 
 - 原始網頁: https://www.aussiewhvcompass.com/map.html
 - 語言: zh-Hant
-- 來源內容修改日期（不是本次事實查核）: 2026-10-11
+- 來源內容修改日期（不是本次事實查核）: 2027-01-02
 - 編輯狀態: human-edited-unreviewed-by-domain-professional
 - 證據卡範圍: no-evidence-card
 - 證據卡查核日期: 未記錄
@@ -42,7 +42,9 @@
 
 **澳洲地圖**可縮放・點州／橘色樞紐看管道・OSM 底圖
 
-   或用選單選州／領地
+州界示意圖改編自 [rowanhogan/australian-states](https://github.com/rowanhogan/australian-states)，上游未明示授權，僅供參考。[資料來源與建議替換方案](https://www.aussiewhvcompass.com/assets/GEOJSON_SOURCE.txt)
+
+  或用選單選州／領地
 
 ### 該州採收月份參考
 

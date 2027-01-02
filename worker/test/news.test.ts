@@ -161,7 +161,11 @@ describe("verified official news", () => {
 
   it("stores only records that pass both feed and source-page checks", async () => {
     const results = await syncOfficialNews(env.DB, {
-      newsFetch: successfulNewsFetch,
+      newsFetch: (input, init) => {
+        // Both feed and article requests need the short product identifier.
+        expect(new Headers(init?.headers).get("User-Agent")).toBe("AussieWHVCompass/1.0");
+        return successfulNewsFetch(input, init);
+      },
       now: () => fixedNow,
     });
 
@@ -490,7 +494,26 @@ describe("shared scheduled sync", () => {
     expect(await env.DB.prepare("SELECT status FROM job_sync_runs").first("status")).toBe("failed");
   });
 
-  it("bounds four full feeds, redirect chains and four jobs requests to 50 external requests", async () => {
+  it.each(["http://www.scamwatch.gov.au/unsafe", "https://www.health.gov.au/unsafe"])(
+    "blocks a second redirect outside the source's HTTPS allowlist (%s)",
+    async (destination) => {
+      const deps = await fixture();
+      const article = SOURCE_FIXTURES.scamwatch!.url;
+      const intermediate = new URL("/moved", article).href;
+      deps.newsFetch.mockImplementation(async (input, init) => {
+        const url = inputUrl(input);
+        if (url === article) return new Response(null, { status: 302, headers: { Location: "/moved" } });
+        if (url === intermediate) return Response.redirect(destination);
+        return successfulNewsFetch(input, init);
+      });
+      await createApp(deps).scheduled(tick(6), bindings);
+      const requests = deps.newsFetch.mock.calls.map(([input]) => inputUrl(input));
+      expect(requests).toContain(intermediate);
+      expect(requests).not.toContain(destination);
+    },
+  );
+
+  it.each([[0, 4], [6, 0]])("bounds full feeds, redirects and jobs to 50 requests at hour %i", async (hour, jobs) => {
     const deps = await fixture();
     deps.newsFetch.mockImplementation(async (input, init) => {
       const url = inputUrl(input);
@@ -503,8 +526,8 @@ describe("shared scheduled sync", () => {
       if (url.endsWith("-0") && init?.redirect === "manual") return Response.redirect(url);
       return successfulNewsFetch(input, init);
     });
-    await createApp(deps).scheduled(tick(0), { ...bindings, JOBS_DAILY_CALLS: "4" });
-    expect(deps.jobsFetch).toHaveBeenCalledTimes(4);
-    expect(deps.newsFetch).toHaveBeenCalledTimes(46);
+    await createApp(deps).scheduled(tick(hour), { ...bindings, JOBS_DAILY_CALLS: "4" });
+    expect(deps.jobsFetch).toHaveBeenCalledTimes(jobs);
+    expect(deps.newsFetch).toHaveBeenCalledTimes(50 - jobs);
   });
 });

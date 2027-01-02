@@ -3282,7 +3282,7 @@ if (-not (Test-Path $thirdPartyRegisterPath)) {
 } else {
   try {
     $thirdPartyRegister = [System.IO.File]::ReadAllText($thirdPartyRegisterPath, [System.Text.Encoding]::UTF8) | ConvertFrom-Json
-    if ($thirdPartyRegister.schemaVersion -ne 1 -or $thirdPartyRegister.generatedAt -ne '2026-09-04') {
+    if ($thirdPartyRegister.schemaVersion -ne 1 -or $thirdPartyRegister.generatedAt -ne '2027-01-02') {
       Write-Output 'FAIL [third-party-register.json] schemaVersion／generatedAt 錯誤'; $errors++
     }
     foreach ($inactiveField in @('paidPlacementActive', 'affiliateLinksActive', 'commercialReferralActive', 'sponsoredRankingAllowed')) {

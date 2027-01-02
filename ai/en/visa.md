@@ -2,7 +2,7 @@
 
 - Canonical source: https://www.aussiewhvcompass.com/lang/en/visa/
 - Language: en
-- Source content modification date (not a new fact check): 2026-11-28
+- Source content modification date (not a new fact check): 2026-12-01
 - Editorial status: editorial-draft-unreviewed-by-native-domain-professional
 - Evidence scope: no-evidence-card
 - Evidence checked: Not recorded

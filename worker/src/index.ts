@@ -162,7 +162,10 @@ export function createApp(dependencies: AppDependencies = {}) {
         // Ignore stale deliveries across UTC midnight. D1 serializes same-day retries.
         const jobsDue = scheduled.getUTCHours() === 0 &&
           scheduled.toISOString().slice(0, 10) === now.toISOString().slice(0, 10);
-        const newsDependencies = jobsDue ? { ...dependencies, maxNewsRequests: 50 - MAX_JOB_CALLS } : dependencies;
+        const newsDependencies = {
+          ...dependencies,
+          maxNewsRequests: jobsDue ? 50 - MAX_JOB_CALLS : 50,
+        };
         const news = async () => {
           const results = await syncOfficialNews(env.DB, newsDependencies);
           console.log(JSON.stringify({

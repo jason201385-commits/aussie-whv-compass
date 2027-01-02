@@ -154,6 +154,8 @@ Workers AI 不需要第三方模型 key，仍受 Cloudflare 帳戶權限、模�
 - 文字內容：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hant)
 - 程式碼：MIT
 
+地圖例外：`assets/au-states.geojson` 依專案紀錄改編自 [rowanhogan/australian-states](https://github.com/rowanhogan/australian-states)。上游未明示授權，不適用本站授權，也無法確認為 CC BY 4.0。建議維護者改用 [ABS ASGS 州與領地界線](https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-4-july-2026-june-2031/access-and-downloads/digital-boundary-files)（CC BY 4.0），轉檔、標示來源並測試後再替換。詳見[來源紀錄](assets/GEOJSON_SOURCE.txt)。
+
 ## 免責聲明
 
 本專案作者不是澳洲註冊移民代理（RMA）。內容為公開資料整理、編輯轉譯與一般資訊，
@@ -168,3 +170,7 @@ Workers AI 不需要第三方模型 key，仍受 Cloudflare 帳戶權限、模�
 ## AI／Claude 可讀性（P1-26）
 
 公開 HTML 為 canonical，`llms.txt` 列出原頁及同源 Markdown，`ai-index.json` 提供逐頁／段落／来源連結與原始審校範圍，`llms-full.txt` 合併公開閱讀文字。不含表單、私人資料、動態二手刊登或互動結果。修改攻略後請跑 `python scripts/build_seo.py` 與 `python scripts/test_ai_reading.py`，避免閱讀副本漂移。Cloudflare 排查見 [AI_DISCOVERY](docs/AI_DISCOVERY.md)；爬取成功不保證 AI 收錄或引用。
+
+### 網站地圖的內容日期
+
+首次依 Git 主線上各頁 `<main>` 最後變更的提交日期建立 `scripts/page-modifications.json`。日後修改正文或產生翻譯頁後，執行 `python3 scripts/build_seo.py --modified YYYY-MM-DD`，填入實際修改日，再執行 `python3 scripts/build_search.py`。只有正文雜湊變更的頁面會套用日期。分不同日期修改時請分批執行。單純重建、更新頁首或頁尾不會改期。CI 的 `--check` 只核對已提交的內容與日期，不需要 Git 歷史。

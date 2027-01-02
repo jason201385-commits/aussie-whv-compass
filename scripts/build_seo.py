@@ -4,6 +4,8 @@
 from __future__ import annotations
 
 import argparse
+from datetime import date
+import hashlib
 import html
 import json
 import re
@@ -11,15 +13,13 @@ import struct
 import sys
 from pathlib import Path
 from ai_reading import build_assets, build_robots, decorate_page, reading_path
-from build_task_answers import load as load_task_answers
+from urllib.parse import urlsplit
 
 
 ROOT = Path(__file__).resolve().parent.parent
-TASK_DATA = load_task_answers()
-TASK_PAGES = {"index.html"} | {a["href"].split("#", 1)[0] for a in TASK_DATA["answers"]}
+MODIFICATIONS = ROOT / "scripts" / "page-modifications.json"
+PAGE_METADATA = json.loads(MODIFICATIONS.read_text(encoding="utf-8"))
 ORIGIN = "https://www.aussiewhvcompass.com"
-LAST_MODIFIED = "2026-10-11"
-DATED_PAGE_UPDATES = {page: "2026-11-28" for page in ("index.html", "visa.html", "news.html", "lang/en/visa/index.html")}
 ASSET_VERSION = "20261011-01"
 LICENSE_URL = "https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hant"
 OG_IMAGE = f"{ORIGIN}/assets/og-cover.png"
@@ -70,11 +70,37 @@ RISK_LEVELS = {
     "jobs.html": "high",
 }
 
-DATED_PAGE_UPDATES["jobs.html"] = "2027-01-01"
-
 def page_modified(page: str) -> str:
-    dated = DATED_PAGE_UPDATES.get(page, LAST_MODIFIED)
-    return max(dated, TASK_DATA["updatedAt"]) if page in TASK_PAGES else dated
+    return date.fromisoformat(PAGE_METADATA[page]["lastModified"]).isoformat()
+
+
+def main_digest(source: str) -> str:
+    # Exclude generated head metadata, navigation, footer and asset versions.
+    main = re.search(r"<main\b.*?</main>", source, re.DOTALL)
+    if not main:
+        raise ValueError("Missing main content")
+    return hashlib.sha256(main.group().encode("utf-8")).hexdigest()
+
+
+def sitemap_pages() -> dict[str, str]:
+    pages = {page_url(page): page for page in PAGES}
+    for url in i18n_urls():
+        pages[url] = urlsplit(url).path.lstrip("/") + "index.html"
+    return pages
+
+
+def refresh_dates(modified: date | None) -> None:
+    # Only an explicit editorial date may advance a changed page, even in CI.
+    changed = {}
+    for page in sitemap_pages().values():
+        digest = main_digest((ROOT / page).read_text(encoding="utf-8"))
+        if PAGE_METADATA.get(page, {}).get("sha256") != digest:
+            changed[page] = digest
+    if changed and modified is None:
+        raise SystemExit("Run build_seo.py --modified YYYY-MM-DD for " + ", ".join(changed))
+    if modified:
+        for page, digest in changed.items():
+            PAGE_METADATA[page] = {"lastModified": modified.isoformat(), "sha256": digest}
 
 
 def page_url(page: str) -> str:
@@ -203,15 +229,12 @@ def i18n_urls() -> list[str]:
 
 def build_sitemap() -> str:
     rows = []
-    urls = [page_url(page) for page in PAGES] + i18n_urls()
-    modified = {page_url(p): page_modified(p) for p in PAGES}
-    modified[f"{ORIGIN}/lang/en/visa/"] = page_modified("lang/en/visa/index.html")
-    for url in urls:
+    for url, page in sitemap_pages().items():
         rows.extend(
             [
                 "  <url>",
                 f"    <loc>{url}</loc>",
-                f"    <lastmod>{modified.get(url, LAST_MODIFIED)}</lastmod>",
+                f"    <lastmod>{page_modified(page)}</lastmod>",
                 "  </url>",
             ]
         )
@@ -370,7 +393,7 @@ def build_content_status(page_sources: dict[str, str]) -> str:
 
     manifest = {
         "schemaVersion": 2,
-        "generatedAt": max(LAST_MODIFIED, TASK_DATA["updatedAt"], *DATED_PAGE_UPDATES.values()),
+        "generatedAt": max(map(page_modified, sitemap_pages().values())),
         "canonicalOrigin": ORIGIN,
         "siteEditorialStatus": "independent-open-source-community-guide",
         "isOfficialGovernmentService": False,
@@ -451,9 +474,11 @@ def build_crawler_policy() -> str:
     )
 
 
-def expected_files() -> dict[Path, str]:
+def expected_files(modified: date | None = None) -> dict[Path, str]:
+    refresh_dates(modified)
     sources = {page: (ROOT / page).read_text(encoding="utf-8") for page in PAGES}
     output = {ROOT / page: decorate_page(page, update_page(page, sources[page]), ORIGIN) for page in PAGES}
+    output[MODIFICATIONS] = json.dumps(PAGE_METADATA, sort_keys=True, indent=2) + "\n"
     output[ROOT / "sitemap.xml"] = build_sitemap()
     # Keep the named AI bot groups and give only the public news endpoint an API exception.
     output[ROOT / "robots.txt"] = build_robots(ORIGIN).replace(
@@ -465,7 +490,15 @@ def expected_files() -> dict[Path, str]:
     reading_sources = {page: output[ROOT / page] for page in PAGES}
     for slug in FULL_TRANSLATION_SLUGS:
         page = f"lang/en/{slug}/index.html"
-        output[ROOT / page] = decorate_page(page, (ROOT / page).read_text(encoding="utf-8"), ORIGIN)
+        # English guides maintain their own WebPage JSON-LD outside update_page().
+        source, count = re.subn(
+            r'"dateModified": "[^"]+"',
+            f'"dateModified": "{page_modified(page)}"',
+            (ROOT / page).read_text(encoding="utf-8"),
+        )
+        if count != 1:
+            raise ValueError(f"{page}: expected one WebPage dateModified")
+        output[ROOT / page] = decorate_page(page, source, ORIGIN)
         reading_sources[page] = output[ROOT / page]
     for relative, text in build_assets(reading_sources, json.loads(output[ROOT / "content-status.json"]), ORIGIN).items():
         output[ROOT / relative] = text
@@ -494,9 +527,12 @@ def validate_share_assets() -> list[str]:
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--check", action="store_true", help="fail if generated SEO files are stale")
+    parser.add_argument("--modified", type=date.fromisoformat, help="content date for changed pages (YYYY-MM-DD)")
     args = parser.parse_args()
+    if args.check and args.modified:
+        parser.error("--check cannot update page dates")
     stale = []
-    for path, expected in expected_files().items():
+    for path, expected in expected_files(args.modified).items():
         current = path.read_text(encoding="utf-8") if path.exists() else None
         if current == expected:
             continue

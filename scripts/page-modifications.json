@@ -1,0 +1,226 @@
+{
+  "about.html": {
+    "lastModified": "2026-10-11",
+    "sha256": "4cf87b6d199917ffc7068a94db8504fd6d75ac07d0a5a90d0eca5a11e7441254"
+  },
+  "communities.html": {
+    "lastModified": "2026-10-11",
+    "sha256": "f8193b518a7dcba6de4a37494b7f3b7781ddb8dd0bcc1cfc31e4c638e356ea8b"
+  },
+  "cost.html": {
+    "lastModified": "2026-10-09",
+    "sha256": "5f9e6b34e05030489cb5889b9a3f6060f47aa5b660868fbb2a9abd21b7e5c46f"
+  },
+  "english.html": {
+    "lastModified": "2026-09-04",
+    "sha256": "786a9cf3f23e29c1584e7f17c3deef7317e9ce722dd5389716428c1c89a7b94e"
+  },
+  "free.html": {
+    "lastModified": "2026-10-09",
+    "sha256": "ec9ad7007784d9f698553361dfa0c9493fa4f5d86c7f2aaf851dc075af853a08"
+  },
+  "health.html": {
+    "lastModified": "2026-08-31",
+    "sha256": "97ffebcda50e14222270eb037e64ed50fd9200d67b7af18cbc77f5e7932796a5"
+  },
+  "housing.html": {
+    "lastModified": "2026-10-09",
+    "sha256": "b64e8cf4cace9ec6037333a2714323a29bf2bf260e0225154ff74c3acea88195"
+  },
+  "index.html": {
+    "lastModified": "2027-01-02",
+    "sha256": "5f60c9f5d8ba980c669762a00c6c4a685c997fae9b108669198cb51bf3599d4e"
+  },
+  "jobs.html": {
+    "lastModified": "2027-01-02",
+    "sha256": "c8c5911e49d5158f8fd9587bd5fbf036ee79587df5f11cb75c52b677653d80db"
+  },
+  "lang/ar/index.html": {
+    "lastModified": "2026-08-30",
+    "sha256": "153e0a9d8008d8ae824c24732c8aba493a3a88b52b3b08a1064898d81cda5079"
+  },
+  "lang/cs/index.html": {
+    "lastModified": "2026-08-30",
+    "sha256": "c968ad8d0f9ac7c048a6e4b4e7347eaa9d5f2784279b1215b40c17169f53fefd"
+  },
+  "lang/da/index.html": {
+    "lastModified": "2026-08-30",
+    "sha256": "babe85af2903099d55b8a18ee2d4d769c27d2288963e81a9a8d4aa6f503dfe08"
+  },
+  "lang/de/index.html": {
+    "lastModified": "2026-08-30",
+    "sha256": "432e1ce52112fd6b692c98fe1ae13a907f9ca5f503c588dac07d710e8703e737"
+  },
+  "lang/en/cost/index.html": {
+    "lastModified": "2026-09-05",
+    "sha256": "378a3988f3abf7268520866254285e45e7a3a61fb2a7425caeb150e9eb3aa35f"
+  },
+  "lang/en/health/index.html": {
+    "lastModified": "2026-08-30",
+    "sha256": "8ed9c9c078939bd61d38f68a588267a8066e2832b02efad196691ee2fd84f54c"
+  },
+  "lang/en/housing/index.html": {
+    "lastModified": "2026-10-09",
+    "sha256": "d546d661061c1eb72072bb94edc0105c2bd40c53f55ae19df5e78aeaa5580281"
+  },
+  "lang/en/index.html": {
+    "lastModified": "2026-08-30",
+    "sha256": "6e0e7012463162ceb3289fe0c7dec316dac21aa7d613b83adc1135b18cd62960"
+  },
+  "lang/en/prep/index.html": {
+    "lastModified": "2026-09-04",
+    "sha256": "00b0618bff675554e1ddb2fbee11db001c879af57ad00b933bf739937d4baafe"
+  },
+  "lang/en/scam/index.html": {
+    "lastModified": "2026-08-30",
+    "sha256": "bbff784456e899569780fe6b96cc31187bf38fe1c370eb60282bf811020f12f4"
+  },
+  "lang/en/visa/index.html": {
+    "lastModified": "2026-12-01",
+    "sha256": "597e6bc962fcd1c77f9f2676c1e1086f396dbec9e03a12136180cbefb117b546"
+  },
+  "lang/en/work/index.html": {
+    "lastModified": "2026-08-30",
+    "sha256": "3f35b04716fe38bedc003490f5ff46230b439c1ce421e8f51625b9507e5d3dd6"
+  },
+  "lang/es/index.html": {
+    "lastModified": "2026-08-30",
+    "sha256": "fd87d1de9764d297370493db184ce0c329b43f3d8935ddad6d2aaf63426f50a8"
+  },
+  "lang/et/index.html": {
+    "lastModified": "2026-08-30",
+    "sha256": "81025cef41da5bc2a19c38a30ba94d08702526e1a92257633280fd5441beb87a"
+  },
+  "lang/fi/index.html": {
+    "lastModified": "2026-08-30",
+    "sha256": "9ef7a2f8e225edd0460e1a1527ab50b13712817b9026e09aee35ac37bce6a07b"
+  },
+  "lang/fr/index.html": {
+    "lastModified": "2026-08-30",
+    "sha256": "e4eb506eba4398394be1faf3ffb883c260cea5ed65d72a581f68c6af40b7a8c2"
+  },
+  "lang/he/index.html": {
+    "lastModified": "2026-08-30",
+    "sha256": "9730d93ab6b3af5909ca4afa9461aac9c4b664c8eef3d73ed2e4510dad63635f"
+  },
+  "lang/hi/index.html": {
+    "lastModified": "2026-08-30",
+    "sha256": "4d5f29e39c86c6560bded0096e5fefaa0b7ad68d78399d5bc84e7e47b3d5631a"
+  },
+  "lang/id/index.html": {
+    "lastModified": "2026-12-01",
+    "sha256": "aafb173da51164fc5a3b0360e58cd8fc6515bb72dabc6f63697d0f3350ca5638"
+  },
+  "lang/index.html": {
+    "lastModified": "2026-08-30",
+    "sha256": "1fa6be6f4d6dda08a1944b003b6bc986ee93faf3c13854d19f2c962430b43d3e"
+  },
+  "lang/it/index.html": {
+    "lastModified": "2026-08-30",
+    "sha256": "933ff46f355af73627f78bb052284ad24978445b3ffed4b85042a202fb2822e4"
+  },
+  "lang/ja/index.html": {
+    "lastModified": "2026-08-30",
+    "sha256": "3f44b39df56b1442db863a658226a33cd468f0176589b75e23fc52b9bbcd3e94"
+  },
+  "lang/ko/index.html": {
+    "lastModified": "2026-08-30",
+    "sha256": "b1f2efcd3c5b69cd2fda15f04bbb5aa6ea48bc9e3e07fc9c2be4db704fe5d775"
+  },
+  "lang/ms/index.html": {
+    "lastModified": "2026-08-30",
+    "sha256": "0fceb94fcb5f3cbbe26694f411db9a3d27e755571e753dc733afc47e4c6a0af8"
+  },
+  "lang/mt/index.html": {
+    "lastModified": "2026-08-30",
+    "sha256": "67e65860b0da77744de9d4074baa5faeb04b172aea48a38b999176037b575bdb"
+  },
+  "lang/nl/index.html": {
+    "lastModified": "2026-08-30",
+    "sha256": "e006bbf32b606f8818fe0423c20f9185d84f9d28744081988c8ea34ac8177fdf"
+  },
+  "lang/no/index.html": {
+    "lastModified": "2026-08-30",
+    "sha256": "87410ed03fd8bed30c0698fe43953056c3f2a9b9f09117ec9ae36ad32b0e1b75"
+  },
+  "lang/pl/index.html": {
+    "lastModified": "2026-08-30",
+    "sha256": "a74a2fd54b5e5f885e019ef80c05229ba10387e3307b62de34a53915f995763c"
+  },
+  "lang/pt/index.html": {
+    "lastModified": "2026-08-30",
+    "sha256": "c3c8e1900c1ac31c3bfc34840bb05b073852e5487c34fb15f6c9202834157c94"
+  },
+  "lang/sk/index.html": {
+    "lastModified": "2026-08-30",
+    "sha256": "4d04866f695d9205120eedcb8815d003b3313fb5c3ccb7d4b383d49961e23922"
+  },
+  "lang/sl/index.html": {
+    "lastModified": "2026-08-30",
+    "sha256": "76c826594b36c66871621d9f6e7a6fbd7012e3ddb29b6c6e9fc5323cfb201079"
+  },
+  "lang/sv/index.html": {
+    "lastModified": "2026-08-30",
+    "sha256": "e4d837267fe3c90c9311f1f1bc20aa9834254afd2d8a96a09d578bb914d0ab91"
+  },
+  "lang/th/index.html": {
+    "lastModified": "2026-08-30",
+    "sha256": "066fd0a0e655e0a202fd6f2011b60317979ccfe2fb76c5f7a4f07c9dea20dba6"
+  },
+  "lang/tpi/index.html": {
+    "lastModified": "2026-08-30",
+    "sha256": "9bf94858772fbf238db04bfb2b324e73d2af9b52c77d4580848228ebc66014eb"
+  },
+  "lang/tr/index.html": {
+    "lastModified": "2026-08-30",
+    "sha256": "b6fe1e50b3322948c0786fec676ebaa4afe180c3508de18d56c9938689b09d83"
+  },
+  "lang/zh-Hans/index.html": {
+    "lastModified": "2026-08-30",
+    "sha256": "3addf1a4ee5b4fe8588a41191134c436784a1228b40b3926ce6d4b59649400c2"
+  },
+  "leave.html": {
+    "lastModified": "2026-10-09",
+    "sha256": "bcb7219b7f06ce6727c269d68dd8bf40813839e7a2eb1ded3582e58db25dc4c7"
+  },
+  "map.html": {
+    "lastModified": "2027-01-02",
+    "sha256": "1b6359fbbe02438d5f2c14903290c5c6a3f86bd2b898a6b8105f2c19b6969cda"
+  },
+  "market.html": {
+    "lastModified": "2026-10-11",
+    "sha256": "85f0a7ec7e152339cab6e01989e1da28c1a6ddfbe8b41acf129f1ab27fbff011"
+  },
+  "news.html": {
+    "lastModified": "2026-12-01",
+    "sha256": "2e27ca2a2518da48a669d8299080de2c51d5d755bc7c065691b959680ed05487"
+  },
+  "pr.html": {
+    "lastModified": "2026-08-31",
+    "sha256": "97de5bc750f32247c7d0ed2b291401e34a1d5cece7463a4a706cb6072a6eab27"
+  },
+  "prep.html": {
+    "lastModified": "2026-10-09",
+    "sha256": "bfb1092c983b0fc77b6f2e739c9b15e440009e721eb352789c59b36bdeda9d9e"
+  },
+  "scam.html": {
+    "lastModified": "2026-09-03",
+    "sha256": "88ab18bf99a2e6eee8d071eb5f3874dc7f6ed0037db9f70e93939feb80a8bade"
+  },
+  "simulator.html": {
+    "lastModified": "2026-09-12",
+    "sha256": "574ffd86929d8f4cd0f2d549b963694816d20e0f186b28da9378d9fe2040cd33"
+  },
+  "visa.html": {
+    "lastModified": "2026-12-01",
+    "sha256": "fdfb159656cf25138f11812f15210bad4b7ea60196d0cd7faeb21498ea0d3e77"
+  },
+  "why.html": {
+    "lastModified": "2026-08-31",
+    "sha256": "a70d88620ce647f77f403c8540986b210a8c5a966e6acd21384ea7fdd13d14fd"
+  },
+  "work.html": {
+    "lastModified": "2027-01-02",
+    "sha256": "aeb1391acd097692ccabd971e280a4fa037cd6a9a703e2fd759fa5d6773133b7"
+  }
+}
